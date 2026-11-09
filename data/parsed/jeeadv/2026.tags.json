@@ -1,0 +1,614 @@
+{
+ "jeeadv-2026-p1-mat-q1": {
+  "chapter_id": "mat.12.application-of-derivatives",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-mat-q2": {
+  "chapter_id": "mat.11.conic-sections",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-mat-q3": {
+  "chapter_id": "mat.12.matrices",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-mat-q4": {
+  "chapter_id": "mat.12.inverse-trigonometric-functions",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-mat-q5": {
+  "chapter_id": "mat.12.probability",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-mat-q6": {
+  "chapter_id": "mat.12.three-dimensional-geometry",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-mat-q7": {
+  "chapter_id": "mat.12.continuity-and-differentiability",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-mat-q8": {
+  "chapter_id": "mat.12.matrices",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-mat-q9": {
+  "chapter_id": "mat.12.relations-and-functions",
+  "topic": null,
+  "confidence": 0.7,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-mat-q10": {
+  "chapter_id": "mat.12.continuity-and-differentiability",
+  "topic": null,
+  "confidence": 0.6,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-mat-q11": {
+  "chapter_id": "mat.11.permutations-and-combinations",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-mat-q12": {
+  "chapter_id": "mat.11.trigonometric-functions",
+  "topic": null,
+  "confidence": 0.85,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-mat-q13": {
+  "chapter_id": "mat.11.complex-numbers-and-quadratic-equations",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-mat-q14": {
+  "chapter_id": "mat.11.trigonometric-functions",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-mat-q15": {
+  "chapter_id": "mat.12.vector-algebra",
+  "topic": null,
+  "confidence": 0.6,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-mat-q16": {
+  "chapter_id": "mat.11.conic-sections",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-phy-q1": {
+  "chapter_id": "phy.11.system-of-particles-and-rotational-motion",
+  "topic": null,
+  "confidence": 0.6,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-phy-q2": {
+  "chapter_id": "phy.12.alternating-current",
+  "topic": null,
+  "confidence": 0.6,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-phy-q3": {
+  "chapter_id": "phy.11.system-of-particles-and-rotational-motion",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-phy-q4": {
+  "chapter_id": "phy.12.ray-optics-and-optical-instruments",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-phy-q5": {
+  "chapter_id": "phy.12.atoms",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-phy-q6": {
+  "chapter_id": "phy.11.motion-in-a-plane",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-phy-q7": {
+  "chapter_id": "phy.11.thermodynamics",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-phy-q8": {
+  "chapter_id": "phy.12.electromagnetic-waves",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-phy-q9": {
+  "chapter_id": "phy.11.mechanical-properties-of-fluids",
+  "topic": null,
+  "confidence": 0.85,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-phy-q10": {
+  "chapter_id": "phy.11.thermodynamics",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-phy-q11": {
+  "chapter_id": "phy.11.thermal-properties-of-matter",
+  "topic": null,
+  "confidence": 0.6,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-phy-q12": {
+  "chapter_id": "phy.12.moving-charges-and-magnetism",
+  "topic": null,
+  "confidence": 0.85,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-phy-q13": {
+  "chapter_id": "phy.11.waves",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-phy-q14": {
+  "chapter_id": "phy.12.wave-optics",
+  "topic": null,
+  "confidence": 0.6,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-phy-q15": {
+  "chapter_id": "phy.12.electromagnetic-induction",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-phy-q16": {
+  "chapter_id": "phy.11.system-of-particles-and-rotational-motion",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-che-q1": {
+  "chapter_id": "che.11.thermodynamics",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-che-q2": {
+  "chapter_id": "che.12.chemical-kinetics",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-che-q3": {
+  "chapter_id": "che.11.chemical-bonding-and-molecular-structure",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-che-q4": {
+  "chapter_id": "che.11.organic-chemistry-some-basic-principles-and-techniques",
+  "topic": null,
+  "confidence": 0.5,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-che-q5": {
+  "chapter_id": "che.11.structure-of-atom",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-che-q6": {
+  "chapter_id": "che.12.the-p-block-elements",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-che-q7": {
+  "chapter_id": "che.12.the-p-block-elements",
+  "topic": null,
+  "confidence": 0.6,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-che-q8": {
+  "chapter_id": "che.12.aldehydes-ketones-and-carboxylic-acids",
+  "topic": null,
+  "confidence": 0.6,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-che-q9": {
+  "chapter_id": "che.11.states-of-matter",
+  "topic": null,
+  "confidence": 0.85,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-che-q10": {
+  "chapter_id": "che.12.coordination-compounds",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-che-q11": {
+  "chapter_id": "che.12.aldehydes-ketones-and-carboxylic-acids",
+  "topic": null,
+  "confidence": 0.4,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-che-q12": {
+  "chapter_id": "che.11.hydrocarbons",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-che-q13": {
+  "chapter_id": "che.11.thermodynamics",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-che-q14": {
+  "chapter_id": "che.11.chemical-bonding-and-molecular-structure",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-che-q15": {
+  "chapter_id": "che.12.aldehydes-ketones-and-carboxylic-acids",
+  "topic": null,
+  "confidence": 0.8,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p1-che-q16": {
+  "chapter_id": "che.12.haloalkanes-and-haloarenes",
+  "topic": null,
+  "confidence": 0.3,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q1": {
+  "chapter_id": "mat.12.vector-algebra",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q2": {
+  "chapter_id": "mat.11.conic-sections",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q3": {
+  "chapter_id": "mat.12.differential-equations",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q4": {
+  "chapter_id": "mat.12.integrals",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q5": {
+  "chapter_id": "mat.11.binomial-theorem",
+  "topic": null,
+  "confidence": 0.5,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q6": {
+  "chapter_id": "mat.11.complex-numbers-and-quadratic-equations",
+  "topic": null,
+  "confidence": 0.5,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q7": {
+  "chapter_id": "mat.12.three-dimensional-geometry",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q8": {
+  "chapter_id": "mat.12.differential-equations",
+  "topic": null,
+  "confidence": 0.85,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q9": {
+  "chapter_id": "mat.12.matrices",
+  "topic": null,
+  "confidence": 0.6,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q10": {
+  "chapter_id": "mat.11.permutations-and-combinations",
+  "topic": null,
+  "confidence": 0.6,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q11": {
+  "chapter_id": "mat.12.probability",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q12": {
+  "chapter_id": "mat.11.statistics",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q13": {
+  "chapter_id": "mat.11.conic-sections",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q14": {
+  "chapter_id": "mat.12.continuity-and-differentiability",
+  "topic": null,
+  "confidence": 0.5,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q15": {
+  "chapter_id": "mat.11.trigonometric-functions",
+  "topic": null,
+  "confidence": 0.6,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q16": {
+  "chapter_id": "mat.12.application-of-integrals",
+  "topic": null,
+  "confidence": 0.85,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q17": {
+  "chapter_id": "mat.11.conic-sections",
+  "topic": null,
+  "confidence": 0.85,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-mat-q18": {
+  "chapter_id": "mat.12.application-of-integrals",
+  "topic": null,
+  "confidence": 0.85,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q1": {
+  "chapter_id": "phy.12.current-electricity",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q2": {
+  "chapter_id": "phy.12.nuclei",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q3": {
+  "chapter_id": "phy.12.ray-optics-and-optical-instruments",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q4": {
+  "chapter_id": "phy.11.gravitation",
+  "topic": null,
+  "confidence": 0.6,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q5": {
+  "chapter_id": "phy.12.ray-optics-and-optical-instruments",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q6": {
+  "chapter_id": "phy.12.moving-charges-and-magnetism",
+  "topic": null,
+  "confidence": 0.85,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q7": {
+  "chapter_id": "phy.12.electrostatic-potential-and-capacitance",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q8": {
+  "chapter_id": "phy.12.electric-charges-and-fields",
+  "topic": null,
+  "confidence": 0.7,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q9": {
+  "chapter_id": "phy.11.thermodynamics",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q10": {
+  "chapter_id": "phy.11.units-and-measurement",
+  "topic": null,
+  "confidence": 0.8,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q11": {
+  "chapter_id": "phy.12.wave-optics",
+  "topic": null,
+  "confidence": 0.8,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q12": {
+  "chapter_id": "phy.12.wave-optics",
+  "topic": null,
+  "confidence": 0.85,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q13": {
+  "chapter_id": "phy.12.current-electricity",
+  "topic": null,
+  "confidence": 0.85,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q14": {
+  "chapter_id": "phy.11.units-and-measurement",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q15": {
+  "chapter_id": "phy.11.mechanical-properties-of-fluids",
+  "topic": null,
+  "confidence": 0.6,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q16": {
+  "chapter_id": "phy.12.electrostatic-potential-and-capacitance",
+  "topic": null,
+  "confidence": 0.8,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q17": {
+  "chapter_id": "phy.11.system-of-particles-and-rotational-motion",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-phy-q18": {
+  "chapter_id": "phy.11.system-of-particles-and-rotational-motion",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q1": {
+  "chapter_id": "che.12.electrochemistry",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q2": {
+  "chapter_id": "che.11.chemical-bonding-and-molecular-structure",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q3": {
+  "chapter_id": "che.12.aldehydes-ketones-and-carboxylic-acids",
+  "topic": null,
+  "confidence": 0.6,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q4": {
+  "chapter_id": "che.12.biomolecules",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q5": {
+  "chapter_id": "che.12.chemical-kinetics",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q6": {
+  "chapter_id": "che.12.the-p-block-elements",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q7": {
+  "chapter_id": "che.11.classification-of-elements-and-periodicity-in-properties",
+  "topic": null,
+  "confidence": 0.6,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q8": {
+  "chapter_id": "che.12.alcohols-phenols-and-ethers",
+  "topic": null,
+  "confidence": 0.4,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q9": {
+  "chapter_id": "che.12.biomolecules",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q10": {
+  "chapter_id": "che.11.structure-of-atom",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q11": {
+  "chapter_id": "che.12.surface-chemistry",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q12": {
+  "chapter_id": "che.12.solutions",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q13": {
+  "chapter_id": "che.12.coordination-compounds",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q14": {
+  "chapter_id": "che.12.aldehydes-ketones-and-carboxylic-acids",
+  "topic": null,
+  "confidence": 0.6,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q15": {
+  "chapter_id": "che.12.solutions",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q16": {
+  "chapter_id": "che.12.solutions",
+  "topic": null,
+  "confidence": 0.95,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q17": {
+  "chapter_id": "che.11.organic-chemistry-some-basic-principles-and-techniques",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ },
+ "jeeadv-2026-p2-che-q18": {
+  "chapter_id": "che.11.organic-chemistry-some-basic-principles-and-techniques",
+  "topic": null,
+  "confidence": 0.9,
+  "tagged_by": "pilot"
+ }
+}

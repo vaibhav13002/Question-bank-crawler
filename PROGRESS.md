@@ -1,0 +1,82 @@
+# Progress
+
+Last updated: 2026-11-09
+
+## Decisions (agreed with Vaibhav, 2026-10-28)
+
+Target format: GradeGo `question-format.md` (JSONL, one question per line). The format wins over the original brief.
+
+1. The GradeGo export is **PYQ-only**. Practice questions (OpenStax, HF datasets, LLM-generated) wait for a second format.
+2. Board exams (CBSE / Maharashtra Class 9–12) are out of scope: the format only allows JEE Main, JEE Advanced, NEET and MHT-CET.
+3. `solution` and `difficulty` are exported as `null`. No generated solutions or LLM difficulty in the export.
+4. The internal `taxonomy/` uses IDs and confidence scores, but only chapter/topic **names** are exported. The pilot year doubles as the 50–100 question sample GradeGo needs for chapter mapping.
+5. NEET: export `Biology`; keep Botany/Zoology internally.
+6. Marks, section and the original question type are kept internally; export uses `MCQ_SINGLE` / `MCQ_MULTI` / `NUMERIC`.
+7. Paragraph questions: the shared passage is copied into each question's HTML.
+8. A final key accepting more than one option for a single-correct question → `answer: ["A","B"]` with `MCQ_SINGLE`.
+9. A numeric range `a–b` → `value: (a+b)/2, tolerance: (b-a)/2`. Asymmetric or "either value" answers → `NEEDS_REVIEW`.
+10. JEE Advanced: `paper` = `"Paper 1"` / `"Paper 2"`; ids look like `jeeadv-2026-p1-phy-q12`.
+11. Extraction: try Marker first; ask about a Mathpix key if too many questions end up `NEEDS_REVIEW` for their maths.
+
+## Sources inspected
+
+### JEE Advanced: jeeadv.ac.in (inspected 2026-10-28)
+- No robots.txt (404), so nothing is disallowed. We still wait 3 s between requests.
+- Homepage: 2026 papers (English/Hindi), provisional keys, **final keys** (`documents/p{1,2}_solutions_final.pdf`, labelled "Final Answer Key"; about 2.4 MB each, probably including solutions, of which we take only the answers).
+- `archive.html`: question papers 2007–2025 (English/Hindi separate from 2019; a single file per paper before that) plus AAT papers (ignored). **No answer keys for past years.**
+- Manifest: `data/manifests/jeeadv.jsonl` (60 entries).
+
+### JEE Main (inspected 2026-10-28)
+- nta.ac.in (home + /Downloads): no JEE Main question papers or answer keys linked.
+- jeemain.nta.nic.in returned 403 to our User-Agent (Akamai). jeemain.nta.ac.in has an expired TLS certificate; not inspected (we don't skip certificate checks).
+- Third-party sites the user suggested (listing pages only, nothing downloaded):
+  - questions.examside.com: robots.txt `Content-Signal: search=yes, ai-train=no, use=reference` and `Disallow: /` for AI crawlers. Not used.
+  - vedantu.com, ecareerpoint.com (Career Point): "Question Paper with Solution" pages for 2013–2026, mixing their own solutions in. No NTA question IDs.
+  - selfstudys.com: robots.txt allows crawling (it explicitly allows AI crawlers). The listing mentions "memory-based" papers many times, so some are reconstructions, not the official paper.
+- The format allows a third-party site only when the official paper is unavailable, with the site recorded in `source_url` and flagged; solutions from these sites are not allowed.
+- **Decision (2026-10-28): the user chose to crawl the third-party sites (option C).** Applied as follows:
+  - examside: **not crawled**. Its robots.txt disallows AI crawlers and only signals `use=reference`.
+  - selfstudys: **not crawled**. PDFs are behind a login (the viewer's `source` is empty until sign-in; 30-download limit). We don't get around logins.
+  - vedantu, careerpoint: crawled through `crawlers/vedantu.py` and `crawlers/careerpoint.py`. Only questions, options and answers are used; `solution` stays `null`; `source_url` = the site; `third_party: true` in the manifests.
+  - Career Point manifest: 162 PDFs (2013–2026). The 2013–2017 papers are single offline papers with no date on the page, to be read from the PDF.
+  - Vedantu manifest: 158 PDFs (2014–2025). The 2014–2018 papers are offline sets (Set A/E/W...) recorded as `set_code`. The 2026 pages are "Login Required" and skipped; the page for 8 Apr 2025 Shift 1 has no PDF.
+  - Coverage: 158 unique dated shifts 2018–2026 + offline papers 2013–2017. 2019–2025 are mostly covered by both sites, which lets us cross-check answer keys (no official key: disagreement → `NEEDS_REVIEW`).
+  - Estimated size: Vedantu 1–19 MB per PDF (about 1.3 GB), Career Point about 1–2 MB per PDF (about 0.2 GB). About 320 requests at 3 s, so about 20+ minutes.
+  - **Downloaded 2026-10-29** (user approved): 320 PDFs, 0 errors, 939 MB.
+  - Profile after download: Career Point = 5,232 pages, all with a text layer, NTA layout (`Q.n`, options `(1)-(4)`, `Ans. [n]`, `Sol.`). Vedantu = 14,113 pages; 38 PDFs (mostly 2021) are scans with no text layer, and some are **retyped/memory-based** (e.g. 2024 27 Jan S1: 15 pages of "Question: … Options: (a)… Answer: (b)", no question numbers). Plan: Career Point as the question-text source; Vedantu for answer cross-checks and 2014–2017 set papers.
+
+- **Decision (2026-11-08): the user wants Resonance's JEE Main solutions** (resonance.ac.in, 2013-2025), overriding "solutions from these sites are not allowed" for this source. `crawlers/resonance.py` drives Chrome through the lead form (email, mobile, city) and the OTP, which the user types in the terminal; the user runs it. robots.txt allows the pages.
+  - Sample (2 Apr 2025 S1 Physics, 10 pages): one PDF per subject, NTA numbering (Physics 26-50), `Ans. (n)`, `Sol.`. Text layer present but fractions, roots and Greek letters are garbled and figures are images, so it needs Marker OCR like the others.
+  - Quality varies: Q33's solution uses different numbers from its question (10 V/100 Ω vs 25 V/400 Ω), Q44 ends in "cm" for metres, Q46 and Q36 have partial working. Solutions need a check before import.
+  - Matching to our questions: by date + shift + subject, then question text similarity (not number alone).
+  - First run (2026-11-09, 2025 only, list mode): no OTP was asked; the PDF links appeared right after the lead form. 55 PDFs = all 19 shifts × 3 subjects except 3 Apr Physics (both shifts), which open a viewer page (`jeemain.aspx?uid=…`) that embeds the document from Scribd and blocks right-click/devtools. Not downloaded (we don't get around copy protection); the crawler lists them as "only on Scribd, skipped". The question papers for those shifts come from Career Point/Vedantu anyway.
+  - All-years list run (2026-11-09): 2025 = 55 PDFs (2 Scribd-only); 2023 = 72 (24 shifts × 3, complete); 2022 = 56 (22 shifts, 10 Scribd-only); **2024 has no page** (the 2024 URL redirects to 2025; the crawler now skips redirected years). 2021 stopped because its page reloaded while the form was being filled; the crawler now retries.
+  - Rest of the years (2026-11-09, list mode), after fixes checked offline against the saved pages: 2021 = 78 (26 shifts × 3, complete); 2020 = 47 (16 shifts; Sept folders use 2-digit years `02-09-20`, now read from the URL; 1 Scribd-only; the Jan "Detailed Analysis" PDFs are dropped); **2019 = nothing downloadable** (all 52 documents, incl. B.Arch, are Scribd-only, linked as `jeemian.aspx`); 2013–2018 are the pen-and-paper years: files are classified by name as question_paper / answer_key / solutions with a set code (offline) or date (online CBT), and Paper 2 (B.Arch), Hindi and analysis files are skipped (2018's Paper 2 is only recognisable from the "Off Line Mode - Paper 2" section row). Totals: 2018 = 11, 2017 = 10, 2016 = 19, 2015 = 12, 2014 = 9, 2013 = 9. **378 PDFs in all.**
+  - **Downloaded 2026-11-09** (user ran `--execute`): 359 PDFs, 755 MB, all start with `%PDF`. 19 errors, all HTTP 404 on Resonance's own server (the page links them, the files are gone): every 2020 January solution for 7, 8 and 9 Jan (18 files, both shifts, all subjects) and 2021 27 Aug Shift 1 Mathematics (`Mathematics_v1.pdf`). Not retried: they are dead links, not network failures. Those shifts have no Resonance solutions; question papers come from Career Point/Vedantu.
+
+## Done
+- Project skeleton and venv (Python 3.14 from Homebrew, `.venv/`). Extra system dependency: `brew install llama.cpp` (Marker 2.0 runs its OCR model through llama-server).
+- Crawlers: `crawlers/common.py` (polite client: robots.txt, 3 s per-host delay, descriptive UA; on-disk cache; `logs/downloads.jsonl`; `get_page` caches HTML under `data/raw/_pages/`; dry-run-by-default `download_entries`), `crawlers/jeeadv.py`, `crawlers/jeemain.py` (date/shift parsing), `crawlers/careerpoint.py`, `crawlers/vedantu.py`.
+- **JEE Advanced 2026 pilot, end to end** (2026-10-29):
+  - `extract/run_marker.py`: Marker with `--force_ocr` (without it inline maths is garbled). About 12 s/page on this Mac.
+  - `extract/run_year.py` (2026-11-09): runs Marker over one JEE Main year's PDFs from the manifests (default Career Point + Resonance); lists pages and an estimate unless `--execute`; skips extracted files, so it can be stopped and rerun. 2025 = 74 PDFs, 1,164 pages. Started locally 2026-11-09 but ran at 20–40 s/page (Low Power Mode, 26 GB swap; managed Mac), about 9–12 h; 5 files done locally.
+- Colab route (2026-11-09, not yet run on Colab): `python -m extract.colab pack <year>` zips the not-yet-extracted PDFs to `data/colab/`; `colab/marker_ocr.ipynb` runs the same Marker 2.0.0 (forced OCR) on Colab's free T4 with vLLM 0.20.1 serving `datalab-to/surya-ocr-2` in float16 (fallback: llama.cpp b11960 built with CUDA), saving each finished file to Drive `gradego-ocr/out`; `python -m extract.colab unpack <zip>` puts the results under `data/extracted/`. Untested on Colab: vLLM on a T4 is the main risk.
+- `parse/jeeadv.py`: structure (subject/section/question numbers/answers) from the PDF **text layer** (sorted in visual order); each question located in Marker's Markdown by its `Q.n` marker, else by its first words, else right after the previous answer line. Marker supplies the LaTeX content.
+  - `extract/pdf_crop.py`: options drawn as figures are cropped per option from the PDF using the (A)-(D) label positions; figures Marker lost (empty `![]()`) are re-cropped from the vector drawings, including figures in shared question stems.
+  - `taxonomy/jee.json` v0.1: NCERT chapter names (pre- and post-2023), 87 chapters, no topics yet.
+  - Tags: `data/parsed/jeeadv/2026.tags.json`, the pilot reference set (23 of 102 below 0.7 confidence).
+  - `export/gradego.py` → `data/final/pyq-data/jee-advanced-2026.jsonl`: **101 questions, 94 OK, 7 NEEDS_REVIEW**; 1 structurally broken question (p1-phy-q16, options of two questions mixed) in `data/final/pyq-data/_rejected/`.
+  - `validate/schema.py` (Pydantic model of the format), `validate/check_batch.py` (the format's pre-send checklist + maths delimiter/brace checks): 0 issues.
+  - `export/preview.py` → `data/final/preview/jee-advanced-2026.html` (MathJax rendering; review items first).
+
+## Pending
+- [ ] User reviews the pilot (preview page) and sends the file to GradeGo for the chapter mapping.
+- [ ] JEE Main: decide how to run extraction (about 17 h of local Marker for Career Point's 5,232 pages, or Mathpix), then write `parse/careerpoint.py` (options (1)-(4) → A-D; cut `Sol.` blocks; answers from `Ans. [n]`), cross-check answers against Vedantu.
+- [ ] Automated tagger (LLM API) for scale; the pilot tags are its reference set.
+- [ ] Decide how to get JEE Advanced answer keys for 2007–2025 (Wayback copies of jeeadv.ac.in proposed).
+- [ ] NEET, MHT-CET papers. Chapter lists done 2026-11-08: `taxonomy/neet.json` (NMC NEET-UG 2026 syllabus, 82 chapters) and `taxonomy/mhtcet.json` (CET Cell 2026, 96 chapters), loaded into GradeGo by migration `20261108130000_neet_mhtcet_syllabus_chapters`. Open: NEET 2026 dropped chapters (e.g. Solid State, s-Block, Polymers) that pre-2026 PYQs use.
+
+## Known issues / open questions
+- Past JEE Advanced answer keys are not on the official site. Options: Wayback Machine copies of jeeadv.ac.in key URLs (official content, third-party mirror, so flag in `source_url`), or papers without keys go to `NEEDS_REVIEW`.
+- Marker occasionally drops or reorders content on figure-heavy pages (matching questions with picture lists: p1-phy-q15/16; p1-che-q15). These stay NEEDS_REVIEW / rejected for manual fixing.
+- JEE Main answers come from coaching sites, not NTA. `answer_key_source` must say so.

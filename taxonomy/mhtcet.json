@@ -1,0 +1,590 @@
+{
+ "version": "0.1",
+ "basis": "MHT-CET 2026 syllabus and marking scheme, State Common Entrance Test Cell, Government of Maharashtra: 'CET Syllabus and its Marking Scheme for First Year of Engineering and Technology, Pharmacy Degree Courses, B.Planning and First Year of Master of Engineering and Technology (Integrated), Pharm.D PG Degree course - MHT-CET 2026' (within 'Syllabus of various CET's under Technical Education Department for A.Y. 2026-2027', dated 21/11/2025): https://cetcell.mahacet.org/wp-content/uploads/2023/12/Syllabus-Technical-2026.pdf, listed at https://cetcell.mahacet.org/syllabus-and-marking-scheme/; identical text in Appendix 6 of the MHT-CET 2026 Information Brochure (https://cetcell.mahacet.org/wp-content/uploads/2023/12/MHT-CET-2026-Information-Brochure-Updated-on-10.02.2026.pdf). Weightage: approximately 20% Std XI and 80% Std XII (per subject: Mathematics 10 Std XI + 40 Std XII questions, Physics 10 + 40, Chemistry 10 + 40, Biology 20 + 80). Questions are set on the whole Std XII (2025-26) syllabus plus only the Std XI (2024-25) chapters the syllabus lists. Std XI chapter names are as the syllabus lists them. The syllabus does not enumerate Std XII chapters, so Std XII names are the Maharashtra State Board (Balbharati) textbook chapter names: Physics https://books.ebalbharati.in/pdfs/1203020415.pdf, Mathematics and Statistics Part 1 https://books.ebalbharati.in/pdfs/1203020423.pdf and Part 2 https://books.ebalbharati.in/pdfs/1203020424.pdf, Biology https://books.ebalbharati.in/pdfs/1203030421.pdf; Chemistry from the MSBSHSE Std XII Chemistry (55) chapterwise marks table as reproduced in the SCERT Pune document https://www.maa.ac.in/documents/examcontent1012/12/ExamContent_Std_12_Chemistry_Science.pdf. Maths is PCM only; Biology is PCB only; Physics and Chemistry are common. Topics not yet populated.",
+ "subjects": {
+  "Physics": [
+   {
+    "id": "phy.11.error-analysis",
+    "name": "Error Analysis",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "phy.11.vectors",
+    "name": "Vectors",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "phy.11.motion-in-a-plane",
+    "name": "Motion in a Plane",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "phy.11.laws-of-motion",
+    "name": "Laws of Motion",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "phy.11.gravitation",
+    "name": "Gravitation",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "phy.11.thermal-properties-of-matter",
+    "name": "Thermal Properties of Matter",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "phy.11.sound",
+    "name": "Sound",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "phy.11.optics",
+    "name": "Optics",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "phy.11.electrostatics",
+    "name": "Electrostatics (Std XI)",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "phy.11.semiconductors",
+    "name": "Semiconductors",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "phy.12.rotational-dynamics",
+    "name": "Rotational Dynamics",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "phy.12.mechanical-properties-of-fluids",
+    "name": "Mechanical Properties of Fluids",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "phy.12.kinetic-theory-of-gases-and-radiation",
+    "name": "Kinetic Theory of Gases and Radiation",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "phy.12.thermodynamics",
+    "name": "Thermodynamics",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "phy.12.oscillations",
+    "name": "Oscillations",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "phy.12.superposition-of-waves",
+    "name": "Superposition of Waves",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "phy.12.wave-optics",
+    "name": "Wave Optics",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "phy.12.electrostatics",
+    "name": "Electrostatics (Std XII)",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "phy.12.current-electricity",
+    "name": "Current Electricity",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "phy.12.magnetic-fields-due-to-electric-current",
+    "name": "Magnetic Fields due to Electric Current",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "phy.12.magnetic-materials",
+    "name": "Magnetic Materials",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "phy.12.electromagnetic-induction",
+    "name": "Electromagnetic Induction",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "phy.12.ac-circuits",
+    "name": "AC Circuits",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "phy.12.dual-nature-of-radiation-and-matter",
+    "name": "Dual Nature of Radiation and Matter",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "phy.12.structure-of-atoms-and-nuclei",
+    "name": "Structure of Atoms and Nuclei",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "phy.12.semiconductor-devices",
+    "name": "Semiconductor Devices",
+    "class": "12",
+    "topics": []
+   }
+  ],
+  "Chemistry": [
+   {
+    "id": "che.11.some-basic-concepts-of-chemistry",
+    "name": "Some Basic Concepts of Chemistry",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "che.11.structure-of-atom",
+    "name": "Structure of Atom",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "che.11.chemical-bonding",
+    "name": "Chemical Bonding",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "che.11.redox-reactions",
+    "name": "Redox Reactions",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "che.11.elements-of-group-1-and-2",
+    "name": "Elements of Group 1 and 2",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "che.11.states-of-matter-gaseous-and-liquid-states",
+    "name": "States of Matter: Gaseous and Liquid States",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "che.11.adsorption-and-colloids",
+    "name": "Adsorption and Colloids",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "che.11.basic-principles-of-organic-chemistry",
+    "name": "Basic Principles of Organic Chemistry",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "che.11.hydrocarbons",
+    "name": "Hydrocarbons",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "che.11.chemistry-in-everyday-life",
+    "name": "Chemistry in Everyday Life",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "che.12.solid-state",
+    "name": "Solid State",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "che.12.solutions",
+    "name": "Solutions",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "che.12.ionic-equilibria",
+    "name": "Ionic Equilibria",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "che.12.chemical-thermodynamics",
+    "name": "Chemical Thermodynamics",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "che.12.electrochemistry",
+    "name": "Electrochemistry",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "che.12.chemical-kinetics",
+    "name": "Chemical Kinetics",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "che.12.elements-of-group-16-17-and-18",
+    "name": "Elements of Group 16, 17 and 18",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "che.12.transition-and-inner-transition-elements",
+    "name": "Transition and Inner Transition Elements",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "che.12.coordination-compounds",
+    "name": "Coordination Compounds",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "che.12.halogen-derivatives",
+    "name": "Halogen Derivatives",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "che.12.alcohols-phenols-and-ethers",
+    "name": "Alcohols, Phenols and Ethers",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "che.12.aldehydes-ketones-and-carboxylic-acids",
+    "name": "Aldehydes, Ketones and Carboxylic Acids",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "che.12.amines",
+    "name": "Amines",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "che.12.biomolecules",
+    "name": "Biomolecules",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "che.12.introduction-to-polymer-chemistry",
+    "name": "Introduction to Polymer Chemistry",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "che.12.green-chemistry-and-nano-chemistry",
+    "name": "Green Chemistry and Nano Chemistry",
+    "class": "12",
+    "topics": []
+   }
+  ],
+  "Maths": [
+   {
+    "id": "mat.11.trigonometry-ii",
+    "name": "Trigonometry II",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "mat.11.straight-line",
+    "name": "Straight Line",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "mat.11.circle",
+    "name": "Circle",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "mat.11.conic-sections",
+    "name": "Conic Sections",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "mat.11.probability",
+    "name": "Probability",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "mat.11.complex-numbers",
+    "name": "Complex Numbers",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "mat.11.permutations-and-combinations",
+    "name": "Permutations and Combinations",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "mat.11.functions",
+    "name": "Functions",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "mat.11.limits",
+    "name": "Limits",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "mat.11.continuity",
+    "name": "Continuity",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "mat.12.mathematical-logic",
+    "name": "Mathematical Logic",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "mat.12.matrices",
+    "name": "Matrices",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "mat.12.trigonometric-functions",
+    "name": "Trigonometric Functions",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "mat.12.pair-of-straight-lines",
+    "name": "Pair of Straight Lines",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "mat.12.vectors",
+    "name": "Vectors",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "mat.12.line-and-plane",
+    "name": "Line and Plane",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "mat.12.linear-programming",
+    "name": "Linear Programming",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "mat.12.differentiation",
+    "name": "Differentiation",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "mat.12.applications-of-derivatives",
+    "name": "Applications of Derivatives",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "mat.12.indefinite-integration",
+    "name": "Indefinite Integration",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "mat.12.definite-integration",
+    "name": "Definite Integration",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "mat.12.application-of-definite-integration",
+    "name": "Application of Definite Integration",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "mat.12.differential-equations",
+    "name": "Differential Equations",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "mat.12.probability-distributions",
+    "name": "Probability Distributions",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "mat.12.binomial-distribution",
+    "name": "Binomial Distribution",
+    "class": "12",
+    "topics": []
+   }
+  ],
+  "Biology": [
+   {
+    "id": "bio.11.biomolecules",
+    "name": "Biomolecules",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "bio.11.respiration-and-energy-transfer",
+    "name": "Respiration and Energy Transfer",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "bio.11.human-nutrition",
+    "name": "Human Nutrition",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "bio.11.excretion-and-osmoregulation",
+    "name": "Excretion and Osmoregulation",
+    "class": "11",
+    "topics": []
+   },
+   {
+    "id": "bio.12.reproduction-in-lower-and-higher-plants",
+    "name": "Reproduction in Lower and Higher Plants",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "bio.12.reproduction-in-lower-and-higher-animals",
+    "name": "Reproduction in Lower and Higher Animals",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "bio.12.inheritance-and-variation",
+    "name": "Inheritance and Variation",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "bio.12.molecular-basis-of-inheritance",
+    "name": "Molecular Basis of Inheritance",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "bio.12.origin-and-evolution-of-life",
+    "name": "Origin and Evolution of Life",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "bio.12.plant-water-relation",
+    "name": "Plant Water Relation",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "bio.12.plant-growth-and-mineral-nutrition",
+    "name": "Plant Growth and Mineral Nutrition",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "bio.12.respiration-and-circulation",
+    "name": "Respiration and Circulation",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "bio.12.control-and-co-ordination",
+    "name": "Control and Co-ordination",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "bio.12.human-health-and-diseases",
+    "name": "Human Health and Diseases",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "bio.12.enhancement-of-food-production",
+    "name": "Enhancement of Food Production",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "bio.12.biotechnology",
+    "name": "Biotechnology",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "bio.12.organisms-and-populations",
+    "name": "Organisms and Populations",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "bio.12.ecosystems-and-energy-flow",
+    "name": "Ecosystems and Energy Flow",
+    "class": "12",
+    "topics": []
+   },
+   {
+    "id": "bio.12.biodiversity-conservation-and-environmental-issues",
+    "name": "Biodiversity, Conservation and Environmental Issues",
+    "class": "12",
+    "topics": []
+   }
+  ]
+ }
+}
