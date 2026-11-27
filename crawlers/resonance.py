@@ -61,7 +61,8 @@ EXAMS = {
 CACHE = PAGE_CACHE / SITE
 PROFILE = RAW_DIR / "_browser" / SITE
 
-SUBJECTS = {"physics": "Physics", "chemistry": "Chemistry", "math": "Mathematics"}
+SUBJECTS = {"physics": "Physics", "chemistry": "Chemistry", "math": "Mathematics", "biology": "Biology",
+            "botany": "Biology", "zoology": "Biology"}
 
 # Every link or clickable element that points at a PDF, with the text around it.
 COLLECT_JS = r"""() => {
@@ -70,7 +71,7 @@ COLLECT_JS = r"""() => {
     const raw = [el.getAttribute('href'), el.getAttribute('onclick'), el.getAttribute('data')].join(' ');
     const m = raw.match(/[^"'\s()<>]+\.pdf(\?[^"'\s()<>]*)?/i);
     // Some solutions open a viewer page that embeds the document from Scribd instead of a PDF.
-    const viewer = !m && /jeem(ain|ian)\.aspx\?uid=/i.test(raw);  // 2019 spells it jeemian
+    const viewer = !m && /(jeem(ain|ian)|neet)\.aspx\?uid=/i.test(raw);  // 2019 spells it jeemian
     if (!m && !viewer) continue;
     const row = el.closest('tr, li') || el.parentElement;
     let column = '';
@@ -288,7 +289,7 @@ def advanced_entries(links: list[dict], year: int, page_url: str, exam: str = "a
         name = url.rsplit("/", 1)[-1]
         label, row, heading = (" ".join(link[k].split()) for k in ("text", "row", "heading"))
         path = url.split(base, 1)[-1]
-        if re.search(r"analysis|hindi", f"{path} {label} {row}", re.I):
+        if re.search(r"analysis|hindi|regional", f"{path} {label} {row}", re.I):
             continue
         if not neet and re.search(r"(^|/)(papers|official-papers|paper)/|question-paper", path, re.I):
             continue
@@ -297,7 +298,9 @@ def advanced_entries(links: list[dict], year: int, page_url: str, exam: str = "a
         code = CODE_RE.search(url)
         folder = f"paper{paper.group(1)}" if paper else "unsorted"
         if neet:
-            question_paper = re.search(r"(^|/)(papers?|question-?papers?)/|question-?paper", path, re.I)
+            question_paper = (re.search(r"(^|/)(papers?|question-?papers?)/|question-?paper", path, re.I)
+                              or re.search(r"question paper", label, re.I)
+                              or re.search(r"question paper", row, re.I) and not re.search("solution", row, re.I))
             kind = "question_paper" if question_paper else "answer_key" if key else "solutions"
             e = {"exam": "NEET", "year": year, "paper": None, "code": code.group(1) if code else None,
                  "kind": kind, "subject": subject_of(f"{label} {name}"), "language": "en", "source_site": SITE,
