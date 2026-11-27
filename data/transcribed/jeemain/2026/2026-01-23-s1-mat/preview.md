@@ -16,15 +16,13 @@ Let the domain of the function $f(x) = \log_3\log_5\log_7(9x - x^2 - 13)$ be the
 
 **Answer:** D
 
-> ⚠️ Solution typo: x^3 - 9x + 20 < 0 should read x^2 - 9x + 20 < 0; the answer is unaffected.
-
 **Solution:**
 
 $\log_5\left(\log_7\left(9x - x^2 - 13\right)\right) \gt 0$
 
 $\Rightarrow 9x - x^2 - 13 \gt 7$
 
-$x^3 - 9x + 20 \lt 0 \Rightarrow 4 \lt x \lt 5$
+$x^2 - 9x + 20 \lt 0 \Rightarrow 4 \lt x \lt 5$
 
 m = 4, n = 5
 

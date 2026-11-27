@@ -17,7 +17,7 @@ q(26, "Ray Optics and Optical Instruments",
     r"\(A_2 = \frac{(1.72 - 1)}{(1.9 - 1)} \times 5^\circ = 4^\circ\)"))
 
 q(27, "Work, Energy and Power",
-  p("A small both A of mass m is attached to a massless rigid rod of length 1 m pivoted at point P and kept at an angle of ° with vertical as shown in figure. At distance of 1 m below point P, an identical bob B is kept at rest on a smooth horizontal surface that extends to a circular track of radius R as shown in figure. If bob B just manages to complete the circular path of radius R upto a point Q after being hit elastically by bob A, then radius R is ____ m.".replace("°", r"\(60^\circ\)"),
+  p("A small bob A of mass m is attached to a massless rigid rod of length 1 m pivoted at point P and kept at an angle of ° with vertical as shown in figure. At distance of 1 m below point P, an identical bob B is kept at rest on a smooth horizontal surface that extends to a circular track of radius R as shown in figure. If bob B just manages to complete the circular path of radius R upto a point Q after being hit elastically by bob A, then radius R is ____ m.".replace("°", r"\(60^\circ\)"),
     img(27, 15, (505, 950, 715, 1095), "bob A on a 1 m rod at 60° to the vertical through P; bob B at rest 1 m below P on a smooth floor leading to a circular track of radius R up to point Q")),
   opts(r"\(\frac{3}{5}\)", r"\(\frac{1}{5}\)", r"\(\frac{2 + \sqrt{3}}{5}\)", r"\(\frac{2 - \sqrt{3}}{5}\)"),
   ["B"],
@@ -29,8 +29,7 @@ q(27, "Work, Energy and Power",
     r"\(V_A = \sqrt{10} = V_B\) (Same mass)",
     "Now to complete circular motion",
     r"\(V_B = \sqrt{5gR}\)",
-    r"\(R = \frac{1}{5}\)"),
-  note="'A small both A' is the source's typo for 'a small bob A'.")
+    r"\(R = \frac{1}{5}\)"))
 
 at(16)
 
@@ -38,14 +37,13 @@ q(28, "Electromagnetic Waves",
   p("Match List-I with List-II.",
     "<table><tr><th colspan=\"2\">List-I (Relation)</th><th colspan=\"2\">List-II (Law)</th></tr>"
     r"<tr><td>A.</td><td>\(\oint \vec{E} \cdot \vec{d\ell} = -\frac{d}{dt}\oint \vec{B} \cdot \vec{da}\)</td><td>I.</td><td>Ampere's circuital law.</td></tr>"
-    r"<tr><td>B.</td><td>\(\oint \vec{B} \cdot \vec{d\ell} = \mu_0\left(1 + \epsilon_0\frac{d\phi_E}{dt}\right)\)</td><td>II.</td><td>Faraday's laws of electromagnetic induction.</td></tr>"
+    r"<tr><td>B.</td><td>\(\oint \vec{B} \cdot \vec{d\ell} = \mu_0\left(I + \epsilon_0\frac{d\phi_E}{dt}\right)\)</td><td>II.</td><td>Faraday's laws of electromagnetic induction.</td></tr>"
     r"<tr><td>C.</td><td>\(\oint \vec{E} \cdot \vec{da} = \frac{1}{\epsilon_0}\int \rho\,dv\)</td><td>III.</td><td>Ampere-Maxwell law</td></tr>"
     r"<tr><td>D.</td><td>\(\oint \vec{B} \cdot \vec{d\ell} = \mu_0 I\)</td><td>IV.</td><td>Gauss's law of electrostatics</td></tr></table>",
     "Choose the correct answer from the options given below :"),
   opts("A-II, B-III, C-I, D-IV", "A-II, B-III, C-IV, D-I", "A-I, B-IV, C-III, D-II", "A-IV, B-I, C-II, D-III"),
   ["B"],
-  p("Theoretical", "A-II, B-III, C-IV, D-I"),
-  note="Relation B is printed as μ0(1 + ε0 dφE/dt); the Ampere-Maxwell law has μ0(I + ε0 dφE/dt). The match is unaffected.")
+  p("Theoretical", "A-II, B-III, C-IV, D-I"))
 
 q(29, "Units and Measurement",
   p(r"Four persons measure the length of a rod as 20.00 cm, 19.75 cm, 17.01 cm and 18.25 cm. The relative error in the measurement of average length of the rod is :"),
@@ -101,12 +99,11 @@ q(33, "System of Particles and Rotational Motion",
   p(img(33, 18, (185, 525, 355, 700), "square loop with the axis through the midpoints of the top and bottom sides; I1 for those sides, I2 for the side cylinders"),
     r"\(I_{net} = 2(I_1 + I_2)\)",
     r"\(= 2\left(\frac{M'R^2}{4} + \frac{M'\ell^2}{12}\right) + 2\left(\frac{M'R^2}{2} + M'\left(\frac{\ell}{2}\right)^2\right)\)",
-    r"\(= \frac{M'R^2}{2} + \frac{M'R^2}{6} + M'R^2 + \frac{M'\ell^2}{2}\)",
+    r"\(= \frac{M'R^2}{2} + \frac{M'\ell^2}{6} + M'R^2 + \frac{M'\ell^2}{2}\)",
     r"\(= \frac{3M'R^2}{2} + \frac{2M'\ell^2}{3}\)",
     r"Given masses \(M' = \frac{M}{4}\)",
     r"So, \(I = \frac{3(M/4)R^2}{2} + 2\frac{(M/4)\ell^2}{3}\)",
-    r"\(I = \frac{3}{8}MR^2 + \frac{M\ell^2}{6}\)"),
-  note=r"Solution typo: the second term of the third line should be M'ℓ²/6, not M'R²/6; the result is unaffected.")
+    r"\(I = \frac{3}{8}MR^2 + \frac{M\ell^2}{6}\)"))
 
 q(34, "Current Electricity",
   p(r"A wire of uniform resistance \(\lambda\,\Omega/\text{m}\) is bent into a circle of radius r and another piece of wire with length 2r is connected between points A and B (AOB) as shown in figure. The equivalent resistance between points A and B is ____ \(\Omega\).",
@@ -262,7 +259,7 @@ q(46, "Electromagnetic Induction",
     "= 100mV"))
 
 q(47, "Electromagnetic Waves",
-  p(r"The equation of the electric field of an electromagnetic wave propagating through free space is given by : \(E = \sqrt{377}\sin\left(6.27 \times 10^3t - 2.09 \times 10^{-5}x\right)\) N/C he average power of the electromagnetic wave is \(\left(\frac{1}{\alpha}\right)\) W/m<sup>2</sup>. The value of \(\alpha\) is ____",
+  p(r"The equation of the electric field of an electromagnetic wave propagating through free space is given by : \(E = \sqrt{377}\sin\left(6.27 \times 10^3t - 2.09 \times 10^{-5}x\right)\) N/C. The average power of the electromagnetic wave is \(\left(\frac{1}{\alpha}\right)\) W/m<sup>2</sup>. The value of \(\alpha\) is ____",
     r"(Take \(\sqrt{\frac{\mu_0}{\varepsilon_0}} = 377\) in SI units)"),
   [],
   {"value": 2, "tolerance": 0},
@@ -271,9 +268,8 @@ q(47, "Electromagnetic Waves",
     "So, wave moving in vacuum",
     r"Now, \(I = \left(\frac{1}{2}\varepsilon_0E_0^2\right)c = \frac{1}{2}\varepsilon_0E_0^2\frac{1}{\sqrt{\mu_0\varepsilon_0}}\)",
     r"\(= \frac{1}{2}\sqrt{\frac{\varepsilon_0}{\mu_0}}E_0^2 = \frac{1}{2}\frac{1}{377} \times 377\)",
-    r"\(\frac{1}{d} = \frac{1}{2}\)",
-    r"\(d = 2\)"),
-  note="'he average power' is the source's typo for 'The average power'; the solution writes d for α.")
+    r"\(\frac{1}{\alpha} = \frac{1}{2}\)",
+    r"\(\alpha = 2\)"))
 
 at(24)
 

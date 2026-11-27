@@ -33,7 +33,7 @@ $A_2 = \frac{(1.72 - 1)}{(1.9 - 1)} \times 5^\circ = 4^\circ$
 
 ## Q27 · Work, Energy and Power · OK · PDF page 15
 
-A small both A of mass m is attached to a massless rigid rod of length 1 m pivoted at point P and kept at an angle of $60^\circ$ with vertical as shown in figure. At distance of 1 m below point P, an identical bob B is kept at rest on a smooth horizontal surface that extends to a circular track of radius R as shown in figure. If bob B just manages to complete the circular path of radius R upto a point Q after being hit elastically by bob A, then radius R is \_\_\_\_ m.
+A small bob A of mass m is attached to a massless rigid rod of length 1 m pivoted at point P and kept at an angle of $60^\circ$ with vertical as shown in figure. At distance of 1 m below point P, an identical bob B is kept at rest on a smooth horizontal surface that extends to a circular track of radius R as shown in figure. If bob B just manages to complete the circular path of radius R upto a point Q after being hit elastically by bob A, then radius R is \_\_\_\_ m.
 
 <img src="images/jeemain-2026-01-23-s1-phy-q27/1.png" alt="bob A on a 1 m rod at 60° to the vertical through P; bob B at rest 1 m below P on a smooth floor leading to a circular track of radius R up to point Q">
 
@@ -43,8 +43,6 @@ A small both A of mass m is attached to a massless rigid rod of length 1 m pivot
 - **(D)** $\frac{2 - \sqrt{3}}{5}$
 
 **Answer:** B
-
-> ⚠️ 'A small both A' is the source's typo for 'a small bob A'.
 
 **Solution:**
 
@@ -73,7 +71,7 @@ $R = \frac{1}{5}$
 
 Match List-I with List-II.
 
-<table><tr><th colspan="2">List-I (Relation)</th><th colspan="2">List-II (Law)</th></tr><tr><td>A.</td><td>$\oint \vec{E} \cdot \vec{d\ell} = -\frac{d}{dt}\oint \vec{B} \cdot \vec{da}$</td><td>I.</td><td>Ampere's circuital law.</td></tr><tr><td>B.</td><td>$\oint \vec{B} \cdot \vec{d\ell} = \mu_0\left(1 + \epsilon_0\frac{d\phi_E}{dt}\right)$</td><td>II.</td><td>Faraday's laws of electromagnetic induction.</td></tr><tr><td>C.</td><td>$\oint \vec{E} \cdot \vec{da} = \frac{1}{\epsilon_0}\int \rho\,dv$</td><td>III.</td><td>Ampere-Maxwell law</td></tr><tr><td>D.</td><td>$\oint \vec{B} \cdot \vec{d\ell} = \mu_0 I$</td><td>IV.</td><td>Gauss's law of electrostatics</td></tr></table>
+<table><tr><th colspan="2">List-I (Relation)</th><th colspan="2">List-II (Law)</th></tr><tr><td>A.</td><td>$\oint \vec{E} \cdot \vec{d\ell} = -\frac{d}{dt}\oint \vec{B} \cdot \vec{da}$</td><td>I.</td><td>Ampere's circuital law.</td></tr><tr><td>B.</td><td>$\oint \vec{B} \cdot \vec{d\ell} = \mu_0\left(I + \epsilon_0\frac{d\phi_E}{dt}\right)$</td><td>II.</td><td>Faraday's laws of electromagnetic induction.</td></tr><tr><td>C.</td><td>$\oint \vec{E} \cdot \vec{da} = \frac{1}{\epsilon_0}\int \rho\,dv$</td><td>III.</td><td>Ampere-Maxwell law</td></tr><tr><td>D.</td><td>$\oint \vec{B} \cdot \vec{d\ell} = \mu_0 I$</td><td>IV.</td><td>Gauss's law of electrostatics</td></tr></table>
 
 Choose the correct answer from the options given below :
 
@@ -83,8 +81,6 @@ Choose the correct answer from the options given below :
 - **(D)** A-IV, B-I, C-II, D-III
 
 **Answer:** B
-
-> ⚠️ Relation B is printed as μ0(1 + ε0 dφE/dt); the Ampere-Maxwell law has μ0(I + ε0 dφE/dt). The match is unaffected.
 
 **Solution:**
 
@@ -214,8 +210,6 @@ The moment of inertia of a square loop made of four uniform solid cylinders, eac
 
 **Answer:** D
 
-> ⚠️ Solution typo: the second term of the third line should be M'ℓ²/6, not M'R²/6; the result is unaffected.
-
 **Solution:**
 
 <img src="images/jeemain-2026-01-23-s1-phy-q33/1.png" alt="square loop with the axis through the midpoints of the top and bottom sides; I1 for those sides, I2 for the side cylinders">
@@ -224,7 +218,7 @@ $I_{net} = 2(I_1 + I_2)$
 
 $= 2\left(\frac{M'R^2}{4} + \frac{M'\ell^2}{12}\right) + 2\left(\frac{M'R^2}{2} + M'\left(\frac{\ell}{2}\right)^2\right)$
 
-$= \frac{M'R^2}{2} + \frac{M'R^2}{6} + M'R^2 + \frac{M'\ell^2}{2}$
+$= \frac{M'R^2}{2} + \frac{M'\ell^2}{6} + M'R^2 + \frac{M'\ell^2}{2}$
 
 $= \frac{3M'R^2}{2} + \frac{2M'\ell^2}{3}$
 
@@ -593,14 +587,12 @@ $\varepsilon_{max} = \frac{2 \times 10 \times 0.01}{2} = 0.1$ V
 
 ## Q47 · Electromagnetic Waves · OK · PDF page 23
 
-The equation of the electric field of an electromagnetic wave propagating through free space is given by : $E = \sqrt{377}\sin\left(6.27 \times 10^3t - 2.09 \times 10^{-5}x\right)$ N/C he average power of the electromagnetic wave is $\left(\frac{1}{\alpha}\right)$ W/m<sup>2</sup>. The value of $\alpha$ is \_\_\_\_
+The equation of the electric field of an electromagnetic wave propagating through free space is given by : $E = \sqrt{377}\sin\left(6.27 \times 10^3t - 2.09 \times 10^{-5}x\right)$ N/C. The average power of the electromagnetic wave is $\left(\frac{1}{\alpha}\right)$ W/m<sup>2</sup>. The value of $\alpha$ is \_\_\_\_
 
 (Take $\sqrt{\frac{\mu_0}{\varepsilon_0}} = 377$ in SI units)
 
 
 **Answer:** 2 (± 0)
-
-> ⚠️ 'he average power' is the source's typo for 'The average power'; the solution writes d for α.
 
 **Solution:**
 
@@ -614,9 +606,9 @@ Now, $I = \left(\frac{1}{2}\varepsilon_0E_0^2\right)c = \frac{1}{2}\varepsilon_0
 
 $= \frac{1}{2}\sqrt{\frac{\varepsilon_0}{\mu_0}}E_0^2 = \frac{1}{2}\frac{1}{377} \times 377$
 
-$\frac{1}{d} = \frac{1}{2}$
+$\frac{1}{\alpha} = \frac{1}{2}$
 
-$d = 2$
+$\alpha = 2$
 
 
 ---

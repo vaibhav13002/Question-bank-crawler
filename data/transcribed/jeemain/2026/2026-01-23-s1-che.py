@@ -48,13 +48,12 @@ q(55, "Electrochemistry",
     r"(B) Concentration of \(\mathrm{Fe^{3+}}\) is decreased",
     r"(C) Concentration of \(\mathrm{Fe^{2+}}\) is decreased",
     r"(D) Concentration of \(\mathrm{Fe^{3+}}\) is increased",
-    r"(D) Concentration of \(\mathrm{Cl^-}\) is increased",
+    r"(E) Concentration of \(\mathrm{Cl^-}\) is increased",
     "Choose the correct answer from the options given below:"),
   opts("A and B only", "A and E only", "B only", "C, D and E only"),
   ["D"],
   p(r"\(\mathrm{Cl^-_{aq} + Ag_{(S)} + Fe^{+3}_{aq} \rightarrow Fe^{+2}_{aq} + AgCl_{(S)}}\)",
-    r"\(E_{cell} = E^\circ_{cell} - \frac{0.059}{1}\log\frac{\left[\mathrm{Fe^{2+}}\right]}{\left[\mathrm{Cl^-}\right]\left[\mathrm{Fe^{3+}}\right]}\)"),
-  note="The fifth statement is printed as (D) again; it is statement (E), the one the options refer to.")
+    r"\(E_{cell} = E^\circ_{cell} - \frac{0.059}{1}\log\frac{\left[\mathrm{Fe^{2+}}\right]}{\left[\mathrm{Cl^-}\right]\left[\mathrm{Fe^{3+}}\right]}\)"))
 
 at(28)
 
@@ -326,7 +325,7 @@ q(74, "Haloalkanes and Haloarenes",
   note="Career Point gives 3, and also 6 if both enantiomers of each chiral alcohol are counted. Three of the eight alcohols are chiral; check NTA's final key for whether 6 was also accepted.")
 
 q(75, "Coordination Compounds",
-  p(r"The crystal field splitting energy of \(\mathrm{[Co(oxalate)_3]^{3-}}\) complex is ' n ' times that of the \(\mathrm{[Cr(oxalate))_3]^{3-}}\) complex. Here ' n ' is ____ . [Assume \(\Delta_0 \gg P\) ]"),
+  p(r"The crystal field splitting energy of \(\mathrm{[Co(oxalate)_3]^{3-}}\) complex is ' n ' times that of the \(\mathrm{[Cr(oxalate)_3]^{3-}}\) complex. Here ' n ' is ____ . [Assume \(\Delta_0 \gg P\) ]"),
   [],
   {"value": 2, "tolerance": 0},
   p(r"Pairing energy neglected w.r.t. \(\Delta_0\)",
@@ -334,7 +333,6 @@ q(75, "Coordination Compounds",
     r"CFSE \(= 6 \times (-0.4\Delta_0) = -2.4\Delta_0\)",
     r"\(\mathrm{[Cr(ox)_3]^{3-}}\) : \(\mathrm{Cr^{+3}}\) : \(d^3\); \(t_{2g}^{1,1,1}e_g^{0,0}\)",
     r"CFSE \(= 3 \times (-0.4\Delta_0) = -1.2\Delta_0\)",
-    r"\(\frac{(\text{CFSE})_{\mathrm{Co^{+3}}}}{(\text{CFSE})_{\mathrm{Cr^{+3}}}} = 2\)"),
-  note="The question prints [Cr (oxalate))3]3− with a stray bracket. The answer compares CFSE values, treating Δ0 of the two complexes as equal.")
+    r"\(\frac{(\text{CFSE})_{\mathrm{Co^{+3}}}}{(\text{CFSE})_{\mathrm{Cr^{+3}}}} = 2\)"))
 
 paper.save()

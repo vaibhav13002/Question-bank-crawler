@@ -12,14 +12,13 @@ q(1, "Conic Sections",
   ["D"],
   p(r"\(\log_5\left(\log_7\left(9x - x^2 - 13\right)\right) \gt 0\)",
     r"\(\Rightarrow 9x - x^2 - 13 \gt 7\)",
-    r"\(x^3 - 9x + 20 \lt 0 \Rightarrow 4 \lt x \lt 5\)",
+    r"\(x^2 - 9x + 20 \lt 0 \Rightarrow 4 \lt x \lt 5\)",
     "m = 4, n = 5",
     r"\(\Rightarrow e = \sqrt{1 + \frac{b^2}{a^2}} = \frac{5}{3} \Rightarrow \frac{b^2}{a^2} = \frac{25}{9} - 1 = \frac{16}{9}\)",
     r"\(\frac{b}{a} = \frac{4}{3}\)",
     r"\(\Rightarrow \frac{2b^2}{a} = \frac{8m}{3} \Rightarrow \frac{2b^2}{a} = \frac{32}{3}\)",
     r"\(\Rightarrow 2b^2 = \frac{32}{3} \times \frac{3b}{4} \Rightarrow b = 4, a = 3\)",
-    r"\(b^2 - a^2 = 16 - 9 = 7\)"),
-  note="Solution typo: x^3 - 9x + 20 < 0 should read x^2 - 9x + 20 < 0; the answer is unaffected.")
+    r"\(b^2 - a^2 = 16 - 9 = 7\)"))
 
 q(2, "Integrals",
   p(r"Let \(f(x) = \int \frac{\left(2 - x^2\right) \cdot e^x}{\left(\sqrt{1 + x}\right)(1 - x)^{3/2}}dx\). If \(f(0) = 0\), then \(f\left(\frac{1}{2}\right)\) is equal to :"),

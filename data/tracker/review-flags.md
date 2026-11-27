@@ -1,0 +1,34 @@
+# JEE Main: flagged questions left for review
+
+Questions marked during transcription that still need a person's decision or confirmation.
+Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
+is fixed (status back to OK) or the unit is released.
+
+13 flagged: 8 NEEDS_REVIEW, 5 DROPPED, 0 BONUS
+
+## NEEDS_REVIEW (8)
+
+Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
+
+| Paper | Subject | Q | PDF page | Chapter | Note |
+|---|---|---|---|---|---|
+| 21 Jan 2026 Shift 1 | Physics | [48](../transcribed/jeemain/2026/2026-01-21-s1-phy/preview.md) | 26 | System of Particles and Rotational Motion | The question prints the moment of inertia as (X/2)ML², but the solution finds (17/12)ML² and answers 17, which fits X/12. With X/2 the value would be 17/6. Check the original NTA question. |
+| 21 Jan 2026 Shift 2 | Chemistry | [52](../transcribed/jeemain/2026/2026-01-21-s2-che/preview.md) | 26 | Organic Chemistry: Some Basic Principles and Techniques | Career Point prints Ans. [2] (A-III, B-I, C-II, D-IV), but its own solution matches C-IV and D (positional), which is option (1); option (1) is recorded. The solution's structure drawings are written as text, and its label '(IV) Positional isomers' for D is corrected to (II). Check the NTA key. |
+| 22 Jan 2026 Shift 1 | Physics | [50](../transcribed/jeemain/2026/2026-01-22-s1-phy/preview.md) | 25 | Electromagnetic Induction | The coil's length (or turns per metre) is not given; the solution takes n = 10^4 turns per metre, which needs a coil 1 m long. The circuit sketch is written as text. |
+| 22 Jan 2026 Shift 2 | Chemistry | [51](../transcribed/jeemain/2026/2026-01-22-s2-che/preview.md) | 27 | Solutions | Career Point prints Ans. [4] (0.663), but its own working gives 0.337, which is option (3); option (3) is recorded. Check the NTA key. |
+| 23 Jan 2026 Shift 1 | Chemistry | [74](../transcribed/jeemain/2026/2026-01-23-s1-che/preview.md) | 37 | Haloalkanes and Haloarenes | Career Point gives 3, and also 6 if both enantiomers of each chiral alcohol are counted. Three of the eight alcohols are chiral; check NTA's final key for whether 6 was also accepted. |
+| 22 Jan 2025 Shift 1 | Physics | [26](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 2 | Electric Charges and Fields | Source error: the question says 10 m/s but the solution uses 10^6 m/s; the solution writes E as 9.1 × 10^-2 where 9.1 × 10^2 V/m is needed for 16 × 10^6. |
+| 22 Jan 2025 Shift 1 | Physics | [42](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 10 | Atoms | The working gives 1/4, which is not an option; Resonance picks option (2) as 'most appropriate'. Check against NTA's final key. |
+| 22 Jan 2025 Shift 1 | Physics | [44](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 10 | Experimental Skills | NTA's answer is (1); Resonance answers (2) and its solution argues for (2). Answer set to NTA's. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2)) |
+
+## DROPPED (5)
+
+Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
+
+| Paper | Subject | Q | PDF page | Chapter | Note |
+|---|---|---|---|---|---|
+| 22 Jan 2026 Shift 1 | Physics | [39](../transcribed/jeemain/2026/2026-01-22-s1-phy/preview.md) | 19 | Ray Optics and Optical Instruments | Dropped by JEE: the answer 5/6 is not among the options. |
+| 22 Jan 2026 Shift 2 | Physics | [28](../transcribed/jeemain/2026/2026-01-22-s2-phy/preview.md) | 16 | Kinetic Theory | Dropped by JEE: with Z = 32 × 10^18 no option fits; with 32 × 10^8 the answer would be 4 × 10^8. |
+| 22 Jan 2026 Shift 2 | Physics | [40](../transcribed/jeemain/2026/2026-01-22-s2-phy/preview.md) | 22 | Wave Optics | Dropped by JEE: the correct set A, C, E is not among the options. |
+| 22 Jan 2026 Shift 2 | Maths | [6](../transcribed/jeemain/2026/2026-01-22-s2-mat/preview.md) | 3 | Differential Equations | Dropped by JEE: the equation as printed is wrong; with √(x√x + 9x) the answer would be option (1). |
+| 23 Jan 2026 Shift 1 | Physics | [37](../transcribed/jeemain/2026/2026-01-23-s1-phy/preview.md) | 20 | Semiconductor Electronics: Materials, Devices and Simple Circuits | Dropped by JEE: the working gives RS = 800 Ω, which is not among the options. |

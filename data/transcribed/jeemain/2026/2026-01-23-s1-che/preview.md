@@ -99,7 +99,7 @@ In the given electrochemical cell, $\mathrm{Ag(s)|AgCl(s)|FeCl_2(aq), FeCl_3(aq)
 
 (D) Concentration of $\mathrm{Fe^{3+}}$ is increased
 
-(D) Concentration of $\mathrm{Cl^-}$ is increased
+(E) Concentration of $\mathrm{Cl^-}$ is increased
 
 Choose the correct answer from the options given below:
 
@@ -109,8 +109,6 @@ Choose the correct answer from the options given below:
 - **(D)** C, D and E only ✅
 
 **Answer:** D
-
-> ⚠️ The fifth statement is printed as (D) again; it is statement (E), the one the options refer to.
 
 **Solution:**
 
@@ -695,12 +693,10 @@ As per the language given and considering the condition we are going with answer
 
 ## Q75 · Coordination Compounds · OK · PDF page 37
 
-The crystal field splitting energy of $\mathrm{[Co(oxalate)_3]^{3-}}$ complex is ' n ' times that of the $\mathrm{[Cr(oxalate))_3]^{3-}}$ complex. Here ' n ' is \_\_\_\_ . [Assume $\Delta_0 \gg P$ ]
+The crystal field splitting energy of $\mathrm{[Co(oxalate)_3]^{3-}}$ complex is ' n ' times that of the $\mathrm{[Cr(oxalate)_3]^{3-}}$ complex. Here ' n ' is \_\_\_\_ . [Assume $\Delta_0 \gg P$ ]
 
 
 **Answer:** 2 (± 0)
-
-> ⚠️ The question prints [Cr (oxalate))3]3− with a stray bracket. The answer compares CFSE values, treating Δ0 of the two complexes as equal.
 
 **Solution:**
 
