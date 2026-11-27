@@ -12,6 +12,7 @@ Usage:
     python -m crawlers.jeeadv discover                 # write the manifest
     python -m crawlers.jeeadv download --year 2026     # dry run: list what would be fetched
     python -m crawlers.jeeadv download --year 2026 --execute
+    python -m crawlers.jeeadv download --all --execute    # every year in the manifest
 """
 
 import argparse
@@ -82,7 +83,9 @@ def main() -> None:
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("discover")
     dl = sub.add_parser("download")
-    dl.add_argument("--year", type=int, action="append", required=True)
+    years = dl.add_mutually_exclusive_group(required=True)
+    years.add_argument("--year", type=int, action="append")
+    years.add_argument("--all", action="store_true", help="every year in the manifest")
     dl.add_argument("--language", default="en", help="question-paper language to fetch (keys are always fetched)")
     dl.add_argument("--include-provisional", action="store_true")
     dl.add_argument("--execute", action="store_true", help="actually download; default is a dry run")
@@ -100,7 +103,7 @@ def main() -> None:
 
     selected = [
         e for e in load_manifest()
-        if e["year"] in args.year
+        if (args.all or e["year"] in args.year)
         and (e["kind"] != "question_paper" or e["language"] in (args.language, "unknown"))
         and (e["kind"] != "answer_key_provisional" or args.include_provisional)
     ]
