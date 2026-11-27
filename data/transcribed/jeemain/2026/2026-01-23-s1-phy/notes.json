@@ -1,0 +1,37 @@
+{
+ "notes": {
+  "jeemain-2026-01-23-s1-phy-q27": "'A small both A' is the source's typo for 'a small bob A'.",
+  "jeemain-2026-01-23-s1-phy-q28": "Relation B is printed as μ0(1 + ε0 dφE/dt); the Ampere-Maxwell law has μ0(I + ε0 dφE/dt). The match is unaffected.",
+  "jeemain-2026-01-23-s1-phy-q33": "Solution typo: the second term of the third line should be M'ℓ²/6, not M'R²/6; the result is unaffected.",
+  "jeemain-2026-01-23-s1-phy-q37": "Dropped by JEE: the working gives RS = 800 Ω, which is not among the options.",
+  "jeemain-2026-01-23-s1-phy-q47": "'he average power' is the source's typo for 'The average power'; the solution writes d for α.",
+  "jeemain-2026-01-23-s1-phy-q50": "Exact n = 276/35 ≈ 7.89; the source rounds it to the nearest integer, 8."
+ },
+ "pages": {
+  "jeemain-2026-01-23-s1-phy-q26": 15,
+  "jeemain-2026-01-23-s1-phy-q27": 15,
+  "jeemain-2026-01-23-s1-phy-q28": 16,
+  "jeemain-2026-01-23-s1-phy-q29": 16,
+  "jeemain-2026-01-23-s1-phy-q30": 17,
+  "jeemain-2026-01-23-s1-phy-q31": 17,
+  "jeemain-2026-01-23-s1-phy-q32": 17,
+  "jeemain-2026-01-23-s1-phy-q33": 18,
+  "jeemain-2026-01-23-s1-phy-q34": 18,
+  "jeemain-2026-01-23-s1-phy-q35": 19,
+  "jeemain-2026-01-23-s1-phy-q36": 19,
+  "jeemain-2026-01-23-s1-phy-q37": 20,
+  "jeemain-2026-01-23-s1-phy-q38": 20,
+  "jeemain-2026-01-23-s1-phy-q39": 20,
+  "jeemain-2026-01-23-s1-phy-q40": 21,
+  "jeemain-2026-01-23-s1-phy-q41": 21,
+  "jeemain-2026-01-23-s1-phy-q42": 21,
+  "jeemain-2026-01-23-s1-phy-q43": 22,
+  "jeemain-2026-01-23-s1-phy-q44": 22,
+  "jeemain-2026-01-23-s1-phy-q45": 23,
+  "jeemain-2026-01-23-s1-phy-q46": 23,
+  "jeemain-2026-01-23-s1-phy-q47": 23,
+  "jeemain-2026-01-23-s1-phy-q48": 24,
+  "jeemain-2026-01-23-s1-phy-q49": 24,
+  "jeemain-2026-01-23-s1-phy-q50": 24
+ }
+}
