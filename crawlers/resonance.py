@@ -369,7 +369,8 @@ def download(page: Page, robots: PoliteClient, entries: list[dict]) -> dict[str,
             else:
                 status = "error"
                 log_download(e["url"], dest, status, error=f"HTTP {resp.status}, {resp.headers.get('content-type')}")
-        print(f"  [{status}] {e['paper'] or 'date?'} {e['subject'] or ''} {e['url']}")
+        label = e["paper"] or (f"Code {e['code']}" if e.get("code") else "date?" if e["exam"] == "JEE Main" else "")
+        print(f"  [{status}] {label} {e['subject'] or ''} {e['url']}")
         counts[status] = counts.get(status, 0) + 1
     return counts
 
