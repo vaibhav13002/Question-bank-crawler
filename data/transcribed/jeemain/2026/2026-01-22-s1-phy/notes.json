@@ -1,0 +1,37 @@
+{
+ "notes": {
+  "jeemain-2026-01-22-s1-phy-q34": "The source solution stops at 'Q lower potential - 0'; the last two lines are added to complete it.",
+  "jeemain-2026-01-22-s1-phy-q38": "Corrected source typo in the working: '120 = 1100 − 11 T_A' is 11 T_B.",
+  "jeemain-2026-01-22-s1-phy-q39": "Dropped by JEE: the answer 5/6 is not among the options.",
+  "jeemain-2026-01-22-s1-phy-q45": "Corrected source typo: the solution writes B_C2 − B_C1 for the field through C2, which is B_C3 − B_C1.",
+  "jeemain-2026-01-22-s1-phy-q49": "The source's sketch of the two discs is left out.",
+  "jeemain-2026-01-22-s1-phy-q50": "The coil's length (or turns per metre) is not given; the solution takes n = 10^4 turns per metre, which needs a coil 1 m long. The circuit sketch is written as text."
+ },
+ "pages": {
+  "jeemain-2026-01-22-s1-phy-q26": 12,
+  "jeemain-2026-01-22-s1-phy-q27": 12,
+  "jeemain-2026-01-22-s1-phy-q28": 13,
+  "jeemain-2026-01-22-s1-phy-q29": 13,
+  "jeemain-2026-01-22-s1-phy-q30": 14,
+  "jeemain-2026-01-22-s1-phy-q31": 14,
+  "jeemain-2026-01-22-s1-phy-q32": 15,
+  "jeemain-2026-01-22-s1-phy-q33": 16,
+  "jeemain-2026-01-22-s1-phy-q34": 16,
+  "jeemain-2026-01-22-s1-phy-q35": 17,
+  "jeemain-2026-01-22-s1-phy-q36": 17,
+  "jeemain-2026-01-22-s1-phy-q37": 18,
+  "jeemain-2026-01-22-s1-phy-q38": 18,
+  "jeemain-2026-01-22-s1-phy-q39": 19,
+  "jeemain-2026-01-22-s1-phy-q40": 20,
+  "jeemain-2026-01-22-s1-phy-q41": 21,
+  "jeemain-2026-01-22-s1-phy-q42": 21,
+  "jeemain-2026-01-22-s1-phy-q43": 21,
+  "jeemain-2026-01-22-s1-phy-q44": 22,
+  "jeemain-2026-01-22-s1-phy-q45": 22,
+  "jeemain-2026-01-22-s1-phy-q46": 23,
+  "jeemain-2026-01-22-s1-phy-q47": 24,
+  "jeemain-2026-01-22-s1-phy-q48": 24,
+  "jeemain-2026-01-22-s1-phy-q49": 25,
+  "jeemain-2026-01-22-s1-phy-q50": 25
+ }
+}

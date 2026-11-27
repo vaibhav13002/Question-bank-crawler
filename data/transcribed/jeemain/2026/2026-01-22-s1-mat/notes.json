@@ -1,0 +1,36 @@
+{
+ "notes": {
+  "jeemain-2026-01-22-s1-mat-q8": "The source lists both roots in Case I without saying which lies in x < −4; that is added.",
+  "jeemain-2026-01-22-s1-mat-q14": "Corrected source typo in the working: '4x ≠ 9' is x ≠ 9.",
+  "jeemain-2026-01-22-s1-mat-q22": "Corrected source typo: the question prints 'If A A[1, −1, 0]' with A twice. The source solution stops at |A + I| = 44; the last line is added.",
+  "jeemain-2026-01-22-s1-mat-q24": "Corrected source typo: the first identity is printed as sin(A + B)sin(A + B).",
+  "jeemain-2026-01-22-s1-mat-q25": "The source solution lists the three cases without adding them; the total line is added."
+ },
+ "pages": {
+  "jeemain-2026-01-22-s1-mat-q1": 1,
+  "jeemain-2026-01-22-s1-mat-q2": 1,
+  "jeemain-2026-01-22-s1-mat-q3": 2,
+  "jeemain-2026-01-22-s1-mat-q4": 2,
+  "jeemain-2026-01-22-s1-mat-q5": 2,
+  "jeemain-2026-01-22-s1-mat-q6": 3,
+  "jeemain-2026-01-22-s1-mat-q7": 3,
+  "jeemain-2026-01-22-s1-mat-q8": 3,
+  "jeemain-2026-01-22-s1-mat-q9": 4,
+  "jeemain-2026-01-22-s1-mat-q10": 4,
+  "jeemain-2026-01-22-s1-mat-q11": 5,
+  "jeemain-2026-01-22-s1-mat-q12": 6,
+  "jeemain-2026-01-22-s1-mat-q13": 6,
+  "jeemain-2026-01-22-s1-mat-q14": 6,
+  "jeemain-2026-01-22-s1-mat-q15": 7,
+  "jeemain-2026-01-22-s1-mat-q16": 7,
+  "jeemain-2026-01-22-s1-mat-q17": 8,
+  "jeemain-2026-01-22-s1-mat-q18": 8,
+  "jeemain-2026-01-22-s1-mat-q19": 8,
+  "jeemain-2026-01-22-s1-mat-q20": 9,
+  "jeemain-2026-01-22-s1-mat-q21": 9,
+  "jeemain-2026-01-22-s1-mat-q22": 10,
+  "jeemain-2026-01-22-s1-mat-q23": 10,
+  "jeemain-2026-01-22-s1-mat-q24": 11,
+  "jeemain-2026-01-22-s1-mat-q25": 11
+ }
+}

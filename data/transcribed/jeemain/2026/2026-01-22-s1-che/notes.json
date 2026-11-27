@@ -1,0 +1,37 @@
+{
+ "notes": {
+  "jeemain-2026-01-22-s1-che-q52": "Corrected source typos: 'formal changes' (charges) and 'HnO3' (HNO3).",
+  "jeemain-2026-01-22-s1-che-q53": "Corrected source spelling 'benzladehyde'.",
+  "jeemain-2026-01-22-s1-che-q56": "Corrected source errors in the working: it writes moles of H2 = 2 × moles of HCl and = 2/3 × moles of Al, where 1/2 and 3/2 are right; the last line is added.",
+  "jeemain-2026-01-22-s1-che-q60": "Corrected source typo in the working: option (C) prints '× 100 kJ' at the end; it is kJ.",
+  "jeemain-2026-01-22-s1-che-q71": "The question says 'cycloalkane', but adding one mole of Br2 needs a cycloalkene; the solution uses cyclohexene (C6H10).",
+  "jeemain-2026-01-22-s1-che-q75": "Corrected source typo in the working: R is printed as 8.3 where the given value 8 is needed for ln K = 0.693; the first line, ΔG° = −1.664 kJ, is added."
+ },
+ "pages": {
+  "jeemain-2026-01-22-s1-che-q51": 26,
+  "jeemain-2026-01-22-s1-che-q52": 26,
+  "jeemain-2026-01-22-s1-che-q53": 27,
+  "jeemain-2026-01-22-s1-che-q54": 27,
+  "jeemain-2026-01-22-s1-che-q55": 27,
+  "jeemain-2026-01-22-s1-che-q56": 28,
+  "jeemain-2026-01-22-s1-che-q57": 28,
+  "jeemain-2026-01-22-s1-che-q58": 28,
+  "jeemain-2026-01-22-s1-che-q59": 28,
+  "jeemain-2026-01-22-s1-che-q60": 29,
+  "jeemain-2026-01-22-s1-che-q61": 30,
+  "jeemain-2026-01-22-s1-che-q62": 30,
+  "jeemain-2026-01-22-s1-che-q63": 30,
+  "jeemain-2026-01-22-s1-che-q64": 31,
+  "jeemain-2026-01-22-s1-che-q65": 31,
+  "jeemain-2026-01-22-s1-che-q66": 31,
+  "jeemain-2026-01-22-s1-che-q67": 31,
+  "jeemain-2026-01-22-s1-che-q68": 33,
+  "jeemain-2026-01-22-s1-che-q69": 33,
+  "jeemain-2026-01-22-s1-che-q70": 33,
+  "jeemain-2026-01-22-s1-che-q71": 33,
+  "jeemain-2026-01-22-s1-che-q72": 34,
+  "jeemain-2026-01-22-s1-che-q73": 34,
+  "jeemain-2026-01-22-s1-che-q74": 35,
+  "jeemain-2026-01-22-s1-che-q75": 35
+ }
+}
