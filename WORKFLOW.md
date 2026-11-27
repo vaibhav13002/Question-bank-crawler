@@ -46,7 +46,10 @@ All commands from the `question-bank` folder, with `.venv/bin/python`.
 4. **Build:** `python -m transcribe.build <unit>`. It writes the JSONL, crops the figures, checks the
    format and maths, writes the previews and marks the unit `transcribed`. Fix anything it reports
    and run it again. Open a few cropped figures to see they are complete.
-5. **Save the work:** commit `data/tracker` and `data/transcribed` after each paper, and push.
+5. **Save the work:** after each paper, commit only the transcription files and push:
+   `git add data/tracker data/transcribed transcribe && git commit -m "Transcribe <paper>" && git push`.
+   Other work (crawlers for other exams) can be going on in the same folder at the same time, so
+   never use `git add -A` or `git commit -a`.
 
 ## Transcription rules
 
