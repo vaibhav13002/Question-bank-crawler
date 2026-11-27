@@ -25,6 +25,8 @@ Target format: GradeGo `question-format.md` (JSONL, one question per line). The 
 - Homepage: 2026 papers (English/Hindi), provisional keys, **final keys** (`documents/p{1,2}_solutions_final.pdf`, labelled "Final Answer Key"; about 2.4 MB each, probably including solutions, of which we take only the answers).
 - `archive.html`: question papers 2007–2025 (English/Hindi separate from 2019; a single file per paper before that) plus AAT papers (ignored). **No answer keys for past years.**
 - Manifest: `data/manifests/jeeadv.jsonl` (60 entries).
+- **Downloaded 2026-11-28** (`crawlers.jeeadv download --all --execute`): question papers 2007–2025 (Paper 1 and 2; English, or the single bilingual file before 2019), 38 files + the 4 from 2026, 1,208 pages, all open. 2007–2013, 2015, 2016 and 2019 are scans with no text layer; the rest have text. **2014 Paper 1 prints the official answer after each question** ("Answer: (A), (B) and (C)"); no other year does in the text layer (scanned years to be checked by eye). 2017 Paper 1 starts with two stray bytes before `%PDF`, harmless.
+- Answer keys and solutions for 2013–2026: Resonance has a JEE Advanced section on the same portal and lead form as JEE Main (`jee-advanced.aspx`, pages `JEE-Advanced/<year>/Answer-Key-Solution.aspx`); `crawlers/resonance.py --exam advanced` added 2026-11-28, list run pending. Career Point has at least 2024 with solutions (backup). SATHEE (sathee.iitk.ac.in, IIT Kanpur) lists ~6,000 JEE Main PYQ pages for 2022–2025 but answers automated browsers with 403, so it is not used.
 
 ### JEE Main (inspected 2026-10-28)
 - nta.ac.in (home + /Downloads): no JEE Main question papers or answer keys linked.
