@@ -1,0 +1,35 @@
+{
+ "notes": {
+  "jeemain-2026-01-24-s1-phy-q26": "Self inductance is ML²T⁻²A⁻², which is List-II (II); the source's working writes A⁻¹ but the match is the same.",
+  "jeemain-2026-01-24-s1-phy-q29": "The source omits the density at 20 °C ('1000 kg/m³ and respectively') and prints the specific heat as '4.2 J/kg'. 998 kg/m³ and 4.2 kJ/kg K are taken from the solution; check against the original question.",
+  "jeemain-2026-01-24-s1-phy-q44": "The question as printed does not say that the shells A, B and C carry charges q1, q2 and q3; only the options and the solution's figure use them.",
+  "jeemain-2026-01-24-s1-phy-q47": "Career Point gives 3730 Pa 'as per NTA', reading 'double its temperature' as 50 °C → 100 °C. Doubling the absolute temperature (323 K → 646 K) would give 6460 Pa."
+ },
+ "pages": {
+  "jeemain-2026-01-24-s1-phy-q26": 15,
+  "jeemain-2026-01-24-s1-phy-q27": 15,
+  "jeemain-2026-01-24-s1-phy-q28": 16,
+  "jeemain-2026-01-24-s1-phy-q29": 17,
+  "jeemain-2026-01-24-s1-phy-q30": 17,
+  "jeemain-2026-01-24-s1-phy-q31": 17,
+  "jeemain-2026-01-24-s1-phy-q32": 18,
+  "jeemain-2026-01-24-s1-phy-q33": 19,
+  "jeemain-2026-01-24-s1-phy-q34": 19,
+  "jeemain-2026-01-24-s1-phy-q35": 19,
+  "jeemain-2026-01-24-s1-phy-q36": 20,
+  "jeemain-2026-01-24-s1-phy-q37": 20,
+  "jeemain-2026-01-24-s1-phy-q38": 20,
+  "jeemain-2026-01-24-s1-phy-q39": 21,
+  "jeemain-2026-01-24-s1-phy-q40": 21,
+  "jeemain-2026-01-24-s1-phy-q41": 21,
+  "jeemain-2026-01-24-s1-phy-q42": 22,
+  "jeemain-2026-01-24-s1-phy-q43": 22,
+  "jeemain-2026-01-24-s1-phy-q44": 23,
+  "jeemain-2026-01-24-s1-phy-q45": 23,
+  "jeemain-2026-01-24-s1-phy-q46": 24,
+  "jeemain-2026-01-24-s1-phy-q47": 24,
+  "jeemain-2026-01-24-s1-phy-q48": 25,
+  "jeemain-2026-01-24-s1-phy-q49": 25,
+  "jeemain-2026-01-24-s1-phy-q50": 25
+ }
+}
