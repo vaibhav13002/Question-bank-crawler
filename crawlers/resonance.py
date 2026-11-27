@@ -1,4 +1,4 @@
-"""Resonance (resonance.ac.in) JEE Main papers with solutions (third-party; see crawlers/jeemain.py).
+"""Resonance (resonance.ac.in) JEE Main and JEE Advanced papers with solutions (third-party; see crawlers/jeemain.py).
 
 Site layout (inspected 2026-11-08):
 - /answer-key-solutions/jee-main.aspx links one page per year,
@@ -26,6 +26,14 @@ Run it in your own terminal (the OTP goes to your phone):
     ... --year 2025 --year 2024    only these years (default: every year on the index page)
     ... --execute                  download the PDFs (without it: list them and write the manifest)
 
+    ... --exam advanced            JEE Advanced (2013-2026) instead of JEE Main
+
+JEE Advanced (index jee-advanced.aspx, pages JEE-Advanced/<year>/Answer-Key-Solution.aspx, the same
+lead form): files go to data/raw/jeeadv/<year>/paper<N>/resonance_<file>.pdf and the list to
+data/manifests/jeeadv_resonance.jsonl. The unlocked layout was not seen before the first run, so files
+are sorted by name (paper number, answer key or solutions, subject); pages are saved to
+data/raw/_pages/resonance/advanced-<year>.html for checking.
+
 The Chrome profile is kept in data/raw/_browser/resonance, so a later run may not need a new OTP.
 """
 
@@ -41,12 +49,15 @@ from .common import (MANIFEST_DIR, MIN_DELAY_S, PAGE_CACHE, RAW_DIR, ROOT, Polit
                      read_manifest, sha256, write_manifest)
 
 SITE = "resonance"
-INDEX = "https://www.resonance.ac.in/answer-key-solutions/jee-main.aspx"
-MANIFEST = MANIFEST_DIR / "jeemain_resonance.jsonl"
+EXAMS = {
+    "main": {"index": "https://www.resonance.ac.in/answer-key-solutions/jee-main.aspx", "path": "JEE-Main",
+             "manifest": MANIFEST_DIR / "jeemain_resonance.jsonl", "page": "{year}.html"},
+    "advanced": {"index": "https://www.resonance.ac.in/answer-key-solutions/jee-advanced.aspx", "path": "JEE-Advanced",
+                 "manifest": MANIFEST_DIR / "jeeadv_resonance.jsonl", "page": "advanced-{year}.html"},
+}
 CACHE = PAGE_CACHE / SITE
 PROFILE = RAW_DIR / "_browser" / SITE
 
-YEAR_LINK_RE = re.compile(r"JEE-Main/(\d{4})/Answer-Key-Solution\.aspx", re.I)
 SUBJECTS = {"physics": "Physics", "chemistry": "Chemistry", "math": "Mathematics"}
 
 # Every link or clickable element that points at a PDF, with the text around it.
@@ -253,8 +264,43 @@ def to_entries(links: list[dict], year: int, page_url: str) -> list[dict]:
     return entries
 
 
+PAPER_RE = re.compile(r"paper[-_\s]?([12])\b", re.I)
+CODE_RE = re.compile(r"code[-_\s]?(\d+)", re.I)
+
+
+def advanced_entries(links: list[dict], year: int, page_url: str) -> list[dict]:
+    """JEE Advanced files, sorted by name: paper 1 or 2, answer key or solutions, subject, set code."""
+    entries, seen, paths = [], set(), set()
+    for link in links:
+        url = link["url"]
+        if link.get("viewer") or url in seen:
+            continue
+        seen.add(url)
+        name = url.rsplit("/", 1)[-1]
+        label, row, heading = (" ".join(link[k].split()) for k in ("text", "row", "heading"))
+        if re.search(r"analysis|hindi", f"{name} {label} {row}", re.I):
+            continue
+        paper = PAPER_RE.search(url) or PAPER_RE.search(f"{label} {row} {link['column']} {heading}")
+        key = re.search(r"an(s)?wer[-_\s]?key", name, re.I) and not re.search("solution", name, re.I)
+        code = CODE_RE.search(url)
+        folder = f"paper{paper.group(1)}" if paper else "unsorted"
+        e = {"exam": "JEE Advanced", "year": year, "paper": int(paper.group(1)) if paper else None,
+             "code": code.group(1) if code else None, "kind": "answer_key" if key else "solutions",
+             "subject": subject_of(f"{label} {name}"), "language": "en", "source_site": SITE, "third_party": True,
+             "url": url, "page_url": page_url, "local_path": f"data/raw/jeeadv/{year}/{folder}/resonance_{name}",
+             "context": " | ".join(filter(None, [heading, row, link["column"].strip(), label]))[:300]}
+        while e["local_path"] in paths:
+            stem, dot, ext = e["local_path"].rpartition(".")
+            e["local_path"] = f"{stem}-{len(paths)}{dot}{ext}"
+        paths.add(e["local_path"])
+        entries.append(e)
+    return entries
+
+
 def unclear(e: dict) -> bool:
-    """An online-era entry we couldn't place by date, shift and subject."""
+    """An entry we couldn't place: JEE Advanced without a paper number; JEE Main online without date, shift, subject."""
+    if e["exam"] == "JEE Advanced":
+        return e["paper"] is None
     if e["year"] > LAST_OFFLINE_YEAR:
         return not (e["date"] and e["shift"] and e["subject"])
     return False  # older files are placed by date (online), set code, or are the one Paper 1 file
@@ -307,6 +353,7 @@ def main() -> None:
     ap.add_argument("--mobile")
     ap.add_argument("--city")
     ap.add_argument("--year", type=int, action="append")
+    ap.add_argument("--exam", choices=EXAMS, default="main", help="main (default) or advanced")
     ap.add_argument("--execute", action="store_true", help="download the PDFs (default: list only)")
     args = ap.parse_args()
     creds = {
@@ -318,7 +365,10 @@ def main() -> None:
     CACHE.mkdir(parents=True, exist_ok=True)
     PROFILE.mkdir(parents=True, exist_ok=True)
     robots = PoliteClient()
-    previous = read_manifest(MANIFEST) if MANIFEST.exists() else []
+    exam = EXAMS[args.exam]
+    manifest = exam["manifest"]
+    year_link_re = re.compile(exam["path"] + r"/(\d{4})/Answer-Key-Solution\.aspx", re.I)
+    previous = read_manifest(manifest) if manifest.exists() else []
     found: list[dict] = []
     done_years: set[int] = set()
     counts: dict[str, int] = {}
@@ -328,43 +378,48 @@ def main() -> None:
                                                        viewport={"width": 1200, "height": 900})
         page = browser.pages[0] if browser.pages else browser.new_page()
         try:
-            page.goto(INDEX, wait_until="domcontentloaded")
-            years = sorted({int(y) for y in YEAR_LINK_RE.findall(page.content())}, reverse=True)
+            page.goto(exam["index"], wait_until="domcontentloaded")
+            years = sorted({int(y) for y in year_link_re.findall(page.content())}, reverse=True)
             if args.year:
                 years = [y for y in years if y in args.year]
             print(f"Years: {', '.join(map(str, years)) or 'none'}")
             for year in years:
-                url = f"https://www.resonance.ac.in/answer-key-solutions/JEE-Main/{year}/Answer-Key-Solution.aspx"
+                url = f"https://www.resonance.ac.in/answer-key-solutions/{exam['path']}/{year}/Answer-Key-Solution.aspx"
                 print(f"\n== {year}: {url}")
                 links = unlock(page, url, creds)
-                if f"/JEE-Main/{year}/" not in page.url:
+                if f"/{exam['path']}/{year}/".lower() not in page.url.lower():
                     # The site sends years it has taken down to another year's page (2024 → 2025).
                     print(f"    no page for {year}: the site redirects to {page.url}")
                     done_years.add(year)
-                    write_manifest(MANIFEST, [e for e in previous if e["year"] not in done_years] + found)
+                    write_manifest(manifest, [e for e in previous if e["year"] not in done_years] + found)
                     continue
-                (CACHE / f"{year}.html").write_text(page.content(), encoding="utf-8")
-                entries = to_entries(links, year, url)
-                print(f"    {len(entries)} PDFs found (page saved to {(CACHE / f'{year}.html').relative_to(ROOT)})")
+                saved = CACHE / exam["page"].format(year=year)
+                saved.write_text(page.content(), encoding="utf-8")
+                entries = advanced_entries(links, year, url) if args.exam == "advanced" else to_entries(links, year, url)
+                print(f"    {len(entries)} PDFs found (page saved to {saved.relative_to(ROOT)})")
                 scribd = scribd_only(links, year)
                 for v in scribd if len(scribd) <= 12 else scribd[:3] + [f"... and {len(scribd) - 3} more"]:
                     print(f"    only on Scribd, skipped: {v}")
                 for e in entries:
                     if unclear(e):
                         print(f"    check: {e['url']}  [{e['context'][:120]}]")
-                if year <= LAST_OFFLINE_YEAR and entries:
+                if args.exam == "advanced" and entries:
+                    kinds = {f"paper {p} {k}": sum(e["paper"] == p and e["kind"] == k for e in entries)
+                             for p in (1, 2) for k in ("solutions", "answer_key")}
+                    print(f"    {kinds}")
+                elif year <= LAST_OFFLINE_YEAR and entries:
                     kinds = {k: sum(e["kind"] == k for e in entries) for k in ("question_paper", "answer_key", "solutions")}
                     print(f"    pen-and-paper/online sets: {kinds}")
                 found += entries
                 done_years.add(year)
-                write_manifest(MANIFEST, [e for e in previous if e["year"] not in done_years] + found)
+                write_manifest(manifest, [e for e in previous if e["year"] not in done_years] + found)
                 if args.execute:
                     for status, n in download(page, robots, entries).items():
                         counts[status] = counts.get(status, 0) + n
         finally:
             browser.close()
 
-    print(f"\n{len(found)} PDFs listed in {MANIFEST.relative_to(ROOT)}")
+    print(f"\n{len(found)} PDFs listed in {manifest.relative_to(ROOT)}")
     if args.execute:
         print(f"Downloads: {counts}")
     else:
