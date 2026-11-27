@@ -293,7 +293,7 @@ def advanced_entries(links: list[dict], year: int, page_url: str, exam: str = "a
         name = url.rsplit("/", 1)[-1]
         label, row, heading = (" ".join(link[k].split()) for k in ("text", "row", "heading"))
         path = url.split(base, 1)[-1]
-        if re.search(r"analysis|hindi|regional", f"{path} {label} {row}", re.I):
+        if re.search(r"analysis|hindi|regional|mock", f"{path} {label} {row}", re.I):
             continue
         if not neet and re.search(r"(^|/)(papers|official-papers|paper)/|question-paper", path, re.I):
             continue
@@ -305,7 +305,9 @@ def advanced_entries(links: list[dict], year: int, page_url: str, exam: str = "a
             question_paper = (re.search(r"(^|/)(papers?|question-?papers?)/|question-?paper", path, re.I)
                               or re.search(r"question paper", label, re.I)
                               or re.search(r"question paper", row, re.I) and not re.search("solution", row, re.I))
-            kind = "question_paper" if question_paper else "answer_key" if key else "solutions"
+            kind = ("question_paper" if re.search(r"without solution", row, re.I)
+                    else "solutions" if re.search(r"with solution", row, re.I)
+                    else "question_paper" if question_paper else "answer_key" if key else "solutions")
             e = {"exam": exam.upper(), "year": year, "paper": None, "code": code.group(1) if code else None,
                  "kind": kind, "subject": subject_of(f"{label} {name}"), "language": "en", "source_site": SITE,
                  "third_party": True, "url": url, "page_url": page_url,
