@@ -4,7 +4,7 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-18 flagged: 11 NEEDS_REVIEW, 7 DROPPED, 0 BONUS
+20 flagged: 11 NEEDS_REVIEW, 8 DROPPED, 1 BONUS
 
 ## NEEDS_REVIEW (11)
 
@@ -24,7 +24,7 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 22 Jan 2025 Shift 1 | Physics | [42](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 10 | Atoms | The working gives 1/4, which is not an option; Resonance picks option (2) as 'most appropriate'. Check against NTA's final key. |
 | 22 Jan 2025 Shift 1 | Physics | [44](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 10 | Experimental Skills | NTA's answer is (1); Resonance answers (2) and its solution argues for (2). Answer set to NTA's. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2)) |
 
-## DROPPED (7)
+## DROPPED (8)
 
 Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -37,3 +37,12 @@ Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
 | 23 Jan 2026 Shift 1 | Physics | [37](../transcribed/jeemain/2026/2026-01-23-s1-phy/preview.md) | 20 | Semiconductor Electronics: Materials, Devices and Simple Circuits | Dropped by JEE: the working gives RS = 800 Ω, which is not among the options. |
 | 23 Jan 2026 Shift 2 | Physics | [28](../transcribed/jeemain/2026/2026-01-23-s2-phy/preview.md) | 15 | Laws of Motion | Dropped by JEE: the distance on a smooth incline is u²/(2g sin θ), which is not among the options. |
 | 23 Jan 2026 Shift 2 | Physics | [35](../transcribed/jeemain/2026/2026-01-23-s2-phy/preview.md) | 19 | Experimental Skills | Dropped by JEE: the error works out to 7/6 ≈ 1.17%, which is not among the options. |
+| 24 Jan 2026 Shift 2 | Physics | [46](../transcribed/jeemain/2026/2026-01-24-s2-phy/preview.md) | 24 | Kinetic Theory | Dropped by JEE: the molar mass is not given, so the mass cannot be found (n = 0.48 mol). The answer value 0 is only a placeholder. |
+
+## BONUS (1)
+
+Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
+
+| Paper | Subject | Q | PDF page | Chapter | Note |
+|---|---|---|---|---|---|
+| 24 Jan 2026 Shift 2 | Maths | [4](../transcribed/jeemain/2026/2026-01-24-s2-mat/preview.md) | 3 | Vector Algebra | NTA accepted all four options (marks to all): the data do not fix \(\|\vec{v}\|\), which depends on x. (key: NTA answer as quoted by Career Point (all four options accepted)) |
