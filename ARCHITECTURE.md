@@ -151,6 +151,14 @@ the maths. The parser combines the two:
 `SUBJECT_ORDER` in this file must be checked for each new year, because the PDFs carry no subject
 headings (2026 is Maths → Physics → Chemistry).
 
+### `transcribe/`: JEE Main from page images (instead of stages 3–6)
+
+JEE Main papers skip Marker and the parser: each paper and subject is typed from its rendered page
+images into a transcript file, which `transcribe.kit` turns into GradeGo questions with cropped
+figures and review pages. `tracker.py` keeps the list of units and their status, `pages.py` renders
+pages, `build.py` runs transcripts, `preview.py` writes the review pages and `release.py` merges a
+year's reviewed units into `data/final/pyq-data/`. The procedure is in `WORKFLOW.md`.
+
 ### `taxonomy/` and tagging (stage 5)
 
 | File | Purpose |
@@ -396,7 +404,7 @@ teachers inside GradeGo, and the format says not to guess difficulty.
 |---|---|
 | JEE Advanced 2026 | Complete end to end (pilot). |
 | JEE Advanced 2007–2025 | Papers listed in the manifest, not downloaded. No official answer keys exist for these years. |
-| JEE Main 2013–2026 | 320 PDFs downloaded (Career Point and Vedantu). **No parser yet**: `parse/careerpoint.py` is next. Waiting on a decision between local Marker (about 17 h) and Mathpix. |
+| JEE Main 2013–2026 | Downloaded from Career Point, Vedantu and Resonance. **Not OCR'd and parsed like JEE Advanced**: each paper is transcribed from its page images with `transcribe/` (see `WORKFLOW.md`), progress in `data/tracker/jeemain.csv`. |
 | Automated tagging (`tag/`) | Not built. Needs an LLM API key. The pilot tags are its test set. |
 | NEET, MHT-CET | Not started. |
 | `generate/` (practice questions) | Out of scope for the GradeGo PYQ export. |

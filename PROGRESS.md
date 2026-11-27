@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 2026-11-09
+Last updated: 2026-11-27
 
 ## Decisions (agreed with Vaibhav, 2026-10-28)
 
@@ -54,13 +54,19 @@ Target format: GradeGo `question-format.md` (JSONL, one question per line). The 
   - Rest of the years (2026-11-09, list mode), after fixes checked offline against the saved pages: 2021 = 78 (26 shifts × 3, complete); 2020 = 47 (16 shifts; Sept folders use 2-digit years `02-09-20`, now read from the URL; 1 Scribd-only; the Jan "Detailed Analysis" PDFs are dropped); **2019 = nothing downloadable** (all 52 documents, incl. B.Arch, are Scribd-only, linked as `jeemian.aspx`); 2013–2018 are the pen-and-paper years: files are classified by name as question_paper / answer_key / solutions with a set code (offline) or date (online CBT), and Paper 2 (B.Arch), Hindi and analysis files are skipped (2018's Paper 2 is only recognisable from the "Off Line Mode - Paper 2" section row). Totals: 2018 = 11, 2017 = 10, 2016 = 19, 2015 = 12, 2014 = 9, 2013 = 9. **378 PDFs in all.**
   - **Downloaded 2026-11-09** (user ran `--execute`): 359 PDFs, 755 MB, all start with `%PDF`. 19 errors, all HTTP 404 on Resonance's own server (the page links them, the files are gone): every 2020 January solution for 7, 8 and 9 Jan (18 files, both shifts, all subjects) and 2021 27 Aug Shift 1 Mathematics (`Mathematics_v1.pdf`). Not retried: they are dead links, not network failures. Those shifts have no Resonance solutions; question papers come from Career Point/Vedantu.
 
+## JEE Main: transcription from page images (decided 2026-11-27)
+
+- Marker OCR was too slow on this Mac (20–40 s/page; Low Power Mode, memory full) for ~10,700 pages, and the free Colab GPU was either unavailable or its OCR engine died silently (67 of 69 results empty). Dropped, with the Colab notebook.
+- Instead each paper is **read from its page images and typed as GradeGo questions** (LaTeX maths, figures cropped from the page). Pilot 2026-11-27: 22 Jan 2025 Shift 1 Physics, 25 questions, 16 figures, 0 format issues, all 185 maths expressions render, GradeGo importer dry run 25/25. It also catches the source's own errors (Q26 question/solution mismatch, Q47 and Q50 typos, Q42/Q44 disputed answers), which OCR copies silently.
+- Procedure and rules: `WORKFLOW.md`. Tools: `transcribe/`. State: `data/tracker/jeemain.csv` (486 units = paper × subject, 2013–2026; Resonance's per-subject PDF where downloaded, otherwise Career Point's whole paper).
+- A session does one paper (three units); a person reviews the previews; reviewed units are released per year to `data/final/pyq-data/jee-main-<year>.jsonl` and imported with GradeGo's `db:import-pyq` (idempotent, so the same files rebuild a server's question bank).
+- This replaces the planned `parse/careerpoint.py` + solution matching: Resonance and Career Point PDFs carry the question, answer and solution together.
+
 ## Done
 - Project skeleton and venv (Python 3.14 from Homebrew, `.venv/`). Extra system dependency: `brew install llama.cpp` (Marker 2.0 runs its OCR model through llama-server).
 - Crawlers: `crawlers/common.py` (polite client: robots.txt, 3 s per-host delay, descriptive UA; on-disk cache; `logs/downloads.jsonl`; `get_page` caches HTML under `data/raw/_pages/`; dry-run-by-default `download_entries`), `crawlers/jeeadv.py`, `crawlers/jeemain.py` (date/shift parsing), `crawlers/careerpoint.py`, `crawlers/vedantu.py`.
 - **JEE Advanced 2026 pilot, end to end** (2026-10-29):
   - `extract/run_marker.py`: Marker with `--force_ocr` (without it inline maths is garbled). About 12 s/page on this Mac.
-  - `extract/run_year.py` (2026-11-09): runs Marker over one JEE Main year's PDFs from the manifests (default Career Point + Resonance); lists pages and an estimate unless `--execute`; skips extracted files, so it can be stopped and rerun. 2025 = 74 PDFs, 1,164 pages. Started locally 2026-11-09 but ran at 20–40 s/page (Low Power Mode, 26 GB swap; managed Mac), about 9–12 h; 5 files done locally.
-- Colab route (2026-11-09, not yet run on Colab): `python -m extract.colab pack <year>` zips the not-yet-extracted PDFs to `data/colab/`; `colab/marker_ocr.ipynb` runs the same Marker 2.0.0 (forced OCR) on Colab's free T4 with vLLM 0.20.1 serving `datalab-to/surya-ocr-2` in float16 (fallback: llama.cpp b11960 built with CUDA), saving each finished file to Drive `gradego-ocr/out`; `python -m extract.colab unpack <zip>` puts the results under `data/extracted/`. Untested on Colab: vLLM on a T4 is the main risk.
 - `parse/jeeadv.py`: structure (subject/section/question numbers/answers) from the PDF **text layer** (sorted in visual order); each question located in Marker's Markdown by its `Q.n` marker, else by its first words, else right after the previous answer line. Marker supplies the LaTeX content.
   - `extract/pdf_crop.py`: options drawn as figures are cropped per option from the PDF using the (A)-(D) label positions; figures Marker lost (empty `![]()`) are re-cropped from the vector drawings, including figures in shared question stems.
   - `taxonomy/jee.json` v0.1: NCERT chapter names (pre- and post-2023), 87 chapters, no topics yet.
@@ -71,7 +77,7 @@ Target format: GradeGo `question-format.md` (JSONL, one question per line). The 
 
 ## Pending
 - [ ] User reviews the pilot (preview page) and sends the file to GradeGo for the chapter mapping.
-- [ ] JEE Main: decide how to run extraction (about 17 h of local Marker for Career Point's 5,232 pages, or Mathpix), then write `parse/careerpoint.py` (options (1)-(4) → A-D; cut `Sol.` blocks; answers from `Ans. [n]`), cross-check answers against Vedantu.
+- [ ] JEE Main: transcribe the 486 units (`python -m transcribe.tracker status`), review, release and import year by year. First unit `2025-01-22-s1-phy` transcribed, waiting for review.
 - [ ] Automated tagger (LLM API) for scale; the pilot tags are its reference set.
 - [ ] Decide how to get JEE Advanced answer keys for 2007–2025 (Wayback copies of jeeadv.ac.in proposed).
 - [ ] NEET, MHT-CET papers. Chapter lists done 2026-11-08: `taxonomy/neet.json` (NMC NEET-UG 2026 syllabus, 82 chapters) and `taxonomy/mhtcet.json` (CET Cell 2026, 96 chapters), loaded into GradeGo by migration `20261108130000_neet_mhtcet_syllabus_chapters`. Open: NEET 2026 dropped chapters (e.g. Solid State, s-Block, Polymers) that pre-2026 PYQs use.

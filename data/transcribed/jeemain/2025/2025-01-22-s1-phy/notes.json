@@ -1,0 +1,41 @@
+{
+ "notes": {
+  "jeemain-2025-01-22-s1-phy-q26": "Source error: the question says 10 m/s but the solution uses 10^6 m/s; the solution writes E as 9.1 × 10^-2 where 9.1 × 10^2 V/m is needed for 16 × 10^6.",
+  "jeemain-2025-01-22-s1-phy-q27": "The source shows the five steps as a number-line figure; written out as text here.",
+  "jeemain-2025-01-22-s1-phy-q28": "The source has an intermediate line 'f_eq = R/2' that contradicts the next line; left out.",
+  "jeemain-2025-01-22-s1-phy-q35": "No solution in the source.",
+  "jeemain-2025-01-22-s1-phy-q40": "Source writes 4000 × 10^-3 for 4 mC (should be 4 × 10^-3 C); kept as printed.",
+  "jeemain-2025-01-22-s1-phy-q42": "The working gives 1/4, which is not an option; Resonance picks option (2) as 'most appropriate'. Check against NTA's final key.",
+  "jeemain-2025-01-22-s1-phy-q44": "NTA's answer is (1); Resonance answers (2) and its solution argues for (2). Answer set to NTA's.",
+  "jeemain-2025-01-22-s1-phy-q47": "Source typo kept: √(1 + 64 + 24) should be √(1 + 64 + 25); the answer 90 is right.",
+  "jeemain-2025-01-22-s1-phy-q48": "The source's small velocity diagram is written as text; the source labels the last ratio S1/S2.",
+  "jeemain-2025-01-22-s1-phy-q50": "Source typo kept: the third conductivity is printed as k2 = 135; it is k3."
+ },
+ "pages": {
+  "jeemain-2025-01-22-s1-phy-q26": 2,
+  "jeemain-2025-01-22-s1-phy-q27": 2,
+  "jeemain-2025-01-22-s1-phy-q28": 3,
+  "jeemain-2025-01-22-s1-phy-q29": 3,
+  "jeemain-2025-01-22-s1-phy-q30": 3,
+  "jeemain-2025-01-22-s1-phy-q31": 4,
+  "jeemain-2025-01-22-s1-phy-q32": 4,
+  "jeemain-2025-01-22-s1-phy-q33": 4,
+  "jeemain-2025-01-22-s1-phy-q34": 5,
+  "jeemain-2025-01-22-s1-phy-q35": 6,
+  "jeemain-2025-01-22-s1-phy-q36": 6,
+  "jeemain-2025-01-22-s1-phy-q37": 7,
+  "jeemain-2025-01-22-s1-phy-q38": 7,
+  "jeemain-2025-01-22-s1-phy-q39": 8,
+  "jeemain-2025-01-22-s1-phy-q40": 9,
+  "jeemain-2025-01-22-s1-phy-q41": 9,
+  "jeemain-2025-01-22-s1-phy-q42": 10,
+  "jeemain-2025-01-22-s1-phy-q43": 10,
+  "jeemain-2025-01-22-s1-phy-q44": 10,
+  "jeemain-2025-01-22-s1-phy-q45": 11,
+  "jeemain-2025-01-22-s1-phy-q46": 11,
+  "jeemain-2025-01-22-s1-phy-q47": 11,
+  "jeemain-2025-01-22-s1-phy-q48": 12,
+  "jeemain-2025-01-22-s1-phy-q49": 13,
+  "jeemain-2025-01-22-s1-phy-q50": 14
+ }
+}

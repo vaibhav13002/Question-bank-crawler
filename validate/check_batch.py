@@ -44,8 +44,8 @@ def maths_problems(html: str) -> list[str]:
     return problems
 
 
-def main() -> None:
-    path = Path(sys.argv[1])
+def check(path: Path) -> tuple[list[dict], list[str]]:
+    """The questions in the file and the problems found."""
     root = path.parent
     issues, ids, rows = [], set(), []
     for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
@@ -77,6 +77,12 @@ def main() -> None:
             if line.strip() and json.loads(line)["external_id"] in ids:
                 issues.append(f"external_id {json.loads(line)['external_id']} also in {other.name}")
 
+    return rows, issues
+
+
+def main() -> None:
+    path = Path(sys.argv[1])
+    rows, issues = check(path)
     print(f"{path.name}: {len(rows)} questions, {len(issues)} issues")
     for i in issues:
         print("  ", i)

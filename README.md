@@ -37,6 +37,21 @@ opens, the script fills the form and asks for the OTP in the terminal:
 Leave out `--year` for every year (2013-2025). Unlocked pages are saved to
 `data/raw/_pages/resonance/<year>.html`, the list to `data/manifests/jeemain_resonance.jsonl`.
 
+## JEE Main (transcription)
+
+Papers are typed from their page images into GradeGo questions, one paper and subject at a time.
+The procedure, the rules and how to continue are in `WORKFLOW.md`; what is done and pending is in
+`data/tracker/jeemain.csv`:
+
+```
+.venv/bin/python -m transcribe.tracker status        # progress by year
+.venv/bin/python -m transcribe.tracker next 3        # what to do next
+.venv/bin/python -m transcribe.pages 2025-01-22-s1-phy
+.venv/bin/python -m transcribe.build 2025-01-22-s1-phy
+.venv/bin/python -m transcribe.tracker review        # waiting for review, with previews
+.venv/bin/python -m transcribe.release 2025          # reviewed units -> data/final/pyq-data/jee-main-2025.jsonl
+```
+
 ## Pipeline (JEE Advanced)
 
 ```
