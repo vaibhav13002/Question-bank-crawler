@@ -1,0 +1,36 @@
+{
+ "notes": {
+  "jeemain-2026-01-21-s1-mat-q1": "The source's sign-scheme number lines are written out as the intervals they give.",
+  "jeemain-2026-01-21-s1-mat-q2": "In the cropped figure the minus sign of the label (0, −1) is too faint to survive the watermark removal; it reads (0, 1).",
+  "jeemain-2026-01-21-s1-mat-q9": "The source's arrow diagram of A = {1..6} and B = {1..9} is left out.",
+  "jeemain-2026-01-21-s1-mat-q14": "The source's sketch of A(5, 4, 2) and the foot (α, β, γ) is left out.",
+  "jeemain-2026-01-21-s1-mat-q20": "The source labels the options (1), (2), (4), (4); the third is taken as (3)."
+ },
+ "pages": {
+  "jeemain-2026-01-21-s1-mat-q1": 1,
+  "jeemain-2026-01-21-s1-mat-q2": 2,
+  "jeemain-2026-01-21-s1-mat-q3": 2,
+  "jeemain-2026-01-21-s1-mat-q4": 2,
+  "jeemain-2026-01-21-s1-mat-q5": 3,
+  "jeemain-2026-01-21-s1-mat-q6": 3,
+  "jeemain-2026-01-21-s1-mat-q7": 4,
+  "jeemain-2026-01-21-s1-mat-q8": 4,
+  "jeemain-2026-01-21-s1-mat-q9": 4,
+  "jeemain-2026-01-21-s1-mat-q10": 5,
+  "jeemain-2026-01-21-s1-mat-q11": 5,
+  "jeemain-2026-01-21-s1-mat-q12": 6,
+  "jeemain-2026-01-21-s1-mat-q13": 6,
+  "jeemain-2026-01-21-s1-mat-q14": 7,
+  "jeemain-2026-01-21-s1-mat-q15": 8,
+  "jeemain-2026-01-21-s1-mat-q16": 8,
+  "jeemain-2026-01-21-s1-mat-q17": 9,
+  "jeemain-2026-01-21-s1-mat-q18": 9,
+  "jeemain-2026-01-21-s1-mat-q19": 9,
+  "jeemain-2026-01-21-s1-mat-q20": 10,
+  "jeemain-2026-01-21-s1-mat-q21": 10,
+  "jeemain-2026-01-21-s1-mat-q22": 11,
+  "jeemain-2026-01-21-s1-mat-q23": 12,
+  "jeemain-2026-01-21-s1-mat-q24": 12,
+  "jeemain-2026-01-21-s1-mat-q25": 12
+ }
+}
