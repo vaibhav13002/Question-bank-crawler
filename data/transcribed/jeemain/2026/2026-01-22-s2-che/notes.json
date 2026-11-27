@@ -1,0 +1,42 @@
+{
+ "notes": {
+  "jeemain-2026-01-22-s2-che-q51": "Career Point prints Ans. [4] (0.663), but its own working gives 0.337, which is option (3); option (3) is recorded. Check the NTA key.",
+  "jeemain-2026-01-22-s2-che-q53": "Corrected source slip: the working says 'LR is AB'; the limiting reagent is B. The source's (A)–(D) labels on its working lines do not match the statements and are left out.",
+  "jeemain-2026-01-22-s2-che-q54": "Corrected source typo: 'Statement-I L:'.",
+  "jeemain-2026-01-22-s2-che-q58": "Corrected source spelling 'comopound'.",
+  "jeemain-2026-01-22-s2-che-q60": "Corrected source spellings 'Glouconic acid' and 'Glucose pentacetate'.",
+  "jeemain-2026-01-22-s2-che-q61": "The source's sketch of NF3 is written as text.",
+  "jeemain-2026-01-22-s2-che-q63": "Corrected source typo in the working: the data worked through are option (2)'s, labelled 'Option (4)'.",
+  "jeemain-2026-01-22-s2-che-q66": "Corrected source wording: the solution ends 'Hence only A, B, D correct', meaning these are the incorrect statements asked for.",
+  "jeemain-2026-01-22-s2-che-q68": "Corrected source spelling '4-methyoxy benzaldehyde'.",
+  "jeemain-2026-01-22-s2-che-q69": "Corrected source spelling '3, 3-Dimenthyl-2-butanol'.",
+  "jeemain-2026-01-22-s2-che-q71": "Corrected source typos in the working: it uses −0.997 (and so pH 3.94) where the given 0.994 V gives pH = 4.0."
+ },
+ "pages": {
+  "jeemain-2026-01-22-s2-che-q51": 27,
+  "jeemain-2026-01-22-s2-che-q52": 27,
+  "jeemain-2026-01-22-s2-che-q53": 28,
+  "jeemain-2026-01-22-s2-che-q54": 28,
+  "jeemain-2026-01-22-s2-che-q55": 29,
+  "jeemain-2026-01-22-s2-che-q56": 29,
+  "jeemain-2026-01-22-s2-che-q57": 29,
+  "jeemain-2026-01-22-s2-che-q58": 30,
+  "jeemain-2026-01-22-s2-che-q59": 30,
+  "jeemain-2026-01-22-s2-che-q60": 30,
+  "jeemain-2026-01-22-s2-che-q61": 31,
+  "jeemain-2026-01-22-s2-che-q62": 31,
+  "jeemain-2026-01-22-s2-che-q63": 32,
+  "jeemain-2026-01-22-s2-che-q64": 32,
+  "jeemain-2026-01-22-s2-che-q65": 33,
+  "jeemain-2026-01-22-s2-che-q66": 33,
+  "jeemain-2026-01-22-s2-che-q67": 34,
+  "jeemain-2026-01-22-s2-che-q68": 34,
+  "jeemain-2026-01-22-s2-che-q69": 35,
+  "jeemain-2026-01-22-s2-che-q70": 35,
+  "jeemain-2026-01-22-s2-che-q71": 36,
+  "jeemain-2026-01-22-s2-che-q72": 37,
+  "jeemain-2026-01-22-s2-che-q73": 37,
+  "jeemain-2026-01-22-s2-che-q74": 37,
+  "jeemain-2026-01-22-s2-che-q75": 38
+ }
+}

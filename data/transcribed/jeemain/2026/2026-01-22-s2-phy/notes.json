@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2026-01-22-s2-phy-q28": "Dropped by JEE: with Z = 32 × 10^18 no option fits; with 32 × 10^8 the answer would be 4 × 10^8.",
+  "jeemain-2026-01-22-s2-phy-q32": "The source's energy-level sketch (n = 1 to 4, Lyman, Balmer, Paschen) is left out.",
+  "jeemain-2026-01-22-s2-phy-q34": "Corrected source slip in the working: it writes 1 + 1 + 1 (which would be 3); with T, ρ and r each falling by 1% it is −1 + 1 + 1 = +1.",
+  "jeemain-2026-01-22-s2-phy-q36": "The source labels these options (A) to (D) and gives the answer as [1].",
+  "jeemain-2026-01-22-s2-phy-q37": "Corrected source typo in the working: the ratio is printed as μ_B/(3/2) with μ_B for 4/3.",
+  "jeemain-2026-01-22-s2-phy-q39": "Corrected source typo in the working: 'T = 2gp' is T = 2π.",
+  "jeemain-2026-01-22-s2-phy-q40": "Dropped by JEE: the correct set A, C, E is not among the options.",
+  "jeemain-2026-01-22-s2-phy-q48": "The source's sketch of the two capacitors is written as the first line.",
+  "jeemain-2026-01-22-s2-phy-q49": "Corrected source typos in the working: the drift speed is written V_ℓ and V_d where the battery voltage V is meant in μ = Iℓ/(VneA), and n is printed as 5 × 10^20 for 5 × 10^28."
+ },
+ "pages": {
+  "jeemain-2026-01-22-s2-phy-q26": 16,
+  "jeemain-2026-01-22-s2-phy-q27": 16,
+  "jeemain-2026-01-22-s2-phy-q28": 16,
+  "jeemain-2026-01-22-s2-phy-q29": 17,
+  "jeemain-2026-01-22-s2-phy-q30": 18,
+  "jeemain-2026-01-22-s2-phy-q31": 18,
+  "jeemain-2026-01-22-s2-phy-q32": 18,
+  "jeemain-2026-01-22-s2-phy-q33": 19,
+  "jeemain-2026-01-22-s2-phy-q34": 19,
+  "jeemain-2026-01-22-s2-phy-q35": 20,
+  "jeemain-2026-01-22-s2-phy-q36": 20,
+  "jeemain-2026-01-22-s2-phy-q37": 21,
+  "jeemain-2026-01-22-s2-phy-q38": 21,
+  "jeemain-2026-01-22-s2-phy-q39": 21,
+  "jeemain-2026-01-22-s2-phy-q40": 22,
+  "jeemain-2026-01-22-s2-phy-q41": 22,
+  "jeemain-2026-01-22-s2-phy-q42": 23,
+  "jeemain-2026-01-22-s2-phy-q43": 23,
+  "jeemain-2026-01-22-s2-phy-q44": 24,
+  "jeemain-2026-01-22-s2-phy-q45": 24,
+  "jeemain-2026-01-22-s2-phy-q46": 24,
+  "jeemain-2026-01-22-s2-phy-q47": 25,
+  "jeemain-2026-01-22-s2-phy-q48": 25,
+  "jeemain-2026-01-22-s2-phy-q49": 26,
+  "jeemain-2026-01-22-s2-phy-q50": 26
+ }
+}
