@@ -28,6 +28,7 @@ Run it in your own terminal (the OTP goes to your phone):
 
     ... --exam advanced            JEE Advanced (2013-2026) instead of JEE Main
     ... --exam neet                NEET (2016-2025): data/raw/neet/<year>/resonance_<file>.pdf, neet_resonance.jsonl
+    ... --exam aipmt               AIPMT, NEET's former name (2012, 2014-2016): same folders, aipmt_resonance.jsonl
 
 JEE Advanced (index jee-advanced.aspx, pages JEE-Advanced/<year>/Answer-Key-Solution.aspx, the same
 lead form): files go to data/raw/jeeadv/<year>/paper<N>/resonance_<file>.pdf and the list to
@@ -57,6 +58,9 @@ EXAMS = {
                  "manifest": MANIFEST_DIR / "jeeadv_resonance.jsonl", "page": "advanced-{year}.html"},
     "neet": {"index": "https://www.resonance.ac.in/answer-key-solutions/neet.aspx", "path": "NEET",
              "manifest": MANIFEST_DIR / "neet_resonance.jsonl", "page": "neet-{year}.html"},
+    # Listed on the NEET index page.
+    "aipmt": {"index": "https://www.resonance.ac.in/answer-key-solutions/neet.aspx", "path": "AIPMT",
+              "manifest": MANIFEST_DIR / "aipmt_resonance.jsonl", "page": "aipmt-{year}.html"},
 }
 CACHE = PAGE_CACHE / SITE
 PROFILE = RAW_DIR / "_browser" / SITE
@@ -278,8 +282,8 @@ def advanced_entries(links: list[dict], year: int, page_url: str, exam: str = "a
     """JEE Advanced (or NEET) answer keys and solutions, sorted by their folder and name: paper 1 or 2
     (JEE Advanced only), kind, subject, question-paper code. Question papers (we have the official
     JEE Advanced ones) and Hindi copies are skipped."""
-    neet = exam == "neet"
-    base = "/NEET/" if neet else "/JEE-Advanced/"
+    neet = exam in ("neet", "aipmt")
+    base = f"/{EXAMS[exam]['path']}/"
     entries, seen, paths = [], set(), set()
     for link in links:
         url = link["url"]
@@ -302,7 +306,7 @@ def advanced_entries(links: list[dict], year: int, page_url: str, exam: str = "a
                               or re.search(r"question paper", label, re.I)
                               or re.search(r"question paper", row, re.I) and not re.search("solution", row, re.I))
             kind = "question_paper" if question_paper else "answer_key" if key else "solutions"
-            e = {"exam": "NEET", "year": year, "paper": None, "code": code.group(1) if code else None,
+            e = {"exam": exam.upper(), "year": year, "paper": None, "code": code.group(1) if code else None,
                  "kind": kind, "subject": subject_of(f"{label} {name}"), "language": "en", "source_site": SITE,
                  "third_party": True, "url": url, "page_url": page_url,
                  "local_path": f"data/raw/neet/{year}/resonance_{path.split('/', 1)[-1].replace('/', '_')}",
@@ -326,7 +330,7 @@ def unclear(e: dict) -> bool:
     """An entry we couldn't place: JEE Advanced without a paper number; JEE Main online without date, shift, subject."""
     if e["exam"] == "JEE Advanced":
         return e["paper"] is None
-    if e["exam"] == "NEET":
+    if e["exam"] in ("NEET", "AIPMT"):
         return False
     if e["year"] > LAST_OFFLINE_YEAR:
         return not (e["date"] and e["shift"] and e["subject"])
@@ -423,7 +427,7 @@ def main() -> None:
                     continue
                 saved = CACHE / exam["page"].format(year=year)
                 saved.write_text(page.content(), encoding="utf-8")
-                entries = (advanced_entries(links, year, url, args.exam) if args.exam in ("advanced", "neet")
+                entries = (advanced_entries(links, year, url, args.exam) if args.exam != "main"
                            else to_entries(links, year, url))
                 print(f"    {len(entries)} PDFs found (page saved to {saved.relative_to(ROOT)})")
                 scribd = scribd_only(links, year)
@@ -432,7 +436,7 @@ def main() -> None:
                 for e in entries:
                     if unclear(e):
                         print(f"    check: {e['url']}  [{e['context'][:120]}]")
-                if args.exam == "neet" and entries:
+                if args.exam in ("neet", "aipmt") and entries:
                     kinds = {k: sum(e["kind"] == k for e in entries) for k in ("question_paper", "answer_key", "solutions")}
                     print(f"    {kinds}; codes: {sorted({e['code'] for e in entries if e['code']})}")
                 elif args.exam == "advanced" and entries:
