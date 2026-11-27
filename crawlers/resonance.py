@@ -164,7 +164,9 @@ def unlock(page: Page, url: str, creds: dict) -> list[dict]:
             try:
                 email.fill(creds["email"], timeout=10_000)
                 page.locator("#txtInfrmMOBILE").fill(creds["mobile"], timeout=10_000)
-                page.locator("#txtInfrmCITY").fill(creds["city"], timeout=10_000)
+                city = page.locator("#txtInfrmCITY")
+                if city.count():   # some pages (JEE Advanced 2021) ask only for email and mobile
+                    city.fill(creds["city"], timeout=10_000)
                 page.locator("#btn_infome").click(timeout=10_000)
             except PlaywrightError:
                 # Some year pages reload while the form is being filled; look at the page again.
@@ -269,7 +271,8 @@ CODE_RE = re.compile(r"code[-_\s]?(\d+)", re.I)
 
 
 def advanced_entries(links: list[dict], year: int, page_url: str) -> list[dict]:
-    """JEE Advanced files, sorted by name: paper 1 or 2, answer key or solutions, subject, set code."""
+    """JEE Advanced answer keys and solutions, sorted by their folder and name: paper 1 or 2, kind,
+    subject, question-paper code. Question papers (we have the official ones) and Hindi copies are skipped."""
     entries, seen, paths = [], set(), set()
     for link in links:
         url = link["url"]
@@ -278,10 +281,13 @@ def advanced_entries(links: list[dict], year: int, page_url: str) -> list[dict]:
         seen.add(url)
         name = url.rsplit("/", 1)[-1]
         label, row, heading = (" ".join(link[k].split()) for k in ("text", "row", "heading"))
-        if re.search(r"analysis|hindi", f"{name} {label} {row}", re.I):
+        path = url.split("/JEE-Advanced/", 1)[-1]
+        if re.search(r"analysis|hindi", f"{path} {label} {row}", re.I):
             continue
-        paper = PAPER_RE.search(url) or PAPER_RE.search(f"{label} {row} {link['column']} {heading}")
-        key = re.search(r"an(s)?wer[-_\s]?key", name, re.I) and not re.search("solution", name, re.I)
+        if re.search(r"(^|/)(papers|official-papers|paper)/|question-paper", path, re.I):
+            continue
+        paper = PAPER_RE.search(path) or PAPER_RE.search(f"{label} {row} {link['column']} {heading}")
+        key = re.search(r"an(s)?wer[-_\s]?key", path, re.I) and not re.search("solution", path, re.I)
         code = CODE_RE.search(url)
         folder = f"paper{paper.group(1)}" if paper else "unsorted"
         e = {"exam": "JEE Advanced", "year": year, "paper": int(paper.group(1)) if paper else None,
