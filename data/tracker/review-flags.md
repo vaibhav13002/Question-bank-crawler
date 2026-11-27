@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-13 flagged: 8 NEEDS_REVIEW, 5 DROPPED, 0 BONUS
+16 flagged: 9 NEEDS_REVIEW, 7 DROPPED, 0 BONUS
 
-## NEEDS_REVIEW (8)
+## NEEDS_REVIEW (9)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -17,11 +17,12 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 22 Jan 2026 Shift 1 | Physics | [50](../transcribed/jeemain/2026/2026-01-22-s1-phy/preview.md) | 25 | Electromagnetic Induction | The coil's length (or turns per metre) is not given; the solution takes n = 10^4 turns per metre, which needs a coil 1 m long. The circuit sketch is written as text. |
 | 22 Jan 2026 Shift 2 | Chemistry | [51](../transcribed/jeemain/2026/2026-01-22-s2-che/preview.md) | 27 | Solutions | Career Point prints Ans. [4] (0.663), but its own working gives 0.337, which is option (3); option (3) is recorded. Check the NTA key. |
 | 23 Jan 2026 Shift 1 | Chemistry | [74](../transcribed/jeemain/2026/2026-01-23-s1-che/preview.md) | 37 | Haloalkanes and Haloarenes | Career Point gives 3, and also 6 if both enantiomers of each chiral alcohol are counted. Three of the eight alcohols are chiral; check NTA's final key for whether 6 was also accepted. |
+| 23 Jan 2026 Shift 2 | Physics | [40](../transcribed/jeemain/2026/2026-01-23-s2-phy/preview.md) | 21 | Ray Optics and Optical Instruments | Career Point accepts options (1), (2) and (4): every angle below 25° gives TIR, so all three fit. Check NTA's final key for which options were accepted. |
 | 22 Jan 2025 Shift 1 | Physics | [26](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 2 | Electric Charges and Fields | Source error: the question says 10 m/s but the solution uses 10^6 m/s; the solution writes E as 9.1 × 10^-2 where 9.1 × 10^2 V/m is needed for 16 × 10^6. |
 | 22 Jan 2025 Shift 1 | Physics | [42](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 10 | Atoms | The working gives 1/4, which is not an option; Resonance picks option (2) as 'most appropriate'. Check against NTA's final key. |
 | 22 Jan 2025 Shift 1 | Physics | [44](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 10 | Experimental Skills | NTA's answer is (1); Resonance answers (2) and its solution argues for (2). Answer set to NTA's. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2)) |
 
-## DROPPED (5)
+## DROPPED (7)
 
 Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -32,3 +33,5 @@ Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
 | 22 Jan 2026 Shift 2 | Physics | [40](../transcribed/jeemain/2026/2026-01-22-s2-phy/preview.md) | 22 | Wave Optics | Dropped by JEE: the correct set A, C, E is not among the options. |
 | 22 Jan 2026 Shift 2 | Maths | [6](../transcribed/jeemain/2026/2026-01-22-s2-mat/preview.md) | 3 | Differential Equations | Dropped by JEE: the equation as printed is wrong; with √(x√x + 9x) the answer would be option (1). |
 | 23 Jan 2026 Shift 1 | Physics | [37](../transcribed/jeemain/2026/2026-01-23-s1-phy/preview.md) | 20 | Semiconductor Electronics: Materials, Devices and Simple Circuits | Dropped by JEE: the working gives RS = 800 Ω, which is not among the options. |
+| 23 Jan 2026 Shift 2 | Physics | [28](../transcribed/jeemain/2026/2026-01-23-s2-phy/preview.md) | 15 | Laws of Motion | Dropped by JEE: the distance on a smooth incline is u²/(2g sin θ), which is not among the options. |
+| 23 Jan 2026 Shift 2 | Physics | [35](../transcribed/jeemain/2026/2026-01-23-s2-phy/preview.md) | 19 | Experimental Skills | Dropped by JEE: the error works out to 7/6 ≈ 1.17%, which is not among the options. |

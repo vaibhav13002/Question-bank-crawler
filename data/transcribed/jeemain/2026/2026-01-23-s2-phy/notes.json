@@ -1,0 +1,35 @@
+{
+ "notes": {
+  "jeemain-2026-01-23-s2-phy-q26": "The working gives 15.3 cm (15.4 cm with R = 8.314); option (3), 15.5 cm, is the nearest.",
+  "jeemain-2026-01-23-s2-phy-q28": "Dropped by JEE: the distance on a smooth incline is u²/(2g sin θ), which is not among the options.",
+  "jeemain-2026-01-23-s2-phy-q35": "Dropped by JEE: the error works out to 7/6 ≈ 1.17%, which is not among the options.",
+  "jeemain-2026-01-23-s2-phy-q40": "Career Point accepts options (1), (2) and (4): every angle below 25° gives TIR, so all three fit. Check NTA's final key for which options were accepted."
+ },
+ "pages": {
+  "jeemain-2026-01-23-s2-phy-q26": 14,
+  "jeemain-2026-01-23-s2-phy-q27": 14,
+  "jeemain-2026-01-23-s2-phy-q28": 15,
+  "jeemain-2026-01-23-s2-phy-q29": 15,
+  "jeemain-2026-01-23-s2-phy-q30": 15,
+  "jeemain-2026-01-23-s2-phy-q31": 16,
+  "jeemain-2026-01-23-s2-phy-q32": 17,
+  "jeemain-2026-01-23-s2-phy-q33": 18,
+  "jeemain-2026-01-23-s2-phy-q34": 18,
+  "jeemain-2026-01-23-s2-phy-q35": 19,
+  "jeemain-2026-01-23-s2-phy-q36": 19,
+  "jeemain-2026-01-23-s2-phy-q37": 20,
+  "jeemain-2026-01-23-s2-phy-q38": 20,
+  "jeemain-2026-01-23-s2-phy-q39": 20,
+  "jeemain-2026-01-23-s2-phy-q40": 21,
+  "jeemain-2026-01-23-s2-phy-q41": 21,
+  "jeemain-2026-01-23-s2-phy-q42": 22,
+  "jeemain-2026-01-23-s2-phy-q43": 22,
+  "jeemain-2026-01-23-s2-phy-q44": 23,
+  "jeemain-2026-01-23-s2-phy-q45": 23,
+  "jeemain-2026-01-23-s2-phy-q46": 23,
+  "jeemain-2026-01-23-s2-phy-q47": 24,
+  "jeemain-2026-01-23-s2-phy-q48": 24,
+  "jeemain-2026-01-23-s2-phy-q49": 24,
+  "jeemain-2026-01-23-s2-phy-q50": 25
+ }
+}
