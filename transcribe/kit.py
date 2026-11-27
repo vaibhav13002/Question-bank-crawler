@@ -84,12 +84,15 @@ class Paper:
     def eid(self, no: int) -> str:
         return f"jeemain-{self.unit}-q{no}"
 
-    def img(self, no: int, page: int, box: tuple[int, int, int, int], alt: str) -> str:
-        """Crops box (left, top, right, bottom, in transcribe.pages pixels) from a page as question no's next figure."""
+    def img(self, no: int, page: int, box: tuple[int, int, int, int], alt: str, level: int = WATERMARK_LEVEL) -> str:
+        """Crops box (left, top, right, bottom, in transcribe.pages pixels) from a page as question no's next figure.
+
+        Pixels paler than `level` are whitened to remove the watermark; raise it for a figure whose thin
+        or pale strokes (a minus sign, a dashed line) would otherwise disappear."""
         n = self.figures[no] = self.figures.get(no, 0) + 1
         rel = f"images/{self.eid(no)}/{n}.png"
         im = Image.open(page_image(self.pdf, page)).crop(box).convert("L")
-        im = im.point(lambda v: 255 if v > WATERMARK_LEVEL else v)
+        im = im.point(lambda v: 255 if v > level else v)
         (self.out / rel).parent.mkdir(parents=True, exist_ok=True)
         im.save(self.out / rel, optimize=True)
         return f'<img src="{rel}" alt="{alt}">'

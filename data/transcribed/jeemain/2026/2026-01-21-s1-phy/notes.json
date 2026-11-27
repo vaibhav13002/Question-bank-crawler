@@ -1,9 +1,6 @@
 {
  "notes": {
-  "jeemain-2026-01-21-s1-phy-q33": "Printed as 'A current carrying is placed vertically': the word 'solenoid' is missing.",
-  "jeemain-2026-01-21-s1-phy-q35": "Source typo kept: the solution writes 2.9 × 10^-7 where 69/(3 × 10^8) = 2.3 × 10^-7 (as in the answer).",
   "jeemain-2026-01-21-s1-phy-q37": "The wave expression is printed with unbalanced brackets ('... + sin(12×10^15) t]'); typed as printed without the stray bracket.",
-  "jeemain-2026-01-21-s1-phy-q38": "Source slip in the working: the alpha particle's charge is written as 1.6 × 10^-19 C instead of 2 × 1.6 × 10^-19 C; the result 2.95 × 10^-14 m uses 2e and is correct.",
   "jeemain-2026-01-21-s1-phy-q48": "The question prints the moment of inertia as (X/2)ML², but the solution finds (17/12)ML² and answers 17, which fits X/12. With X/2 the value would be 17/6. Check the original NTA question."
  },
  "pages": {

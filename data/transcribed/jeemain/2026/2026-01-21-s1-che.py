@@ -162,7 +162,7 @@ q(63, "The d- and f-Block Elements",
 
 q(64, "Chemical Bonding and Molecular Structure",
   p("Given below are two statements:",
-    r"<strong>Statement I</strong>: The number of species among \(\mathrm{SF_4}\), \(\mathrm{NH_4^+}\), \(\mathrm{[NiCl_4]}\), \(\mathrm{XeF_4}\), \(\mathrm{[PtCl_4]^{2-}}\), \(\mathrm{SeF_4}\) and \(\mathrm{[Ni(CN)_4]^{2-}}\), that have tetrahedral geometry is 3.",
+    r"<strong>Statement I</strong>: The number of species among \(\mathrm{SF_4}\), \(\mathrm{NH_4^+}\), \(\mathrm{[NiCl_4]^{2-}}\), \(\mathrm{XeF_4}\), \(\mathrm{[PtCl_4]^{2-}}\), \(\mathrm{SeF_4}\) and \(\mathrm{[Ni(CN)_4]^{2-}}\), that have tetrahedral geometry is 3.",
     r"<strong>Statement II</strong>: In the set \(\mathrm{[NO_2, BeH_2, BF_3, AlCl_3]}\), all the molecules have incomplete octet around central atom.",
     "In the light of the above statements, choose the correct answer from the options given below:"),
   opts("Statement I is true but Statement II is false", "Both Statement I and Statement II are false",
@@ -171,8 +171,7 @@ q(64, "Chemical Bonding and Molecular Structure",
   p("Statement-I",
     r"\(\mathrm{SF_4}\) (See-saw), \(\mathrm{XeF_4}\) (square planar), \(\mathrm{[PtCl_4]^{2-}}\) (square planar), \(\mathrm{[NiCl_4]^{2-}}\) (Tetrahedral), \(\mathrm{[Ni(CN)_4]^{2-}}\) (square planar), \(\mathrm{SeF_4}\) (See-saw), \(\mathrm{NH_4^+}\) (Tetrahedral)",
     "Statement-II",
-    r"\(\mathrm{NO_2}\) (seven electrons on N), \(\mathrm{BeH_2}\) (four electrons on Be), \(\mathrm{BF_3}\) (six electrons on B), \(\mathrm{AlCl_3}\) (six electrons on Al)"),
-  note="The question prints [NiCl4] without its 2− charge; the solution uses [NiCl4]2−.")
+    r"\(\mathrm{NO_2}\) (seven electrons on N), \(\mathrm{BeH_2}\) (four electrons on Be), \(\mathrm{BF_3}\) (six electrons on B), \(\mathrm{AlCl_3}\) (six electrons on Al)"))
 
 at(34)
 
@@ -234,8 +233,7 @@ q(68, "Thermodynamics",
    {"label": "D", "body": img(68, 35, (650, 985, 905, 1230), "graph 4: p/bar against V/L")}],
   ["D"],
   p("Area under the P v/s V curve, is equal to magnitude of work.",
-    "In option (2) work done is zero while in remaining options net work done is negative due to expansion. NTA has given the answer without considering the negative sign that is considered only magnitude."),
-  note="The source says NTA's answer (4) compares only the magnitude of work; with sign, all but option (2) give negative work.")
+    "In option (2) work done is zero; in options (1) and (3) the work done is only the area enclosed by the cycle, while in option (4) it is the whole area under the expansion curve, which is the largest."))
 
 at(36)
 
@@ -279,8 +277,7 @@ q(71, "Chemical Kinetics",
     "Assuming 'A' same for both reaction.",
     r"\(\ln k_1 = \ln A - \frac{E_1}{300R}\)",
     r"\(\ln k_2 = \ln A - \frac{E_2}{300R}\)",
-    r"\(\ln\left(\frac{k_2}{k_1}\right) = \frac{E_1 - E_2}{300R} = \frac{20 \times 1000}{300R} = 8.032\)"),
-  note="Source typo: the second Arrhenius line is printed as ln k1; it is ln k2.")
+    r"\(\ln\left(\frac{k_2}{k_1}\right) = \frac{E_1 - E_2}{300R} = \frac{20 \times 1000}{300R} = 8.032\)"))
 
 q(72, "Electrochemistry",
   p(r"The pH and conductance of a weak acid (HX) was found to be 5 and \(4 \times 10^{-5}\) S, respectively. The conductance was measured under standard condition using a cell where the electrode plates having a surface area of \(1\ \text{cm}^2\) were at a distance of 15 cm apart. The value of the limiting molar conductivity is ______ \(\text{S m}^2\text{mol}^{-1}\). (nearest integer)",

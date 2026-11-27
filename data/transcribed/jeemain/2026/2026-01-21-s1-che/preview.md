@@ -337,7 +337,7 @@ $\mathrm{3MnO_4^{2-} + 4H^+ \rightarrow 2MnO_4^- + MnO_2 + 2H_2O}$
 
 Given below are two statements:
 
-<strong>Statement I</strong>: The number of species among $\mathrm{SF_4}$, $\mathrm{NH_4^+}$, $\mathrm{[NiCl_4]}$, $\mathrm{XeF_4}$, $\mathrm{[PtCl_4]^{2-}}$, $\mathrm{SeF_4}$ and $\mathrm{[Ni(CN)_4]^{2-}}$, that have tetrahedral geometry is 3.
+<strong>Statement I</strong>: The number of species among $\mathrm{SF_4}$, $\mathrm{NH_4^+}$, $\mathrm{[NiCl_4]^{2-}}$, $\mathrm{XeF_4}$, $\mathrm{[PtCl_4]^{2-}}$, $\mathrm{SeF_4}$ and $\mathrm{[Ni(CN)_4]^{2-}}$, that have tetrahedral geometry is 3.
 
 <strong>Statement II</strong>: In the set $\mathrm{[NO_2, BeH_2, BF_3, AlCl_3]}$, all the molecules have incomplete octet around central atom.
 
@@ -349,8 +349,6 @@ In the light of the above statements, choose the correct answer from the options
 - **(D)** Both Statement I and Statement II are true
 
 **Answer:** C
-
-> ⚠️ The question prints [NiCl4] without its 2− charge; the solution uses [NiCl4]2−.
 
 **Solution:**
 
@@ -488,13 +486,11 @@ Which of the following graphs between pressure 'P' versus volume 'V' represent t
 
 **Answer:** D
 
-> ⚠️ The source says NTA's answer (4) compares only the magnitude of work; with sign, all but option (2) give negative work.
-
 **Solution:**
 
 Area under the P v/s V curve, is equal to magnitude of work.
 
-In option (2) work done is zero while in remaining options net work done is negative due to expansion. NTA has given the answer without considering the negative sign that is considered only magnitude.
+In option (2) work done is zero; in options (1) and (3) the work done is only the area enclosed by the cycle, while in option (4) it is the whole area under the expansion curve, which is the largest.
 
 
 ---
@@ -577,8 +573,6 @@ Pre-exponential factors of two different reactions of same order are identical. 
 
 
 **Answer:** 8 (± 0)
-
-> ⚠️ Source typo: the second Arrhenius line is printed as ln k1; it is ln k2.
 
 **Solution:**
 

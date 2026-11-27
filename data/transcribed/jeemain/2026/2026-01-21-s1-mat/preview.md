@@ -60,8 +60,6 @@ The area of the region, inside the ellipse $x^2 + 4y^2 = 4$ and outside the regi
 
 **Answer:** A
 
-> ⚠️ In the cropped figure the minus sign of the label (0, −1) is too faint to survive the watermark removal; it reads (0, 1).
-
 **Solution:**
 
 <img src="images/jeemain-2026-01-21-s1-mat-q2/1.png" alt="ellipse with the square between y = |x| - 1 and y = 1 - |x| shaded">
@@ -605,8 +603,6 @@ Let O be the vertex of the parabola $x^2 = 4y$ and Q be any point on it. Let the
 - **(D)** $5x - 4y + 3 = 0$ ✅
 
 **Answer:** D
-
-> ⚠️ The source labels the options (1), (2), (4), (4); the third is taken as (3).
 
 **Solution:**
 

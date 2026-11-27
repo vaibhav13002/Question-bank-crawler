@@ -211,7 +211,7 @@ $[A] = \left[\mathrm{ML^0T^{-1}}\right]$
 
 ## Q33 · Moving Charges and Magnetism · OK · PDF page 18
 
-A current carrying is placed vertically and a particle of mass m with charge Q is released from rest. The particle moves along the axis of solenoid. If g is acceleration due to gravity then the acceleration (a) of the charged particle will satisfy :
+A current carrying solenoid is placed vertically and a particle of mass m with charge Q is released from rest. The particle moves along the axis of solenoid. If g is acceleration due to gravity then the acceleration (a) of the charged particle will satisfy :
 
 - **(A)** $a = g$ ✅
 - **(B)** $a > g$
@@ -219,8 +219,6 @@ A current carrying is placed vertically and a particle of mass m with charge Q i
 - **(D)** $0 \lt a \lt g$
 
 **Answer:** A
-
-> ⚠️ Printed as 'A current carrying is placed vertically': the word 'solenoid' is missing.
 
 **Solution:**
 
@@ -284,8 +282,6 @@ The expression for magnetic field associated with this electromagnetic wave is \
 
 **Answer:** A
 
-> ⚠️ Source typo kept: the solution writes 2.9 × 10^-7 where 69/(3 × 10^8) = 2.3 × 10^-7 (as in the answer).
-
 **Solution:**
 
 $\hat{B} = \hat{c} \times \hat{E}$
@@ -298,9 +294,9 @@ $\Rightarrow \hat{B} = \hat{i} \times \hat{j} = \hat{k}$
 
 $|B| = \frac{|E|}{c} = \frac{69 \times 0.6 \times 10^{3}}{1.8 \times 10^{11}} = \frac{69}{3 \times 10^{8}}$
 
-$|B| = 2.9 \times 10^{-7}$
+$|B| = 2.3 \times 10^{-7}$
 
-$\vec{B}_2 = 2.9 \times 10^{-7}\sin\left(0.6 \times 10^{3}x - 1.8 \times 10^{11}t\right)$
+$\vec{B} = 2.3 \times 10^{-7}\sin\left(0.6 \times 10^{3}x - 1.8 \times 10^{11}t\right)$
 
 (phase is same as that of electric field)
 
@@ -374,15 +370,13 @@ If an alpha particle with energy 7.7 MeV is bombarded on a thin gold foil, the c
 
 **Answer:** A
 
-> ⚠️ Source slip in the working: the alpha particle's charge is written as 1.6 × 10^-19 C instead of 2 × 1.6 × 10^-19 C; the result 2.95 × 10^-14 m uses 2e and is correct.
-
 **Solution:**
 
 From mechanical Energy conservation
 
 $K_i + U_i = K_f + U_f$
 
-$7.7 \times 10^{6} \times 1.6 \times 10^{-19} + 0 = 0 + \frac{9 \times 10^{9}\left(1.6 \times 10^{-19}\right)\left(79 \times 1.6 \times 10^{-19}\right)}{r}$
+$7.7 \times 10^{6} \times 1.6 \times 10^{-19} + 0 = 0 + \frac{9 \times 10^{9}\left(2 \times 1.6 \times 10^{-19}\right)\left(79 \times 1.6 \times 10^{-19}\right)}{r}$
 
 $r = 2.95 \times 10^{-14}$
 

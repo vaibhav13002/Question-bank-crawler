@@ -31,10 +31,9 @@ q(2, "Application of Integrals",
   p(r"The area of the region, inside the ellipse \(x^2 + 4y^2 = 4\) and outside the region bounded by the curves \(y = |x| - 1\) and \(y = 1 - |x|\), is :"),
   opts(r"\(2(\pi - 1)\)", r"\(2\pi - \frac{1}{2}\)", r"\(3(\pi - 1)\)", r"\(2\pi - 1\)"),
   ["A"],
-  p(img(2, 2, (185, 430, 535, 702), "ellipse with the square between y = |x| - 1 and y = 1 - |x| shaded"),
+  p(img(2, 2, (185, 430, 535, 702), "ellipse with the square between y = |x| - 1 and y = 1 - |x| shaded", level=200),
     "Required area = area of ellipse &ndash; shaded area",
-    r"\(= \pi \times 2 \times 1 - 4\left(\frac{1}{2} \times 1 \times 1\right) = 2\pi - 2\)"),
-  note="In the cropped figure the minus sign of the label (0, −1) is too faint to survive the watermark removal; it reads (0, 1).")
+    r"\(= \pi \times 2 \times 1 - 4\left(\frac{1}{2} \times 1 \times 1\right) = 2\pi - 2\)"))
 
 q(3, "Relations and Functions",
   p(r"The number of relations, defined on the set \(\{a, b, c, d\}\), which are both reflexive and symmetric, is equal to:"),
@@ -276,8 +275,7 @@ q(20, "Conic Sections",
     r"\(T = S_1\)",
     r"\(5(xx_1) - 4(y + y_1) = 5x_1^2 - 8y_1\)",
     r"\(5(x) - 4(y + 2) = 5 - 8 \cdot 2\)",
-    r"\(5x - 4y + 3 = 0\)"),
-  note="The source labels the options (1), (2), (4), (4); the third is taken as (3).")
+    r"\(5x - 4y + 3 = 0\)"))
 
 q(21, "Application of Derivatives",
   p(r"Let \(f : \mathbb{R} \to \mathbb{R}\) be a twice differentiable function such that the quadratic equation \(f(x)m^2 - 2f'(x)m + f''(x) = 0\) in m, has two equal roots for every \(x \in \mathbb{R}\). If \(f(0) = 1\), \(f'(0) = 2\) and \((\alpha, \beta)\) is the largest interval in which the function \(f(\log_e x - x)\) is increasing, then \(\alpha + \beta\) is equal to"),
