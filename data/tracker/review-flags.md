@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-83 flagged: 76 NEEDS_REVIEW, 0 DROPPED, 7 BONUS
+91 flagged: 84 NEEDS_REVIEW, 0 DROPPED, 7 BONUS
 
-## NEEDS_REVIEW (76)
+## NEEDS_REVIEW (84)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -88,6 +88,14 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 8 Apr 2023 Shift 2 | Chemistry | [88](../transcribed/jeemain/2023/2023-04-08-s2-che/preview.md) | 12 | Coordination Compounds | NTA and Resonance both give 4, but the printed working reaches x = 5 (it takes Mn as +1). A 6.06 BM moment means 5 unpaired electrons, i.e. Mn(II) (3d5), which gives x = 4. The working contradicts the answer; printed as the source gives it. |
 | 8 Apr 2023 Shift 2 | Maths | [9](../transcribed/jeemain/2023/2023-04-08-s2-mat/preview.md) | 6 | Integrals | Resonance prints NTA Ans. (1) but its own answer is 'Bonus', and gives no solution. Answer entered is NTA's (option 1). (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
 | 8 Apr 2023 Shift 2 | Maths | [29](../transcribed/jeemain/2023/2023-04-08-s2-mat/preview.md) | 17 | Relations and Functions | NTA's answer is 384 but Resonance's own answer is 180, and its working gives 180. Answer entered is NTA's (384); the printed solution contradicts it. (key: NTA answer as quoted by Resonance (Resonance's own answer: 180)) |
+| 10 Apr 2023 Shift 1 | Physics | [59](../transcribed/jeemain/2023/2023-04-10-s1-phy/preview.md) | 12 | Work, Energy and Power | NTA's key is 245 and Resonance's own answer is -245. The printed working gives W_f = -245 J, which is the work done by the tube on the block (the block loses energy), so the sign differs from NTA's. NTA's 245 is kept as the answer. The printed working reads 10 x 10.3 for the work of gravity; it should be 10 x 0.3 (g x height of 0.3 m), which has been corrected. (key: NTA answer as quoted by Resonance (Resonance's own answer: -245)) |
+| 10 Apr 2023 Shift 1 | Chemistry | [86](../transcribed/jeemain/2023/2023-04-10-s1-che/preview.md) | 10 | Electrochemistry | The source prints the answer 725 (for both NTA and Resonance), but its own solution works out 1.825 V = 1825 x 10^-3 V, so x = 1825. The printed answer 725 is kept; the key needs checking. (key: NTA answer as quoted by Resonance (Resonance's own answer: 725)) |
+| 10 Apr 2023 Shift 1 | Chemistry | [89](../transcribed/jeemain/2023/2023-04-10-s1-che/preview.md) | 11 | Solutions | The source prints the answer 65 (for both NTA and Resonance), but its own solution works out 30 %. The printed answer 65 is kept; the key needs checking. (key: NTA answer as quoted by Resonance (Resonance's own answer: 65)) |
+| 10 Apr 2023 Shift 2 | Chemistry | [76](../transcribed/jeemain/2023/2023-04-10-s2-che/preview.md) | 8 | Some Basic Concepts of Chemistry | Both NTA and Resonance give option 3 (A-II, B-III, C-IV, D-I), but the printed working points to option 4 (A-II, B-IV, C-I, D-III): 1 g H2 is about 11.35 L at STP (B-IV), 1 mol N2 is 28 g (C-I) and 0.5 mol SO2 is 32 g (D-III). Key as printed. |
+| 10 Apr 2023 Shift 2 | Chemistry | [90](../transcribed/jeemain/2023/2023-04-10-s2-che/preview.md) | 11 | Redox Reactions | The printed question has no blank or number before 'electrons' ('involves a gain of electrons'); a blank is added so it reads as a numerical question. NTA's answer is 3, as the working shows. |
+| 10 Apr 2023 Shift 2 | Maths | [5](../transcribed/jeemain/2023/2023-04-10-s2-mat/preview.md) | 3 | Permutations and Combinations | NTA's answer is option (3) 3360; Resonance's answer and working give 1680 (option 2). NTA's key is used here; the printed working supports option (2). (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2)) |
+| 10 Apr 2023 Shift 2 | Maths | [14](../transcribed/jeemain/2023/2023-04-10-s2-mat/preview.md) | 7 | Probability | Option (2) is printed as the letter "B" (the number is unreadable in the source). The printed working ends with K = 16, which does not match the key (3) 60; the correct value is 16C2 / 2 = 60, so the key is right and the working's last step is wrong. |
+| 10 Apr 2023 Shift 2 | Maths | [24](../transcribed/jeemain/2023/2023-04-10-s2-mat/preview.md) | 13 | Differential Equations | NTA's answer is 6 (highlighted in the source); Resonance's answer is 5. NTA's key is used here. The printed working gives 4 + ln 3, which is about 5.1. (key: NTA answer as quoted by Resonance (Resonance's own answer: 5)) |
 
 ## BONUS (7)
 

@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2023-04-10-s1-phy-q47": "The printed working writes the factors as 2, 2, 2 and 1/2 on the first line and uses 2, 3, 1 and 1/2 on the second; the exponents in the question are 2 for a, 3 for b, 1 for c and 1/2 for d, so the working has been written with those. The result of 13% is unaffected.",
+  "jeemain-2023-04-10-s1-phy-q59": "NTA's key is 245 and Resonance's own answer is -245. The printed working gives W_f = -245 J, which is the work done by the tube on the block (the block loses energy), so the sign differs from NTA's. NTA's 245 is kept as the answer. The printed working reads 10 x 10.3 for the work of gravity; it should be 10 x 0.3 (g x height of 0.3 m), which has been corrected."
+ },
+ "pages": {
+  "jeemain-2023-04-10-s1-phy-q31": 2,
+  "jeemain-2023-04-10-s1-phy-q32": 2,
+  "jeemain-2023-04-10-s1-phy-q33": 2,
+  "jeemain-2023-04-10-s1-phy-q34": 3,
+  "jeemain-2023-04-10-s1-phy-q35": 3,
+  "jeemain-2023-04-10-s1-phy-q36": 3,
+  "jeemain-2023-04-10-s1-phy-q37": 4,
+  "jeemain-2023-04-10-s1-phy-q38": 4,
+  "jeemain-2023-04-10-s1-phy-q39": 5,
+  "jeemain-2023-04-10-s1-phy-q40": 5,
+  "jeemain-2023-04-10-s1-phy-q41": 6,
+  "jeemain-2023-04-10-s1-phy-q42": 6,
+  "jeemain-2023-04-10-s1-phy-q43": 7,
+  "jeemain-2023-04-10-s1-phy-q44": 7,
+  "jeemain-2023-04-10-s1-phy-q45": 7,
+  "jeemain-2023-04-10-s1-phy-q46": 8,
+  "jeemain-2023-04-10-s1-phy-q47": 8,
+  "jeemain-2023-04-10-s1-phy-q48": 8,
+  "jeemain-2023-04-10-s1-phy-q49": 8,
+  "jeemain-2023-04-10-s1-phy-q50": 9,
+  "jeemain-2023-04-10-s1-phy-q51": 9,
+  "jeemain-2023-04-10-s1-phy-q52": 10,
+  "jeemain-2023-04-10-s1-phy-q53": 10,
+  "jeemain-2023-04-10-s1-phy-q54": 11,
+  "jeemain-2023-04-10-s1-phy-q55": 11,
+  "jeemain-2023-04-10-s1-phy-q56": 11,
+  "jeemain-2023-04-10-s1-phy-q57": 11,
+  "jeemain-2023-04-10-s1-phy-q58": 11,
+  "jeemain-2023-04-10-s1-phy-q59": 12,
+  "jeemain-2023-04-10-s1-phy-q60": 12
+ }
+}

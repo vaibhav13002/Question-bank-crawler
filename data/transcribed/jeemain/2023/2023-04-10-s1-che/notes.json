@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2023-04-10-s1-che-q86": "The source prints the answer 725 (for both NTA and Resonance), but its own solution works out 1.825 V = 1825 x 10^-3 V, so x = 1825. The printed answer 725 is kept; the key needs checking.",
+  "jeemain-2023-04-10-s1-che-q89": "The source prints the answer 65 (for both NTA and Resonance), but its own solution works out 30 %. The printed answer 65 is kept; the key needs checking."
+ },
+ "pages": {
+  "jeemain-2023-04-10-s1-che-q61": 2,
+  "jeemain-2023-04-10-s1-che-q62": 2,
+  "jeemain-2023-04-10-s1-che-q63": 3,
+  "jeemain-2023-04-10-s1-che-q64": 3,
+  "jeemain-2023-04-10-s1-che-q65": 3,
+  "jeemain-2023-04-10-s1-che-q66": 3,
+  "jeemain-2023-04-10-s1-che-q67": 4,
+  "jeemain-2023-04-10-s1-che-q68": 4,
+  "jeemain-2023-04-10-s1-che-q69": 5,
+  "jeemain-2023-04-10-s1-che-q70": 5,
+  "jeemain-2023-04-10-s1-che-q71": 6,
+  "jeemain-2023-04-10-s1-che-q72": 6,
+  "jeemain-2023-04-10-s1-che-q73": 7,
+  "jeemain-2023-04-10-s1-che-q74": 7,
+  "jeemain-2023-04-10-s1-che-q75": 7,
+  "jeemain-2023-04-10-s1-che-q76": 7,
+  "jeemain-2023-04-10-s1-che-q77": 8,
+  "jeemain-2023-04-10-s1-che-q78": 8,
+  "jeemain-2023-04-10-s1-che-q79": 8,
+  "jeemain-2023-04-10-s1-che-q80": 8,
+  "jeemain-2023-04-10-s1-che-q81": 9,
+  "jeemain-2023-04-10-s1-che-q82": 9,
+  "jeemain-2023-04-10-s1-che-q83": 10,
+  "jeemain-2023-04-10-s1-che-q84": 10,
+  "jeemain-2023-04-10-s1-che-q85": 10,
+  "jeemain-2023-04-10-s1-che-q86": 10,
+  "jeemain-2023-04-10-s1-che-q87": 11,
+  "jeemain-2023-04-10-s1-che-q88": 11,
+  "jeemain-2023-04-10-s1-che-q89": 11,
+  "jeemain-2023-04-10-s1-che-q90": 11
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "notes": {
+  "jeemain-2023-04-10-s2-mat-q5": "NTA's answer is option (3) 3360; Resonance's answer and working give 1680 (option 2). NTA's key is used here; the printed working supports option (2).",
+  "jeemain-2023-04-10-s2-mat-q14": "Option (2) is printed as the letter \"B\" (the number is unreadable in the source). The printed working ends with K = 16, which does not match the key (3) 60; the correct value is 16C2 / 2 = 60, so the key is right and the working's last step is wrong.",
+  "jeemain-2023-04-10-s2-mat-q17": "The question prints f'(x) > 0 but the working (and the problem) needs f''(x) > 0; typed as printed. The answer is unaffected.",
+  "jeemain-2023-04-10-s2-mat-q24": "NTA's answer is 6 (highlighted in the source); Resonance's answer is 5. NTA's key is used here. The printed working gives 4 + ln 3, which is about 5.1.",
+  "jeemain-2023-04-10-s2-mat-q25": "The printed figure labels the vertices only by their coordinates, (-4, 5) being printed as \"(-4. 5)\"; A is the vertex (-4, 5) on the diagonal AC, as the working's distance formula uses.",
+  "jeemain-2023-04-10-s2-mat-q28": "The printed working writes the curve as y - (x+1)(ax-b) (a missing equals sign) and the slope as 2ax + (a + b); the slope should be 2ax + (a - b), which still gives 3a - b = 1 at x = 1. The answer is unaffected.",
+  "jeemain-2023-04-10-s2-mat-q30": "In the printed figure the line is labelled \"1 = x\" (meaning y = x)."
+ },
+ "pages": {
+  "jeemain-2023-04-10-s2-mat-q1": 2,
+  "jeemain-2023-04-10-s2-mat-q2": 2,
+  "jeemain-2023-04-10-s2-mat-q3": 3,
+  "jeemain-2023-04-10-s2-mat-q4": 3,
+  "jeemain-2023-04-10-s2-mat-q5": 3,
+  "jeemain-2023-04-10-s2-mat-q6": 3,
+  "jeemain-2023-04-10-s2-mat-q7": 4,
+  "jeemain-2023-04-10-s2-mat-q8": 5,
+  "jeemain-2023-04-10-s2-mat-q9": 5,
+  "jeemain-2023-04-10-s2-mat-q10": 6,
+  "jeemain-2023-04-10-s2-mat-q11": 6,
+  "jeemain-2023-04-10-s2-mat-q12": 7,
+  "jeemain-2023-04-10-s2-mat-q13": 7,
+  "jeemain-2023-04-10-s2-mat-q14": 7,
+  "jeemain-2023-04-10-s2-mat-q15": 8,
+  "jeemain-2023-04-10-s2-mat-q16": 8,
+  "jeemain-2023-04-10-s2-mat-q17": 9,
+  "jeemain-2023-04-10-s2-mat-q18": 10,
+  "jeemain-2023-04-10-s2-mat-q19": 10,
+  "jeemain-2023-04-10-s2-mat-q20": 11,
+  "jeemain-2023-04-10-s2-mat-q21": 11,
+  "jeemain-2023-04-10-s2-mat-q22": 12,
+  "jeemain-2023-04-10-s2-mat-q23": 12,
+  "jeemain-2023-04-10-s2-mat-q24": 13,
+  "jeemain-2023-04-10-s2-mat-q25": 14,
+  "jeemain-2023-04-10-s2-mat-q26": 14,
+  "jeemain-2023-04-10-s2-mat-q27": 15,
+  "jeemain-2023-04-10-s2-mat-q28": 15,
+  "jeemain-2023-04-10-s2-mat-q29": 15,
+  "jeemain-2023-04-10-s2-mat-q30": 16
+ }
+}

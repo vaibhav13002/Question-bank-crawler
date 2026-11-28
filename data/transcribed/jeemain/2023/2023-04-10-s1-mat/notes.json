@@ -1,0 +1,42 @@
+{
+ "notes": {
+  "jeemain-2023-04-10-s1-mat-q3": "The printed working writes h^2 + k^2 = 19 lambda^2 / 5 where 19 lambda^2 / 25 is meant; the radius sqrt(19) lambda / 5 and the answer are unaffected.",
+  "jeemain-2023-04-10-s1-mat-q8": "The printed working has (6i + j - k) for the vector a2 - a1; it should be (6i + j - 8k), which is what gives 9.",
+  "jeemain-2023-04-10-s1-mat-q9": "The first lines of the printed working (A(-3, 0), B(3, 0), maximum area 9) do not match the question, where A = (3, 0) and B = (0, 1); the later working (line AB: x + 3y = 3, area 27/10) is the one that gives the answer 17.",
+  "jeemain-2023-04-10-s1-mat-q10": "The question has no modulus signs, but the working (and the answer) is for the determinant |3 adj(|3A|A^2)|.",
+  "jeemain-2023-04-10-s1-mat-q19": "In the printed working the first expression is written with bx^3 in the denominator instead of bx^2; the rest of the working uses bx^2.",
+  "jeemain-2023-04-10-s1-mat-q21": "The printed working has 2(25) for the first class, where 2(5)^2 = 50 is meant, and 4(45)^5 for 4(45)^2; the numerical values used (50, 8100) and the answer are correct."
+ },
+ "pages": {
+  "jeemain-2023-04-10-s1-mat-q1": 2,
+  "jeemain-2023-04-10-s1-mat-q2": 2,
+  "jeemain-2023-04-10-s1-mat-q3": 2,
+  "jeemain-2023-04-10-s1-mat-q4": 3,
+  "jeemain-2023-04-10-s1-mat-q5": 3,
+  "jeemain-2023-04-10-s1-mat-q6": 3,
+  "jeemain-2023-04-10-s1-mat-q7": 3,
+  "jeemain-2023-04-10-s1-mat-q8": 5,
+  "jeemain-2023-04-10-s1-mat-q9": 5,
+  "jeemain-2023-04-10-s1-mat-q10": 6,
+  "jeemain-2023-04-10-s1-mat-q11": 6,
+  "jeemain-2023-04-10-s1-mat-q12": 6,
+  "jeemain-2023-04-10-s1-mat-q13": 6,
+  "jeemain-2023-04-10-s1-mat-q14": 7,
+  "jeemain-2023-04-10-s1-mat-q15": 7,
+  "jeemain-2023-04-10-s1-mat-q16": 8,
+  "jeemain-2023-04-10-s1-mat-q17": 8,
+  "jeemain-2023-04-10-s1-mat-q18": 9,
+  "jeemain-2023-04-10-s1-mat-q19": 9,
+  "jeemain-2023-04-10-s1-mat-q20": 10,
+  "jeemain-2023-04-10-s1-mat-q21": 10,
+  "jeemain-2023-04-10-s1-mat-q22": 11,
+  "jeemain-2023-04-10-s1-mat-q23": 11,
+  "jeemain-2023-04-10-s1-mat-q24": 11,
+  "jeemain-2023-04-10-s1-mat-q25": 11,
+  "jeemain-2023-04-10-s1-mat-q26": 12,
+  "jeemain-2023-04-10-s1-mat-q27": 12,
+  "jeemain-2023-04-10-s1-mat-q28": 13,
+  "jeemain-2023-04-10-s1-mat-q29": 13,
+  "jeemain-2023-04-10-s1-mat-q30": 14
+ }
+}
