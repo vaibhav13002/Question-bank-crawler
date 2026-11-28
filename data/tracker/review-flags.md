@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-44 flagged: 39 NEEDS_REVIEW, 0 DROPPED, 5 BONUS
+55 flagged: 50 NEEDS_REVIEW, 0 DROPPED, 5 BONUS
 
-## NEEDS_REVIEW (39)
+## NEEDS_REVIEW (50)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -51,6 +51,17 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 31 Jan 2023 Shift 1 | Physics | [26](../transcribed/jeemain/2023/2023-01-31-s1-phy/preview.md) | 9 | Work, Energy and Power | Resonance's answer is 10, but its own working gives K.E. = 7000 J = 7 kJ. Key kept as printed. |
 | 31 Jan 2023 Shift 1 | Maths | [61](../transcribed/jeemain/2023/2023-01-31-s1-mat/preview.md) | 2 | Relations and Functions | The printed working takes f(6) as 5/37 (the limit of 5/(1 + x^2) as x approaches 6); f(6) itself is 6/37. The answer key (1) is the same in NTA's and Resonance's lists. |
 | 31 Jan 2023 Shift 1 | Maths | [66](../transcribed/jeemain/2023/2023-01-31-s1-mat/preview.md) | 5 | Sets | Resonance prints NTA Ans. (1) but its own answer is (3), and its truth table for (S2) ends T, F, F, T, so (S2) is not a contradiction and only (S1) is correct (option 3). Answer entered is NTA's (1). The first column of the first table is headed q (should be p) and its last column shows ∧ where the question has ∨; corrected in the working. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 3)) |
+| 1 Feb 2023 Shift 1 | Chemistry | [42](../transcribed/jeemain/2023/2023-02-01-s1-che/preview.md) | 5 | The s-Block Elements | The keyed option (1) pairs (A) with (III) and (C) with (II), which contradicts the printed working (slaked lime = Ca(OH)2, caustic soda = NaOH, washing soda = Na2CO3.10H2O, dead burnt plaster = CaSO4). The working leads to option (4): (A)-(II), (B)-(IV), (C)-(I), (D)-(III). The key is recorded as printed. |
+| 1 Feb 2023 Shift 1 | Chemistry | [50](../transcribed/jeemain/2023/2023-02-01-s1-che/preview.md) | 8 | Hydrocarbons | Resonance marks this question Bonus, while NTA's key is option (3). Resonance's working ends 'The correct answer should be (C) and (D) only', which is not among the options, and its comparison table makes statements A, B and C true, which does not fit the question asking for the incorrect statements. The option printed as (3) is recorded as NTA's key. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 1 Feb 2023 Shift 1 | Chemistry | [55](../transcribed/jeemain/2023/2023-02-01-s1-che/preview.md) | 11 | Equilibrium | The question prints Kp2 = 3, but the working (and the key, 12) uses Kp2 = 1. With Kp2 = 3 as printed, P1/(4 P2) = Kp1/Kp2 = 1 and x would be 4. Question left as printed; the key is as printed. |
+| 1 Feb 2023 Shift 1 | Chemistry | [60](../transcribed/jeemain/2023/2023-02-01-s1-che/preview.md) | 13 | Organic Chemistry: Some Basic Principles and Techniques | NTA's key is 2 but Resonance's own answer is 12; its working lists 12 isomers (3 + 3 counted for o, m, p positions plus 6 others) without stating how the condition 'identical hydrogenation product' is applied. (key: NTA answer as quoted by Resonance (Resonance's own answer: 12)) |
+| 1 Feb 2023 Shift 2 | Chemistry | [35](../transcribed/jeemain/2023/2023-02-01-s2-che/preview.md) | 3 | Equilibrium | NTA's answer is option 2; Resonance's own answer is options 1 and 2 (1 is correct if the addition is at constant volume). The printed solution assumes constant pressure. (key: NTA answer as quoted by Resonance (Resonance's own answer: options 1 and 2)) |
+| 1 Feb 2023 Shift 2 | Chemistry | [42](../transcribed/jeemain/2023/2023-02-01-s2-che/preview.md) | 5 | Haloalkanes and Haloarenes | Key (3) is printed by Resonance and NTA, but the reaction is SN1 (tertiary trityl chloride), whose rate is first order in the halide and independent of OH-, which fits graph (4) rather than (3). No solution is printed. |
+| 1 Feb 2023 Shift 2 | Chemistry | [43](../transcribed/jeemain/2023/2023-02-01-s2-che/preview.md) | 5 | The d- and f-Block Elements | Reason (R) as printed says the hydration enthalpy of Cu2+ is 'much less' than that of Cu+, which contradicts the printed solution (it is higher in magnitude). The key (1) follows the solution's reading. |
+| 1 Feb 2023 Shift 2 | Chemistry | [48](../transcribed/jeemain/2023/2023-02-01-s2-che/preview.md) | 7 | Practical Chemistry | Option (4) as printed is identical in sense to option (2) except for its wording ('Statement I is incorrect but Statement II is incorrect' is meant to read both incorrect); the keyed option (3) is unaffected. |
+| 1 Feb 2023 Shift 2 | Chemistry | [54](../transcribed/jeemain/2023/2023-02-01-s2-che/preview.md) | 9 | General Principles and Processes of Isolation of Elements | The key is 3, but the printed solution says copper matte is Cu2S and FeS, which among the listed compounds gives 1 (only Cu2S); the data do not lead to the key. |
+| 1 Feb 2023 Shift 2 | Chemistry | [55](../transcribed/jeemain/2023/2023-02-01-s2-che/preview.md) | 9 | Thermodynamics | The question is cut off after 'The heat evolved during' (the process and the unit are missing); the printed solution gives the combustion enthalpy of ethane in kJ/mol, and the key is its magnitude. |
+| 1 Feb 2023 Shift 2 | Chemistry | [56](../transcribed/jeemain/2023/2023-02-01-s2-che/preview.md) | 10 | Electrochemistry | NTA's answer is 14; Resonance's own answer is 13040 (its working is shown). (key: NTA answer as quoted by Resonance (Resonance's own answer: 13040)) |
 
 ## BONUS (5)
 

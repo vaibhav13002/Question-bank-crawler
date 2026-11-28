@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2023-01-31-s2-phy-q1": "The printed option (2) reads 'D – I', which repeats 'C – I' (a source typo); it is not the keyed option, which is option (3).",
+  "jeemain-2023-01-31-s2-phy-q13": "The printed working shows the weight as 20 N and friction as μ(20), which does not match the question (mass 10 kg, g = 10 m/s²); the working here is corrected to give the same printed result a = −10μ, μ = 0.4.",
+  "jeemain-2023-01-31-s2-phy-q23": "In the printed figure the labels A and B are interchanged relative to the question: the capacitor kept connected to the source ends with charge 10000 and the disconnected one keeps charge 1000. The final answer is unaffected."
+ },
+ "pages": {
+  "jeemain-2023-01-31-s2-phy-q1": 2,
+  "jeemain-2023-01-31-s2-phy-q2": 2,
+  "jeemain-2023-01-31-s2-phy-q3": 2,
+  "jeemain-2023-01-31-s2-phy-q4": 2,
+  "jeemain-2023-01-31-s2-phy-q5": 3,
+  "jeemain-2023-01-31-s2-phy-q6": 3,
+  "jeemain-2023-01-31-s2-phy-q7": 3,
+  "jeemain-2023-01-31-s2-phy-q8": 4,
+  "jeemain-2023-01-31-s2-phy-q9": 4,
+  "jeemain-2023-01-31-s2-phy-q10": 4,
+  "jeemain-2023-01-31-s2-phy-q11": 5,
+  "jeemain-2023-01-31-s2-phy-q12": 5,
+  "jeemain-2023-01-31-s2-phy-q13": 5,
+  "jeemain-2023-01-31-s2-phy-q14": 6,
+  "jeemain-2023-01-31-s2-phy-q15": 6,
+  "jeemain-2023-01-31-s2-phy-q16": 6,
+  "jeemain-2023-01-31-s2-phy-q17": 6,
+  "jeemain-2023-01-31-s2-phy-q18": 7,
+  "jeemain-2023-01-31-s2-phy-q19": 7,
+  "jeemain-2023-01-31-s2-phy-q20": 7,
+  "jeemain-2023-01-31-s2-phy-q21": 8,
+  "jeemain-2023-01-31-s2-phy-q22": 8,
+  "jeemain-2023-01-31-s2-phy-q23": 8,
+  "jeemain-2023-01-31-s2-phy-q24": 8,
+  "jeemain-2023-01-31-s2-phy-q25": 10,
+  "jeemain-2023-01-31-s2-phy-q26": 10,
+  "jeemain-2023-01-31-s2-phy-q27": 10,
+  "jeemain-2023-01-31-s2-phy-q28": 11,
+  "jeemain-2023-01-31-s2-phy-q29": 11,
+  "jeemain-2023-01-31-s2-phy-q30": 11
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notes": {
+  "jeemain-2023-02-01-s1-che-q31": "Option (4) is printed as [F6F6]3-; it is read as [FeF6]3-, as the other options are all iron complexes.",
+  "jeemain-2023-02-01-s1-che-q42": "The keyed option (1) pairs (A) with (III) and (C) with (II), which contradicts the printed working (slaked lime = Ca(OH)2, caustic soda = NaOH, washing soda = Na2CO3.10H2O, dead burnt plaster = CaSO4). The working leads to option (4): (A)-(II), (B)-(IV), (C)-(I), (D)-(III). The key is recorded as printed.",
+  "jeemain-2023-02-01-s1-che-q50": "Resonance marks this question Bonus, while NTA's key is option (3). Resonance's working ends 'The correct answer should be (C) and (D) only', which is not among the options, and its comparison table makes statements A, B and C true, which does not fit the question asking for the incorrect statements. The option printed as (3) is recorded as NTA's key.",
+  "jeemain-2023-02-01-s1-che-q55": "The question prints Kp2 = 3, but the working (and the key, 12) uses Kp2 = 1. With Kp2 = 3 as printed, P1/(4 P2) = Kp1/Kp2 = 1 and x would be 4. Question left as printed; the key is as printed.",
+  "jeemain-2023-02-01-s1-che-q59": "The printed reaction reads 'ΔHº = kJ mol-1' with the symbol X missing; it is written here as X, as the question asks for the value of X.",
+  "jeemain-2023-02-01-s1-che-q60": "NTA's key is 2 but Resonance's own answer is 12; its working lists 12 isomers (3 + 3 counted for o, m, p positions plus 6 others) without stating how the condition 'identical hydrogenation product' is applied."
+ },
+ "pages": {
+  "jeemain-2023-02-01-s1-che-q31": 2,
+  "jeemain-2023-02-01-s1-che-q32": 2,
+  "jeemain-2023-02-01-s1-che-q33": 2,
+  "jeemain-2023-02-01-s1-che-q34": 2,
+  "jeemain-2023-02-01-s1-che-q35": 3,
+  "jeemain-2023-02-01-s1-che-q36": 3,
+  "jeemain-2023-02-01-s1-che-q37": 3,
+  "jeemain-2023-02-01-s1-che-q38": 4,
+  "jeemain-2023-02-01-s1-che-q39": 4,
+  "jeemain-2023-02-01-s1-che-q40": 4,
+  "jeemain-2023-02-01-s1-che-q41": 5,
+  "jeemain-2023-02-01-s1-che-q42": 5,
+  "jeemain-2023-02-01-s1-che-q43": 6,
+  "jeemain-2023-02-01-s1-che-q44": 6,
+  "jeemain-2023-02-01-s1-che-q45": 6,
+  "jeemain-2023-02-01-s1-che-q46": 7,
+  "jeemain-2023-02-01-s1-che-q47": 7,
+  "jeemain-2023-02-01-s1-che-q48": 8,
+  "jeemain-2023-02-01-s1-che-q49": 8,
+  "jeemain-2023-02-01-s1-che-q50": 8,
+  "jeemain-2023-02-01-s1-che-q51": 9,
+  "jeemain-2023-02-01-s1-che-q52": 9,
+  "jeemain-2023-02-01-s1-che-q53": 10,
+  "jeemain-2023-02-01-s1-che-q54": 10,
+  "jeemain-2023-02-01-s1-che-q55": 11,
+  "jeemain-2023-02-01-s1-che-q56": 11,
+  "jeemain-2023-02-01-s1-che-q57": 12,
+  "jeemain-2023-02-01-s1-che-q58": 12,
+  "jeemain-2023-02-01-s1-che-q59": 13,
+  "jeemain-2023-02-01-s1-che-q60": 13
+ }
+}
