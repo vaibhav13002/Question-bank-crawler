@@ -1,0 +1,33 @@
+{
+ "notes": {
+  "jeemain-2025-01-24-s2-phy-q38": "The key (I0/4) assumes the light from the two slits interferes. Light through orthogonal polarizers P1 and P2 comes from the two independent polarisation components of unpolarised light, which are incoherent, so strictly there is no interference and the intensity would be I0/2 (option 3). Check against NTA's final key.",
+  "jeemain-2025-01-24-s2-phy-q40": "The label of the vertical axis is not legible in the source; the solution treats it as pressure in kPa."
+ },
+ "pages": {
+  "jeemain-2025-01-24-s2-phy-q26": 2,
+  "jeemain-2025-01-24-s2-phy-q27": 2,
+  "jeemain-2025-01-24-s2-phy-q28": 2,
+  "jeemain-2025-01-24-s2-phy-q29": 3,
+  "jeemain-2025-01-24-s2-phy-q30": 4,
+  "jeemain-2025-01-24-s2-phy-q31": 4,
+  "jeemain-2025-01-24-s2-phy-q32": 5,
+  "jeemain-2025-01-24-s2-phy-q33": 5,
+  "jeemain-2025-01-24-s2-phy-q34": 6,
+  "jeemain-2025-01-24-s2-phy-q35": 7,
+  "jeemain-2025-01-24-s2-phy-q36": 7,
+  "jeemain-2025-01-24-s2-phy-q37": 7,
+  "jeemain-2025-01-24-s2-phy-q38": 8,
+  "jeemain-2025-01-24-s2-phy-q39": 8,
+  "jeemain-2025-01-24-s2-phy-q40": 9,
+  "jeemain-2025-01-24-s2-phy-q41": 9,
+  "jeemain-2025-01-24-s2-phy-q42": 10,
+  "jeemain-2025-01-24-s2-phy-q43": 10,
+  "jeemain-2025-01-24-s2-phy-q44": 11,
+  "jeemain-2025-01-24-s2-phy-q45": 11,
+  "jeemain-2025-01-24-s2-phy-q46": 11,
+  "jeemain-2025-01-24-s2-phy-q47": 12,
+  "jeemain-2025-01-24-s2-phy-q48": 12,
+  "jeemain-2025-01-24-s2-phy-q49": 12,
+  "jeemain-2025-01-24-s2-phy-q50": 13
+ }
+}
