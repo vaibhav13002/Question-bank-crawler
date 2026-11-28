@@ -1,0 +1,33 @@
+{
+ "notes": {
+  "jeemain-2025-01-28-s2-phy-q27": "Resonance gets 0.5% (pole strength fixed) or 1.5% (dipole moment fixed), neither of which is an option; NTA's key is option 2 (3%).",
+  "jeemain-2025-01-28-s2-phy-q30": "The data is inconsistent (a body starting from rest under this force would reach (7, 10), not (6, 10), in 4 s), as the source itself points out; the keyed answer takes the body as starting from rest."
+ },
+ "pages": {
+  "jeemain-2025-01-28-s2-phy-q26": 2,
+  "jeemain-2025-01-28-s2-phy-q27": 2,
+  "jeemain-2025-01-28-s2-phy-q28": 3,
+  "jeemain-2025-01-28-s2-phy-q29": 3,
+  "jeemain-2025-01-28-s2-phy-q30": 4,
+  "jeemain-2025-01-28-s2-phy-q31": 4,
+  "jeemain-2025-01-28-s2-phy-q32": 5,
+  "jeemain-2025-01-28-s2-phy-q33": 5,
+  "jeemain-2025-01-28-s2-phy-q34": 5,
+  "jeemain-2025-01-28-s2-phy-q35": 5,
+  "jeemain-2025-01-28-s2-phy-q36": 7,
+  "jeemain-2025-01-28-s2-phy-q37": 7,
+  "jeemain-2025-01-28-s2-phy-q38": 7,
+  "jeemain-2025-01-28-s2-phy-q39": 8,
+  "jeemain-2025-01-28-s2-phy-q40": 8,
+  "jeemain-2025-01-28-s2-phy-q41": 9,
+  "jeemain-2025-01-28-s2-phy-q42": 9,
+  "jeemain-2025-01-28-s2-phy-q43": 10,
+  "jeemain-2025-01-28-s2-phy-q44": 10,
+  "jeemain-2025-01-28-s2-phy-q45": 10,
+  "jeemain-2025-01-28-s2-phy-q46": 11,
+  "jeemain-2025-01-28-s2-phy-q47": 11,
+  "jeemain-2025-01-28-s2-phy-q48": 11,
+  "jeemain-2025-01-28-s2-phy-q49": 11,
+  "jeemain-2025-01-28-s2-phy-q50": 12
+ }
+}
