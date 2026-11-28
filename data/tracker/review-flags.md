@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-23 flagged: 13 NEEDS_REVIEW, 9 DROPPED, 1 BONUS
+25 flagged: 15 NEEDS_REVIEW, 9 DROPPED, 1 BONUS
 
-## NEEDS_REVIEW (13)
+## NEEDS_REVIEW (15)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -25,6 +25,8 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 22 Jan 2025 Shift 1 | Physics | [26](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 2 | Electric Charges and Fields | Source error: the question says 10 m/s but the solution uses 10^6 m/s; the solution writes E as 9.1 × 10^-2 where 9.1 × 10^2 V/m is needed for 16 × 10^6. |
 | 22 Jan 2025 Shift 1 | Physics | [42](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 10 | Atoms | The working gives 1/4, which is not an option; Resonance picks option (2) as 'most appropriate'. Check against NTA's final key. |
 | 22 Jan 2025 Shift 1 | Physics | [44](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 10 | Experimental Skills | NTA's answer is (1); Resonance answers (2) and its solution argues for (2). Answer set to NTA's. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2)) |
+| 22 Jan 2025 Shift 1 | Chemistry | [64](../transcribed/jeemain/2025/2025-01-22-s1-che/preview.md) | 5 | Chemical Kinetics | Resonance prints 'NTA ans. 4, Reso ans. Bonus'. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 22 Jan 2025 Shift 1 | Chemistry | [69](../transcribed/jeemain/2025/2025-01-22-s1-che/preview.md) | 7 | Organic Chemistry: Some Basic Principles and Techniques | The printed structure would be named 5-(methoxycarbonyl)-2-methylhexanoic acid, which matches no option exactly; the keyed option (1) needs the structure or name checked against the original paper. |
 
 ## DROPPED (9)
 
