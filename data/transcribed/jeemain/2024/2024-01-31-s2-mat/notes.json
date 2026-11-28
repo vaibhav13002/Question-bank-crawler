@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2024-01-31-s2-mat-q65": "Solution corrected: source took x3 + z3 = 0 and got A with x3 = -2, z3 = 2; from A(1,0,1) = (2,0,2) it is x3 + z3 = 2, so x3 = -1, z3 = 3 and the solution is (-3, -2, -1); answer unchanged.",
+  "jeemain-2024-01-31-s2-mat-q70": "Solution corrected: source wrote the circle as (x - 4)^2 + (y - 2)^2 = 20; it is (x - 8)^2 + (y - 2)^2 = 68 (centre (8, 2), as used in the rest of the solution)."
+ },
+ "pages": {
+  "jeemain-2024-01-31-s2-mat-q61": 18,
+  "jeemain-2024-01-31-s2-mat-q62": 19,
+  "jeemain-2024-01-31-s2-mat-q63": 19,
+  "jeemain-2024-01-31-s2-mat-q64": 20,
+  "jeemain-2024-01-31-s2-mat-q65": 20,
+  "jeemain-2024-01-31-s2-mat-q66": 21,
+  "jeemain-2024-01-31-s2-mat-q67": 22,
+  "jeemain-2024-01-31-s2-mat-q68": 23,
+  "jeemain-2024-01-31-s2-mat-q69": 23,
+  "jeemain-2024-01-31-s2-mat-q70": 24,
+  "jeemain-2024-01-31-s2-mat-q71": 24,
+  "jeemain-2024-01-31-s2-mat-q72": 24,
+  "jeemain-2024-01-31-s2-mat-q73": 25,
+  "jeemain-2024-01-31-s2-mat-q74": 25,
+  "jeemain-2024-01-31-s2-mat-q75": 25,
+  "jeemain-2024-01-31-s2-mat-q76": 26,
+  "jeemain-2024-01-31-s2-mat-q77": 26,
+  "jeemain-2024-01-31-s2-mat-q78": 27,
+  "jeemain-2024-01-31-s2-mat-q79": 27,
+  "jeemain-2024-01-31-s2-mat-q80": 28,
+  "jeemain-2024-01-31-s2-mat-q81": 28,
+  "jeemain-2024-01-31-s2-mat-q82": 29,
+  "jeemain-2024-01-31-s2-mat-q83": 29,
+  "jeemain-2024-01-31-s2-mat-q84": 30,
+  "jeemain-2024-01-31-s2-mat-q85": 31,
+  "jeemain-2024-01-31-s2-mat-q86": 31,
+  "jeemain-2024-01-31-s2-mat-q87": 31,
+  "jeemain-2024-01-31-s2-mat-q88": 32,
+  "jeemain-2024-01-31-s2-mat-q89": 32,
+  "jeemain-2024-01-31-s2-mat-q90": 33
+ }
+}
