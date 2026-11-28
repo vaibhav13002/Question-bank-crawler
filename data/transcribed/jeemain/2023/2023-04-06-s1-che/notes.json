@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2023-04-06-s1-che-q81": "The solution says the true statements are 'B & C' although the statements are numbered (1) to (4); statements (2) and (3) are the true ones, so the answer 2 stands.",
+  "jeemain-2023-04-06-s1-che-q88": "The solution prints the activation energies in the formula as E_a1 and E_a1 and gives 'ln K1/K2 = 2'; with the given data ln(K1/K2) is about 4.58, so log(K1/K2) is about 2. The answer 2 matches the log; the working is as printed."
+ },
+ "pages": {
+  "jeemain-2023-04-06-s1-che-q61": 2,
+  "jeemain-2023-04-06-s1-che-q62": 2,
+  "jeemain-2023-04-06-s1-che-q63": 3,
+  "jeemain-2023-04-06-s1-che-q64": 3,
+  "jeemain-2023-04-06-s1-che-q65": 3,
+  "jeemain-2023-04-06-s1-che-q66": 3,
+  "jeemain-2023-04-06-s1-che-q67": 4,
+  "jeemain-2023-04-06-s1-che-q68": 4,
+  "jeemain-2023-04-06-s1-che-q69": 4,
+  "jeemain-2023-04-06-s1-che-q70": 5,
+  "jeemain-2023-04-06-s1-che-q71": 5,
+  "jeemain-2023-04-06-s1-che-q72": 5,
+  "jeemain-2023-04-06-s1-che-q73": 6,
+  "jeemain-2023-04-06-s1-che-q74": 7,
+  "jeemain-2023-04-06-s1-che-q75": 7,
+  "jeemain-2023-04-06-s1-che-q76": 7,
+  "jeemain-2023-04-06-s1-che-q77": 7,
+  "jeemain-2023-04-06-s1-che-q78": 8,
+  "jeemain-2023-04-06-s1-che-q79": 8,
+  "jeemain-2023-04-06-s1-che-q80": 9,
+  "jeemain-2023-04-06-s1-che-q81": 9,
+  "jeemain-2023-04-06-s1-che-q82": 9,
+  "jeemain-2023-04-06-s1-che-q83": 9,
+  "jeemain-2023-04-06-s1-che-q84": 10,
+  "jeemain-2023-04-06-s1-che-q85": 10,
+  "jeemain-2023-04-06-s1-che-q86": 10,
+  "jeemain-2023-04-06-s1-che-q87": 10,
+  "jeemain-2023-04-06-s1-che-q88": 11,
+  "jeemain-2023-04-06-s1-che-q89": 11,
+  "jeemain-2023-04-06-s1-che-q90": 12
+ }
+}

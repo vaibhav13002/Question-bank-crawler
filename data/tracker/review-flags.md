@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-64 flagged: 57 NEEDS_REVIEW, 0 DROPPED, 7 BONUS
+73 flagged: 66 NEEDS_REVIEW, 0 DROPPED, 7 BONUS
 
-## NEEDS_REVIEW (57)
+## NEEDS_REVIEW (66)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -69,6 +69,15 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 1 Feb 2023 Shift 2 | Chemistry | [55](../transcribed/jeemain/2023/2023-02-01-s2-che/preview.md) | 9 | Thermodynamics | The question is cut off after 'The heat evolved during' (the process and the unit are missing); the printed solution gives the combustion enthalpy of ethane in kJ/mol, and the key is its magnitude. |
 | 1 Feb 2023 Shift 2 | Chemistry | [56](../transcribed/jeemain/2023/2023-02-01-s2-che/preview.md) | 10 | Electrochemistry | NTA's answer is 14; Resonance's own answer is 13040 (its working is shown). (key: NTA answer as quoted by Resonance (Resonance's own answer: 13040)) |
 | 1 Feb 2023 Shift 2 | Maths | [87](../transcribed/jeemain/2023/2023-02-01-s2-mat/preview.md) | 14 | Integrals | The answer key says 13 but the printed working ends with k = 26 (the working also has arithmetic slips: a factor 2 is carried wrongly and 3π/2 becomes 3π/4). Computing directly, the integral equals 13π/16, so k = 13, which matches the key. Working printed as is. |
+| 6 Apr 2023 Shift 1 | Physics | [33](../transcribed/jeemain/2023/2023-04-06-s1-phy/preview.md) | 2 | Electromagnetic Waves | Both NTA and Resonance key option (3) = 4, but for an electromagnetic wave the average electric and magnetic energy densities are equal (ratio 1, option 2). No solution is printed. Answer kept as printed; needs a decision. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 3)) |
+| 6 Apr 2023 Shift 1 | Physics | [52](../transcribed/jeemain/2023/2023-04-06-s1-phy/preview.md) | 8 | Alternating Current | The printed working takes the power as 60 W (the question says 60 kW) and gets 240, which would be in ohms; with 60 kW the load is 0.24 ohm, not 240 M\(\Omega\). The question units and the keyed answer 240 do not agree. Answer kept as printed (NTA and Resonance both 240). |
+| 6 Apr 2023 Shift 1 | Maths | [30](../transcribed/jeemain/2023/2023-04-06-s1-mat/preview.md) | 15 | Permutations and Combinations | The question says the 20 oranges are distinct, but the printed working counts them as identical (non-negative solutions of t1 + t2 + t3 = 17, giving 19C2 = 171). For distinct oranges the count would be 3^20 - 3 * 2^20 + 3. Answer entered is the one printed (NTA and Resonance both give 171). |
+| 6 Apr 2023 Shift 2 | Physics | [47](../transcribed/jeemain/2023/2023-04-06-s2-phy/preview.md) | 7 | Electric Charges and Fields | NTA's answer is option (3). Resonance marks the question Bonus, because its working gives ω = √(1.5qE/mℓ), which matches no option; it calls option (3) the closest. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 6 Apr 2023 Shift 2 | Chemistry | [76](../transcribed/jeemain/2023/2023-04-06-s2-che/preview.md) | 6 | Coordination Compounds | NTA's answer is option 4, but option 2 (Potassium tris(oxalato)cobaltate(III)) is the IUPAC-style name for the same complex. Printed as the source gives it. |
+| 6 Apr 2023 Shift 2 | Chemistry | [83](../transcribed/jeemain/2023/2023-04-06-s2-che/preview.md) | 8 | Equilibrium | The working's final step 'x = 0.48' is inconsistent: x = 0.48 exceeds 0.1, and the quadratic gives x ≈ 0.074, i.e. [PCl5] ≈ 0.474 mol/L (about 47 × 10^-2). NTA's answer 48 is kept as printed. |
+| 6 Apr 2023 Shift 2 | Chemistry | [88](../transcribed/jeemain/2023/2023-04-06-s2-che/preview.md) | 10 | Amines | NTA's answer is 5; Resonance's own answer is 6 (it counts the R and S forms of 1-phenylethylamine separately). The NTA answer is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: 6)) |
+| 6 Apr 2023 Shift 2 | Maths | [19](../transcribed/jeemain/2023/2023-04-06-s2-mat/preview.md) | 10 | Complex Numbers and Quadratic Equations | Resonance prints NTA Ans. (2), i.e. 0, but its own answer is 'Infinite', and its working (case a = -b gives x^2 - y^2 - x = 1, infinitely many solutions) contradicts 0. Answer entered is NTA's (option 2). (key: NTA answer as quoted by Resonance (Resonance's own answer: Infinite)) |
+| 6 Apr 2023 Shift 2 | Maths | [21](../transcribed/jeemain/2023/2023-04-06-s2-mat/preview.md) | 11 | Integrals | The question prints f(x) = x/(1 + x^2)^(1/n), but the working uses f^n(x) = x/(1 + n x^n)^(1/n), which is the composition of f(x) = x/(1 + x^n)^(1/n); the question as printed probably has a typo (x^2 for x^n). Kept as printed; the answer 0 is the same in NTA's and Resonance's lists. |
 
 ## BONUS (7)
 

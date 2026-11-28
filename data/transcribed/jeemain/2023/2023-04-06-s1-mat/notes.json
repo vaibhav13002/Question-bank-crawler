@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2023-04-06-s1-mat-q28": "The working prints y at x = pi/3 as 3 sqrt(pi) / pi; from (pi/3) y(pi/3) = sqrt(3) it is 3 sqrt(3) / pi, entered as such.",
+  "jeemain-2023-04-06-s1-mat-q29": "The question prints the curve as x^2 + 2x - 4y + 9x = 0; the working (tangent 2x - 2y + 4 = 0) uses the constant 9, so it is entered as x^2 + 2x - 4y + 9 = 0.",
+  "jeemain-2023-04-06-s1-mat-q30": "The question says the 20 oranges are distinct, but the printed working counts them as identical (non-negative solutions of t1 + t2 + t3 = 17, giving 19C2 = 171). For distinct oranges the count would be 3^20 - 3 * 2^20 + 3. Answer entered is the one printed (NTA and Resonance both give 171)."
+ },
+ "pages": {
+  "jeemain-2023-04-06-s1-mat-q1": 2,
+  "jeemain-2023-04-06-s1-mat-q2": 2,
+  "jeemain-2023-04-06-s1-mat-q3": 3,
+  "jeemain-2023-04-06-s1-mat-q4": 3,
+  "jeemain-2023-04-06-s1-mat-q5": 4,
+  "jeemain-2023-04-06-s1-mat-q6": 4,
+  "jeemain-2023-04-06-s1-mat-q7": 5,
+  "jeemain-2023-04-06-s1-mat-q8": 5,
+  "jeemain-2023-04-06-s1-mat-q9": 6,
+  "jeemain-2023-04-06-s1-mat-q10": 6,
+  "jeemain-2023-04-06-s1-mat-q11": 7,
+  "jeemain-2023-04-06-s1-mat-q12": 7,
+  "jeemain-2023-04-06-s1-mat-q13": 8,
+  "jeemain-2023-04-06-s1-mat-q14": 9,
+  "jeemain-2023-04-06-s1-mat-q15": 9,
+  "jeemain-2023-04-06-s1-mat-q16": 9,
+  "jeemain-2023-04-06-s1-mat-q17": 10,
+  "jeemain-2023-04-06-s1-mat-q18": 10,
+  "jeemain-2023-04-06-s1-mat-q19": 11,
+  "jeemain-2023-04-06-s1-mat-q20": 11,
+  "jeemain-2023-04-06-s1-mat-q21": 11,
+  "jeemain-2023-04-06-s1-mat-q22": 12,
+  "jeemain-2023-04-06-s1-mat-q23": 12,
+  "jeemain-2023-04-06-s1-mat-q24": 12,
+  "jeemain-2023-04-06-s1-mat-q25": 13,
+  "jeemain-2023-04-06-s1-mat-q26": 13,
+  "jeemain-2023-04-06-s1-mat-q27": 14,
+  "jeemain-2023-04-06-s1-mat-q28": 14,
+  "jeemain-2023-04-06-s1-mat-q29": 15,
+  "jeemain-2023-04-06-s1-mat-q30": 15
+ }
+}
