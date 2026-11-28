@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2024-01-31-s1-mat-q63": "Solution corrected: the three determinants in f'(0) are -6, 0 and 24 (source printed 6 + 0 + 12); total 18 unchanged",
+  "jeemain-2024-01-31-s1-mat-q72": "Solution corrected: cross term is (112/3)sqrt(2/5), source printed 28/3"
+ },
+ "pages": {
+  "jeemain-2024-01-31-s1-mat-q61": 19,
+  "jeemain-2024-01-31-s1-mat-q62": 20,
+  "jeemain-2024-01-31-s1-mat-q63": 20,
+  "jeemain-2024-01-31-s1-mat-q64": 21,
+  "jeemain-2024-01-31-s1-mat-q65": 21,
+  "jeemain-2024-01-31-s1-mat-q66": 21,
+  "jeemain-2024-01-31-s1-mat-q67": 22,
+  "jeemain-2024-01-31-s1-mat-q68": 22,
+  "jeemain-2024-01-31-s1-mat-q69": 23,
+  "jeemain-2024-01-31-s1-mat-q70": 24,
+  "jeemain-2024-01-31-s1-mat-q71": 25,
+  "jeemain-2024-01-31-s1-mat-q72": 25,
+  "jeemain-2024-01-31-s1-mat-q73": 26,
+  "jeemain-2024-01-31-s1-mat-q74": 27,
+  "jeemain-2024-01-31-s1-mat-q75": 27,
+  "jeemain-2024-01-31-s1-mat-q76": 28,
+  "jeemain-2024-01-31-s1-mat-q77": 28,
+  "jeemain-2024-01-31-s1-mat-q78": 29,
+  "jeemain-2024-01-31-s1-mat-q79": 29,
+  "jeemain-2024-01-31-s1-mat-q80": 29,
+  "jeemain-2024-01-31-s1-mat-q81": 30,
+  "jeemain-2024-01-31-s1-mat-q82": 30,
+  "jeemain-2024-01-31-s1-mat-q83": 31,
+  "jeemain-2024-01-31-s1-mat-q84": 31,
+  "jeemain-2024-01-31-s1-mat-q85": 32,
+  "jeemain-2024-01-31-s1-mat-q86": 32,
+  "jeemain-2024-01-31-s1-mat-q87": 33,
+  "jeemain-2024-01-31-s1-mat-q88": 33,
+  "jeemain-2024-01-31-s1-mat-q89": 34,
+  "jeemain-2024-01-31-s1-mat-q90": 34
+ }
+}
