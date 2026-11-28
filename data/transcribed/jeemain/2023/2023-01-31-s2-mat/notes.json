@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2023-01-31-s2-mat-q81": "Resonance prints NTA Ans. 196 but its own answer and working give 204 (counting matrices with entries 0 to 4 and entry sum 3, 5, 7 or 11 gives 20 + 52 + 80 + 52 = 204). Answer entered is NTA's 196. The working prints a_23 in the sum where a_21 is meant.",
+  "jeemain-2023-01-31-s2-mat-q85": "Resonance prints NTA Ans. 98 and leaves its own answer blank; the working also gives 98."
+ },
+ "pages": {
+  "jeemain-2023-01-31-s2-mat-q61": 2,
+  "jeemain-2023-01-31-s2-mat-q62": 2,
+  "jeemain-2023-01-31-s2-mat-q63": 3,
+  "jeemain-2023-01-31-s2-mat-q64": 4,
+  "jeemain-2023-01-31-s2-mat-q65": 5,
+  "jeemain-2023-01-31-s2-mat-q66": 5,
+  "jeemain-2023-01-31-s2-mat-q67": 6,
+  "jeemain-2023-01-31-s2-mat-q68": 6,
+  "jeemain-2023-01-31-s2-mat-q69": 6,
+  "jeemain-2023-01-31-s2-mat-q70": 7,
+  "jeemain-2023-01-31-s2-mat-q71": 7,
+  "jeemain-2023-01-31-s2-mat-q72": 7,
+  "jeemain-2023-01-31-s2-mat-q73": 8,
+  "jeemain-2023-01-31-s2-mat-q74": 9,
+  "jeemain-2023-01-31-s2-mat-q75": 9,
+  "jeemain-2023-01-31-s2-mat-q76": 10,
+  "jeemain-2023-01-31-s2-mat-q77": 10,
+  "jeemain-2023-01-31-s2-mat-q78": 11,
+  "jeemain-2023-01-31-s2-mat-q79": 11,
+  "jeemain-2023-01-31-s2-mat-q80": 12,
+  "jeemain-2023-01-31-s2-mat-q81": 12,
+  "jeemain-2023-01-31-s2-mat-q82": 13,
+  "jeemain-2023-01-31-s2-mat-q83": 13,
+  "jeemain-2023-01-31-s2-mat-q84": 14,
+  "jeemain-2023-01-31-s2-mat-q85": 14,
+  "jeemain-2023-01-31-s2-mat-q86": 15,
+  "jeemain-2023-01-31-s2-mat-q87": 15,
+  "jeemain-2023-01-31-s2-mat-q88": 16,
+  "jeemain-2023-01-31-s2-mat-q89": 16,
+  "jeemain-2023-01-31-s2-mat-q90": 17
+ }
+}
