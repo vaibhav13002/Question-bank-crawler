@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-28 flagged: 18 NEEDS_REVIEW, 9 DROPPED, 1 BONUS
+29 flagged: 19 NEEDS_REVIEW, 9 DROPPED, 1 BONUS
 
-## NEEDS_REVIEW (18)
+## NEEDS_REVIEW (19)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -30,6 +30,7 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 22 Jan 2025 Shift 1 | Maths | [8](../transcribed/jeemain/2025/2025-01-22-s1-mat/preview.md) | 5 | Straight Lines | Resonance's Ans. line says (3) 24, but its own solution (checked) gives 22, which is option (2). Recorded as (2); confirm against the NTA key. |
 | 22 Jan 2025 Shift 2 | Physics | [45](../transcribed/jeemain/2025/2025-01-22-s2-phy/preview.md) | 9 | Semiconductor Electronics: Materials, Devices and Simple Circuits | Resonance says no gate gives the table (its NOR working gives Y = 1 for A = 0, B = 1); NTA's key is option 2. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
 | 22 Jan 2025 Shift 2 | Chemistry | [54](../transcribed/jeemain/2025/2025-01-22-s2-che/preview.md) | 4 | Electrochemistry | Resonance's answer (option 3) contradicts its own solution, which calls Statement I true and Statement II false (option 2, NTA's key). (key: NTA answer as quoted by Resonance (Resonance's own answer: option 3)) |
+| 22 Jan 2025 Shift 2 | Maths | [18](../transcribed/jeemain/2025/2025-01-22-s2-mat/preview.md) | 11 | Differential Equations | Options 1 and 2 are printed identically as e^(π/6) in the source; one of them is probably misprinted (e.g. e^(−π/6)). The working gives e^(π/6), option 1 in the key. |
 
 ## DROPPED (9)
 
