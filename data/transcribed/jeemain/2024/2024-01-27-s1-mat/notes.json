@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2024-01-27-s1-mat-q63": "Solution corrected: the source's transitivity counterexample (A={1,2}, B={3,4}, C={2,5}) was garbled; replaced with A={1,2}, B={2,3}, C={3,4}.",
+  "jeemain-2024-01-27-s1-mat-q69": "Solution corrected: z-component of the vector P - Q was printed as -3λ-3; it is 3-3λ (gives the same λ = -3).",
+  "jeemain-2024-01-27-s1-mat-q88": "Solution corrected: the source stated the swapped inequality as f(y) - f(x) ≤ ln(y/x) + y - x; rewritten from the given inequality with x and y interchanged."
+ },
+ "pages": {
+  "jeemain-2024-01-27-s1-mat-q61": 17,
+  "jeemain-2024-01-27-s1-mat-q62": 17,
+  "jeemain-2024-01-27-s1-mat-q63": 18,
+  "jeemain-2024-01-27-s1-mat-q64": 18,
+  "jeemain-2024-01-27-s1-mat-q65": 19,
+  "jeemain-2024-01-27-s1-mat-q66": 20,
+  "jeemain-2024-01-27-s1-mat-q67": 20,
+  "jeemain-2024-01-27-s1-mat-q68": 21,
+  "jeemain-2024-01-27-s1-mat-q69": 21,
+  "jeemain-2024-01-27-s1-mat-q70": 22,
+  "jeemain-2024-01-27-s1-mat-q71": 22,
+  "jeemain-2024-01-27-s1-mat-q72": 23,
+  "jeemain-2024-01-27-s1-mat-q73": 24,
+  "jeemain-2024-01-27-s1-mat-q74": 24,
+  "jeemain-2024-01-27-s1-mat-q75": 25,
+  "jeemain-2024-01-27-s1-mat-q76": 25,
+  "jeemain-2024-01-27-s1-mat-q77": 26,
+  "jeemain-2024-01-27-s1-mat-q78": 26,
+  "jeemain-2024-01-27-s1-mat-q79": 27,
+  "jeemain-2024-01-27-s1-mat-q80": 27,
+  "jeemain-2024-01-27-s1-mat-q81": 28,
+  "jeemain-2024-01-27-s1-mat-q82": 28,
+  "jeemain-2024-01-27-s1-mat-q83": 29,
+  "jeemain-2024-01-27-s1-mat-q84": 29,
+  "jeemain-2024-01-27-s1-mat-q85": 30,
+  "jeemain-2024-01-27-s1-mat-q86": 30,
+  "jeemain-2024-01-27-s1-mat-q87": 31,
+  "jeemain-2024-01-27-s1-mat-q88": 31,
+  "jeemain-2024-01-27-s1-mat-q89": 32,
+  "jeemain-2024-01-27-s1-mat-q90": 32
+ }
+}

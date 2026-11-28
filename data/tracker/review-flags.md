@@ -4,15 +4,16 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-15 flagged: 14 NEEDS_REVIEW, 0 DROPPED, 1 BONUS
+16 flagged: 15 NEEDS_REVIEW, 0 DROPPED, 1 BONUS
 
-## NEEDS_REVIEW (14)
+## NEEDS_REVIEW (15)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
 | Paper | Subject | Q | PDF page | Chapter | Note |
 |---|---|---|---|---|---|
 | 27 Jan 2024 Shift 2 | Chemistry | [58](../transcribed/jeemain/2024/2024-01-27-s2-che/preview.md) | 16 | Structure of Atom | Own working gives 2: Sr2+ = [Kr] and Cs+ = [Xe] are noble-gas; Yb2+ = [Xe]4f14 and Pb2+ = [Xe]4f14 5d10 6s2 are not, La2+ = [Xe]5d1, Fe2+ = [Ar]3d6. Career Point's key 3 counts Yb2+; check NTA's final key. |
+| 27 Jan 2024 Shift 2 | Maths | [83](../transcribed/jeemain/2024/2024-01-27-s2-mat/preview.md) | 29 | Complex Numbers and Quadratic Equations | Key 20 (Career Point) comes from a conjugate slip: for z = 1/α the cross term is 2Re(α z0)/\|α\|², not 2Re(α z̄0)/\|α\|². With α = a + ib the two conditions are (a-1)²+(b-1)²=4 and a²+b²+(a-b)/7=1/14 (radius 2/7, centre distance ≈1.42 < 2-2/7), so the circles never meet and no α exists; question has no valid answer (source also notes this). Possible bonus. |
 | 29 Jan 2024 Shift 1 | Physics | [14](../transcribed/jeemain/2024/2024-01-29-s1-phy/preview.md) | 4 | Thermodynamics | Career Point gives no answer (None). Area of triangle ABC = ½ × 4 m³ × 4000 dyne/cm² = 8000 × 0.1 = 800 J, not among the options; NTA's final key status for this question not confirmed (likely bonus). |
 | 24 Jan 2023 Shift 1 | Chemistry | [46](../transcribed/jeemain/2023/2023-01-24-s1-che/preview.md) | 7 | Organic Chemistry: Some Basic Principles and Techniques | The source quotes NTA's key as option 4 (C, D, A, B) but says none of the options is correct, the correct order being C < A < B < D. (key: NTA answer as quoted by Resonance (Resonance's own answer: none of the given options is correct; it gives the order C < A < B < D)) |
 | 24 Jan 2023 Shift 1 | Maths | [63](../transcribed/jeemain/2023/2023-01-24-s1-mat/preview.md) | 3 | Probability | The source gives option (1) with the one-line justification 'both (S1) and (S2) are true'. For a general sample space an event of probability 0 (or 1) need not be empty (or the whole space), so the key may be disputed; check against NTA's official key. |
