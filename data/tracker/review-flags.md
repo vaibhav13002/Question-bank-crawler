@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-38 flagged: 28 NEEDS_REVIEW, 9 DROPPED, 1 BONUS
+50 flagged: 39 NEEDS_REVIEW, 9 DROPPED, 2 BONUS
 
-## NEEDS_REVIEW (28)
+## NEEDS_REVIEW (39)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -31,6 +31,9 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 22 Jan 2025 Shift 2 | Physics | [45](../transcribed/jeemain/2025/2025-01-22-s2-phy/preview.md) | 9 | Semiconductor Electronics: Materials, Devices and Simple Circuits | Resonance says no gate gives the table (its NOR working gives Y = 1 for A = 0, B = 1); NTA's key is option 2. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
 | 22 Jan 2025 Shift 2 | Chemistry | [54](../transcribed/jeemain/2025/2025-01-22-s2-che/preview.md) | 4 | Electrochemistry | Resonance's answer (option 3) contradicts its own solution, which calls Statement I true and Statement II false (option 2, NTA's key). (key: NTA answer as quoted by Resonance (Resonance's own answer: option 3)) |
 | 22 Jan 2025 Shift 2 | Maths | [18](../transcribed/jeemain/2025/2025-01-22-s2-mat/preview.md) | 11 | Differential Equations | Options 1 and 2 are printed identically as e^(π/6) in the source; one of them is probably misprinted (e.g. e^(−π/6)). The working gives e^(π/6), option 1 in the key. |
+| 23 Jan 2025 Shift 1 | Physics | [32](../transcribed/jeemain/2025/2025-01-23-s1-phy/preview.md) | 5 | Electric Charges and Fields | Resonance's working uses the far-axis formula for dipole 1, valid only for a < r. For a > r, P lies between the charges of dipole 1, its field is Kq[1/(a−r)² + 1/(a+r)²], and equating it to dipole 2's field gives (x² − 1)² = 2(1 + x²)^(3/2), x = a/r ≈ 3, which supports NTA's option 2. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 23 Jan 2025 Shift 1 | Physics | [46](../transcribed/jeemain/2025/2025-01-23-s1-phy/preview.md) | 11 | Work, Energy and Power | Ill-posed as printed: neither (0, 0) nor (4, 2) lies on the line x + y = 10, and the force is not conservative, so the work depends on the path. The key 152 comes from substituting y = 10 − x in the x-integral only. |
+| 23 Jan 2025 Shift 1 | Chemistry | [61](../transcribed/jeemain/2025/2025-01-23-s1-che/preview.md) | 5 | Organic Chemistry: Some Basic Principles and Techniques | NTA's order (q aromatic > r non-aromatic > p antiaromatic) is the usual one; Resonance's one-line solution gives option 4. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 4)) |
 | 23 Jan 2025 Shift 2 | Physics | [45](../transcribed/jeemain/2025/2025-01-23-s2-phy/preview.md) | 8 | Nuclei | The Reason is printed as 'Nuclear force is along range' (i.e. long range), which makes (R) false and gives option 4. If the original paper's Reason reads 'Nuclear force is short range', (R) would be true and the answer would change; check against NTA's paper and key. |
 | 24 Jan 2025 Shift 1 | Physics | [48](../transcribed/jeemain/2025/2025-01-24-s1-phy/preview.md) | 10 | Electric Charges and Fields | The text does not give the distance of q from the loop; the solution takes the flux through the whole square as q/6ε₀, i.e. q at distance a/2 from the centre (the figure's a/2 label is drawn along the edge). Shaded part = 5/8 of the square, so p = 48 on that reading. |
 | 24 Jan 2025 Shift 1 | Chemistry | [73](../transcribed/jeemain/2025/2025-01-24-s1-che/preview.md) | 9 | Practical Chemistry | Resonance counts Ca²⁺ as well (four precipitates); NTA's key is 3 (Cu²⁺, Fe³⁺, Zn²⁺). (key: NTA answer as quoted by Resonance (Resonance's own answer: 4)) |
@@ -40,6 +43,14 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 24 Jan 2025 Shift 2 | Maths | [13](../transcribed/jeemain/2025/2025-01-24-s2-mat/preview.md) | 8 | Trigonometric Functions | The source prints \|√3 − 2\| in set B; read that way B is empty (t² − 4t + 3√3 = 0 has no real root) and n(A ∪ B) = 4, the source's key (option 3). Its solution reads \|√x − 2\|, which gives B = {0, 1, 9, 16}, n(A ∪ B) = 8 (option 4), and ends with '8 = 4'. Check the question and NTA's key. |
 | 24 Jan 2025 Shift 2 | Maths | [16](../transcribed/jeemain/2025/2025-01-24-s2-mat/preview.md) | 9 | Application of Derivatives | The source's question text stops after 'g(x) = (x − 1)³(x + 2 − a)² is'; the rest (from the solution: 'strictly decreasing. Then 100(a + b − c) is equal to') is missing. The source's working writes 100(a + b + c) and 100 × 8/5, but its value 360 is 100(a + b − c). |
 | 24 Jan 2025 Shift 2 | Maths | [21](../transcribed/jeemain/2025/2025-01-24-s2-mat/preview.md) | 11 | Conic Sections | The source prints 'Ans. (40.00)' but its solution ends '25e² = 55 Ans.'; 55 is correct for the data. The source also prints H2 with '+' (an ellipse) although the question calls both curves hyperbolas and the solution treats H2 as one; written with '−' here. The source's working swaps A and B in places (it writes 'A 5√2', 'B = 5√2', 'A² = 150'); the steps are written consistently here. Check NTA's key. |
+| 28 Jan 2025 Shift 1 | Physics | [38](../transcribed/jeemain/2025/2025-01-28-s1-phy/preview.md) | 6 | Nuclei | Options (2) and (4) are printed identically (n → p + e⁻ + ν̄), here and in Career Point's copy; the source's key is (4), but (2) is the same process. |
+| 28 Jan 2025 Shift 1 | Physics | [49](../transcribed/jeemain/2025/2025-01-28-s1-phy/preview.md) | 11 | Units and Measurement | Modulus of elasticity per unit torque has dimension [L⁻³] (b = −3, not 3), so c = 0 as in Resonance's and Career Point's working; NTA's quoted key 4 does not follow from the question. (key: NTA answer as quoted by Resonance (Resonance's own answer: 0)) |
+| 28 Jan 2025 Shift 1 | Chemistry | [52](../transcribed/jeemain/2025/2025-01-28-s1-che/preview.md) | 3 | Redox Reactions | Resonance argues A is a combustion reaction and calls the question a bonus; NCERT classes combustion with elemental dioxygen as a combination reaction, which supports NTA's key (4). (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 28 Jan 2025 Shift 1 | Chemistry | [59](../transcribed/jeemain/2025/2025-01-28-s1-che/preview.md) | 5 | The p-Block Elements | Ge has the highest and In the lowest first ionisation enthalpy; In's most stable state is +3, which gives option (3) as in Resonance's working, not NTA's (2). (key: NTA answer as quoted by Resonance (Resonance's own answer: option 3)) |
+| 28 Jan 2025 Shift 1 | Chemistry | [65](../transcribed/jeemain/2025/2025-01-28-s1-che/preview.md) | 8 | Practical Chemistry | Ni2+ (d8, octahedral t2g6 eg2) is also unaffected by ligand strength and gives a violet bead in the hot oxidising flame, which supports NTA's key (1); Cr3+ gives a green bead. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 3)) |
+| 28 Jan 2025 Shift 2 | Physics | [27](../transcribed/jeemain/2025/2025-01-28-s2-phy/preview.md) | 2 | Magnetism and Matter | Resonance gets 0.5% (pole strength fixed) or 1.5% (dipole moment fixed), neither of which is an option; NTA's key is option 2 (3%). (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 28 Jan 2025 Shift 2 | Chemistry | [56](../transcribed/jeemain/2025/2025-01-28-s2-che/preview.md) | 4 | Practical Chemistry | Resonance takes (NH4)2S as white and keys option 2; NTA's key is option 1 (ammonium sulphide solution is yellow). (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2)) |
+| 28 Jan 2025 Shift 2 | Chemistry | [66](../transcribed/jeemain/2025/2025-01-28-s2-che/preview.md) | 7 | Solutions | With equal mole fractions the outer solution is about 91% glucose by mass, so the cell shrinks and no option is right; Resonance says Bonus, NTA's key is option 1. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
 
 ## DROPPED (9)
 
@@ -57,10 +68,11 @@ Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
 | 24 Jan 2026 Shift 2 | Physics | [46](../transcribed/jeemain/2026/2026-01-24-s2-phy/preview.md) | 24 | Kinetic Theory | Dropped by JEE: the molar mass is not given, so the mass cannot be found (n = 0.48 mol). The answer value 0 is only a placeholder. |
 | 28 Jan 2026 Shift 1 | Maths | [25](../transcribed/jeemain/2026/2026-01-28-s1-mat/preview.md) | 14 | Vector Algebra | Dropped by JEE: no such triangle exists (the angle bisector length would need cos θ > 1, and with a = 7, b = −4 the points Q, S, R are not collinear). The answer 37 recorded here is the working's value from the given data, not a valid key. |
 
-## BONUS (1)
+## BONUS (2)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
 | Paper | Subject | Q | PDF page | Chapter | Note |
 |---|---|---|---|---|---|
 | 24 Jan 2026 Shift 2 | Maths | [4](../transcribed/jeemain/2026/2026-01-24-s2-mat/preview.md) | 3 | Vector Algebra | NTA accepted all four options (marks to all): the data do not fix \(\|\vec{v}\|\), which depends on x. (key: NTA answer as quoted by Career Point (all four options accepted)) |
+| 23 Jan 2025 Shift 1 | Physics | [50](../transcribed/jeemain/2025/2025-01-23-s1-phy/preview.md) | 13 | Electric Charges and Fields | Bonus by NTA. With the data as printed F_e/F_g = 5 × 10^44, so P = 5 × 10^57 (the value stored); Resonance's working prints 1/2 × 10^55. The charge of B (9.6 × 10^-10 C) is presumably a misprint. |
