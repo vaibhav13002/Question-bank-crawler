@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2023-02-01-s2-phy-q6": "The printed solution uses time values (0.1, 0.2) that do not match the figure (1.0 s and 2.0 s) and does not match the printed answer. From the figure the areas are (a) 0.25, (b) 1.0, (c) 0.375, (d) 0.5 N s, so figure (b) = option (1), which is the printed answer.",
+  "jeemain-2023-02-01-s2-phy-q21": "The source gives 'NTA Ans is 50 & Reso Ans. is 67 or 200'. NTA's answer 50 is used; Resonance's two solutions give 67 (K = 200/3) and 200.",
+  "jeemain-2023-02-01-s2-phy-q28": "The printed working leaves out the 600 turns in the last line, but its result 44 V is correct with N = 600."
+ },
+ "pages": {
+  "jeemain-2023-02-01-s2-phy-q1": 2,
+  "jeemain-2023-02-01-s2-phy-q2": 2,
+  "jeemain-2023-02-01-s2-phy-q3": 3,
+  "jeemain-2023-02-01-s2-phy-q4": 4,
+  "jeemain-2023-02-01-s2-phy-q5": 4,
+  "jeemain-2023-02-01-s2-phy-q6": 5,
+  "jeemain-2023-02-01-s2-phy-q7": 6,
+  "jeemain-2023-02-01-s2-phy-q8": 7,
+  "jeemain-2023-02-01-s2-phy-q9": 8,
+  "jeemain-2023-02-01-s2-phy-q10": 8,
+  "jeemain-2023-02-01-s2-phy-q11": 9,
+  "jeemain-2023-02-01-s2-phy-q12": 9,
+  "jeemain-2023-02-01-s2-phy-q13": 10,
+  "jeemain-2023-02-01-s2-phy-q14": 10,
+  "jeemain-2023-02-01-s2-phy-q15": 11,
+  "jeemain-2023-02-01-s2-phy-q16": 12,
+  "jeemain-2023-02-01-s2-phy-q17": 12,
+  "jeemain-2023-02-01-s2-phy-q18": 13,
+  "jeemain-2023-02-01-s2-phy-q19": 14,
+  "jeemain-2023-02-01-s2-phy-q20": 15,
+  "jeemain-2023-02-01-s2-phy-q21": 15,
+  "jeemain-2023-02-01-s2-phy-q22": 16,
+  "jeemain-2023-02-01-s2-phy-q23": 17,
+  "jeemain-2023-02-01-s2-phy-q24": 18,
+  "jeemain-2023-02-01-s2-phy-q25": 18,
+  "jeemain-2023-02-01-s2-phy-q26": 19,
+  "jeemain-2023-02-01-s2-phy-q27": 20,
+  "jeemain-2023-02-01-s2-phy-q28": 20,
+  "jeemain-2023-02-01-s2-phy-q29": 21,
+  "jeemain-2023-02-01-s2-phy-q30": 21
+ }
+}
