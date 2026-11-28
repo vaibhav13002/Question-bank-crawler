@@ -1,0 +1,33 @@
+{
+ "notes": {
+  "jeemain-2025-04-02-s1-mat-q10": "Checked: source prints 'Ans. (4)' but marks option 3 and its solution gives √5 + 1; k = 2, distance of 2 + 4i from centre (1, 2) is √5, so √5 + 1.",
+  "jeemain-2025-04-02-s1-mat-q22": "Own working gives 2477: increasing G.P. triples (kp², kpq, kq²) with kq² ≤ 40 number 10 + 4 + 4 + 2 + 2 + 4 + 2 = 28; 28/C(40,3) = 28/9880 = 7/2470, so m + n = 2477, not NTA's 4949."
+ },
+ "pages": {
+  "jeemain-2025-04-02-s1-mat-q1": 2,
+  "jeemain-2025-04-02-s1-mat-q2": 2,
+  "jeemain-2025-04-02-s1-mat-q3": 3,
+  "jeemain-2025-04-02-s1-mat-q4": 3,
+  "jeemain-2025-04-02-s1-mat-q5": 3,
+  "jeemain-2025-04-02-s1-mat-q6": 4,
+  "jeemain-2025-04-02-s1-mat-q7": 5,
+  "jeemain-2025-04-02-s1-mat-q8": 5,
+  "jeemain-2025-04-02-s1-mat-q9": 6,
+  "jeemain-2025-04-02-s1-mat-q10": 6,
+  "jeemain-2025-04-02-s1-mat-q11": 6,
+  "jeemain-2025-04-02-s1-mat-q12": 7,
+  "jeemain-2025-04-02-s1-mat-q13": 7,
+  "jeemain-2025-04-02-s1-mat-q14": 8,
+  "jeemain-2025-04-02-s1-mat-q15": 8,
+  "jeemain-2025-04-02-s1-mat-q16": 9,
+  "jeemain-2025-04-02-s1-mat-q17": 10,
+  "jeemain-2025-04-02-s1-mat-q18": 10,
+  "jeemain-2025-04-02-s1-mat-q19": 11,
+  "jeemain-2025-04-02-s1-mat-q20": 11,
+  "jeemain-2025-04-02-s1-mat-q21": 12,
+  "jeemain-2025-04-02-s1-mat-q22": 12,
+  "jeemain-2025-04-02-s1-mat-q23": 13,
+  "jeemain-2025-04-02-s1-mat-q24": 13,
+  "jeemain-2025-04-02-s1-mat-q25": 13
+ }
+}

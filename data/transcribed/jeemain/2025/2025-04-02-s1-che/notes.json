@@ -1,0 +1,34 @@
+{
+ "notes": {
+  "jeemain-2025-04-02-s1-che-q67": "Solution corrected: source said dw < 0 and dq > 0; free expansion into vacuum gives dw = 0, dq = 0.",
+  "jeemain-2025-04-02-s1-che-q70": "Solution corrected: source gave 2° > 1° > 3° (the methylamine order); for ethylamines it is 2° > 3° > 1°, matching option (4).",
+  "jeemain-2025-04-02-s1-che-q74": "Checked: Kp = 118.52/1600 = 0.074 = 74 × 10^-3; source printed × 10^3 in the question and solution."
+ },
+ "pages": {
+  "jeemain-2025-04-02-s1-che-q51": 2,
+  "jeemain-2025-04-02-s1-che-q52": 2,
+  "jeemain-2025-04-02-s1-che-q53": 2,
+  "jeemain-2025-04-02-s1-che-q54": 3,
+  "jeemain-2025-04-02-s1-che-q55": 3,
+  "jeemain-2025-04-02-s1-che-q56": 3,
+  "jeemain-2025-04-02-s1-che-q57": 3,
+  "jeemain-2025-04-02-s1-che-q58": 3,
+  "jeemain-2025-04-02-s1-che-q59": 4,
+  "jeemain-2025-04-02-s1-che-q60": 4,
+  "jeemain-2025-04-02-s1-che-q61": 4,
+  "jeemain-2025-04-02-s1-che-q62": 4,
+  "jeemain-2025-04-02-s1-che-q63": 5,
+  "jeemain-2025-04-02-s1-che-q64": 5,
+  "jeemain-2025-04-02-s1-che-q65": 5,
+  "jeemain-2025-04-02-s1-che-q66": 5,
+  "jeemain-2025-04-02-s1-che-q67": 6,
+  "jeemain-2025-04-02-s1-che-q68": 6,
+  "jeemain-2025-04-02-s1-che-q69": 6,
+  "jeemain-2025-04-02-s1-che-q70": 6,
+  "jeemain-2025-04-02-s1-che-q71": 7,
+  "jeemain-2025-04-02-s1-che-q72": 7,
+  "jeemain-2025-04-02-s1-che-q73": 7,
+  "jeemain-2025-04-02-s1-che-q74": 8,
+  "jeemain-2025-04-02-s1-che-q75": 8
+ }
+}
