@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-91 flagged: 84 NEEDS_REVIEW, 0 DROPPED, 7 BONUS
+102 flagged: 95 NEEDS_REVIEW, 0 DROPPED, 7 BONUS
 
-## NEEDS_REVIEW (84)
+## NEEDS_REVIEW (95)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -96,6 +96,17 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 10 Apr 2023 Shift 2 | Maths | [5](../transcribed/jeemain/2023/2023-04-10-s2-mat/preview.md) | 3 | Permutations and Combinations | NTA's answer is option (3) 3360; Resonance's answer and working give 1680 (option 2). NTA's key is used here; the printed working supports option (2). (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2)) |
 | 10 Apr 2023 Shift 2 | Maths | [14](../transcribed/jeemain/2023/2023-04-10-s2-mat/preview.md) | 7 | Probability | Option (2) is printed as the letter "B" (the number is unreadable in the source). The printed working ends with K = 16, which does not match the key (3) 60; the correct value is 16C2 / 2 = 60, so the key is right and the working's last step is wrong. |
 | 10 Apr 2023 Shift 2 | Maths | [24](../transcribed/jeemain/2023/2023-04-10-s2-mat/preview.md) | 13 | Differential Equations | NTA's answer is 6 (highlighted in the source); Resonance's answer is 5. NTA's key is used here. The printed working gives 4 + ln 3, which is about 5.1. (key: NTA answer as quoted by Resonance (Resonance's own answer: 5)) |
+| 11 Apr 2023 Shift 1 | Chemistry | [87](../transcribed/jeemain/2023/2023-04-11-s1-che/preview.md) | 9 | Alcohols, Phenols and Ethers | The source prints NTA's answer 7 and Resonance's own answer 4 (its solution counts 4). NTA's answer 7 is kept; the key needs checking. (key: NTA answer as quoted by Resonance (Resonance's own answer: 4)) |
+| 11 Apr 2023 Shift 1 | Chemistry | [89](../transcribed/jeemain/2023/2023-04-11-s1-che/preview.md) | 9 | Thermodynamics | The source prints NTA's answer 4 and Resonance's own answer 'Bonus', because the question does not say whether the 1:2 ratio is by mass or by mole. NTA's answer 4 is kept; the key needs checking. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 11 Apr 2023 Shift 1 | Maths | [15](../transcribed/jeemain/2023/2023-04-11-s1-mat/preview.md) | 9 | Complex Numbers and Quadratic Equations | The answer key is blank in the source (NTA and RESO both print an empty bracket). The answer is taken from the printed working, which gives pi - tan^{-1}(8/9), option (3); checked: w1 - w2 = -9 + 8i. |
+| 11 Apr 2023 Shift 2 | Physics | [32](../transcribed/jeemain/2023/2023-04-11-s2-phy/preview.md) | 2 | Electric Charges and Fields | NTA and Resonance both print option (1), CV/(2 epsilon_0), as the answer, but the printed working gives flux = CV/epsilon_0, which is option (4). The printed answer (A) is kept. |
+| 11 Apr 2023 Shift 2 | Physics | [47](../transcribed/jeemain/2023/2023-04-11-s2-phy/preview.md) | 8 | Gravitation | NTA's key is option (3), 8(sqrt2 - 1) km/s (from sqrt(gR) = 8 km/s with g = 10 and R = 6400 km). Resonance's own answer and working give option (2), 7.9(sqrt2 - 1) km/s. NTA's answer is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2)) |
+| 11 Apr 2023 Shift 2 | Physics | [50](../transcribed/jeemain/2023/2023-04-11-s2-phy/preview.md) | 10 | Motion in a Plane | The question says A is subtracted from B (B - A = 2j), which gives B = 2i + 5j + 2k and \|B\| = sqrt33, which is not an option. The printed working uses A - B = 2j and gets 3. The printed answer 3 (option 3) is kept. |
+| 11 Apr 2023 Shift 2 | Physics | [59](../transcribed/jeemain/2023/2023-04-11-s2-phy/preview.md) | 14 | Nuclei | The question prints the size ratio as 1 : 2^(2/3), but the working uses R2/R1 = 2^(1/3) to get 2 : 1. With 2^(2/3) the speed ratio would be 4. The printed answer 2 is kept. |
+| 11 Apr 2023 Shift 2 | Chemistry | [86](../transcribed/jeemain/2023/2023-04-11-s2-che/preview.md) | 10 | Biomolecules | NTA's answer is 3 and Resonance's own answer is 2; the working names only sucrose and amylose as non-reducing, which gives 2. NTA's answer is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: 2)) |
+| 11 Apr 2023 Shift 2 | Chemistry | [89](../transcribed/jeemain/2023/2023-04-11-s2-che/preview.md) | 11 | Haloalkanes and Haloarenes | NTA's answer is 4 and Resonance's own answer is 5; the printed working shows RR, SS, RS from the secondary carbocation and R + S from the primary one, which counts to 5. NTA's answer is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: 5)) |
+| 11 Apr 2023 Shift 2 | Maths | [13](../transcribed/jeemain/2023/2023-04-11-s2-mat/preview.md) | 7 | Differential Equations | The question prints the right-hand side as (x^2 + 1)^2 / x^7, but the working integrates (1 + x^5)^2 / x^7 and only that gives the key 693/128, so the question probably should read (x^5 + 1)^2. Typed as printed. |
+| 11 Apr 2023 Shift 2 | Maths | [20](../transcribed/jeemain/2023/2023-04-11-s2-mat/preview.md) | 10 | Binomial Theorem | NTA's answer is option (1) 10; Resonance's answer is Bonus. NTA's key is used here. The printed working ends at \|x\| = 5/16, which matches none of the options. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
 
 ## BONUS (7)
 

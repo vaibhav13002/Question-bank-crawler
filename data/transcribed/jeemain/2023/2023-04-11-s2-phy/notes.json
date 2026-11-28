@@ -1,0 +1,43 @@
+{
+ "notes": {
+  "jeemain-2023-04-11-s2-phy-q32": "NTA and Resonance both print option (1), CV/(2 epsilon_0), as the answer, but the printed working gives flux = CV/epsilon_0, which is option (4). The printed answer (A) is kept.",
+  "jeemain-2023-04-11-s2-phy-q47": "NTA's key is option (3), 8(sqrt2 - 1) km/s (from sqrt(gR) = 8 km/s with g = 10 and R = 6400 km). Resonance's own answer and working give option (2), 7.9(sqrt2 - 1) km/s. NTA's answer is used.",
+  "jeemain-2023-04-11-s2-phy-q50": "The question says A is subtracted from B (B - A = 2j), which gives B = 2i + 5j + 2k and |B| = sqrt33, which is not an option. The printed working uses A - B = 2j and gets 3. The printed answer 3 (option 3) is kept.",
+  "jeemain-2023-04-11-s2-phy-q56": "The printed working has a stray division by 10 in the first line of the calculation (2 x 3.5 x 10^-2 / 10 ...); without it the arithmetic gives 26.4 x 10^-3, as printed, so the final answer 264 is unaffected. The page also shows a capacitor diagram here that belongs to Q57's working; it is not included.",
+  "jeemain-2023-04-11-s2-phy-q57": "The printed working is loosely written and mixes capacitor labels (e.g. 'C_1' and 'C^6' in the equivalent-capacitance lines); the final answer 4 is unaffected.",
+  "jeemain-2023-04-11-s2-phy-q58": "The printed working has typing slips (a square root over '4 x strain' and 'P' written for the density rho); the formula is read as f = (1/2l) sqrt(Y x strain / rho), which gives the printed answer 80.",
+  "jeemain-2023-04-11-s2-phy-q59": "The question prints the size ratio as 1 : 2^(2/3), but the working uses R2/R1 = 2^(1/3) to get 2 : 1. With 2^(2/3) the speed ratio would be 4. The printed answer 2 is kept."
+ },
+ "pages": {
+  "jeemain-2023-04-11-s2-phy-q31": 2,
+  "jeemain-2023-04-11-s2-phy-q32": 2,
+  "jeemain-2023-04-11-s2-phy-q33": 3,
+  "jeemain-2023-04-11-s2-phy-q34": 3,
+  "jeemain-2023-04-11-s2-phy-q35": 3,
+  "jeemain-2023-04-11-s2-phy-q36": 4,
+  "jeemain-2023-04-11-s2-phy-q37": 4,
+  "jeemain-2023-04-11-s2-phy-q38": 4,
+  "jeemain-2023-04-11-s2-phy-q39": 5,
+  "jeemain-2023-04-11-s2-phy-q40": 5,
+  "jeemain-2023-04-11-s2-phy-q41": 6,
+  "jeemain-2023-04-11-s2-phy-q42": 6,
+  "jeemain-2023-04-11-s2-phy-q43": 7,
+  "jeemain-2023-04-11-s2-phy-q44": 7,
+  "jeemain-2023-04-11-s2-phy-q45": 7,
+  "jeemain-2023-04-11-s2-phy-q46": 8,
+  "jeemain-2023-04-11-s2-phy-q47": 8,
+  "jeemain-2023-04-11-s2-phy-q48": 9,
+  "jeemain-2023-04-11-s2-phy-q49": 9,
+  "jeemain-2023-04-11-s2-phy-q50": 10,
+  "jeemain-2023-04-11-s2-phy-q51": 10,
+  "jeemain-2023-04-11-s2-phy-q52": 11,
+  "jeemain-2023-04-11-s2-phy-q53": 11,
+  "jeemain-2023-04-11-s2-phy-q54": 12,
+  "jeemain-2023-04-11-s2-phy-q55": 12,
+  "jeemain-2023-04-11-s2-phy-q56": 13,
+  "jeemain-2023-04-11-s2-phy-q57": 13,
+  "jeemain-2023-04-11-s2-phy-q58": 14,
+  "jeemain-2023-04-11-s2-phy-q59": 14,
+  "jeemain-2023-04-11-s2-phy-q60": 15
+ }
+}

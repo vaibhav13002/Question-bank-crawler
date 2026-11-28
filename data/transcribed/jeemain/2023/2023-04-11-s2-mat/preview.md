@@ -1,0 +1,949 @@
+# 11 Apr 2023 Shift 2 · Maths
+
+30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-11-s2/resonance_mathematics.pdf`
+
+
+---
+
+## Q1 · Determinants · OK · PDF page 2
+
+If $\begin{vmatrix} x + 1 & x & x \\ x & x + \lambda & x \\ x & x & x + \lambda^2 \end{vmatrix} = \frac{9}{8}(103x + 81)$, then $\lambda, \frac{\lambda}{3}$ are the roots of the equation
+
+- **(A)** $4x^2 - 24x + 27 = 0$ ✅
+- **(B)** $4x^2 - 24x - 27 = 0$
+- **(C)** $4x^2 + 24x + 27 = 0$
+- **(D)** $4x^2 + 24x - 27 = 0$
+
+**Answer:** A
+
+**Solution:**
+
+Put $x = 0 \Rightarrow \begin{vmatrix} 1 & 0 & 0 \\ 0 & \lambda & 0 \\ 0 & 0 & \lambda^2 \end{vmatrix} = \frac{729}{8} \Rightarrow \lambda = \frac{9}{2}$
+
+The equation whose roots are $\frac{9}{2}$ &amp; $\frac{3}{2}$ is $x^2 - \frac{12x}{2} + \frac{27}{4} = 0 \Rightarrow 4x^2 - 24x + 27 = 0$
+
+
+---
+
+## Q2 · Sequences and Series · OK · PDF page 2
+
+Let a, b, c and d be positive real numbers such that $a + b + c + d = 11$. If the maximum value of $a^5b^3c^2d$ is $3750\beta$, then the value of $\beta$ is
+
+- **(A)** 110
+- **(B)** 90 ✅
+- **(C)** 55
+- **(D)** 108
+
+**Answer:** B
+
+**Solution:**
+
+By AM $\ge$ GM
+
+$\frac{5\left(\frac{a}{5}\right) + 3\left(\frac{b}{3}\right) + 2\left(\frac{c}{2}\right) + d}{11} \ge \left(\left(\frac{a}{5}\right)^5\left(\frac{b}{3}\right)^3\left(\frac{c}{2}\right)^2 d\right)^{\frac{1}{11}}$
+
+$1 \ge \frac{a^5b^3c^2d}{3125 \times 27 \times 4}$
+
+$3125 \times 108 \ge a^5b^3c^2d$
+
+Now $\beta(3750) = 3125 \times 108$
+
+$\beta = 90$
+
+
+---
+
+## Q3 · Relations and Functions · OK · PDF page 2
+
+Let $A = \lbrace 1, 3, 4, 6, 9 \rbrace$ and $B = \lbrace 2, 4, 5, 8, 10 \rbrace$. Let R be a relation defined on $A \times B$ such that $R = \lbrace ((a_1, b_1), (a_2, b_2)) : a_1 \le b_2$ and $b_1 \le a_2 \rbrace$. Then the number of elements in the set R is
+
+- **(A)** 180
+- **(B)** 26
+- **(C)** 160 ✅
+- **(D)** 52
+
+**Answer:** C
+
+**Solution:**
+
+If $a_1 = 1$ then $b_2$ can be 2, 4, 5, 8, 10: 5 cases
+
+$a_1 = 3$ then $b_2$ = 4 cases
+
+$a_1 = 4$ then $b_2$ = 4
+
+$a_1 = 6$ then $b_2$ = 2 case
+
+$a_1 = 9$ then $b_2$ = 1 case
+
+total = 16 cases
+
+also with
+
+$a_2 = 3$ then $b_1$ = 1 case
+
+$a_2 = 4$ then $b_1$ = 2 cases
+
+$a_2 = 6$ then $b_1$ = 3 cases
+
+$a_2 = 9$ then $b_1$ = 4 cases
+
+total 10 cases
+
+so total relations = 160
+
+
+---
+
+## Q4 · Three Dimensional Geometry · OK · PDF page 3
+
+Let P be the plane passing through the points $(5, 3, 0)$, $(13, 3, -2)$ and $(1, 6, 2)$. For $\alpha \in N$, if the distances of the points $A(3, 4, \alpha)$ and $B(2, \alpha, a)$ from the plane P are 2 and 3 respectively, then the positive value of a is
+
+- **(A)** 5
+- **(B)** 6
+- **(C)** 3
+- **(D)** 4 ✅
+
+**Answer:** D
+
+**Solution:**
+
+Plane (Normal) $= \overrightarrow{AB} \times \overrightarrow{AC}$
+
+$= \begin{vmatrix} i & j & k \\ 8 & 0 & -2 \\ -4 & 3 & 2 \end{vmatrix} = i(6) - j(8) + k(24)$
+
+eqn. plane $= 3(x - 5) - 4(y - 3) + 12(z) = 0$
+
+$3x - 4y + 12z - 3 = 0$
+
+Now $\pm 2 = \left|\frac{9 - 16 + 12\alpha - 3}{13}\right|$
+
+$\pm 26 = 12\alpha - 10$
+
+$\alpha = 3, \frac{-4}{3}$
+
+and $\pm 3 = \left|\frac{6 - 12 + 12a - 3}{13}\right|$
+
+$\pm 39 = 12a - 9$
+
+$a = 4$ Ans.
+
+
+---
+
+## Q5 · Sets · OK · PDF page 3
+
+The converse of $((\sim p) \wedge q) \Rightarrow r$ is
+
+- **(A)** $((\sim p) \vee q) \Rightarrow r$
+- **(B)** $(\sim r) \Rightarrow p \wedge q$
+- **(C)** $(\sim r) \Rightarrow ((\sim p) \wedge q)$
+- **(D)** $(p \vee (\sim q)) \Rightarrow (\sim r)$ ✅
+
+**Answer:** D
+
+> ⚠️ The last line of the working is printed with $\wedge$ between p and (~q), but option (4) (the answer) has $\vee$; the answer is unaffected.
+
+**Solution:**
+
+Converse of $((\sim p) \wedge q) \to r$
+
+is $r \to ((\sim p) \wedge q)$
+
+$(\sim r) \vee ((\sim p) \wedge q)$
+
+or $((\sim p) \wedge q) \vee (\sim r)$
+
+or $p \wedge (\sim q) \to (\sim r)$
+
+
+---
+
+## Q6 · Relations and Functions · OK · PDF page 3
+
+The domain of the function $f(x) = \frac{1}{\sqrt{[x]^2 - 3[x] - 10}}$ is (where $[x]$ denotes the greatest integer less than or equal to x)
+
+- **(A)** $(-\infty, -2) \cup [6, \infty)$ ✅
+- **(B)** $(-\infty, -2) \cup (5, \infty)$
+- **(C)** $(-\infty, -3] \cup [6, \infty)$
+- **(D)** $(-\infty, -3] \cup (5, \infty)$
+
+**Answer:** A
+
+**Solution:**
+
+Let $[x] = t$
+
+$t^2 - 3t - 10 > 0$
+
+$(t - 5)(t + 2) > 0$
+
+$t \lt -2$ or $t > 5$
+
+$[x] \lt -2$ or $[x] > 5$
+
+$x \in (-\infty, -2) \cup x \in [6, \infty)$
+
+
+---
+
+## Q7 · Conic Sections · OK · PDF page 4
+
+If the radius of the largest circle with centre $(2, 0)$ inscribed in the ellipse $x^2 + 4y^2 = 36$ is r, then $12r^2$ is equal to
+
+- **(A)** 92 ✅
+- **(B)** 69
+- **(C)** 72
+- **(D)** 115
+
+**Answer:** A
+
+**Solution:**
+
+Normal $\frac{36x}{6\cos\theta} - \frac{9y}{3\sin\theta} = 36 - 9$
+
+it passes $(2, 0)$
+
+$\frac{72}{6\cos\theta} = 27$
+
+$\frac{4}{9} = \cos\theta$
+
+Now $\sin\theta = \frac{\sqrt{65}}{9}$
+
+Now rad. $= \sqrt{(6\cos\theta - 2)^2 + (3\sin\theta)^2}$
+
+$= \sqrt{\left(\frac{8}{3} - 2\right)^2 + 9 \times \frac{65}{81}}$
+
+$= \sqrt{\frac{4 + 65}{9}} = \sqrt{\frac{69}{9}}$
+
+Now $12r^2 = 12 \times \frac{69}{9} = 4 \times 23 = 92$
+
+
+---
+
+## Q8 · Integrals · OK · PDF page 4
+
+Let the function $f : [0, 2] \to R$ be defined as
+
+$f(x) = \begin{cases} e^{\min\lbrace x^2,\, x - [x] \rbrace}, & x \in [0, 1) \\ e^{[x - \log_e x]}, & x \in [1, 2) \end{cases}$
+
+where $[t]$ denotes the greatest integer less than or equal to t. Then the value of the integral $\int_0^2 x f(x)\,dx$ is
+
+- **(A)** $(e - 1)\left(e^2 + \frac{1}{2}\right)$
+- **(B)** $2e - 1$
+- **(C)** $1 + \frac{3e}{2}$
+- **(D)** $2e - \frac{1}{2}$ ✅
+
+**Answer:** D
+
+**Solution:**
+
+$f(x) = \begin{cases} e^{x^2} & x \in (0, 1) \\ e & x \in [1, 2) \end{cases}$
+
+Now $\int_0^2 x f(x)\,dx = \int_0^1 x e^{x^2}\,dx + \int_1^2 x \cdot e\,dx = 2e - \frac{1}{2}$
+
+
+---
+
+## Q9 · Trigonometric Functions · OK · PDF page 5
+
+The angle of elevation of the top P of a tower from the feet of one person standing due South of the tower is $45^\circ$ and from the feet of another person standing due west of the tower is $30^\circ$. If the height of the tower is 5 meters, then the distance (in meters) between the two persons is equal to
+
+- **(A)** $\frac{5}{2}\sqrt{5}$
+- **(B)** 10 ✅
+- **(C)** 5
+- **(D)** $5\sqrt{5}$
+
+**Answer:** B
+
+**Solution:**
+
+<img src="images/jeemain-2023-04-11-s2-mat-q9/1.png" alt="Tower AB of height 5 m with its foot at A and top at B; person P is due south of A and person Q is due west of A; the angle of elevation of B from P is 45 degrees and from Q is 30 degrees, and right angles of 90 degrees are marked at A">
+
+Let tower be AB
+
+A is foot of tower
+
+Then $AP = 5\cot 45^\circ$
+
+$= 5$
+
+&amp; $AQ = 5\cot 30^\circ = 5\sqrt{3}$ m
+
+Now $PQ = \sqrt{AP^2 + AQ^2} = \sqrt{25 + 25 \times 3} = 10$
+
+
+---
+
+## Q10 · Integrals · OK · PDF page 5
+
+If $f : R \to R$ be a continuous function satisfying $\int_0^{\pi/2} f(\sin 2x)\sin x\,dx + \alpha\int_0^{\pi/4} f(\cos 2x)\cos x\,dx = 0$, then the value of $\alpha$ is
+
+- **(A)** $-\sqrt{3}$
+- **(B)** $\sqrt{3}$
+- **(C)** $-\sqrt{2}$ ✅
+- **(D)** $\sqrt{2}$
+
+**Answer:** C
+
+**Solution:**
+
+$I = \int_0^{\pi/2} f(\sin 2x)\sin x\,dx$
+
+$\int_0^{\pi/4} f(\sin 2x)\sin x\,dx + \int_{\pi/4}^{\pi/2} f(\sin 2x)\sin x\,dx$
+
+$\int_0^{\pi/4} f(\cos 2x)\sin\left(\frac{\pi}{4} - x\right)dx + \int_0^{\pi/4} f\left(\sin 2\left(\frac{\pi}{4} + x\right)\right)\sin\left(\frac{\pi}{4} + x\right)dx$
+
+$I = \int_0^{\pi/4} f(\cos 2x)\left(\frac{1}{\sqrt{2}}\cos x - \frac{1}{\sqrt{2}}\sin x\right)dx + \int_0^{\pi/4} f(\cos 2x)\left(\frac{1}{\sqrt{2}}\cos x + \frac{1}{\sqrt{2}}\sin x\right)dx$
+
+$I = \int_0^{\pi/4} f(\cos 2x)\left(\sqrt{2}\cos x\,dx\right)$
+
+$\alpha = -\sqrt{2}$
+
+
+---
+
+## Q11 · Continuity and Differentiability · OK · PDF page 6
+
+Let f and g be two function defined by
+
+$f(x) = \begin{cases} x + 1, & x \lt 0 \\ |x - 1|, & x \ge 0 \end{cases}$ and $g(x) = \begin{cases} x + 1, & x \lt 0 \\ 1, & x \ge 0 \end{cases}$
+
+Then $(g \circ f)(x)$ is
+
+- **(A)** Continuous everywhere but not differentiable at $x = 1$
+- **(B)** Continuous everywhere but not differentiable exactly at one point ✅
+- **(C)** not continuous at $x = -1$
+- **(D)** differentiable everywhere
+
+**Answer:** B
+
+> ⚠️ In the printed working the branch for 0 \le x < 1 is written x - 1 + 1 although |x - 1| = 1 - x there; g(f(x)) is 1 on that branch either way, and the answer is unaffected.
+
+**Solution:**
+
+<img src="images/jeemain-2023-04-11-s2-mat-q11/1.png" alt="Graph of f: the line y = x + 1 for x less than 0 ending at an open circle at (0, 1), and the line y = x - 1 for x at least 0 starting at a filled point at (0, -1) and crossing the x-axis at 1">
+
+$g(f(x)) = \begin{cases} f(x) + 1 & f(x) \lt 0 \\ 1 & f(x) \ge 0 \end{cases}$
+
+$g(f(x)) = \begin{cases} x + 1 + 1 & ;\, x \lt -1 \\ 1 & ;\, -1 \le x \lt 0 \\ x - 1 + 1 & ;\, 0 \le x \lt 1 \\ 1 & ;\, x \ge 1 \end{cases} \Rightarrow h(x) = g(f(x)) = \begin{cases} x + 2 & ;\, x \lt -1 \\ 1 & ;\, -1 \le x \lt 0 \\ 1 & ;\, 0 \le x \lt 1 \\ 1 & ;\, x \ge 1 \end{cases}$
+
+<img src="images/jeemain-2023-04-11-s2-mat-q11/2.png" alt="Graph of gof(x): the line y = x + 1 rising from the lower left through (-1, 0) up to height 1 at x = 0, then a horizontal line at height 1 for all x to the right, with a dotted vertical marker to the right of 1">
+
+
+---
+
+## Q12 · Permutations and Combinations · OK · PDF page 6
+
+If the letters of the word MATHS are permuted and all possible words so formed are arranged as in a dictionary with serial numbers, then the serial number of the word THAMS is
+
+- **(A)** 103 ✅
+- **(B)** 102
+- **(C)** 104
+- **(D)** 101
+
+**Answer:** A
+
+**Solution:**
+
+Words beginning with A, H, M, S: $4 \times 4! = 96$
+
+Words beginning with T, then A: $3! = 6$
+
+Then the word THAMS itself: 1
+
+Serial number $= 96 + 6 + 1 = 103$
+
+
+---
+
+## Q13 · Differential Equations · NEEDS_REVIEW · PDF page 7
+
+Let $y = y(x)$ be the solution of the differential equation
+
+$\frac{dy}{dx} + \frac{5}{x(x^5 + 1)}y = \frac{(x^2 + 1)^2}{x^7}$, $x > 0$. If $y(1) = 2$, then $y(2)$ is equal to
+
+- **(A)** $\frac{697}{128}$
+- **(B)** $\frac{693}{128}$ ✅
+- **(C)** $\frac{679}{128}$
+- **(D)** $\frac{637}{128}$
+
+**Answer:** B
+
+> ⚠️ The question prints the right-hand side as (x^2 + 1)^2 / x^7, but the working integrates (1 + x^5)^2 / x^7 and only that gives the key 693/128, so the question probably should read (x^5 + 1)^2. Typed as printed.
+
+**Solution:**
+
+I.F. $= e^{\int \frac{5}{x(1 + x^5)}dx}$
+
+$e^{\int \frac{5}{x^6\left(\frac{1}{x^5} + 1\right)}dx}$
+
+Put $\frac{1}{x^5} + 1 = t$
+
+$\frac{-5}{x^6}dx = dt$
+
+$e^{\int \frac{-dt}{t}} = e^{-\ln t} = \frac{1}{t}$
+
+$= \frac{x^5}{1 + x^5}$
+
+Solution is $y\left(\frac{x^5}{1 + x^5}\right) = \int \frac{x^5}{1 + x^5} \cdot \frac{(1 + x^5)^2}{x^7}dx + c$
+
+$y\left(\frac{x^5}{1 + x^5}\right) = \frac{-1}{x} + \frac{x^4}{4} + c$
+
+Now $y(1) = 2$ then $\frac{2}{2} = \frac{-1}{1} + \frac{1}{4} + c$
+
+$c = 2 - \frac{1}{4} = \frac{7}{4}$
+
+Now $y(2) = \left(\frac{-1}{2} + 4 + \frac{7}{4}\right)\frac{33}{32} = \frac{693}{128}$
+
+
+---
+
+## Q14 · Binomial Theorem · OK · PDF page 8
+
+The sum of the coefficients of three consecutive terms in the binomial expansion of $(1 + x)^{n+2}$, which are in the ratio 1 : 3 : 5, is equal to
+
+- **(A)** 25
+- **(B)** 63 ✅
+- **(C)** 92
+- **(D)** 41
+
+**Answer:** B
+
+**Solution:**
+
+Coefficients are ${}^{n+2}C_{r-1},\ {}^{n+2}C_r,\ {}^{n+2}C_{r+1}$
+
+Now $\frac{{}^{n+2}C_{r-1}}{{}^{n+2}C_r} = \frac{1}{3} \Rightarrow n + 3 = 4r$ $\ldots$ (1)
+
+$\frac{{}^{n+2}C_r}{{}^{n+2}C_{r+1}} = \frac{3}{5} \Rightarrow 3n + 1 = 8r$ $\ldots$ (2)
+
+By (1) &amp; (2) $n = 5,\ r = 2$
+
+Now coefficients are ${}^7C_1,\ {}^7C_2,\ {}^7C_3$
+
+sum = 63 Ans.
+
+
+---
+
+## Q15 · Complex Numbers and Quadratic Equations · OK · PDF page 8
+
+For $a \in C$, let $A = \lbrace z \in C : \text{Re}(a + \bar{z}) > \text{Im}(\bar{a} + z) \rbrace$ and $B = \lbrace z \in C : \text{Re}(a + \bar{z}) \lt \text{Im}(\bar{a} + z) \rbrace$. Then among the two statements:
+
+(S1) : If $\text{Re}(a),\ \text{Im}(a) > 0$, then the set A contains all the real numbers
+
+(S2): If $\text{Re}(a),\ \text{Im}(a) \lt 0$, then the set B contains all the real numbers,
+
+- **(A)** only (S2) is true
+- **(B)** only (S1) is true
+- **(C)** both are true
+- **(D)** both are false ✅
+
+**Answer:** D
+
+**Solution:**
+
+Let $a = \alpha + i\beta$ &amp; $z = x + iy$
+
+From S1 : $A \to \alpha + x > -\beta + y$
+
+From S2 : $B \to \alpha + x \lt -\beta + y$
+
+By observing both are false.
+
+
+---
+
+## Q16 · Three Dimensional Geometry · OK · PDF page 8
+
+Let the line passing through the points $P(2, -1, 2)$ and $Q(5, 3, 4)$ meet the plane $x - y + z = 4$ at the point R. Then the distance of the point R from the plane $x + 2y + 3z + 2 = 0$ measured parallel to the line $\frac{x - 7}{2} = \frac{y + 3}{2} = \frac{z - 2}{1}$ is equal to
+
+- **(A)** $\sqrt{189}$
+- **(B)** $\sqrt{31}$
+- **(C)** $\sqrt{61}$
+- **(D)** 3 ✅
+
+**Answer:** D
+
+**Solution:**
+
+equ. of line from p, q
+
+$\frac{x - 2}{+3} = \frac{y + 1}{+4} = \frac{z - 2}{+2} = \lambda$
+
+Let $R(3\lambda + 2,\ 4\lambda - 1,\ 2\lambda + 2)$
+
+Now it lies on plane $x - y + z = 4$
+
+$3\lambda + 2 - 4\lambda + 1 + 2\lambda + 2 = 4$
+
+$\lambda = -1$
+
+$R(-1, -5, 0)$
+
+also
+
+Line parallel to $\frac{x - 7}{2} = \frac{y + 3}{2} = \frac{z - 2}{1}$ &amp; passes through $(-1, -5, 0)$
+
+$\frac{x + 1}{2} = \frac{y + 5}{2} = \frac{z}{1} = t$ (let)
+
+Let pt(s) on plane $x + 2y + 3z + 2 = 0$ is $S(2t - 1,\ 2t - 5,\ t)$
+
+$2t - 1 + 4t - 10 + 3t + 2 = 0$
+
+$9t = 9$
+
+$t = 1$
+
+So $S(1, -3, 1)$ Now distance
+
+$= \sqrt{4 + 4 + 1} = 3$
+
+
+---
+
+## Q17 · Statistics · OK · PDF page 9
+
+Let the mean of 6 observations 1, 2, 4, 5, x and y be 5 and their variance be 10. Then their mean deviation about the mean is equal to
+
+- **(A)** $\frac{10}{3}$
+- **(B)** 3
+- **(C)** $\frac{7}{3}$
+- **(D)** $\frac{8}{3}$ ✅
+
+**Answer:** D
+
+**Solution:**
+
+$\frac{1 + 2 + 4 + 5 + x + y}{6} = 5 \Rightarrow x + y = 18$ $\ldots$ (1)
+
+$\frac{1^2 + 2^2 + 4^2 + 5^2 + x^2 + y^2}{6} - (5)^2 = 10$
+
+$\Rightarrow x^2 + y^2 = 164$ $\ldots$ (2)
+
+By (1) &amp; (2) $x = 8,\ y = 10$
+
+Now mean deviation about mean $= \frac{\sum|x - \bar{x}|}{6} = \frac{4 + 3 + 1 + 0 + 3 + 5}{6} = \frac{8}{3}$
+
+
+---
+
+## Q18 · Vector Algebra · OK · PDF page 9
+
+If four distinct points with position vectors $\vec{a}, \vec{b}, \vec{c}$ and $\vec{d}$ are coplanar, then $[\vec{a}\ \vec{b}\ \vec{c}]$ is equal to
+
+- **(A)** $[\vec{a}\ \vec{d}\ \vec{b}] + [\vec{d}\ \vec{c}\ \vec{a}] + [\vec{d}\ \vec{b}\ \vec{c}]$
+- **(B)** $[\vec{b}\ \vec{c}\ \vec{d}] + [\vec{d}\ \vec{a}\ \vec{c}] + [\vec{d}\ \vec{b}\ \vec{a}]$
+- **(C)** $[\vec{d}\ \vec{b}\ \vec{a}] + [\vec{a}\ \vec{c}\ \vec{d}] + [\vec{d}\ \vec{b}\ \vec{c}]$
+- **(D)** $[\vec{d}\ \vec{c}\ \vec{a}] + [\vec{b}\ \vec{d}\ \vec{a}] + [\vec{c}\ \vec{d}\ \vec{b}]$ ✅
+
+**Answer:** D
+
+**Solution:**
+
+$\vec{a}, \vec{b}, \vec{c}, \vec{d}$ are coplanar point then
+
+vectors $\vec{b} - \vec{a},\ \vec{c} - \vec{a},\ \vec{d} - \vec{a}$ are also coplanar
+
+$[\vec{b} - \vec{a}\ \ \vec{c} - \vec{a}\ \ \vec{d} - \vec{a}] = 0$
+
+$[\vec{b}\ \vec{c}\ \vec{d}] - [\vec{b}\ \vec{c}\ \vec{a}] - [\vec{b}\ \vec{a}\ \vec{d}] - [\vec{a}\ \vec{c}\ \vec{d}] = 0$
+
+$[\vec{a}\ \vec{b}\ \vec{c}] = [\vec{b}\ \vec{c}\ \vec{d}] + [\vec{a}\ \vec{b}\ \vec{d}] + [\vec{a}\ \vec{d}\ \vec{c}]$
+
+
+---
+
+## Q19 · Determinants · OK · PDF page 10
+
+If the system of linear equations
+
+$7x + 11y + \alpha z = 13$
+
+$5x + 4y + 7z = \beta$
+
+$175x + 194y + 57z = 361$
+
+has infinitely many solutions, then $\alpha + \beta + 2$ is equal to:
+
+- **(A)** 3
+- **(B)** 4 ✅
+- **(C)** 6
+- **(D)** 5
+
+**Answer:** B
+
+> ⚠️ In the printed working the line "1034 - 7910 = 27$\alpha$" drops a zero (the terms are 10340 and 270$\alpha$); the next line, $\alpha = -243/27 = -9$, is correct and the answer is unaffected.
+
+**Solution:**
+
+For infinitely many solution
+
+$D = \begin{vmatrix} 7 & 11 & \alpha \\ 5 & 4 & 7 \\ 175 & 194 & 57 \end{vmatrix} = 0$
+
+$7(228 - 1358) - 11(285 - 1225) + \alpha(970 - 700) = 0$
+
+$-7 \times 1130 + 11 \times 940 + \alpha \times 270 = 0$
+
+$1034 - 7910 = 27\alpha$
+
+$\frac{-243}{27} = \alpha$
+
+$\alpha = -9$
+
+Also $D_x = \begin{vmatrix} 13 & 11 & -9 \\ \beta & 4 & 7 \\ 361 & 194 & 57 \end{vmatrix} = 0$
+
+$\beta = 11$
+
+
+---
+
+## Q20 · Binomial Theorem · NEEDS_REVIEW · PDF page 10
+
+If the $1011^{\text{th}}$ term from the end in the binominal expansion of $\left(\frac{4x}{5} - \frac{5}{2x}\right)^{2022}$ is 1024 times $1011^{\text{th}}$ term from the beginning, then $|x|$ is equal to
+
+- **(A)** 10 ✅
+- **(B)** 8
+- **(C)** 15
+- **(D)** 12
+
+**Answer:** A
+
+> ⚠️ NTA's answer is option (1) 10; Resonance's answer is Bonus. NTA's key is used here. The printed working ends at |x| = 5/16, which matches none of the options.
+
+**Solution:**
+
+$\left(\frac{4x}{5} - \frac{5}{2x}\right)^{2022}$
+
+$T_{1011}$ from end $= 1024\ T_{1011}^{\text{th}}$ term from beginning
+
+${}^{2022}C_{1010}\left(\frac{-5}{2x}\right)^{1012}\left(\frac{4x}{5}\right)^{1010} = 1024 \times {}^{2022}C_{1010}\left(\frac{4x}{5}\right)^{1012}\left(\frac{-5}{2x}\right)^{1010}$
+
+$\left(\frac{5}{2x}\right)^2 = \left(\frac{4x}{5}\right)^2 \times 1024 \Rightarrow x^4 = \frac{25 \times 25}{4 \times 16 \times 1024} \Rightarrow |x| = \frac{5}{2^4} = \frac{5}{16}$
+
+
+---
+
+## Q21 · Conic Sections · OK · PDF page 10
+
+Let the tangent to the parabola $y^2 = 12x$ at the point $(3, a)$ be perpendicular to the line $2x + 2y = 3$. Then the square of distance of the point $(6, -4)$ from the normal to the hyperbola $\alpha^2x^2 - 9y^2 = 9\alpha^2$ at its point $(\alpha - 1, \alpha + 2)$ is equal to \_\_\_\_\_\_\_\_.
+
+
+**Answer:** 116 (± 0)
+
+**Solution:**
+
+$(3, a)$ lies on $y^2 = 12x$
+
+$a = \pm 6$
+
+Now Tang $y \cdot a = 6(x + 3)$
+
+Slope $= \frac{6}{a} = 1$
+
+$a = 6$
+
+Hyperbola $36x^2 - 9y^2 = 324$
+
+$\frac{x^2}{9} - \frac{y^2}{36} = 1$
+
+Normal [5, 8] is $\frac{9x}{5} + \frac{36y}{8} = 9 + 36$
+
+$\frac{x}{5} + \frac{4y}{8} = 5$
+
+$2x + 5y = 50$
+
+dis $= \left|\frac{12 - 20 - 50}{\sqrt{29}}\right| = 2\sqrt{29}$
+
+
+---
+
+## Q22 · Complex Numbers and Quadratic Equations · OK · PDF page 11
+
+The number of points, where the curve $f(x) = e^{8x} - e^{6x} - 3e^{4x} - e^{2x} + 1,\ x \in R$ cuts x - axis, is equal to \_\_\_\_\_\_\_\_.
+
+
+**Answer:** 2 (± 0)
+
+> ⚠️ The working says "Let e^{2x} + 1/e^{2x} = t" but then uses t^2 + 1/t^2 for e^{4x} + e^{-4x}, so t is e^{2x}; the answer is unaffected.
+
+**Solution:**
+
+$e^{4x} - e^{2x} - 3 - \frac{1}{e^{2x}} + \frac{1}{e^{4x}} = 0$
+
+Let $e^{2x} + \frac{1}{e^{2x}} = t$ then
+
+$t^2 + \frac{1}{t^2} - \left(t + \frac{1}{t}\right) = 3$
+
+$\left(t + \frac{1}{t}\right)^2 - 2 - \left(t + \frac{1}{t}\right) = 3$
+
+Let $u = t + \frac{1}{t}$
+
+Then $u^2 - u - 5 = 0$
+
+Now, $u = \frac{1 + \sqrt{21}}{2}$
+
+$t + \frac{1}{t} = \frac{1 + \sqrt{21}}{2}$
+
+$2t^2 - (1 + \sqrt{21})t + 2 = 0$
+
+Here t = 2 values
+
+So, number of solutions = 2
+
+
+---
+
+## Q23 · Sequences and Series · OK · PDF page 11
+
+For $k \in N$, if the sum of the series $1 + \frac{4}{k} + \frac{8}{k^2} + \frac{13}{k^3} + \frac{19}{k^4} + \ldots$ is 10, then the value of k is \_\_\_\_\_\_\_\_.
+
+
+**Answer:** 2 (± 0)
+
+**Solution:**
+
+$10 = 1 + \frac{4}{K} + \frac{8}{K^2} + \frac{13}{K^3} + \ldots\ldots$
+
+$9 = \frac{4}{K} + \frac{8}{K^2} + \frac{13}{K^3} + \ldots\ldots$
+
+$\frac{9}{K} = 0 + \frac{4}{K^2} + \frac{8}{K^3} + \ldots\ldots$
+
+$9\left(\frac{K - 1}{K}\right) = \frac{4}{K} + \frac{4}{K^2} + \frac{5}{K^3} + \ldots\ldots$
+
+$9 - \frac{10}{K} = \frac{3}{K} + \frac{4}{K^2} + \frac{5}{K^3} + \ldots\ldots$
+
+$\frac{9}{K} - \frac{10}{K^2} = 0 + \frac{3}{K^2} + \frac{4}{K^3} + \ldots\ldots$
+
+$9 - \frac{19}{K} + \frac{10}{K^2} = \frac{3}{K} + \left(\frac{1}{K^2} + \frac{1}{K^3} + \ldots\ldots\infty\right)$
+
+$9 - \frac{22}{K} + \frac{10}{K^2} = \frac{1}{K(K - 1)}$
+
+$(K - 1)(9K^2 - 22k + 10) = k$
+
+$9K^3 - 31K^2 + 31K - 10 = 0$
+
+$(K - 2)(9K^2 - 13k + 5) = 0$
+
+$K = 2$
+
+
+---
+
+## Q24 · Application of Integrals · OK · PDF page 12
+
+If A is the area in the first quadrant enclosed by the curve C: $2x^2 - y + 1 = 0$, the tangent to C at the point $(1, 3)$ and the line $x + y = 1$, then the value of 60A is \_\_\_\_\_\_\_\_.
+
+
+**Answer:** 16 (± 0)
+
+**Solution:**
+
+<img src="images/jeemain-2023-04-11-s2-mat-q24/1.png" alt="The parabola through (0, 1) and (1, 3), the tangent to it at (1, 3) and the line x + y = 1 meeting at the point (2/5, 3/5); the small region between the parabola, the tangent and the line near the y-axis is shaded">
+
+Tangent at $(1, 3) = 2x \cdot 1 - \frac{y + 3}{2} + 1 = 0$
+
+$4x - y - 3 + 2 = 0$
+
+$4x - y = 1$
+
+Line $x + y = 1$
+
+Solving $x = \frac{2}{5}$
+
+Area. $\frac{2}{5},\ y = \frac{3}{5}$
+
+$= \int_0^{2/5}(2x^2 + 1 - (1 - x))dx + \int_{2/5}^1(2x^2 + 1 - (4x - 1))dx$
+
+$= \left(\frac{2x^3}{3} + \frac{x^2}{2}\right)_0^{2/5} + \left(\frac{2x^3}{3} - 2x^2 + 2x\right)_{2/5}^1$
+
+$= \frac{16}{125 \times 3} + \frac{4}{50} + \frac{2}{3} - \frac{16}{125 \times 3} + \frac{2 \times 4}{25} - \frac{4}{5}$
+
+$= \frac{24 + 200 + 96 - 240}{300} = \frac{80}{300}$
+
+$60A = 16$
+
+
+---
+
+## Q25 · Relations and Functions · OK · PDF page 13
+
+Let $A = \lbrace 1, 2, 3, 4, 5 \rbrace$ and $B = \lbrace 1, 2, 3, 4, 5, 6 \rbrace$. Then the number of functions $f : A \to B$ satisfying $f(1) + f(2) = f(4) - 1$ is equal to \_\_\_\_\_\_\_\_.
+
+
+**Answer:** 360 (± 0)
+
+**Solution:**
+
+$f(1) + f(2) + 1 = f(4) \le 6$
+
+$f(1) + f(2) \le 5$
+
+Case I: $f(1) = 1 \Rightarrow f(2) = 1, 2, 3, 4$ (4 ways), $f(3) = (6$ ways), $f(5) = (6$ ways)
+
+Case II: $f(1) = 2 \Rightarrow f(2) = 1, 2, 3$ (3 ways), $f(3) = (6$ ways), $f(5) = (6$ ways)
+
+Case III: $f(1) = 3 \Rightarrow f(2) = 1, 2$ (2 ways), $f(3) = (6$ ways), $f(5) = (6$ ways)
+
+Case IV: $f(1) = 4 \Rightarrow f(2) = 1$ (1 ways), $f(3) = (6$ ways), $f(5) = (6$ ways)
+
+Total functions $= 10 \times 6 \times 6 = 360$
+
+
+---
+
+## Q26 · Complex Numbers and Quadratic Equations · OK · PDF page 13
+
+Let $S = \left\lbrace z \in C - \lbrace i, 2i \rbrace : \frac{z^2 + 8iz - 15}{z^2 - 3iz - 2} \in R\right\rbrace$. If $\alpha - \frac{13}{11}i \in S,\ \alpha \in R - \lbrace 0 \rbrace$, then $242\alpha^2$ is equal to \_\_\_\_\_\_\_\_.
+
+
+**Answer:** 1680 (± 0)
+
+> ⚠️ The printed working drops the factor (z + conj z) and the squares at some steps (for example 13(z - conj z) stands for 13(z^2 - conj z^2)) and prints "z + conj z \pm 0" for \ne 0; the answer 1680 is unaffected.
+
+**Solution:**
+
+$\frac{z^2 + 8iz - 15}{z^2 - 3iz - 2} = \frac{\bar{z}^2 - 8i\bar{z} - 15}{\bar{z}^2 + 3i\bar{z} - 2}$
+
+$z^2\bar{z}^2 + 3\bar{z}z^2 i - 2z^2 + 8iz\bar{z}^2 - 24z\bar{z} - 16iz - 15\bar{z}^2 - 45i\bar{z} + 30$
+
+$= z^2\bar{z}^2 - 8i\bar{z}z^2 - 15z^2 - 3iz\bar{z}^2 - 24z\bar{z} + 45iz - 2\bar{z}^2 + 16i\bar{z} + 30$
+
+$11i\bar{z}z^2 + 13z^2 + 11iz\bar{z}^2 - 61iz - 13\bar{z}^2 - 61i\bar{z} = 0$
+
+$11i(z^2\bar{z} + \bar{z}^2 z) + 13(z - \bar{z}) - 61i = 0$
+
+$z + \bar{z} \ne 0$ So $11i(z\bar{z}) + 13(z - \bar{z}) - 61i = 0$
+
+$11i(x^2 + y^2) + 13(2iy) - 61i = 0$
+
+$11x^2 + 11y^2 + 26y - 61 = 0$
+
+$y = \frac{-13}{11}$ then $11x^2 + \frac{169}{11} - \frac{338}{11} - 61 = 0$
+
+$\Rightarrow \alpha^2 = \frac{840}{121}$
+
+
+---
+
+## Q27 · Three Dimensional Geometry · OK · PDF page 14
+
+Let the line $l : x = \frac{1 - y}{-2} = \frac{z - 3}{\lambda},\ \lambda \in R$ meet the plane $P : x + 2y + 3z = 4$ at the point $(\alpha, \beta, \gamma)$. If the angle between the line l and the plane P is $\cos^{-1}\left(\sqrt{\frac{5}{14}}\right)$, then $\alpha + 2\beta + 6\gamma$ is equal to \_\_\_\_\_\_\_\_.
+
+
+**Answer:** 11 (± 0)
+
+**Solution:**
+
+Angle $= \cos^{-1}\left(\sqrt{\frac{5}{14}}\right) = \sin^{-1}\frac{3}{\sqrt{14}}$
+
+Now, $\frac{3}{\sqrt{14}} = \pm\left(\frac{1 + (2)(2) + 3(\lambda)}{\sqrt{14}\sqrt{\lambda^2 + 4 + 1}}\right)$
+
+$9(\lambda^2 + 5) = (3\lambda + 5)^2$
+
+$\lambda = \frac{2}{3}$
+
+Now let point of intersection be $\left(k,\ 2k + 1,\ \frac{2}{3}k + 3\right)$
+
+$\Rightarrow k + 4k + 2 + 2k + 9 = 4 \Rightarrow k = -1$
+
+Point of intersection $(\alpha, \beta, \gamma)$ is $\left(-1, -1, \frac{7}{3}\right)$
+
+$\Rightarrow \alpha + 2\beta + 6\gamma = 11$
+
+
+---
+
+## Q28 · Probability · OK · PDF page 14
+
+Let the probability of getting head for a biased coin be $\frac{1}{4}$. It is tossed repeatedly until a head appears. Let N be the number of tosses required. If the probability that the equation $64x^2 + 5Nx + 1 = 0$ has no real root is $\frac{p}{q}$, where p and q are co-prime, then $q - p$ is equal to \_\_\_\_\_\_\_\_.
+
+
+**Answer:** 27 (± 0)
+
+**Solution:**
+
+$64x^2 + 5nx + 1 = 0$
+
+$D \lt 0$
+
+$25N^2 - 256 \lt 0$
+
+$-\frac{16}{5} \lt N \lt \frac{16}{5}$
+
+$N = 1, 2, 3$
+
+$P = \frac{1}{4} + \frac{3}{4} \cdot \frac{1}{4} + \left(\frac{3}{4}\right)^2\frac{1}{4}$
+
+$= \frac{16 + 12 + 9}{64} = \frac{37}{64}$
+
+$q - p = 27$
+
+
+---
+
+## Q29 · Vector Algebra · OK · PDF page 15
+
+Let $\vec{a} = \hat{i} + 2\hat{j} + 3\hat{k}$ and $\vec{b} = \hat{i} + \hat{j} - \hat{k}$. If $\vec{c}$ is a vector such that $\vec{a} \cdot \vec{c} = 11,\ \vec{b} \cdot (\vec{a} \times \vec{c}) = 27$ and $\vec{b} \cdot \vec{c} = -\sqrt{3}\,|\vec{b}|$, then $|\vec{a} \times \vec{c}|^2$ is equal to \_\_\_\_\_\_\_\_.
+
+
+**Answer:** 285 (± 0)
+
+**Solution:**
+
+$\left(\vec{b} \cdot (\vec{a} \times \vec{c})\right)^2 = \left(\vec{a} \cdot (\vec{b} \times \vec{c})\right)^2 = \begin{vmatrix} a^2 & \vec{a} \cdot \vec{b} & \vec{a} \cdot \vec{c} \\ \vec{b} \cdot \vec{a} & b^2 & \vec{b} \cdot \vec{c} \\ \vec{c} \cdot \vec{a} & \vec{c} \cdot \vec{b} & c^2 \end{vmatrix}$
+
+$3^6 = \begin{vmatrix} 14 & 0 & \vec{a} \cdot \vec{c} \\ 0 & 3 & \vec{b} \cdot \vec{c} \\ \vec{a} \cdot \vec{c} & \vec{b} \cdot \vec{c} & c^2 \end{vmatrix} = \begin{vmatrix} 14 & 0 & 11 \\ 0 & 3 & -3 \\ 11 & -3 & c^2 \end{vmatrix} = 3^6$
+
+$14(3c^2 - 9) + 11(-33) = 3^6$
+
+$42c^2 - 126 - 363 = 729$
+
+$c^2 = 29$
+
+$(\vec{a} \times \vec{c})^2 = a^2c^2 - (\vec{a} \cdot \vec{c})^2$
+
+$= 14 \times 29 - 11^2$
+
+$= 285$
+
+
+---
+
+## Q30 · Straight Lines · OK · PDF page 15
+
+If the line $l_1 : 3y - 2x = 3$ is the angular bisector of the lines $l_2 : x - y + 1 = 0$ and $l_3 : \alpha x + \beta y + 17 = 0$, then $\alpha^2 + \beta^2 - \alpha - \beta$ is equal to \_\_\_\_\_\_\_\_.
+
+
+**Answer:** 348 (± 0)
+
+**Solution:**
+
+Point of intersection of $l_1$ &amp; $l_2$
+
+$= 3(x + 1) - 2x = 3$
+
+$x = 0$
+
+and $y = 1$
+
+Now let slope of $l_3 = m$
+
+Then $\frac{m - \frac{2}{3}}{1 + \frac{2m}{3}} = \pm\left(\frac{\frac{2}{3} - 1}{1 + \frac{2}{3} \times 1}\right)$
+
+$\frac{3m - 2}{3 + 2m} = \pm\frac{1}{5}$
+
+$15m - 10 = \pm(3 + 2m)$
+
+$13m = 13$ or $17m = 7$
+
+$m = 1,\ m = 7/17$
+
+Now equ. $y - 1 = \frac{7}{17}(x - 0)$
+
+$7x - 17y + 17 = 0$
+
+So $\alpha^2 + \beta^2 - \alpha - \beta = 49 + 289 - 7 + 17$
+
+$= 348$
