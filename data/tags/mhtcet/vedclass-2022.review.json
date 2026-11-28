@@ -1,0 +1,86 @@
+{
+ "232597": {
+  "verdict": "ok",
+  "reason": "Only 2-bromobutane has a carbon bonded to four different groups (H, Br, CH3, C2H5); the other three have no stereocentre, so A is the unique optically active compound."
+ },
+ "233113": {
+  "verdict": "keep",
+  "reason": "Ka = c*alpha^2 = 0.01 x 0.04 = 4x10^-4, which is not among the options (all are of order 10^-6), so no option is correct as stated."
+ },
+ "231512": {
+  "verdict": "keep",
+  "reason": "For zero order k = 0.9[R]0/90 = [R]0/100, and the initial concentration is not given, so none of the options can be derived."
+ },
+ "239064": {
+  "verdict": "ok",
+  "reason": "2sin^2x+5sinx-3=0 gives sinx=1/2, which in [0,3pi] has x = pi/6, 5pi/6, 13pi/6, 17pi/6, i.e. 4 solutions, so C is right (the source missed 17pi/6)."
+ },
+ "235293": {
+  "verdict": "keep",
+  "reason": "x^2+y^2 <= 1-x is the disc (x+1/2)^2+y^2 <= 5/4 of area 5pi/4, which matches none of the options, so the question is defective."
+ },
+ "237339": {
+  "verdict": "keep",
+  "reason": "With p false, q true, r true, both (p and q) or r in B and ~p or (q and r) in D are true, so two options are correct."
+ },
+ "237342": {
+  "verdict": "keep",
+  "reason": "Options A, B and C are identical and all give the correct contrapositive and converse, so the choice among them is ambiguous."
+ },
+ "235719": {
+  "verdict": "ok",
+  "reason": "Integral of dx/(2+8x^2) = (1/4)tan^-1(2x), so (1/4)tan^-1(2k)=pi/16 gives 2k=1 and k=1/2, option B (the source mis-factored the constant)."
+ },
+ "238893": {
+  "verdict": "answer",
+  "answer": "D",
+  "solution_ok": false,
+  "reason": "sinx=1/2 in [0,3pi] gives pi/6, 5pi/6, 13pi/6 and 17pi/6, so there are 4 values, not 2; the source missed 17pi/6 and ended with 3."
+ },
+ "236285": {
+  "verdict": "keep",
+  "reason": "y = x/log x gives dy/dx = (x-y)/(x log x), but options A and C are identical so the correct choice is not unique."
+ },
+ "236857": {
+  "verdict": "keep",
+  "reason": "Partial fractions give -5/9 log|x+1| + 5/9 log|x-2| - 4/(3(x-2)), matching both A and C which are identical, so the choice is ambiguous."
+ },
+ "239533": {
+  "verdict": "keep",
+  "reason": "At resonance (maximum current) the inductor and capacitor energies are equal, ratio 1:1, which is not among the options."
+ },
+ "241775": {
+  "verdict": "keep",
+  "reason": "F = 2*sigma*A/h with h = 10 cm gives 0.014 N, matching none of the options (14 N would need h = 0.1 mm), so the data are inconsistent."
+ },
+ "240850": {
+  "verdict": "answer",
+  "answer": "D",
+  "solution_ok": false,
+  "reason": "Statement A explicitly refers to points outside the shell, where E = kq/r^2 is inversely proportional to r^2, and B (V = kq/r) is also true, so both are correct."
+ },
+ "243779": {
+  "verdict": "keep",
+  "reason": "Pipe fundamental is 100 Hz, so sqrt(T/mu)=80 and the mass of the 0.8 m string is 6.25 g, which is not among the options."
+ },
+ "243830": {
+  "verdict": "keep",
+  "reason": "v is proportional to sqrt(gamma/M) so the ratio is sqrt((5/3)(28)/((7/5)(4))) = 5/sqrt(3), which matches no option."
+ },
+ "243981": {
+  "verdict": "keep",
+  "reason": "For a conical pendulum T = M L w^2 and with 2pi*(pi/2) = pi^2 rad/s this is M L pi^4, which is not an option (16ML would need 2/pi rev/s), so the stated data do not fit."
+ },
+ "241534": {
+  "verdict": "keep",
+  "reason": "B = phi/A = 2.4e-5/0.3e-4 = 0.8 T and mu = B/H = 8x10^-3 SI, which is not among the options (8x10^-4 would need H = 1000 A/m)."
+ },
+ "242506": {
+  "verdict": "ok",
+  "reason": "Since i_mu_j = mu_j/mu_i, the product is (mu1/mu2)(mu2/mu3)(mu3/mu4) = mu1/mu4 = 4_mu_1, option D."
+ },
+ "230014": {
+  "verdict": "keep",
+  "reason": "A Biology question (lenticels in bark) filed under Chemistry; it has no PCM chapter."
+ }
+}
