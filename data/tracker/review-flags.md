@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-123 flagged: 116 NEEDS_REVIEW, 0 DROPPED, 7 BONUS
+125 flagged: 118 NEEDS_REVIEW, 0 DROPPED, 7 BONUS
 
-## NEEDS_REVIEW (116)
+## NEEDS_REVIEW (118)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -128,6 +128,8 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 13 Apr 2023 Shift 2 | Physics | [51](../transcribed/jeemain/2023/2023-04-13-s2-phy/preview.md) | 8 | Electromagnetic Induction | The question asks for the charge in microcoulombs and the key is 60, but the printed working ends with 60 mC (and 2NBA/R = 2 x 100 x 1.5 x 24e-4 / 12 = 0.06 C = 60 mC = 60000 microcoulomb). The printed answer 60 is kept. |
 | 13 Apr 2023 Shift 2 | Chemistry | [65](../transcribed/jeemain/2023/2023-04-13-s2-che/preview.md) | 2 | Polymers | The options refer to items C-IV and D-I/II/III, but the printed lists have only A-C and I-III (a row D and an item IV are missing from the source). The printed working does not map to the options. NTA's answer (1) is used. |
 | 13 Apr 2023 Shift 2 | Chemistry | [77](../transcribed/jeemain/2023/2023-04-13-s2-che/preview.md) | 7 | Electrochemistry | NTA's answer is option (1) (I- only), but the printed working concludes that I- and Br- ions will get oxidised, which is option (2). NTA's answer is used. (key: NTA answer as quoted by Resonance (Resonance's working indicates option 2)) |
+| 15 Apr 2023 Shift 1 | Physics | [32](../transcribed/jeemain/2023/2023-04-15-s1-phy/preview.md) | 2 | Kinetic Theory | NTA's answer is (1), but Resonance's own answer is Bonus: the question does not say whether the average kinetic energy is the total or only the translational part, and the working gives 5/3 for the total and 1 for the translational part. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 15 Apr 2023 Shift 1 | Physics | [60](../transcribed/jeemain/2023/2023-04-15-s1-phy/preview.md) | 13 | Mechanical Properties of Fluids | The question prints the surface tension as 0.0075 N/m, but the working (and the answer 1150 Pa) use 0.075 N/m. With 0.0075 the answer would be 1015 Pa. |
 
 ## BONUS (7)
 

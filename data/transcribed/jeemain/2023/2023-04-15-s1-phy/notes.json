@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2023-04-15-s1-phy-q32": "NTA's answer is (1), but Resonance's own answer is Bonus: the question does not say whether the average kinetic energy is the total or only the translational part, and the working gives 5/3 for the total and 1 for the translational part.",
+  "jeemain-2023-04-15-s1-phy-q45": "The printed working takes b = +1/2 from 'b = ±1/2'; only b = 1/2 satisfies T^-1 = T^-2b.",
+  "jeemain-2023-04-15-s1-phy-q51": "The expected answer is in degrees (30).",
+  "jeemain-2023-04-15-s1-phy-q60": "The question prints the surface tension as 0.0075 N/m, but the working (and the answer 1150 Pa) use 0.075 N/m. With 0.0075 the answer would be 1015 Pa."
+ },
+ "pages": {
+  "jeemain-2023-04-15-s1-phy-q31": 2,
+  "jeemain-2023-04-15-s1-phy-q32": 2,
+  "jeemain-2023-04-15-s1-phy-q33": 2,
+  "jeemain-2023-04-15-s1-phy-q34": 3,
+  "jeemain-2023-04-15-s1-phy-q35": 3,
+  "jeemain-2023-04-15-s1-phy-q36": 3,
+  "jeemain-2023-04-15-s1-phy-q37": 4,
+  "jeemain-2023-04-15-s1-phy-q38": 4,
+  "jeemain-2023-04-15-s1-phy-q39": 4,
+  "jeemain-2023-04-15-s1-phy-q40": 5,
+  "jeemain-2023-04-15-s1-phy-q41": 5,
+  "jeemain-2023-04-15-s1-phy-q42": 6,
+  "jeemain-2023-04-15-s1-phy-q43": 6,
+  "jeemain-2023-04-15-s1-phy-q44": 6,
+  "jeemain-2023-04-15-s1-phy-q45": 7,
+  "jeemain-2023-04-15-s1-phy-q46": 7,
+  "jeemain-2023-04-15-s1-phy-q47": 8,
+  "jeemain-2023-04-15-s1-phy-q48": 8,
+  "jeemain-2023-04-15-s1-phy-q49": 8,
+  "jeemain-2023-04-15-s1-phy-q50": 9,
+  "jeemain-2023-04-15-s1-phy-q51": 9,
+  "jeemain-2023-04-15-s1-phy-q52": 9,
+  "jeemain-2023-04-15-s1-phy-q53": 10,
+  "jeemain-2023-04-15-s1-phy-q54": 10,
+  "jeemain-2023-04-15-s1-phy-q55": 10,
+  "jeemain-2023-04-15-s1-phy-q56": 11,
+  "jeemain-2023-04-15-s1-phy-q57": 11,
+  "jeemain-2023-04-15-s1-phy-q58": 12,
+  "jeemain-2023-04-15-s1-phy-q59": 12,
+  "jeemain-2023-04-15-s1-phy-q60": 13
+ }
+}
