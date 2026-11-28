@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-22 flagged: 12 NEEDS_REVIEW, 9 DROPPED, 1 BONUS
+23 flagged: 13 NEEDS_REVIEW, 9 DROPPED, 1 BONUS
 
-## NEEDS_REVIEW (12)
+## NEEDS_REVIEW (13)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -21,6 +21,7 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 24 Jan 2026 Shift 1 | Physics | [29](../transcribed/jeemain/2026/2026-01-24-s1-phy/preview.md) | 17 | Thermodynamics | The source omits the density at 20 °C ('1000 kg/m³ and respectively') and prints the specific heat as '4.2 J/kg'. 998 kg/m³ and 4.2 kJ/kg K are taken from the solution; check against the original question. |
 | 24 Jan 2026 Shift 1 | Physics | [47](../transcribed/jeemain/2026/2026-01-24-s1-phy/preview.md) | 24 | Kinetic Theory | Career Point gives 3730 Pa 'as per NTA', reading 'double its temperature' as 50 °C → 100 °C. Doubling the absolute temperature (323 K → 646 K) would give 6460 Pa. (key: NTA answer as quoted by Career Point) |
 | 28 Jan 2026 Shift 1 | Physics | [31](../transcribed/jeemain/2026/2026-01-28-s1-phy/preview.md) | 18 | Nuclei | NTA's key and Career Point both give option (3), 225%, but the working shows the growth is 125% (the new area is 225% of the old one); no option says 125%. Check whether NTA dropped or changed this question. (key: NTA answer as quoted by Career Point (Career Point's own answer: option 3)) |
+| 28 Jan 2026 Shift 2 | Chemistry | [74](../transcribed/jeemain/2026/2026-01-28-s2-che/preview.md) | 36 | Electrochemistry | NTA's key is 78, but it reverses the given standard potential (it takes E° of [Sn(OH)₆]²⁻/HSnO₂⁻ as −0.9 V where the question gives E° of HSnO₂⁻/[Sn(OH)₆]²⁻). Career Point says it should be a bonus. Check NTA's final key. (key: NTA answer as quoted by Career Point (Career Point's own answer: Bonus)) |
 | 22 Jan 2025 Shift 1 | Physics | [26](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 2 | Electric Charges and Fields | Source error: the question says 10 m/s but the solution uses 10^6 m/s; the solution writes E as 9.1 × 10^-2 where 9.1 × 10^2 V/m is needed for 16 × 10^6. |
 | 22 Jan 2025 Shift 1 | Physics | [42](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 10 | Atoms | The working gives 1/4, which is not an option; Resonance picks option (2) as 'most appropriate'. Check against NTA's final key. |
 | 22 Jan 2025 Shift 1 | Physics | [44](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 10 | Experimental Skills | NTA's answer is (1); Resonance answers (2) and its solution argues for (2). Answer set to NTA's. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2)) |
