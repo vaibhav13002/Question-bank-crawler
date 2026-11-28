@@ -1,0 +1,43 @@
+{
+ "notes": {
+  "jeemain-2024-02-01-s1-mat-q68": "Solution corrected: the factor 1/2! is missing from the 15 line in the source (15 is right)",
+  "jeemain-2024-02-01-s1-mat-q70": "Solution corrected: the source prints the fifth term as 8C2 x 2C2 and the third denominator as 8C2; they should be 6C2 x 2C2 and 8C4 (values 15 and 36 are right)",
+  "jeemain-2024-02-01-s1-mat-q71": "Last step corrected: the source prints '2I = sqrt2 pi^2/32' (and writes y for u); the integral equals 2I = pi^2/(8 sqrt2), so I = sqrt2 pi^2/32, which is option (3)",
+  "jeemain-2024-02-01-s1-mat-q86": "In the source the argument of the second log is printed as (t - 1/t - sqrt2)/(t + 1/t + sqrt2); it is (t + 1/t - sqrt2)/(t + 1/t + sqrt2), as used in the next line",
+  "jeemain-2024-02-01-s1-mat-q88": "Solution corrected: the source prints 6C1 x 7C3 in the second bracket and 6C4 x 7C7 is shown as 6C4 x 7C7 in the third; the terms that give 272 are 6C1 x 7C7, 6C3 x 7C6, 6C5 x 7C5",
+  "jeemain-2024-02-01-s1-mat-q89": "In the source's figure the upper circle's radius is labelled 2 sqrt2; the text gives 2 sqrt3 (used in the working)",
+  "jeemain-2024-02-01-s1-mat-q90": "Solution corrected: the source prints the direction of L2 as (1, -1, 1) and equation (ii) as 3 mu + lambda = 3; with the question's direction (1, 1, -1) it is 3 mu + lambda = -3, which gives the printed P, Q and answer"
+ },
+ "pages": {
+  "jeemain-2024-02-01-s1-mat-q61": 18,
+  "jeemain-2024-02-01-s1-mat-q62": 18,
+  "jeemain-2024-02-01-s1-mat-q63": 19,
+  "jeemain-2024-02-01-s1-mat-q64": 19,
+  "jeemain-2024-02-01-s1-mat-q65": 20,
+  "jeemain-2024-02-01-s1-mat-q66": 20,
+  "jeemain-2024-02-01-s1-mat-q67": 21,
+  "jeemain-2024-02-01-s1-mat-q68": 21,
+  "jeemain-2024-02-01-s1-mat-q69": 22,
+  "jeemain-2024-02-01-s1-mat-q70": 22,
+  "jeemain-2024-02-01-s1-mat-q71": 23,
+  "jeemain-2024-02-01-s1-mat-q72": 24,
+  "jeemain-2024-02-01-s1-mat-q73": 24,
+  "jeemain-2024-02-01-s1-mat-q74": 25,
+  "jeemain-2024-02-01-s1-mat-q75": 25,
+  "jeemain-2024-02-01-s1-mat-q76": 25,
+  "jeemain-2024-02-01-s1-mat-q77": 26,
+  "jeemain-2024-02-01-s1-mat-q78": 27,
+  "jeemain-2024-02-01-s1-mat-q79": 27,
+  "jeemain-2024-02-01-s1-mat-q80": 28,
+  "jeemain-2024-02-01-s1-mat-q81": 29,
+  "jeemain-2024-02-01-s1-mat-q82": 30,
+  "jeemain-2024-02-01-s1-mat-q83": 30,
+  "jeemain-2024-02-01-s1-mat-q84": 31,
+  "jeemain-2024-02-01-s1-mat-q85": 31,
+  "jeemain-2024-02-01-s1-mat-q86": 31,
+  "jeemain-2024-02-01-s1-mat-q87": 32,
+  "jeemain-2024-02-01-s1-mat-q88": 33,
+  "jeemain-2024-02-01-s1-mat-q89": 33,
+  "jeemain-2024-02-01-s1-mat-q90": 34
+ }
+}

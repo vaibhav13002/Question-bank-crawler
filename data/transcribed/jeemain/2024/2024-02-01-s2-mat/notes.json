@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2024-02-01-s2-mat-q78": "Source writes 'LHS ≥ 12' in the working; the left side is at most 12 (its value at cos x = 1), which is the point of the argument. Answer unchanged.",
+  "jeemain-2024-02-01-s2-mat-q80": "Bonus: no function satisfies f(0) = 2, f'(x) = αf(x) + 3 and lim f(x) = 1 as x → −∞ (it forces α = −3, for which the limit is not 1, or f ≡ 2), so the question has no valid answer.",
+  "jeemain-2024-02-01-s2-mat-q84": "Source's working labels the zero-intersection term 'Even lines C2', but the parallel lines are the odd-numbered ones (10C2 pairs, no intersections). Answer unchanged."
+ },
+ "pages": {
+  "jeemain-2024-02-01-s2-mat-q61": 16,
+  "jeemain-2024-02-01-s2-mat-q62": 17,
+  "jeemain-2024-02-01-s2-mat-q63": 17,
+  "jeemain-2024-02-01-s2-mat-q64": 18,
+  "jeemain-2024-02-01-s2-mat-q65": 18,
+  "jeemain-2024-02-01-s2-mat-q66": 19,
+  "jeemain-2024-02-01-s2-mat-q67": 19,
+  "jeemain-2024-02-01-s2-mat-q68": 20,
+  "jeemain-2024-02-01-s2-mat-q69": 20,
+  "jeemain-2024-02-01-s2-mat-q70": 21,
+  "jeemain-2024-02-01-s2-mat-q71": 21,
+  "jeemain-2024-02-01-s2-mat-q72": 22,
+  "jeemain-2024-02-01-s2-mat-q73": 23,
+  "jeemain-2024-02-01-s2-mat-q74": 24,
+  "jeemain-2024-02-01-s2-mat-q75": 24,
+  "jeemain-2024-02-01-s2-mat-q76": 24,
+  "jeemain-2024-02-01-s2-mat-q77": 25,
+  "jeemain-2024-02-01-s2-mat-q78": 26,
+  "jeemain-2024-02-01-s2-mat-q79": 26,
+  "jeemain-2024-02-01-s2-mat-q80": 27,
+  "jeemain-2024-02-01-s2-mat-q81": 27,
+  "jeemain-2024-02-01-s2-mat-q82": 28,
+  "jeemain-2024-02-01-s2-mat-q83": 28,
+  "jeemain-2024-02-01-s2-mat-q84": 29,
+  "jeemain-2024-02-01-s2-mat-q85": 29,
+  "jeemain-2024-02-01-s2-mat-q86": 30,
+  "jeemain-2024-02-01-s2-mat-q87": 30,
+  "jeemain-2024-02-01-s2-mat-q88": 30,
+  "jeemain-2024-02-01-s2-mat-q89": 31,
+  "jeemain-2024-02-01-s2-mat-q90": 31
+ }
+}

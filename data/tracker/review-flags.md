@@ -4,7 +4,7 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-125 flagged: 118 NEEDS_REVIEW, 0 DROPPED, 7 BONUS
+127 flagged: 118 NEEDS_REVIEW, 0 DROPPED, 9 BONUS
 
 ## NEEDS_REVIEW (118)
 
@@ -131,7 +131,7 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 15 Apr 2023 Shift 1 | Physics | [32](../transcribed/jeemain/2023/2023-04-15-s1-phy/preview.md) | 2 | Kinetic Theory | NTA's answer is (1), but Resonance's own answer is Bonus: the question does not say whether the average kinetic energy is the total or only the translational part, and the working gives 5/3 for the total and 1 for the translational part. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
 | 15 Apr 2023 Shift 1 | Physics | [60](../transcribed/jeemain/2023/2023-04-15-s1-phy/preview.md) | 13 | Mechanical Properties of Fluids | The question prints the surface tension as 0.0075 N/m, but the working (and the answer 1150 Pa) use 0.075 N/m. With 0.0075 the answer would be 1015 Pa. |
 
-## BONUS (7)
+## BONUS (9)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -141,6 +141,8 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 30 Jan 2024 Shift 2 | Maths | [78](../transcribed/jeemain/2024/2024-01-30-s2-mat/preview.md) | 28 | Binomial Theorem | Bonus: nCr + nC(r+1) = 2 forces n + 1 = 2, r = 0, but then nC(r+2) + nC(r+3) = 0 ≠ 2, so no such n exists. |
 | 30 Jan 2024 Shift 2 | Maths | [79](../transcribed/jeemain/2024/2024-01-30-s2-mat/preview.md) | 28 | Trigonometric Functions | Bonus: the identity gives tan α = −5 tan β (formally k = −5, option 2), which is impossible for α, β in (0, π/2). |
 | 31 Jan 2024 Shift 2 | Physics | [11](../transcribed/jeemain/2024/2024-01-31-s2-phy/preview.md) | 3 | Laws of Motion | Bonus: F1 − F2 = 2μmg cos30° = 5√3 N ≈ 8.66 N; none of the options (10, 5√3/2, 50√3, 25√3 N) matches. |
+| 1 Feb 2024 Shift 2 | Physics | [8](../transcribed/jeemain/2024/2024-02-01-s2-phy/preview.md) | 2 | Current Electricity | Bonus: the working gives the ammeter resistance as G/20, which is not among the options (200 G, G/199, 199 G, G/200); Career Point's answer is 'None of these'. |
+| 1 Feb 2024 Shift 2 | Maths | [80](../transcribed/jeemain/2024/2024-02-01-s2-mat/preview.md) | 27 | Differential Equations | Bonus: no function satisfies f(0) = 2, f'(x) = αf(x) + 3 and lim f(x) = 1 as x → −∞ (it forces α = −3, for which the limit is not 1, or f ≡ 2), so the question has no valid answer. |
 | 25 Jan 2023 Shift 2 | Maths | [73](../transcribed/jeemain/2023/2023-01-25-s2-mat/preview.md) | 7 | Continuity and Differentiability | The printed question is garbled: in the first branch the exponent \(\lambda/\|\cos x\|\) is typeset as a fraction beside (1 + \|cos x\|) instead of as a power, and the third branch \(\cot 6x / e^{\cot 4x}\) is worked in the solution as \(e^{\cot 6x/\cot 4x}\). Resonance marks it Bonus (while giving option 4, value 10). Printed as is. |
 | 1 Feb 2023 Shift 2 | Maths | [69](../transcribed/jeemain/2023/2023-02-01-s2-mat/preview.md) | 5 | Vector Algebra | Resonance marks this Bonus. The projection works out to -13/sqrt(35), which matches none of the options. All four options are listed as accepted. |
 | 1 Feb 2023 Shift 2 | Maths | [73](../transcribed/jeemain/2023/2023-02-01-s2-mat/preview.md) | 7 | Complex Numbers and Quadratic Equations | Both NTA and Resonance mark this Bonus; the working finds no option correct (the value is 0 or 1/(4b)). All four options are listed as accepted. |
