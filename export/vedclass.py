@@ -23,6 +23,9 @@ Rules:
 - NEEDS_REVIEW (imported switched off) when: that letter disagrees with the answer, the solution
   hedges ("intended", "typo", "closest option", ...), two options are the same, an option is empty,
   or the maths delimiters do not pair up. The reasons are in notes.json and the preview.
+- Flagged questions are then checked by solving them (`reviewset <year>` lists them in full); the
+  decisions go in data/tags/mhtcet/vedclass-<year>.review.json, {"<id>": {"verdict": "ok" | "answer" |
+  "keep", "answer": "C", "solution_ok": false, "reason": "..."}}, and `build` applies them (see apply_review).
 """
 
 import argparse
@@ -144,6 +147,26 @@ def merge(year: int) -> None:
           f"-> {tags_path(year).relative_to(ROOT)}")
 
 
+def reviewset(year: int) -> None:
+    """Writes the built year's flagged questions, in full, for checking."""
+    folder = WORK / str(year)
+    rows = [json.loads(l) for l in (folder / "questions.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+    notes = json.loads((folder / "notes.json").read_text(encoding="utf-8"))
+    out = [f"# MHT-CET {year}: flagged questions to check\n"]
+    for r in rows:
+        if r["status"] == "OK":
+            continue
+        qid = r["external_id"].rsplit("-", 1)[-1]
+        out.append(f"\n### {qid}\n{r['subject']} · {r['chapter']}\nFlagged: {'; '.join(notes.get(r['external_id'], []))}\n")
+        out.append(to_md(r["question"]))
+        for o in r["options"]:
+            out.append(f"({o['label']}) {to_md(o['body'])}")
+        out.append(f"Recorded answer: {r['answer'][0]}\nSource solution: {to_md(r['solution']) if r['solution'] else '(none)'}")
+    path = folder / "flagged.md"
+    path.write_text("\n".join(out), encoding="utf-8")
+    print(f"{path.relative_to(ROOT)}: {sum(r['status'] != 'OK' for r in rows)} questions")
+
+
 # ---------- step 2: build ----------
 
 def to_html(text: str | None, notes: list[str], where: str) -> str:
@@ -192,7 +215,7 @@ def figure(url: str, ext_id: str, n: int, folder: Path) -> str:
     return str(dest.relative_to(folder))
 
 
-def build_one(q: dict, no: int, year: int, chapter_id: str, folder: Path) -> tuple[dict, list[str]]:
+def build_one(q: dict, no: int, year: int, chapter_id: str, folder: Path, review: dict | None = None) -> tuple[dict, list[str]]:
     en, notes = q["en"], []
     ext_id = f"mhtcet-vedclass-{q['id']}"
     images: list[str] = []
@@ -241,11 +264,34 @@ def build_one(q: dict, no: int, year: int, chapter_id: str, folder: Path) -> tup
         "answer_key_source": KEY_SOURCE, "status": "NEEDS_REVIEW" if notes else "OK",
     }
     info = []
+    if review:
+        notes = apply_review(row, review, notes, info)
     if others:
         info.append(f"also listed for {', '.join(map(str, others))}")
     if subject != ("Maths" if q["page_subject"] == "Mathematics" else q["page_subject"]):
         info.append(f"filed under {q['page_subject']} on the site")
     return row, notes + [f"({i})" for i in info]
+
+
+def apply_review(row: dict, review: dict, notes: list[str], info: list[str]) -> list[str]:
+    """A checked flagged question (data/tags/mhtcet/vedclass-<year>.review.json):
+    ok = the recorded answer is right; answer = the right answer is another option (the source's solution is
+    kept only if it reaches that answer); keep = still unresolved, stays NEEDS_REVIEW."""
+    verdict, reason = review["verdict"], review["reason"]
+    if verdict == "keep":
+        return notes + [f"checked, unresolved: {reason}"]
+    if verdict == "answer":
+        old = row["answer"][0]
+        row["answer"] = [review["answer"]]
+        row["answer_key_source"] = "Vedclass answer, corrected on review (third-party)"
+        info.append(f"answer corrected from ({old}) to ({review['answer']}): {reason}")
+        if not review.get("solution_ok"):
+            row["solution"] = None
+            info.append("the source's solution was removed because it argues the old answer")
+    else:
+        info.append(f"checked: {reason} (was flagged: {'; '.join(notes)})")
+    row["status"] = "OK"
+    return []
 
 
 def to_md(fragment: str) -> str:
@@ -300,6 +346,8 @@ def write_preview(folder: Path, year: int, rows: list[dict], notes: dict[str, li
 
 def build(year: int) -> None:
     qs, tags = of_year(questions(), year), load_tags(year)
+    review_file = TAGS / f"vedclass-{year}.review.json"
+    reviews = json.loads(review_file.read_text()) if review_file.exists() else {}
     folder = WORK / str(year)
     if folder.exists():
         shutil.rmtree(folder)
@@ -309,7 +357,7 @@ def build(year: int) -> None:
         cid = tags.get(str(q["id"]))
         if not cid:
             continue
-        row, why = build_one(q, no, year, cid, folder)
+        row, why = build_one(q, no, year, cid, folder, reviews.get(str(q["id"])))
         rows.append(row)
         if why:
             notes[row["external_id"]] = why
@@ -347,14 +395,14 @@ def release(year: int) -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["tagset", "merge", "build", "release"])
+    ap.add_argument("cmd", choices=["tagset", "merge", "build", "reviewset", "release"])
     ap.add_argument("year", type=int)
     ap.add_argument("--pages", type=int, nargs="+", help="tagset: only these site pages (sample)")
     a = ap.parse_args()
     if a.cmd == "tagset":
         tagset(a.year, a.pages)
     else:
-        {"merge": merge, "build": build, "release": release}[a.cmd](a.year)
+        {"merge": merge, "build": build, "reviewset": reviewset, "release": release}[a.cmd](a.year)
 
 
 if __name__ == "__main__":

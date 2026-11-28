@@ -1,0 +1,194 @@
+{
+ "281096": {
+  "verdict": "keep",
+  "reason": "Options A and C are both 125 J (correct value), so the choice between them is ambiguous."
+ },
+ "281285": {
+  "verdict": "ok",
+  "reason": "0.70/2.44 = 0.287 m, so 0.286 m (option C) is the intended answer; the difference is rounding."
+ },
+ "281177": {
+  "verdict": "ok",
+  "reason": "W = -2.303 x 2 x 8.314 x 300 x 3 = -34.46 kJ, option C."
+ },
+ "281451": {
+  "verdict": "keep",
+  "reason": "k = 0.693/100 s = 6.93e-3 s^-1; no option has this value."
+ },
+ "281530": {
+  "verdict": "ok",
+  "reason": "CN- is the strongest field ligand in the spectrochemical series."
+ },
+ "281532": {
+  "verdict": "ok",
+  "reason": "Br- is the weakest field ligand among Br-, OH-, en and H2O."
+ },
+ "281534": {
+  "verdict": "ok",
+  "reason": "Spectrochemical order is C2O4^2- < H2O < EDTA4- < en, option C."
+ },
+ "281758": {
+  "verdict": "keep",
+  "reason": "The question stem is garbled (shows nylon-6, a condensation polymer) and Teflon, polyacrylonitrile and LDP are all addition polymers, so the choice is ambiguous."
+ },
+ "282120": {
+  "verdict": "ok",
+  "reason": "B^-1 = C^-1 A = (1/6)[[3,0],[-1,2]], option B."
+ },
+ "281919": {
+  "verdict": "answer",
+  "answer": "B",
+  "solution_ok": false,
+  "reason": "Writing the statement with only and/or gives (~p v q) v (q ^ ~p) = ~p v q, whose dual is ~p ^ q, which equals (p->q) ^ ~(q->p), option B; option D reduces to p v ~q."
+ },
+ "282205": {
+  "verdict": "keep",
+  "reason": "The denominator as printed does not simplify to give any of the options (the question appears garbled), so the answer cannot be settled."
+ },
+ "281984": {
+  "verdict": "keep",
+  "reason": "The centre is (2,-1) but the radius is 3.6 (r^2 = 12.96), so no option is correct."
+ },
+ "282012": {
+  "verdict": "answer",
+  "answer": "A",
+  "solution_ok": false,
+  "reason": "Inverse ~p->~(q->r), converse ~(q->r)->~p = ~q v r v ~p, dual ~q ^ r ^ ~p, which equals ~[p v (r->q)], option A."
+ },
+ "282014": {
+  "verdict": "answer",
+  "answer": "B",
+  "solution_ok": false,
+  "reason": "Writing the statement with only and/or gives ~p v q, whose dual is ~p ^ q, equal to (p->q) ^ ~(q->p), option B; option D reduces to p v ~q."
+ },
+ "282322": {
+  "verdict": "keep",
+  "reason": "The numerator tends to 24 at x=0 while the denominator tends to 0, so the limit does not exist and no option is correct as printed."
+ },
+ "282044": {
+  "verdict": "ok",
+  "reason": "A and B are tautologies and C and D are contradictions, option B; the duplicated options C and D are both wrong so B is unique."
+ },
+ "282335": {
+  "verdict": "ok",
+  "reason": "b = 1 + a^2 gives a^6 - b^3 = -1 - 3a^2 - 3a^4 = -1 - 3a^2 b, option C."
+ },
+ "282361": {
+  "verdict": "ok",
+  "reason": "Differentiating gives dy/dx = y/x - sqrt(y^2/x^2 - 1), so K = y/x, option D."
+ },
+ "282097": {
+  "verdict": "ok",
+  "reason": "B = 60 deg, sin C = (sin 60)(sqrt2/sqrt3) = 1/sqrt2 so C = 45 deg and A = 75 deg."
+ },
+ "282483": {
+  "verdict": "ok",
+  "reason": "y = ax^2 + b gives y'' = 2a and y' = 2ax, so x y'' - y' = 0, option B."
+ },
+ "282574": {
+  "verdict": "keep",
+  "reason": "Options A and D are identical and both correct (x + y + 1 = c e^y), so the choice is ambiguous."
+ },
+ "282577": {
+  "verdict": "keep",
+  "reason": "Options A and C are identical and both give the correct integrating factor e^(tan^-1 t), so the choice is ambiguous."
+ },
+ "282593": {
+  "verdict": "ok",
+  "reason": "y = ax^2 + b gives x y'' - y' = 0, option B; the duplicated options A and D are both different."
+ },
+ "282627": {
+  "verdict": "keep",
+  "reason": "The foot is (2,-3,-6) but options A and B are identical, so the choice is ambiguous."
+ },
+ "282708": {
+  "verdict": "keep",
+  "reason": "Variance is 0.6 so the standard deviation is 0.775; no option equals this."
+ },
+ "280209": {
+  "verdict": "keep",
+  "reason": "Percentage error in volume is 2(0.005/2)+0.1/5 = 2.5% (or 3% with the radius error 0.01); neither is an option."
+ },
+ "280215": {
+  "verdict": "ok",
+  "reason": "Sum error 7/490 = 1.43% and difference error 7/210 = 3.33%; option A (printed 43%) is the intended 1.43%, 3.33%."
+ },
+ "280233": {
+  "verdict": "keep",
+  "reason": "The data give an error of 2.5% in length and l = 4 cm, but no option states 2.5%, so the option 5% and 4 cm is inconsistent."
+ },
+ "280248": {
+  "verdict": "keep",
+  "reason": "The cone angle is not given, so the height cannot be determined."
+ },
+ "280639": {
+  "verdict": "keep",
+  "reason": "The p.d. across C2 is C1V/(C1+C2) but options B and D are identical, so the choice is ambiguous."
+ },
+ "280310": {
+  "verdict": "ok",
+  "reason": "Three spheres have centres on the axis (3 x 2/5) and two touch it with centres at distance r (2 x 7/5), total 4 mr^2, option C."
+ },
+ "280325": {
+  "verdict": "keep",
+  "reason": "With the stated data v_P = v_e sqrt2/3, giving x = 1/2, which is not an option; the printed expression seems garbled."
+ },
+ "280330": {
+  "verdict": "keep",
+  "reason": "The answer sqrt(2g/5R) appears as both options B and C, so the choice is ambiguous."
+ },
+ "280390": {
+  "verdict": "keep",
+  "reason": "R1/R2 = (T2/T1)^2 appears as both options C and D, so the choice is ambiguous."
+ },
+ "280392": {
+  "verdict": "keep",
+  "reason": "R1 = R2/3 gives V1/V2 = 1/27, which is not an option; 27 is the inverse ratio."
+ },
+ "280403": {
+  "verdict": "keep",
+  "reason": "Radius ratio r_A/r_B = 1/4 gives mass ratio 1/64, which is not an option; 64 is the inverse ratio."
+ },
+ "280755": {
+  "verdict": "answer",
+  "answer": "C",
+  "solution_ok": false,
+  "reason": "From the figure A is joined to the right end of 3H and M (end of 1H) is joined to B, so 1H, 2H, 3H and 4H are all in parallel: 1/L = 1 + 1/2 + 1/3 + 1/4 = 25/12, L = 12/25 H."
+ },
+ "280437": {
+  "verdict": "keep",
+  "reason": "P3 = (P/3)/243 = P/729, which is not an option."
+ },
+ "280440": {
+  "verdict": "keep",
+  "reason": "Delta U = PV/(gamma-1) appears as both options A and C, so the choice is ambiguous."
+ },
+ "280812": {
+  "verdict": "keep",
+  "reason": "P = (50 x 0.6/2) cos 60 = 7.5 W, which is not an option."
+ },
+ "280870": {
+  "verdict": "keep",
+  "reason": "I = I0 cos^2(60 deg) = I0/4 = X/3, which is not an option."
+ },
+ "280527": {
+  "verdict": "keep",
+  "reason": "For the first overtone the new beats are 33 Hz, not in the options; 17 arises only by using fundamentals."
+ },
+ "280534": {
+  "verdict": "keep",
+  "reason": "Beat frequency vL1/(2L(L+L1)) appears as both options C and D, so the choice is ambiguous."
+ },
+ "280898": {
+  "verdict": "keep",
+  "reason": "V_alpha/V_p = 1/8, which is not an option; 8 is the inverse ratio."
+ },
+ "280945": {
+  "verdict": "keep",
+  "reason": "Y = (AB)' + (B+C)' but options A and C are identical, so the choice is ambiguous."
+ },
+ "280946": {
+  "verdict": "ok",
+  "reason": "NOR gives 1 for inputs 0,0 and 0 for inputs 1,0."
+ }
+}
