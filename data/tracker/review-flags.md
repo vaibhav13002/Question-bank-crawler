@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-56 flagged: 44 NEEDS_REVIEW, 9 DROPPED, 3 BONUS
+63 flagged: 51 NEEDS_REVIEW, 9 DROPPED, 3 BONUS
 
-## NEEDS_REVIEW (44)
+## NEEDS_REVIEW (51)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -56,6 +56,13 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 29 Jan 2025 Shift 2 | Physics | [27](../transcribed/jeemain/2025/2025-01-29-s2-phy/preview.md) | 2 | Thermodynamics | Own working: \|dV/dP\| = V/P (isothermal) > V/(γP) (adiabatic), so A true and R explains it, giving option 2, not NTA's option 3. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2)) |
 | 29 Jan 2025 Shift 2 | Physics | [50](../transcribed/jeemain/2025/2025-01-29-s2-phy/preview.md) | 12 | Units and Measurement | Own working: percentage error = 5 + 2 + 0.5 + 0.2 = 7.7%, so x/1000 = 7.7 gives x = 7700; NTA's 77 matches only the fractional error 0.077 = x/1000. (key: NTA answer as quoted by Resonance (Resonance's own answer: 7700)) |
 | 2 Apr 2025 Shift 1 | Maths | [22](../transcribed/jeemain/2025/2025-04-02-s1-mat/preview.md) | 12 | Probability | Own working gives 2477: increasing G.P. triples (kp², kpq, kq²) with kq² ≤ 40 number 10 + 4 + 4 + 2 + 2 + 4 + 2 = 28; 28/C(40,3) = 28/9880 = 7/2470, so m + n = 2477, not NTA's 4949. (key: NTA answer as quoted by Resonance (Resonance's own answer: 2477)) |
+| 3 Apr 2025 Shift 1 | Physics | [31](../transcribed/jeemain/2025/2025-04-03-s1-phy/preview.md) | 10 | Thermodynamics | Career Point: 'None option matches'. Checked: spring compressed by L1 − L0 from natural length, so spring energy is k(L1 − L0)^4/4, not k(L1^4 − L0^4)/4; no option is exactly right. Option (1) is the evidently intended one and is stored; confirm against NTA's final key. |
+| 3 Apr 2025 Shift 1 | Physics | [45](../transcribed/jeemain/2025/2025-04-03-s1-phy/preview.md) | 13 | Current Electricity | Career Point: 'None matches the options'. Checked: R = ρL/A = 10 Ω, two halves of 5 Ω in parallel give 2.5 Ω, which is not an option; no answer stored. Likely dropped/bonus by NTA; confirm against NTA's final key. |
+| 3 Apr 2025 Shift 1 | Chemistry | [51](../transcribed/jeemain/2025/2025-04-03-s1-che/preview.md) | 2 | Equilibrium | Source key (4). My working: a catalyst (homogeneous or not) speeds forward and backward reactions equally and does not change the equilibrium composition, so Statement II is false and the answer would be (2). |
+| 3 Apr 2025 Shift 1 | Chemistry | [62](../transcribed/jeemain/2025/2025-04-03-s1-che/preview.md) | 5 | Equilibrium | Source key (3). My working: at constant P the volume grows, all concentrations fall; the forward shift only partly offsets this. With [PCl3]=[Cl2]=x, Kc=x²/[PCl5], so x falls too (p_PCl3 = Kp(1−α)/α falls as α rises). [Cl2] decreases, so answer would be (2). |
+| 3 Apr 2025 Shift 2 | Maths | [25](../transcribed/jeemain/2025/2025-04-03-s2-mat/preview.md) | 11 | Matrices | Own working: lambda = 3, B = -A^{-1}, \|3B + I\| = \|A^{-1}\| \|A - 3I\| = (-1)(38) = -38, which differs from NTA's 38. (key: NTA answer as quoted by Resonance (Resonance's own answer: -38)) |
+| 4 Apr 2025 Shift 1 | Physics | [45](../transcribed/jeemain/2025/2025-04-04-s1-phy/preview.md) | 8 | Waves | NTA's answer is (4), which treats CO2 as a general polyatomic gas (gamma = 4/3). Own working: v = sqrt(gamma P/rho); He 5/3, CH4 (nonlinear) 4/3, CO2 rigid linear f = 5 gives 7/5, i.e. option (1), agreeing with Resonance. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 1)) |
+| 4 Apr 2025 Shift 1 | Physics | [50](../transcribed/jeemain/2025/2025-04-04-s1-phy/preview.md) | 11 | System of Particles and Rotational Motion | NTA's answer is 4. Own working: v^2 = 2gh/(1 + k^2/r^2); v_ring/v_sphere = sqrt((7/5)/2) = sqrt(3.5/5), so x = 3.5 (or 50/7 for the inverse ratio); neither gives 4. (key: NTA answer as quoted by Resonance (Resonance's own answer: 7/2)) |
 
 ## DROPPED (9)
 

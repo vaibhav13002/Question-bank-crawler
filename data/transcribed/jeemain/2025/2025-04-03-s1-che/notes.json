@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2025-04-03-s1-che-q51": "Source key (4). My working: a catalyst (homogeneous or not) speeds forward and backward reactions equally and does not change the equilibrium composition, so Statement II is false and the answer would be (2).",
+  "jeemain-2025-04-03-s1-che-q59": "Solution corrected: source wrote the exponents with the 8 on the wrong side and (1/40 − 1/10); fixed the working to [A]0 = 8[B]0.",
+  "jeemain-2025-04-03-s1-che-q62": "Source key (3). My working: at constant P the volume grows, all concentrations fall; the forward shift only partly offsets this. With [PCl3]=[Cl2]=x, Kc=x²/[PCl5], so x falls too (p_PCl3 = Kp(1−α)/α falls as α rises). [Cl2] decreases, so answer would be (2).",
+  "jeemain-2025-04-03-s1-che-q65": "Solution corrected: the source labels the drawn structure (which is L-fructose) as D-fructose; reworded the explanation.",
+  "jeemain-2025-04-03-s1-che-q69": "Solution corrected: source says removing an electron is 'always exothermic'; it is endothermic (Statement B).",
+  "jeemain-2025-04-03-s1-che-q71": "Solution corrected: source printed Q72's solution under this question; wrote the % carbon calculation.",
+  "jeemain-2025-04-03-s1-che-q72": "Solution corrected: source printed this solution under Q71 (solutions shifted by one); moved here.",
+  "jeemain-2025-04-03-s1-che-q73": "Solution corrected: source printed this solution under Q72 (solutions shifted by one); moved here and wrote its cycle diagram as text.",
+  "jeemain-2025-04-03-s1-che-q75": "Solution corrected: source arithmetic gave 108.6; 0.42/86 × 22400 = 109.4. Key range 108-109 kept as printed."
+ },
+ "pages": {
+  "jeemain-2025-04-03-s1-che-q51": 2,
+  "jeemain-2025-04-03-s1-che-q52": 2,
+  "jeemain-2025-04-03-s1-che-q53": 2,
+  "jeemain-2025-04-03-s1-che-q54": 2,
+  "jeemain-2025-04-03-s1-che-q55": 3,
+  "jeemain-2025-04-03-s1-che-q56": 3,
+  "jeemain-2025-04-03-s1-che-q57": 3,
+  "jeemain-2025-04-03-s1-che-q58": 3,
+  "jeemain-2025-04-03-s1-che-q59": 3,
+  "jeemain-2025-04-03-s1-che-q60": 4,
+  "jeemain-2025-04-03-s1-che-q61": 4,
+  "jeemain-2025-04-03-s1-che-q62": 5,
+  "jeemain-2025-04-03-s1-che-q63": 5,
+  "jeemain-2025-04-03-s1-che-q64": 5,
+  "jeemain-2025-04-03-s1-che-q65": 5,
+  "jeemain-2025-04-03-s1-che-q66": 6,
+  "jeemain-2025-04-03-s1-che-q67": 6,
+  "jeemain-2025-04-03-s1-che-q68": 6,
+  "jeemain-2025-04-03-s1-che-q69": 7,
+  "jeemain-2025-04-03-s1-che-q70": 7,
+  "jeemain-2025-04-03-s1-che-q71": 7,
+  "jeemain-2025-04-03-s1-che-q72": 7,
+  "jeemain-2025-04-03-s1-che-q73": 7,
+  "jeemain-2025-04-03-s1-che-q74": 8,
+  "jeemain-2025-04-03-s1-che-q75": 8
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "notes": {
+  "jeemain-2025-04-03-s1-mat-q6": "Solution corrected: source solves the distance equation as 6 + 27/2 = p/2, giving p = 39; correct value is p = 15 (does not affect the answer)."
+ },
+ "pages": {
+  "jeemain-2025-04-03-s1-mat-q1": 2,
+  "jeemain-2025-04-03-s1-mat-q2": 3,
+  "jeemain-2025-04-03-s1-mat-q3": 3,
+  "jeemain-2025-04-03-s1-mat-q4": 4,
+  "jeemain-2025-04-03-s1-mat-q5": 5,
+  "jeemain-2025-04-03-s1-mat-q6": 5,
+  "jeemain-2025-04-03-s1-mat-q7": 6,
+  "jeemain-2025-04-03-s1-mat-q8": 6,
+  "jeemain-2025-04-03-s1-mat-q9": 6,
+  "jeemain-2025-04-03-s1-mat-q10": 8,
+  "jeemain-2025-04-03-s1-mat-q11": 8,
+  "jeemain-2025-04-03-s1-mat-q12": 9,
+  "jeemain-2025-04-03-s1-mat-q13": 10,
+  "jeemain-2025-04-03-s1-mat-q14": 10,
+  "jeemain-2025-04-03-s1-mat-q15": 11,
+  "jeemain-2025-04-03-s1-mat-q16": 11,
+  "jeemain-2025-04-03-s1-mat-q17": 12,
+  "jeemain-2025-04-03-s1-mat-q18": 12,
+  "jeemain-2025-04-03-s1-mat-q19": 13,
+  "jeemain-2025-04-03-s1-mat-q20": 13,
+  "jeemain-2025-04-03-s1-mat-q21": 13,
+  "jeemain-2025-04-03-s1-mat-q22": 14,
+  "jeemain-2025-04-03-s1-mat-q23": 15,
+  "jeemain-2025-04-03-s1-mat-q24": 15,
+  "jeemain-2025-04-03-s1-mat-q25": 16
+ }
+}

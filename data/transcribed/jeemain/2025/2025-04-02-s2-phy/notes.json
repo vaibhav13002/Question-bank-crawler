@@ -1,0 +1,34 @@
+{
+ "notes": {
+  "jeemain-2025-04-02-s2-phy-q27": "Solution corrected: source wrote Q as a double-barred A.B times (A-bar + B-bar); Q is the NOR of the inverted NAND output and the OR output.",
+  "jeemain-2025-04-02-s2-phy-q46": "Solution corrected: source's last line read approximately 6 × 10^10 J; GMm/(2(R+h)) evaluates to 3 × 10^10 J, matching Ans. 3.",
+  "jeemain-2025-04-02-s2-phy-q49": "Solution corrected: source wrote the extensions as (l − 1.4) and (l − 1.56); extension is (stretched length − original length)."
+ },
+ "pages": {
+  "jeemain-2025-04-02-s2-phy-q26": 2,
+  "jeemain-2025-04-02-s2-phy-q27": 2,
+  "jeemain-2025-04-02-s2-phy-q28": 2,
+  "jeemain-2025-04-02-s2-phy-q29": 2,
+  "jeemain-2025-04-02-s2-phy-q30": 3,
+  "jeemain-2025-04-02-s2-phy-q31": 3,
+  "jeemain-2025-04-02-s2-phy-q32": 3,
+  "jeemain-2025-04-02-s2-phy-q33": 3,
+  "jeemain-2025-04-02-s2-phy-q34": 4,
+  "jeemain-2025-04-02-s2-phy-q35": 4,
+  "jeemain-2025-04-02-s2-phy-q36": 4,
+  "jeemain-2025-04-02-s2-phy-q37": 5,
+  "jeemain-2025-04-02-s2-phy-q38": 5,
+  "jeemain-2025-04-02-s2-phy-q39": 5,
+  "jeemain-2025-04-02-s2-phy-q40": 5,
+  "jeemain-2025-04-02-s2-phy-q41": 6,
+  "jeemain-2025-04-02-s2-phy-q42": 6,
+  "jeemain-2025-04-02-s2-phy-q43": 6,
+  "jeemain-2025-04-02-s2-phy-q44": 7,
+  "jeemain-2025-04-02-s2-phy-q45": 7,
+  "jeemain-2025-04-02-s2-phy-q46": 7,
+  "jeemain-2025-04-02-s2-phy-q47": 7,
+  "jeemain-2025-04-02-s2-phy-q48": 8,
+  "jeemain-2025-04-02-s2-phy-q49": 8,
+  "jeemain-2025-04-02-s2-phy-q50": 8
+ }
+}

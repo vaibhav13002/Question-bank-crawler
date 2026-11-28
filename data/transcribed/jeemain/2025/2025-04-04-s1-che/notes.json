@@ -1,0 +1,35 @@
+{
+ "notes": {
+  "jeemain-2025-04-04-s1-che-q51": "Checked: on charging, PbSO4 (+2) is reduced to Pb (0) at the lead electrode (the anode of the cell) and oxidised to PbO2 (+4) at the PbO2 electrode (the cathode of the cell).",
+  "jeemain-2025-04-04-s1-che-q55": "Checked: source prints [CrCl(ox)2]3- (charge impossible); read as [CrCl2(ox)2]3-: fac/mer = 2, trans + cis pair of enantiomers = 3.",
+  "jeemain-2025-04-04-s1-che-q65": "Checked: Mn2+ is high-spin d5 with weak-field SCN-, so CFSE = 0 and 5 unpaired electrons (about 5.9 B.M.).",
+  "jeemain-2025-04-04-s1-che-q75": "Checked: at pH 6, C = [H+]^2/Ka = 10^-12/(4 x 10^-10) = 2.5 x 10^-3 M = 25 x 10^-4 M."
+ },
+ "pages": {
+  "jeemain-2025-04-04-s1-che-q51": 2,
+  "jeemain-2025-04-04-s1-che-q52": 2,
+  "jeemain-2025-04-04-s1-che-q53": 2,
+  "jeemain-2025-04-04-s1-che-q54": 2,
+  "jeemain-2025-04-04-s1-che-q55": 2,
+  "jeemain-2025-04-04-s1-che-q56": 2,
+  "jeemain-2025-04-04-s1-che-q57": 3,
+  "jeemain-2025-04-04-s1-che-q58": 3,
+  "jeemain-2025-04-04-s1-che-q59": 3,
+  "jeemain-2025-04-04-s1-che-q60": 3,
+  "jeemain-2025-04-04-s1-che-q61": 4,
+  "jeemain-2025-04-04-s1-che-q62": 4,
+  "jeemain-2025-04-04-s1-che-q63": 4,
+  "jeemain-2025-04-04-s1-che-q64": 4,
+  "jeemain-2025-04-04-s1-che-q65": 4,
+  "jeemain-2025-04-04-s1-che-q66": 5,
+  "jeemain-2025-04-04-s1-che-q67": 5,
+  "jeemain-2025-04-04-s1-che-q68": 5,
+  "jeemain-2025-04-04-s1-che-q69": 5,
+  "jeemain-2025-04-04-s1-che-q70": 6,
+  "jeemain-2025-04-04-s1-che-q71": 6,
+  "jeemain-2025-04-04-s1-che-q72": 6,
+  "jeemain-2025-04-04-s1-che-q73": 6,
+  "jeemain-2025-04-04-s1-che-q74": 7,
+  "jeemain-2025-04-04-s1-che-q75": 7
+ }
+}

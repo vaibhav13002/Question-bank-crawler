@@ -1,0 +1,35 @@
+{
+ "notes": {
+  "jeemain-2025-04-04-s1-phy-q32": "Solution corrected: garbled velocity/acceleration lines rewritten and sign of −ω²r restored",
+  "jeemain-2025-04-04-s1-phy-q39": "Checked: Assertion as printed omits 'infinity is'; escape KE = mgR, so A is false and R true",
+  "jeemain-2025-04-04-s1-phy-q45": "NTA's answer is (4), which treats CO2 as a general polyatomic gas (gamma = 4/3). Own working: v = sqrt(gamma P/rho); He 5/3, CH4 (nonlinear) 4/3, CO2 rigid linear f = 5 gives 7/5, i.e. option (1), agreeing with Resonance.",
+  "jeemain-2025-04-04-s1-phy-q50": "NTA's answer is 4. Own working: v^2 = 2gh/(1 + k^2/r^2); v_ring/v_sphere = sqrt((7/5)/2) = sqrt(3.5/5), so x = 3.5 (or 50/7 for the inverse ratio); neither gives 4."
+ },
+ "pages": {
+  "jeemain-2025-04-04-s1-phy-q26": 2,
+  "jeemain-2025-04-04-s1-phy-q27": 2,
+  "jeemain-2025-04-04-s1-phy-q28": 2,
+  "jeemain-2025-04-04-s1-phy-q29": 3,
+  "jeemain-2025-04-04-s1-phy-q30": 3,
+  "jeemain-2025-04-04-s1-phy-q31": 3,
+  "jeemain-2025-04-04-s1-phy-q32": 4,
+  "jeemain-2025-04-04-s1-phy-q33": 4,
+  "jeemain-2025-04-04-s1-phy-q34": 4,
+  "jeemain-2025-04-04-s1-phy-q35": 5,
+  "jeemain-2025-04-04-s1-phy-q36": 5,
+  "jeemain-2025-04-04-s1-phy-q37": 6,
+  "jeemain-2025-04-04-s1-phy-q38": 6,
+  "jeemain-2025-04-04-s1-phy-q39": 7,
+  "jeemain-2025-04-04-s1-phy-q40": 7,
+  "jeemain-2025-04-04-s1-phy-q41": 8,
+  "jeemain-2025-04-04-s1-phy-q42": 8,
+  "jeemain-2025-04-04-s1-phy-q43": 8,
+  "jeemain-2025-04-04-s1-phy-q44": 8,
+  "jeemain-2025-04-04-s1-phy-q45": 8,
+  "jeemain-2025-04-04-s1-phy-q46": 10,
+  "jeemain-2025-04-04-s1-phy-q47": 10,
+  "jeemain-2025-04-04-s1-phy-q48": 11,
+  "jeemain-2025-04-04-s1-phy-q49": 11,
+  "jeemain-2025-04-04-s1-phy-q50": 11
+ }
+}
