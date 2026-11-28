@@ -1,0 +1,34 @@
+{
+ "notes": {
+  "jeemain-2025-01-24-s1-phy-q30": "The source's working drops the factor m in the middle step (it should be (eE₀t)² under the root, not (eE₀t/m)²); the final line and the answer are right.",
+  "jeemain-2025-01-24-s1-phy-q41": "The source's working has wrong focal lengths (f₁ = 1/11 = 10 m; they should be 1/2.5 = 0.4 m and 1/2.6 ≈ 0.385 m). The relative decrease is (0.4 − 0.385)/0.4 ≈ 0.04, so the answer is right.",
+  "jeemain-2025-01-24-s1-phy-q48": "The text does not give the distance of q from the loop; the solution takes the flux through the whole square as q/6ε₀, i.e. q at distance a/2 from the centre (the figure's a/2 label is drawn along the edge). Shaded part = 5/8 of the square, so p = 48 on that reading."
+ },
+ "pages": {
+  "jeemain-2025-01-24-s1-phy-q26": 2,
+  "jeemain-2025-01-24-s1-phy-q27": 2,
+  "jeemain-2025-01-24-s1-phy-q28": 3,
+  "jeemain-2025-01-24-s1-phy-q29": 3,
+  "jeemain-2025-01-24-s1-phy-q30": 3,
+  "jeemain-2025-01-24-s1-phy-q31": 4,
+  "jeemain-2025-01-24-s1-phy-q32": 4,
+  "jeemain-2025-01-24-s1-phy-q33": 4,
+  "jeemain-2025-01-24-s1-phy-q34": 5,
+  "jeemain-2025-01-24-s1-phy-q35": 5,
+  "jeemain-2025-01-24-s1-phy-q36": 5,
+  "jeemain-2025-01-24-s1-phy-q37": 6,
+  "jeemain-2025-01-24-s1-phy-q38": 7,
+  "jeemain-2025-01-24-s1-phy-q39": 7,
+  "jeemain-2025-01-24-s1-phy-q40": 7,
+  "jeemain-2025-01-24-s1-phy-q41": 8,
+  "jeemain-2025-01-24-s1-phy-q42": 8,
+  "jeemain-2025-01-24-s1-phy-q43": 8,
+  "jeemain-2025-01-24-s1-phy-q44": 9,
+  "jeemain-2025-01-24-s1-phy-q45": 9,
+  "jeemain-2025-01-24-s1-phy-q46": 10,
+  "jeemain-2025-01-24-s1-phy-q47": 10,
+  "jeemain-2025-01-24-s1-phy-q48": 10,
+  "jeemain-2025-01-24-s1-phy-q49": 11,
+  "jeemain-2025-01-24-s1-phy-q50": 11
+ }
+}

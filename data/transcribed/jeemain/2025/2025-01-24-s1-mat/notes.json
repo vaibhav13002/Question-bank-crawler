@@ -1,0 +1,34 @@
+{
+ "notes": {
+  "jeemain-2025-01-24-s1-mat-q16": "The source's working is muddled at the end: it says n = 3 is not possible and writes (1+x)^14, but then uses ⁷C₄. With n = 3 the expansion is (1+x)^7, whose largest coefficient is ⁷C₃ = ⁷C₄ = 35, so the answer is right.",
+  "jeemain-2025-01-24-s1-mat-q20": "Resonance prints the answer as option 3 (90), but its own working gives 25 (option 2), and so does a check: S₂₀₂₅ = 2025/2026, 9p = 45, p = 5, a₂₀ − a₁₅ = 5p = 25. Option 2 is used; confirm against NTA's key.",
+  "jeemain-2025-01-24-s1-mat-q21": "The source's working has several slips (a missing factor 2 in the derivative step, dy/(y+6) and ln(y+3) for dy/(y+1) and ln(y+1), f(0) = −3/2 for +3/2, and a wrongly copied equation). The intended steps give y + 1 = c(x+2)³, f(0) = 3/2, c = 5/16 and f(2) = 19, so the answer is right."
+ },
+ "pages": {
+  "jeemain-2025-01-24-s1-mat-q1": 2,
+  "jeemain-2025-01-24-s1-mat-q2": 2,
+  "jeemain-2025-01-24-s1-mat-q3": 2,
+  "jeemain-2025-01-24-s1-mat-q4": 3,
+  "jeemain-2025-01-24-s1-mat-q5": 4,
+  "jeemain-2025-01-24-s1-mat-q6": 5,
+  "jeemain-2025-01-24-s1-mat-q7": 5,
+  "jeemain-2025-01-24-s1-mat-q8": 6,
+  "jeemain-2025-01-24-s1-mat-q9": 7,
+  "jeemain-2025-01-24-s1-mat-q10": 8,
+  "jeemain-2025-01-24-s1-mat-q11": 8,
+  "jeemain-2025-01-24-s1-mat-q12": 8,
+  "jeemain-2025-01-24-s1-mat-q13": 9,
+  "jeemain-2025-01-24-s1-mat-q14": 9,
+  "jeemain-2025-01-24-s1-mat-q15": 10,
+  "jeemain-2025-01-24-s1-mat-q16": 10,
+  "jeemain-2025-01-24-s1-mat-q17": 11,
+  "jeemain-2025-01-24-s1-mat-q18": 12,
+  "jeemain-2025-01-24-s1-mat-q19": 12,
+  "jeemain-2025-01-24-s1-mat-q20": 13,
+  "jeemain-2025-01-24-s1-mat-q21": 14,
+  "jeemain-2025-01-24-s1-mat-q22": 14,
+  "jeemain-2025-01-24-s1-mat-q23": 15,
+  "jeemain-2025-01-24-s1-mat-q24": 15,
+  "jeemain-2025-01-24-s1-mat-q25": 16
+ }
+}
