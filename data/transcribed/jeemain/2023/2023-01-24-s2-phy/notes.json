@@ -1,0 +1,37 @@
+{
+ "notes": {
+  "jeemain-2023-01-24-s2-phy-q1": "The question prints Q = 4i + 2j + mk, which gives (m + 2)^2 = 0, i.e. m = -2 (not an option). The key (option 2) and the working (4 - 4m + m^2 = 0) correspond to Q = 4i - 2j + mk, so a minus sign appears to be missing in the source."
+ },
+ "pages": {
+  "jeemain-2023-01-24-s2-phy-q1": 2,
+  "jeemain-2023-01-24-s2-phy-q2": 2,
+  "jeemain-2023-01-24-s2-phy-q3": 2,
+  "jeemain-2023-01-24-s2-phy-q4": 2,
+  "jeemain-2023-01-24-s2-phy-q5": 3,
+  "jeemain-2023-01-24-s2-phy-q6": 3,
+  "jeemain-2023-01-24-s2-phy-q7": 3,
+  "jeemain-2023-01-24-s2-phy-q8": 4,
+  "jeemain-2023-01-24-s2-phy-q9": 4,
+  "jeemain-2023-01-24-s2-phy-q10": 4,
+  "jeemain-2023-01-24-s2-phy-q11": 4,
+  "jeemain-2023-01-24-s2-phy-q12": 5,
+  "jeemain-2023-01-24-s2-phy-q13": 5,
+  "jeemain-2023-01-24-s2-phy-q14": 5,
+  "jeemain-2023-01-24-s2-phy-q15": 5,
+  "jeemain-2023-01-24-s2-phy-q16": 6,
+  "jeemain-2023-01-24-s2-phy-q17": 6,
+  "jeemain-2023-01-24-s2-phy-q18": 7,
+  "jeemain-2023-01-24-s2-phy-q19": 7,
+  "jeemain-2023-01-24-s2-phy-q20": 8,
+  "jeemain-2023-01-24-s2-phy-q21": 8,
+  "jeemain-2023-01-24-s2-phy-q22": 8,
+  "jeemain-2023-01-24-s2-phy-q23": 9,
+  "jeemain-2023-01-24-s2-phy-q24": 9,
+  "jeemain-2023-01-24-s2-phy-q25": 9,
+  "jeemain-2023-01-24-s2-phy-q26": 10,
+  "jeemain-2023-01-24-s2-phy-q27": 10,
+  "jeemain-2023-01-24-s2-phy-q28": 11,
+  "jeemain-2023-01-24-s2-phy-q29": 11,
+  "jeemain-2023-01-24-s2-phy-q30": 11
+ }
+}

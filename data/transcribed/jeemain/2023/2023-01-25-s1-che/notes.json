@@ -1,0 +1,43 @@
+{
+ "notes": {
+  "jeemain-2023-01-25-s1-che-q32": "Source prints \\(\\mathrm{Be^{3-}}\\) where \\(\\mathrm{Be^{3+}}\\) is meant (its working uses Z = 4); the answer is unaffected.",
+  "jeemain-2023-01-25-s1-che-q36": "Source prints \\(\\mathrm{Pb^{2-}}\\) and \\(\\mathrm{Al^{3-}}\\) where \\(\\mathrm{Pb^{2+}}\\) and \\(\\mathrm{Al^{3+}}\\) are meant; the answer is unaffected.",
+  "jeemain-2023-01-25-s1-che-q45": "Option (4) is printed as '(4) 1' in the source; the stray '1' is not part of the option.",
+  "jeemain-2023-01-25-s1-che-q50": "NTA's key is option 2; Resonance marks it Bonus. The working gives \\(\\mathrm{X_{1.5}Y_1}\\), which matches none of the options. NTA's answer kept.",
+  "jeemain-2023-01-25-s1-che-q52": "The graph's vertical axis is printed as \\(\\pi/C\\) (atm / g L<sup>−1</sup>) with slope 6 × 10<sup>−4</sup>, while the working treats it as a plot of \\(\\pi\\) against C (slope = RT/M); the key follows the working.",
+  "jeemain-2023-01-25-s1-che-q56": "The source's working lists \\(\\mathrm{Ni^{2+}}\\) (and other ions) rather than \\(\\mathrm{Ni^{3+}}\\); either way exactly two ions match, so the key 2 holds.",
+  "jeemain-2023-01-25-s1-che-q60": "The working's table lists some species that differ from the question (e.g. [Cu(CN)4] complexes); the question's own list gives 4 paramagnetic species, matching the key."
+ },
+ "pages": {
+  "jeemain-2023-01-25-s1-che-q31": 2,
+  "jeemain-2023-01-25-s1-che-q32": 2,
+  "jeemain-2023-01-25-s1-che-q33": 2,
+  "jeemain-2023-01-25-s1-che-q34": 3,
+  "jeemain-2023-01-25-s1-che-q35": 3,
+  "jeemain-2023-01-25-s1-che-q36": 3,
+  "jeemain-2023-01-25-s1-che-q37": 4,
+  "jeemain-2023-01-25-s1-che-q38": 4,
+  "jeemain-2023-01-25-s1-che-q39": 4,
+  "jeemain-2023-01-25-s1-che-q40": 4,
+  "jeemain-2023-01-25-s1-che-q41": 5,
+  "jeemain-2023-01-25-s1-che-q42": 5,
+  "jeemain-2023-01-25-s1-che-q43": 6,
+  "jeemain-2023-01-25-s1-che-q44": 6,
+  "jeemain-2023-01-25-s1-che-q45": 7,
+  "jeemain-2023-01-25-s1-che-q46": 7,
+  "jeemain-2023-01-25-s1-che-q47": 7,
+  "jeemain-2023-01-25-s1-che-q48": 8,
+  "jeemain-2023-01-25-s1-che-q49": 9,
+  "jeemain-2023-01-25-s1-che-q50": 9,
+  "jeemain-2023-01-25-s1-che-q51": 9,
+  "jeemain-2023-01-25-s1-che-q52": 10,
+  "jeemain-2023-01-25-s1-che-q53": 10,
+  "jeemain-2023-01-25-s1-che-q54": 11,
+  "jeemain-2023-01-25-s1-che-q55": 11,
+  "jeemain-2023-01-25-s1-che-q56": 11,
+  "jeemain-2023-01-25-s1-che-q57": 12,
+  "jeemain-2023-01-25-s1-che-q58": 12,
+  "jeemain-2023-01-25-s1-che-q59": 12,
+  "jeemain-2023-01-25-s1-che-q60": 13
+ }
+}

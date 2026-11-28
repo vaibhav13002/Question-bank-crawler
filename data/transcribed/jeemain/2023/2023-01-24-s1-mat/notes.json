@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2023-01-24-s1-mat-q63": "The source gives option (1) with the one-line justification 'both (S1) and (S2) are true'. For a general sample space an event of probability 0 (or 1) need not be empty (or the whole space), so the key may be disputed; check against NTA's official key.",
+  "jeemain-2023-01-24-s1-mat-q78": "Fourth and fifth lines of the printed working do not follow from the line before them; the final equivalence (P and Q equivalent) is correct.",
+  "jeemain-2023-01-24-s1-mat-q79": "The printed working ignores the condition 2a ≠ b and never examines transitivity. With that condition (2, 1) is in R but (1, 2) is not, so R does not look symmetric, which would make option (4) the answer; the source key is option (3). Check against NTA's official key.",
+  "jeemain-2023-01-24-s1-mat-q80": "The source key is option (3), 3/2, but its own working ends with u·w = 1, which is option (1). Check against NTA's official key."
+ },
+ "pages": {
+  "jeemain-2023-01-24-s1-mat-q61": 2,
+  "jeemain-2023-01-24-s1-mat-q62": 2,
+  "jeemain-2023-01-24-s1-mat-q63": 3,
+  "jeemain-2023-01-24-s1-mat-q64": 3,
+  "jeemain-2023-01-24-s1-mat-q65": 3,
+  "jeemain-2023-01-24-s1-mat-q66": 4,
+  "jeemain-2023-01-24-s1-mat-q67": 4,
+  "jeemain-2023-01-24-s1-mat-q68": 5,
+  "jeemain-2023-01-24-s1-mat-q69": 5,
+  "jeemain-2023-01-24-s1-mat-q70": 6,
+  "jeemain-2023-01-24-s1-mat-q71": 6,
+  "jeemain-2023-01-24-s1-mat-q72": 7,
+  "jeemain-2023-01-24-s1-mat-q73": 8,
+  "jeemain-2023-01-24-s1-mat-q74": 8,
+  "jeemain-2023-01-24-s1-mat-q75": 8,
+  "jeemain-2023-01-24-s1-mat-q76": 9,
+  "jeemain-2023-01-24-s1-mat-q77": 10,
+  "jeemain-2023-01-24-s1-mat-q78": 10,
+  "jeemain-2023-01-24-s1-mat-q79": 11,
+  "jeemain-2023-01-24-s1-mat-q80": 11,
+  "jeemain-2023-01-24-s1-mat-q81": 11,
+  "jeemain-2023-01-24-s1-mat-q82": 12,
+  "jeemain-2023-01-24-s1-mat-q83": 12,
+  "jeemain-2023-01-24-s1-mat-q84": 13,
+  "jeemain-2023-01-24-s1-mat-q85": 13,
+  "jeemain-2023-01-24-s1-mat-q86": 14,
+  "jeemain-2023-01-24-s1-mat-q87": 15,
+  "jeemain-2023-01-24-s1-mat-q88": 15,
+  "jeemain-2023-01-24-s1-mat-q89": 16,
+  "jeemain-2023-01-24-s1-mat-q90": 16
+ }
+}

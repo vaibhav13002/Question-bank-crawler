@@ -1,0 +1,41 @@
+{
+ "notes": {
+  "jeemain-2023-01-24-s2-mat-q74": "The question as printed breaks off after \"the distance of the point (2λ, λ, -λ)\": the plane it is measured from is missing. The solution measures the distance from the plane P2, which gives the keyed answer 3√6.",
+  "jeemain-2023-01-24-s2-mat-q80": "Option (1) is printed with 75/5 as the first entry, but the solution finds λ = 72/5 and keys option (1). The printed option is kept as it stands.",
+  "jeemain-2023-01-24-s2-mat-q87": "The printed working uses 10 balls in urn C (probability terms with denominator 10), while the question prints 4 black balls in urn C. Both readings give λ = 6, so the answer is unchanged.",
+  "jeemain-2023-01-24-s2-mat-q88": "The question as printed asks for \"the square of all possible values of λ\" (and lacks the word \"distance\"). The keyed answer 384 is the square of the sum of the values, (8√6)^2, as the solution computes; the sum of the squares would be 624.",
+  "jeemain-2023-01-24-s2-mat-q90": "The source prints no options for this question and keys \"(2)\", while its solution also ends at the value 2, so it is kept as a numeric question with answer 2. The working leaves out θ = 2π (which also satisfies the condition in [0, 2π]); counting it the sum would be 5/2."
+ },
+ "pages": {
+  "jeemain-2023-01-24-s2-mat-q61": 2,
+  "jeemain-2023-01-24-s2-mat-q62": 2,
+  "jeemain-2023-01-24-s2-mat-q63": 2,
+  "jeemain-2023-01-24-s2-mat-q64": 3,
+  "jeemain-2023-01-24-s2-mat-q65": 3,
+  "jeemain-2023-01-24-s2-mat-q66": 4,
+  "jeemain-2023-01-24-s2-mat-q67": 4,
+  "jeemain-2023-01-24-s2-mat-q68": 4,
+  "jeemain-2023-01-24-s2-mat-q69": 5,
+  "jeemain-2023-01-24-s2-mat-q70": 5,
+  "jeemain-2023-01-24-s2-mat-q71": 6,
+  "jeemain-2023-01-24-s2-mat-q72": 6,
+  "jeemain-2023-01-24-s2-mat-q73": 7,
+  "jeemain-2023-01-24-s2-mat-q74": 7,
+  "jeemain-2023-01-24-s2-mat-q75": 7,
+  "jeemain-2023-01-24-s2-mat-q76": 8,
+  "jeemain-2023-01-24-s2-mat-q77": 9,
+  "jeemain-2023-01-24-s2-mat-q78": 9,
+  "jeemain-2023-01-24-s2-mat-q79": 9,
+  "jeemain-2023-01-24-s2-mat-q80": 9,
+  "jeemain-2023-01-24-s2-mat-q81": 10,
+  "jeemain-2023-01-24-s2-mat-q82": 11,
+  "jeemain-2023-01-24-s2-mat-q83": 11,
+  "jeemain-2023-01-24-s2-mat-q84": 11,
+  "jeemain-2023-01-24-s2-mat-q85": 12,
+  "jeemain-2023-01-24-s2-mat-q86": 12,
+  "jeemain-2023-01-24-s2-mat-q87": 12,
+  "jeemain-2023-01-24-s2-mat-q88": 13,
+  "jeemain-2023-01-24-s2-mat-q89": 14,
+  "jeemain-2023-01-24-s2-mat-q90": 14
+ }
+}
