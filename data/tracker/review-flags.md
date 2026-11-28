@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-63 flagged: 51 NEEDS_REVIEW, 9 DROPPED, 3 BONUS
+67 flagged: 55 NEEDS_REVIEW, 9 DROPPED, 3 BONUS
 
-## NEEDS_REVIEW (51)
+## NEEDS_REVIEW (55)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -63,6 +63,10 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 3 Apr 2025 Shift 2 | Maths | [25](../transcribed/jeemain/2025/2025-04-03-s2-mat/preview.md) | 11 | Matrices | Own working: lambda = 3, B = -A^{-1}, \|3B + I\| = \|A^{-1}\| \|A - 3I\| = (-1)(38) = -38, which differs from NTA's 38. (key: NTA answer as quoted by Resonance (Resonance's own answer: -38)) |
 | 4 Apr 2025 Shift 1 | Physics | [45](../transcribed/jeemain/2025/2025-04-04-s1-phy/preview.md) | 8 | Waves | NTA's answer is (4), which treats CO2 as a general polyatomic gas (gamma = 4/3). Own working: v = sqrt(gamma P/rho); He 5/3, CH4 (nonlinear) 4/3, CO2 rigid linear f = 5 gives 7/5, i.e. option (1), agreeing with Resonance. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 1)) |
 | 4 Apr 2025 Shift 1 | Physics | [50](../transcribed/jeemain/2025/2025-04-04-s1-phy/preview.md) | 11 | System of Particles and Rotational Motion | NTA's answer is 4. Own working: v^2 = 2gh/(1 + k^2/r^2); v_ring/v_sphere = sqrt((7/5)/2) = sqrt(3.5/5), so x = 3.5 (or 50/7 for the inverse ratio); neither gives 4. (key: NTA answer as quoted by Resonance (Resonance's own answer: 7/2)) |
+| 4 Apr 2025 Shift 2 | Physics | [48](../transcribed/jeemain/2025/2025-04-04-s2-phy/preview.md) | 9 | Moving Charges and Magnetism | NTA's answer is 10; Resonance gives 0 (nearest integer to 0.01 s). Own working: T = 2*pi*m/(qB) = 0.01 s, which matches neither as printed in seconds (10 would be milliseconds). (key: NTA answer as quoted by Resonance (Resonance's own answer: 0, 'actual answer is 0.01 second so nearest integer is zero')) |
+| 4 Apr 2025 Shift 2 | Chemistry | [55](../transcribed/jeemain/2025/2025-04-04-s2-che/preview.md) | 3 | Haloalkanes and Haloarenes | The printed key is option 2 (Statement I correct, Statement II incorrect), but the printed solution says aq. KOH gives ROH by substitution and alc. KOH gives the alkene by elimination, which makes Statement I incorrect and Statement II correct (option 1). |
+| 7 Apr 2025 Shift 1 | Physics | [35](../transcribed/jeemain/2025/2025-04-07-s1-phy/preview.md) | 5 | Atoms | NTA's answer is (2), i.e. Z = 2. Own working: 2nd excited state is n = 3, 108.8 = 13.6 Z^2 (1 - 1/9) gives Z^2 = 9, Z = 3, which is option (4), agreeing with Resonance. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 4)) |
+| 7 Apr 2025 Shift 1 | Maths | [23](../transcribed/jeemain/2025/2025-04-07-s1-mat/preview.md) | 10 | Relations and Functions | Resonance prints both: Reso answer 6 and NTA answer 5. NTA's answer (5) is used; Resonance's own working gives 6. (key: NTA answer as quoted by Resonance (Resonance's own answer: 6)) |
 
 ## DROPPED (9)
 

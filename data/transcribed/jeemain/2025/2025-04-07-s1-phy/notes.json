@@ -1,0 +1,32 @@
+{
+ "notes": {
+  "jeemain-2025-04-07-s1-phy-q35": "NTA's answer is (2), i.e. Z = 2. Own working: 2nd excited state is n = 3, 108.8 = 13.6 Z^2 (1 - 1/9) gives Z^2 = 9, Z = 3, which is option (4), agreeing with Resonance."
+ },
+ "pages": {
+  "jeemain-2025-04-07-s1-phy-q26": 2,
+  "jeemain-2025-04-07-s1-phy-q27": 2,
+  "jeemain-2025-04-07-s1-phy-q28": 3,
+  "jeemain-2025-04-07-s1-phy-q29": 3,
+  "jeemain-2025-04-07-s1-phy-q30": 3,
+  "jeemain-2025-04-07-s1-phy-q31": 4,
+  "jeemain-2025-04-07-s1-phy-q32": 4,
+  "jeemain-2025-04-07-s1-phy-q33": 5,
+  "jeemain-2025-04-07-s1-phy-q34": 5,
+  "jeemain-2025-04-07-s1-phy-q35": 5,
+  "jeemain-2025-04-07-s1-phy-q36": 6,
+  "jeemain-2025-04-07-s1-phy-q37": 6,
+  "jeemain-2025-04-07-s1-phy-q38": 6,
+  "jeemain-2025-04-07-s1-phy-q39": 7,
+  "jeemain-2025-04-07-s1-phy-q40": 7,
+  "jeemain-2025-04-07-s1-phy-q41": 7,
+  "jeemain-2025-04-07-s1-phy-q42": 8,
+  "jeemain-2025-04-07-s1-phy-q43": 8,
+  "jeemain-2025-04-07-s1-phy-q44": 9,
+  "jeemain-2025-04-07-s1-phy-q45": 9,
+  "jeemain-2025-04-07-s1-phy-q46": 10,
+  "jeemain-2025-04-07-s1-phy-q47": 10,
+  "jeemain-2025-04-07-s1-phy-q48": 10,
+  "jeemain-2025-04-07-s1-phy-q49": 10,
+  "jeemain-2025-04-07-s1-phy-q50": 12
+ }
+}

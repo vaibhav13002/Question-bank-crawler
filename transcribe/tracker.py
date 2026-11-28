@@ -17,6 +17,7 @@ Usage:
 
 import argparse
 import csv
+import fcntl
 import json
 from collections import Counter
 from datetime import date
@@ -63,12 +64,17 @@ def get(unit: str) -> dict:
 
 
 def update(unit: str, **fields) -> None:
-    rows = read()
-    for row in rows:
-        if row["unit"] == unit:
-            row.update({k: str(v) for k, v in fields.items()}, updated=date.today().isoformat())
-            write(rows)
-            return
+    """Changes one unit's row. Locked, so several units can be built at the same time."""
+    lock = ROOT / "data" / "work" / "tracker.lock"
+    lock.parent.mkdir(parents=True, exist_ok=True)
+    with lock.open("w") as held:
+        fcntl.flock(held, fcntl.LOCK_EX)
+        rows = read()
+        for row in rows:
+            if row["unit"] == unit:
+                row.update({k: str(v) for k, v in fields.items()}, updated=date.today().isoformat())
+                write(rows)
+                return
     raise SystemExit(f"No unit {unit!r}")
 
 

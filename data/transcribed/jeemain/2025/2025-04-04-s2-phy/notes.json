@@ -1,0 +1,32 @@
+{
+ "notes": {
+  "jeemain-2025-04-04-s2-phy-q48": "NTA's answer is 10; Resonance gives 0 (nearest integer to 0.01 s). Own working: T = 2*pi*m/(qB) = 0.01 s, which matches neither as printed in seconds (10 would be milliseconds)."
+ },
+ "pages": {
+  "jeemain-2025-04-04-s2-phy-q26": 2,
+  "jeemain-2025-04-04-s2-phy-q27": 2,
+  "jeemain-2025-04-04-s2-phy-q28": 2,
+  "jeemain-2025-04-04-s2-phy-q29": 3,
+  "jeemain-2025-04-04-s2-phy-q30": 3,
+  "jeemain-2025-04-04-s2-phy-q31": 4,
+  "jeemain-2025-04-04-s2-phy-q32": 4,
+  "jeemain-2025-04-04-s2-phy-q33": 4,
+  "jeemain-2025-04-04-s2-phy-q34": 4,
+  "jeemain-2025-04-04-s2-phy-q35": 5,
+  "jeemain-2025-04-04-s2-phy-q36": 6,
+  "jeemain-2025-04-04-s2-phy-q37": 6,
+  "jeemain-2025-04-04-s2-phy-q38": 7,
+  "jeemain-2025-04-04-s2-phy-q39": 7,
+  "jeemain-2025-04-04-s2-phy-q40": 7,
+  "jeemain-2025-04-04-s2-phy-q41": 8,
+  "jeemain-2025-04-04-s2-phy-q42": 8,
+  "jeemain-2025-04-04-s2-phy-q43": 8,
+  "jeemain-2025-04-04-s2-phy-q44": 8,
+  "jeemain-2025-04-04-s2-phy-q45": 9,
+  "jeemain-2025-04-04-s2-phy-q46": 9,
+  "jeemain-2025-04-04-s2-phy-q47": 9,
+  "jeemain-2025-04-04-s2-phy-q48": 9,
+  "jeemain-2025-04-04-s2-phy-q49": 10,
+  "jeemain-2025-04-04-s2-phy-q50": 10
+ }
+}

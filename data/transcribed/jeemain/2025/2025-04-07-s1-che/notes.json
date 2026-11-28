@@ -1,0 +1,33 @@
+{
+ "notes": {
+  "jeemain-2025-04-07-s1-che-q55": "Checked: the source prints 3 x 10 in the working for c; read as 3 x 10^8 m/s (the result 581.39 nm confirms it).",
+  "jeemain-2025-04-07-s1-che-q57": "Checked: working gives 11.25 for the second ratio; option (2) prints 11.2, accepted as the rounded value."
+ },
+ "pages": {
+  "jeemain-2025-04-07-s1-che-q51": 2,
+  "jeemain-2025-04-07-s1-che-q52": 2,
+  "jeemain-2025-04-07-s1-che-q53": 2,
+  "jeemain-2025-04-07-s1-che-q54": 2,
+  "jeemain-2025-04-07-s1-che-q55": 2,
+  "jeemain-2025-04-07-s1-che-q56": 3,
+  "jeemain-2025-04-07-s1-che-q57": 3,
+  "jeemain-2025-04-07-s1-che-q58": 4,
+  "jeemain-2025-04-07-s1-che-q59": 4,
+  "jeemain-2025-04-07-s1-che-q60": 5,
+  "jeemain-2025-04-07-s1-che-q61": 5,
+  "jeemain-2025-04-07-s1-che-q62": 5,
+  "jeemain-2025-04-07-s1-che-q63": 6,
+  "jeemain-2025-04-07-s1-che-q64": 6,
+  "jeemain-2025-04-07-s1-che-q65": 6,
+  "jeemain-2025-04-07-s1-che-q66": 7,
+  "jeemain-2025-04-07-s1-che-q67": 7,
+  "jeemain-2025-04-07-s1-che-q68": 8,
+  "jeemain-2025-04-07-s1-che-q69": 8,
+  "jeemain-2025-04-07-s1-che-q70": 9,
+  "jeemain-2025-04-07-s1-che-q71": 9,
+  "jeemain-2025-04-07-s1-che-q72": 10,
+  "jeemain-2025-04-07-s1-che-q73": 10,
+  "jeemain-2025-04-07-s1-che-q74": 11,
+  "jeemain-2025-04-07-s1-che-q75": 11
+ }
+}
