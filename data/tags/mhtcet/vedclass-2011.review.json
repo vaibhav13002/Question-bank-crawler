@@ -1,0 +1,14 @@
+{
+ "236445": {
+  "verdict": "ok",
+  "reason": "Homogenising with the chord of contact gives 135x^2+432xy+320y^2=0 and tan\u03b8=48\u221a6/455, which matches none of A-C."
+ },
+ "236798": {
+  "verdict": "ok",
+  "reason": "With t=sinx-cosx the integral is \u221a2 sin^-1(t)=\u221a2 tan^-1((tanx-1)/\u221a(2tanx)), which is option B."
+ },
+ "241400": {
+  "verdict": "keep",
+  "reason": "The field depends on the exact geometry of the straight leads relative to the centre, which the figure does not fix clearly; the source working is inconsistent."
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "236781": {
+  "verdict": "ok",
+  "reason": "Differentiating log|x/(x+cos x)| gives (cos x + x sin x)/(x(x+cos x)), so B is right."
+ },
+ "239456": {
+  "verdict": "ok",
+  "reason": "The normal is 3j+2k (the question prints 3i+2k by mistake); then alpha = (2i+k)\u00b7(3j+2k) = 2, option A."
+ },
+ "240017": {
+  "verdict": "keep",
+  "reason": "10/11 uF comes from 5 capacitors in parallel in series with 2 in series; no printed option says this."
+ }
+}

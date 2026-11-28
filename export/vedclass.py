@@ -279,6 +279,7 @@ def apply_review(row: dict, review: dict, notes: list[str], info: list[str]) -> 
     kept only if it reaches that answer); keep = still unresolved, stays NEEDS_REVIEW."""
     verdict, reason = review["verdict"], review["reason"]
     if verdict == "keep":
+        row["status"] = "NEEDS_REVIEW"
         return notes + [f"checked, unresolved: {reason}"]
     if verdict == "answer":
         old = row["answer"][0]

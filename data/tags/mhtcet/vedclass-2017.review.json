@@ -1,0 +1,14 @@
+{
+ "231800": {
+  "verdict": "ok",
+  "reason": "Cu2+ in [Cu(NH3)4]2+ gives 27+8=35 electrons, not 36, while the other three give 86, 36 and 36."
+ },
+ "238782": {
+  "verdict": "keep",
+  "reason": "With equal magnitudes of normals, m^2+5=2|3m+2| gives m=-3 or 3\u00b12\u221a2; m=3 fails (14 vs 22), and no option is exactly right."
+ },
+ "243589": {
+  "verdict": "ok",
+  "reason": "Second minimum at y=d/2 gives d^2/2D=3\u03bb/2, so \u03bb=d^2/3D, which is option C alone."
+ }
+}

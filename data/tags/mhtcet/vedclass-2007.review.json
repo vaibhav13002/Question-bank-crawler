@@ -1,0 +1,10 @@
+{
+ "235914": {
+  "verdict": "ok",
+  "reason": "Eliminating the three constants of y=ax^2+bx+c gives y3=0, which is none of A-C."
+ },
+ "239586": {
+  "verdict": "keep",
+  "reason": "The electron moves in a circle in the xz-plane, but options B and D are identical so the choice is ambiguous."
+ }
+}

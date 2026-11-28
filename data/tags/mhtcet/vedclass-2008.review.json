@@ -1,0 +1,10 @@
+{
+ "26308": {
+  "verdict": "ok",
+  "reason": "y=2x on y^2=16x gives the point (4,8), whose focal distance is x+a=4+4=8."
+ },
+ "242067": {
+  "verdict": "keep",
+  "reason": "Binding energy is (8Mp+9Mn-MO)c^2, which is the negative of option B, so no option is strictly correct."
+ }
+}

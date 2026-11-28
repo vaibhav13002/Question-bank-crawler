@@ -1,0 +1,6 @@
+{
+ "240091": {
+  "verdict": "keep",
+  "reason": "The critical frequency is 9\u221aN, but options A and C are identical so the choice is ambiguous."
+ }
+}
