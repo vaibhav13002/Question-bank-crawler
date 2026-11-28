@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2023-01-29-s1-mat-q74": "Statements A and B are printed identically (both Im(z1) > 0 and Im(z2) > 0). The solution shows that only opposite signs are possible, which does not match the printed key (B and C) unless statement B was meant to be the opposite-sign case (Im(z1) < 0 and Im(z2) > 0). Kept as printed.",
+  "jeemain-2023-01-29-s1-mat-q76": "Resonance says NTA's answer 1/6 is wrong (it counts repeated arrangements) and marks the question Bonus, without giving a numeric value; its own expression is not evaluated and does not match any option."
+ },
+ "pages": {
+  "jeemain-2023-01-29-s1-mat-q61": 2,
+  "jeemain-2023-01-29-s1-mat-q62": 2,
+  "jeemain-2023-01-29-s1-mat-q63": 3,
+  "jeemain-2023-01-29-s1-mat-q64": 3,
+  "jeemain-2023-01-29-s1-mat-q65": 4,
+  "jeemain-2023-01-29-s1-mat-q66": 5,
+  "jeemain-2023-01-29-s1-mat-q67": 5,
+  "jeemain-2023-01-29-s1-mat-q68": 6,
+  "jeemain-2023-01-29-s1-mat-q69": 6,
+  "jeemain-2023-01-29-s1-mat-q70": 7,
+  "jeemain-2023-01-29-s1-mat-q71": 7,
+  "jeemain-2023-01-29-s1-mat-q72": 7,
+  "jeemain-2023-01-29-s1-mat-q73": 8,
+  "jeemain-2023-01-29-s1-mat-q74": 9,
+  "jeemain-2023-01-29-s1-mat-q75": 9,
+  "jeemain-2023-01-29-s1-mat-q76": 10,
+  "jeemain-2023-01-29-s1-mat-q77": 10,
+  "jeemain-2023-01-29-s1-mat-q78": 10,
+  "jeemain-2023-01-29-s1-mat-q79": 11,
+  "jeemain-2023-01-29-s1-mat-q80": 12,
+  "jeemain-2023-01-29-s1-mat-q81": 13,
+  "jeemain-2023-01-29-s1-mat-q82": 13,
+  "jeemain-2023-01-29-s1-mat-q83": 14,
+  "jeemain-2023-01-29-s1-mat-q84": 14,
+  "jeemain-2023-01-29-s1-mat-q85": 15,
+  "jeemain-2023-01-29-s1-mat-q86": 15,
+  "jeemain-2023-01-29-s1-mat-q87": 15,
+  "jeemain-2023-01-29-s1-mat-q88": 16,
+  "jeemain-2023-01-29-s1-mat-q89": 17,
+  "jeemain-2023-01-29-s1-mat-q90": 17
+ }
+}

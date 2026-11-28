@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-16 flagged: 15 NEEDS_REVIEW, 0 DROPPED, 1 BONUS
+28 flagged: 26 NEEDS_REVIEW, 0 DROPPED, 2 BONUS
 
-## NEEDS_REVIEW (15)
+## NEEDS_REVIEW (26)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -27,11 +27,23 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 24 Jan 2023 Shift 2 | Maths | [90](../transcribed/jeemain/2023/2023-01-24-s2-mat/preview.md) | 14 | Trigonometric Functions | The source prints no options for this question and keys "(2)", while its solution also ends at the value 2, so it is kept as a numeric question with answer 2. The working leaves out θ = 2π (which also satisfies the condition in [0, 2π]); counting it the sum would be 5/2. |
 | 25 Jan 2023 Shift 1 | Physics | [24](../transcribed/jeemain/2023/2023-01-25-s1-phy/preview.md) | 11 | Work, Energy and Power | Resonance's printed answer is 0, but its own working gives E = (2/k) sin(theta), so n = 2. Answer kept as printed. |
 | 25 Jan 2023 Shift 1 | Chemistry | [50](../transcribed/jeemain/2023/2023-01-25-s1-che/preview.md) | 9 | The Solid State | NTA's key is option 2; Resonance marks it Bonus. The working gives \(\mathrm{X_{1.5}Y_1}\), which matches none of the options. NTA's answer kept. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 25 Jan 2023 Shift 2 | Physics | [21](../transcribed/jeemain/2023/2023-01-25-s2-phy/preview.md) | 9 | Current Electricity | The printed answer is 1 but the working gives 5/3 = 1.67 A (the key looks like 1.67 rounded to an integer). Kept as printed. |
+| 25 Jan 2023 Shift 2 | Chemistry | [46](../transcribed/jeemain/2023/2023-01-25-s2-che/preview.md) | 7 | Equilibrium | The key is option 3 (increases by 3 units), but the printed working concludes 'Decreased by 3' (option 1). The question does not say whether [H+] rises or falls by the factor of 1000. |
+| 25 Jan 2023 Shift 2 | Chemistry | [47](../transcribed/jeemain/2023/2023-01-25-s2-che/preview.md) | 7 | Chemical Bonding and Molecular Structure | NTA's key is option 2; Resonance's own answer is option 4. NTA's answer kept. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 4)) |
+| 25 Jan 2023 Shift 2 | Chemistry | [59](../transcribed/jeemain/2023/2023-01-25-s2-che/preview.md) | 11 | Chemical Kinetics | The key is 2 (statements C and D), but statement C as printed is false: the time for 90% completion is about 25 times the time for 10% completion, not the reverse. With C false, only D is correct (answer 1). NTA's key kept. |
+| 29 Jan 2023 Shift 1 | Physics | [20](../transcribed/jeemain/2023/2023-01-29-s1-phy/preview.md) | 9 | Kinetic Theory | The question is cut off after 'when the temperature increases': the final temperature is not printed. The solution uses 36 °C (T2 = 273 + 36 K), which gives 278 kPa. Printed text kept. |
+| 29 Jan 2023 Shift 1 | Maths | [74](../transcribed/jeemain/2023/2023-01-29-s1-mat/preview.md) | 9 | Complex Numbers and Quadratic Equations | Statements A and B are printed identically (both Im(z1) > 0 and Im(z2) > 0). The solution shows that only opposite signs are possible, which does not match the printed key (B and C) unless statement B was meant to be the opposite-sign case (Im(z1) < 0 and Im(z2) > 0). Kept as printed. |
+| 29 Jan 2023 Shift 1 | Maths | [76](../transcribed/jeemain/2023/2023-01-29-s1-mat/preview.md) | 10 | Probability | Resonance says NTA's answer 1/6 is wrong (it counts repeated arrangements) and marks the question Bonus, without giving a numeric value; its own expression is not evaluated and does not match any option. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 29 Jan 2023 Shift 2 | Physics | [6](../transcribed/jeemain/2023/2023-01-29-s2-phy/preview.md) | 3 | Units and Measurement | The question prints the term as (y - 1/B), which would make B a length; the working and the key (B = [L^-1 T^-1]) use (y - t/B). Question printed as in the source. |
+| 29 Jan 2023 Shift 2 | Physics | [18](../transcribed/jeemain/2023/2023-01-29-s2-phy/preview.md) | 8 | Alternating Current | The figure carries no (a)/(b) labels; taking the left circuit (with L and C) as (a), the right as (b), but the working uses Z_a = 40 and Z_b = sqrt(40^2 + (X_L - X_C)^2), i.e. the labels (a) and (b) are swapped relative to the figure. The key (option 3) follows the working's labelling (b = the circuit with L and C). Check the figure against the key. |
+| 29 Jan 2023 Shift 2 | Maths | [67](../transcribed/jeemain/2023/2023-01-29-s2-mat/preview.md) | 5 | Sets | The source prints NTA's answer as option (1) and its own answer as option (2) or (3) or (4). The statement is a tautology, as are options (2), (3) and (4); option (1) is not, so NTA's key looks wrong. Check against NTA's official key. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2 or 3 or 4)) |
+| 29 Jan 2023 Shift 2 | Maths | [83](../transcribed/jeemain/2023/2023-01-29-s2-mat/preview.md) | 15 | Matrices | As printed, the question's first matrix has 1/2 in its last entry, but the printed working uses 3/2 (and only 3/2 gives the key 5; with 1/2 the same steps give alpha = 2, beta = 0 and the value 0). The question text is kept as printed. Check against NTA's official paper. |
 
-## BONUS (1)
+## BONUS (2)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
 | Paper | Subject | Q | PDF page | Chapter | Note |
 |---|---|---|---|---|---|
 | 27 Jan 2024 Shift 2 | Physics | [8](../transcribed/jeemain/2024/2024-01-27-s2-phy/preview.md) | 2 | Motion in a Straight Line | Bonus: 5u²/9 = 2a(4 cm) and 4u²/9 = 2aD give D = 3.2 cm = 32 × 10⁻³ m; none of the options (5, 3, 4, 2) matches. |
+| 25 Jan 2023 Shift 2 | Maths | [73](../transcribed/jeemain/2023/2023-01-25-s2-mat/preview.md) | 7 | Continuity and Differentiability | The printed question is garbled: in the first branch the exponent \(\lambda/\|\cos x\|\) is typeset as a fraction beside (1 + \|cos x\|) instead of as a power, and the third branch \(\cot 6x / e^{\cot 4x}\) is worked in the solution as \(e^{\cot 6x/\cot 4x}\). Resonance marks it Bonus (while giving option 4, value 10). Printed as is. |

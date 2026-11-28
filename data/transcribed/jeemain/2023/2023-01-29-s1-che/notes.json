@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2023-01-29-s1-che-q31": "The question names 3-chlorophenol for (E) but the source's figure draws the chlorine para to OH; the answer is the same either way.",
+  "jeemain-2023-01-29-s1-che-q53": "The source prints NTA answer 3 and its own key as 2, but its working (three species with an even number of electrons) gives 3; the key line 2 is taken as a typo.",
+  "jeemain-2023-01-29-s1-che-q57": "The question prints '\\(\\times 10^{6}\\)' but the working gives \\(K_{sp} = 13.5 \\times 10^{-6}\\), so \\(10^{-6}\\) is meant. NTA's key is 13.",
+  "jeemain-2023-01-29-s1-che-q60": "The question omits the volume (100 mL, used in the working) before 'mL'."
+ },
+ "pages": {
+  "jeemain-2023-01-29-s1-che-q31": 2,
+  "jeemain-2023-01-29-s1-che-q32": 2,
+  "jeemain-2023-01-29-s1-che-q33": 2,
+  "jeemain-2023-01-29-s1-che-q34": 3,
+  "jeemain-2023-01-29-s1-che-q35": 3,
+  "jeemain-2023-01-29-s1-che-q36": 3,
+  "jeemain-2023-01-29-s1-che-q37": 3,
+  "jeemain-2023-01-29-s1-che-q38": 4,
+  "jeemain-2023-01-29-s1-che-q39": 4,
+  "jeemain-2023-01-29-s1-che-q40": 5,
+  "jeemain-2023-01-29-s1-che-q41": 5,
+  "jeemain-2023-01-29-s1-che-q42": 5,
+  "jeemain-2023-01-29-s1-che-q43": 5,
+  "jeemain-2023-01-29-s1-che-q44": 6,
+  "jeemain-2023-01-29-s1-che-q45": 6,
+  "jeemain-2023-01-29-s1-che-q46": 6,
+  "jeemain-2023-01-29-s1-che-q47": 7,
+  "jeemain-2023-01-29-s1-che-q48": 7,
+  "jeemain-2023-01-29-s1-che-q49": 7,
+  "jeemain-2023-01-29-s1-che-q50": 7,
+  "jeemain-2023-01-29-s1-che-q51": 7,
+  "jeemain-2023-01-29-s1-che-q52": 8,
+  "jeemain-2023-01-29-s1-che-q53": 8,
+  "jeemain-2023-01-29-s1-che-q54": 9,
+  "jeemain-2023-01-29-s1-che-q55": 9,
+  "jeemain-2023-01-29-s1-che-q56": 10,
+  "jeemain-2023-01-29-s1-che-q57": 10,
+  "jeemain-2023-01-29-s1-che-q58": 11,
+  "jeemain-2023-01-29-s1-che-q59": 11,
+  "jeemain-2023-01-29-s1-che-q60": 12
+ }
+}

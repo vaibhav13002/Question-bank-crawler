@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2023-01-25-s2-phy-q20": "The question prints the wavelength as 124.1 mm; the working uses 124.1 nm (energy 10 eV, transition D). Kept as printed.",
+  "jeemain-2023-01-25-s2-phy-q21": "The printed answer is 1 but the working gives 5/3 = 1.67 A (the key looks like 1.67 rounded to an integer). Kept as printed.",
+  "jeemain-2023-01-25-s2-phy-q27": "In the working I_1 is the sphere and I_2 the disc, so the ratio asked (disc to sphere) is I_2/I_1 = 5/7, giving x = 5 as printed; the working stops at I_1/I_2 = 7/5."
+ },
+ "pages": {
+  "jeemain-2023-01-25-s2-phy-q1": 2,
+  "jeemain-2023-01-25-s2-phy-q2": 2,
+  "jeemain-2023-01-25-s2-phy-q3": 2,
+  "jeemain-2023-01-25-s2-phy-q4": 2,
+  "jeemain-2023-01-25-s2-phy-q5": 3,
+  "jeemain-2023-01-25-s2-phy-q6": 3,
+  "jeemain-2023-01-25-s2-phy-q7": 3,
+  "jeemain-2023-01-25-s2-phy-q8": 4,
+  "jeemain-2023-01-25-s2-phy-q9": 4,
+  "jeemain-2023-01-25-s2-phy-q10": 5,
+  "jeemain-2023-01-25-s2-phy-q11": 5,
+  "jeemain-2023-01-25-s2-phy-q12": 5,
+  "jeemain-2023-01-25-s2-phy-q13": 5,
+  "jeemain-2023-01-25-s2-phy-q14": 6,
+  "jeemain-2023-01-25-s2-phy-q15": 6,
+  "jeemain-2023-01-25-s2-phy-q16": 6,
+  "jeemain-2023-01-25-s2-phy-q17": 7,
+  "jeemain-2023-01-25-s2-phy-q18": 7,
+  "jeemain-2023-01-25-s2-phy-q19": 8,
+  "jeemain-2023-01-25-s2-phy-q20": 8,
+  "jeemain-2023-01-25-s2-phy-q21": 9,
+  "jeemain-2023-01-25-s2-phy-q22": 9,
+  "jeemain-2023-01-25-s2-phy-q23": 9,
+  "jeemain-2023-01-25-s2-phy-q24": 9,
+  "jeemain-2023-01-25-s2-phy-q25": 9,
+  "jeemain-2023-01-25-s2-phy-q26": 11,
+  "jeemain-2023-01-25-s2-phy-q27": 11,
+  "jeemain-2023-01-25-s2-phy-q28": 12,
+  "jeemain-2023-01-25-s2-phy-q29": 12,
+  "jeemain-2023-01-25-s2-phy-q30": 12
+ }
+}

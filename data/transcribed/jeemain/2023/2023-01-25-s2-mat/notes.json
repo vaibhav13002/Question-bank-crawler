@@ -1,0 +1,37 @@
+{
+ "notes": {
+  "jeemain-2023-01-25-s2-mat-q73": "The printed question is garbled: in the first branch the exponent \\(\\lambda/|\\cos x|\\) is typeset as a fraction beside (1 + |cos x|) instead of as a power, and the third branch \\(\\cot 6x / e^{\\cot 4x}\\) is worked in the solution as \\(e^{\\cot 6x/\\cot 4x}\\). Resonance marks it Bonus (while giving option 4, value 10). Printed as is."
+ },
+ "pages": {
+  "jeemain-2023-01-25-s2-mat-q61": 2,
+  "jeemain-2023-01-25-s2-mat-q62": 2,
+  "jeemain-2023-01-25-s2-mat-q63": 3,
+  "jeemain-2023-01-25-s2-mat-q64": 3,
+  "jeemain-2023-01-25-s2-mat-q65": 4,
+  "jeemain-2023-01-25-s2-mat-q66": 4,
+  "jeemain-2023-01-25-s2-mat-q67": 4,
+  "jeemain-2023-01-25-s2-mat-q68": 5,
+  "jeemain-2023-01-25-s2-mat-q69": 5,
+  "jeemain-2023-01-25-s2-mat-q70": 6,
+  "jeemain-2023-01-25-s2-mat-q71": 6,
+  "jeemain-2023-01-25-s2-mat-q72": 6,
+  "jeemain-2023-01-25-s2-mat-q73": 7,
+  "jeemain-2023-01-25-s2-mat-q74": 7,
+  "jeemain-2023-01-25-s2-mat-q75": 8,
+  "jeemain-2023-01-25-s2-mat-q76": 9,
+  "jeemain-2023-01-25-s2-mat-q77": 9,
+  "jeemain-2023-01-25-s2-mat-q78": 9,
+  "jeemain-2023-01-25-s2-mat-q79": 10,
+  "jeemain-2023-01-25-s2-mat-q80": 10,
+  "jeemain-2023-01-25-s2-mat-q81": 11,
+  "jeemain-2023-01-25-s2-mat-q82": 11,
+  "jeemain-2023-01-25-s2-mat-q83": 11,
+  "jeemain-2023-01-25-s2-mat-q84": 12,
+  "jeemain-2023-01-25-s2-mat-q85": 12,
+  "jeemain-2023-01-25-s2-mat-q86": 13,
+  "jeemain-2023-01-25-s2-mat-q87": 13,
+  "jeemain-2023-01-25-s2-mat-q88": 13,
+  "jeemain-2023-01-25-s2-mat-q89": 14,
+  "jeemain-2023-01-25-s2-mat-q90": 14
+ }
+}

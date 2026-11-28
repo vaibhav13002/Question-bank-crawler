@@ -1,0 +1,43 @@
+{
+ "notes": {
+  "jeemain-2023-01-25-s2-che-q42": "The working lists Cs instead of Rb (Rb is the option); Na has the least negative potential in either case, so the key holds.",
+  "jeemain-2023-01-25-s2-che-q45": "The working is headed '(2)' but describes 2-bromo-3-deuterobutane, which is option 3, the key.",
+  "jeemain-2023-01-25-s2-che-q46": "The key is option 3 (increases by 3 units), but the printed working concludes 'Decreased by 3' (option 1). The question does not say whether [H+] rises or falls by the factor of 1000.",
+  "jeemain-2023-01-25-s2-che-q47": "NTA's key is option 2; Resonance's own answer is option 4. NTA's answer kept.",
+  "jeemain-2023-01-25-s2-che-q51": "The working says 'I, II, III' but its numbering does not match the order of the figure; the compounds with the CH3CH(OH)- group in the figure are the 1-phenylpropan-2-ol, butan-2-ol and 1-cyclohexylpropan-2-ol, three in all, which matches the key.",
+  "jeemain-2023-01-25-s2-che-q53": "The printed working omits the standard potential term (0.2 V); with it, 0.1115 = 0.2 − (0.059/2) log([M+]/[M3+]) gives a = 3, the key.",
+  "jeemain-2023-01-25-s2-che-q59": "The key is 2 (statements C and D), but statement C as printed is false: the time for 90% completion is about 25 times the time for 10% completion, not the reverse. With C false, only D is correct (answer 1). NTA's key kept."
+ },
+ "pages": {
+  "jeemain-2023-01-25-s2-che-q31": 2,
+  "jeemain-2023-01-25-s2-che-q32": 2,
+  "jeemain-2023-01-25-s2-che-q33": 2,
+  "jeemain-2023-01-25-s2-che-q34": 2,
+  "jeemain-2023-01-25-s2-che-q35": 3,
+  "jeemain-2023-01-25-s2-che-q36": 3,
+  "jeemain-2023-01-25-s2-che-q37": 4,
+  "jeemain-2023-01-25-s2-che-q38": 4,
+  "jeemain-2023-01-25-s2-che-q39": 5,
+  "jeemain-2023-01-25-s2-che-q40": 5,
+  "jeemain-2023-01-25-s2-che-q41": 5,
+  "jeemain-2023-01-25-s2-che-q42": 6,
+  "jeemain-2023-01-25-s2-che-q43": 6,
+  "jeemain-2023-01-25-s2-che-q44": 6,
+  "jeemain-2023-01-25-s2-che-q45": 6,
+  "jeemain-2023-01-25-s2-che-q46": 7,
+  "jeemain-2023-01-25-s2-che-q47": 7,
+  "jeemain-2023-01-25-s2-che-q48": 7,
+  "jeemain-2023-01-25-s2-che-q49": 7,
+  "jeemain-2023-01-25-s2-che-q50": 8,
+  "jeemain-2023-01-25-s2-che-q51": 8,
+  "jeemain-2023-01-25-s2-che-q52": 8,
+  "jeemain-2023-01-25-s2-che-q53": 9,
+  "jeemain-2023-01-25-s2-che-q54": 9,
+  "jeemain-2023-01-25-s2-che-q55": 9,
+  "jeemain-2023-01-25-s2-che-q56": 10,
+  "jeemain-2023-01-25-s2-che-q57": 10,
+  "jeemain-2023-01-25-s2-che-q58": 10,
+  "jeemain-2023-01-25-s2-che-q59": 11,
+  "jeemain-2023-01-25-s2-che-q60": 11
+ }
+}
