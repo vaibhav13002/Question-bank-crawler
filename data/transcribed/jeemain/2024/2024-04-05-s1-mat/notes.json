@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2024-04-05-s1-mat-q81": "Solution corrected: the source's table prints P(0) as 7/15; it is 1/12 (the probabilities must sum to 1, and the rest of the working uses 1/12 for x = 0, 5/12, 5/12, 1/12)",
+  "jeemain-2024-04-05-s1-mat-q83": "The source prints its own answer 72 (which its working gives) and also 'NTA Ans. (198)'; NTA's answer 198 is used here as the key. The source does not explain 198.",
+  "jeemain-2024-04-05-s1-mat-q86": "Solution corrected: in the second line the source prints f'(x) where it should be f'(t) (same value in the limit); the next line is unaffected",
+  "jeemain-2024-04-05-s1-mat-q89": "Working corrected: the source prints the case-3 line as x^2 - 2x + 5x + 5 - 1 = 0 (the first term should be -x^2 - 2x, giving the next line x^2 - 3x - 4 = 0) and the case-4 roots as (7 +/- sqrt33)/2 (should be (-7 +/- sqrt33)/2); the number of roots, 3, is unaffected"
+ },
+ "pages": {
+  "jeemain-2024-04-05-s1-mat-q61": 20,
+  "jeemain-2024-04-05-s1-mat-q62": 21,
+  "jeemain-2024-04-05-s1-mat-q63": 21,
+  "jeemain-2024-04-05-s1-mat-q64": 22,
+  "jeemain-2024-04-05-s1-mat-q65": 23,
+  "jeemain-2024-04-05-s1-mat-q66": 23,
+  "jeemain-2024-04-05-s1-mat-q67": 24,
+  "jeemain-2024-04-05-s1-mat-q68": 24,
+  "jeemain-2024-04-05-s1-mat-q69": 25,
+  "jeemain-2024-04-05-s1-mat-q70": 26,
+  "jeemain-2024-04-05-s1-mat-q71": 26,
+  "jeemain-2024-04-05-s1-mat-q72": 26,
+  "jeemain-2024-04-05-s1-mat-q73": 27,
+  "jeemain-2024-04-05-s1-mat-q74": 27,
+  "jeemain-2024-04-05-s1-mat-q75": 28,
+  "jeemain-2024-04-05-s1-mat-q76": 29,
+  "jeemain-2024-04-05-s1-mat-q77": 30,
+  "jeemain-2024-04-05-s1-mat-q78": 30,
+  "jeemain-2024-04-05-s1-mat-q79": 31,
+  "jeemain-2024-04-05-s1-mat-q80": 31,
+  "jeemain-2024-04-05-s1-mat-q81": 32,
+  "jeemain-2024-04-05-s1-mat-q82": 32,
+  "jeemain-2024-04-05-s1-mat-q83": 33,
+  "jeemain-2024-04-05-s1-mat-q84": 34,
+  "jeemain-2024-04-05-s1-mat-q85": 34,
+  "jeemain-2024-04-05-s1-mat-q86": 34,
+  "jeemain-2024-04-05-s1-mat-q87": 35,
+  "jeemain-2024-04-05-s1-mat-q88": 36,
+  "jeemain-2024-04-05-s1-mat-q89": 36,
+  "jeemain-2024-04-05-s1-mat-q90": 37
+ }
+}

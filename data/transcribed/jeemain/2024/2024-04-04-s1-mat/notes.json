@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2024-04-04-s1-mat-q84": "The working prints 'k = 19/sqrt(5)' as a step before 'k = 3/2'; the value of k is 3/2, which is what is used, so the answer is unaffected.",
+  "jeemain-2024-04-04-s1-mat-q85": "Bonus: Career Point's answer is Bonus because the data fix only x = 3 and y = 2, which does not determine a hyperbola; NTA's answer as quoted by Career Point is 25."
+ },
+ "pages": {
+  "jeemain-2024-04-04-s1-mat-q61": 24,
+  "jeemain-2024-04-04-s1-mat-q62": 25,
+  "jeemain-2024-04-04-s1-mat-q63": 25,
+  "jeemain-2024-04-04-s1-mat-q64": 25,
+  "jeemain-2024-04-04-s1-mat-q65": 26,
+  "jeemain-2024-04-04-s1-mat-q66": 26,
+  "jeemain-2024-04-04-s1-mat-q67": 27,
+  "jeemain-2024-04-04-s1-mat-q68": 28,
+  "jeemain-2024-04-04-s1-mat-q69": 28,
+  "jeemain-2024-04-04-s1-mat-q70": 28,
+  "jeemain-2024-04-04-s1-mat-q71": 29,
+  "jeemain-2024-04-04-s1-mat-q72": 29,
+  "jeemain-2024-04-04-s1-mat-q73": 30,
+  "jeemain-2024-04-04-s1-mat-q74": 30,
+  "jeemain-2024-04-04-s1-mat-q75": 31,
+  "jeemain-2024-04-04-s1-mat-q76": 31,
+  "jeemain-2024-04-04-s1-mat-q77": 31,
+  "jeemain-2024-04-04-s1-mat-q78": 32,
+  "jeemain-2024-04-04-s1-mat-q79": 32,
+  "jeemain-2024-04-04-s1-mat-q80": 32,
+  "jeemain-2024-04-04-s1-mat-q81": 33,
+  "jeemain-2024-04-04-s1-mat-q82": 33,
+  "jeemain-2024-04-04-s1-mat-q83": 34,
+  "jeemain-2024-04-04-s1-mat-q84": 34,
+  "jeemain-2024-04-04-s1-mat-q85": 35,
+  "jeemain-2024-04-04-s1-mat-q86": 35,
+  "jeemain-2024-04-04-s1-mat-q87": 35,
+  "jeemain-2024-04-04-s1-mat-q88": 36,
+  "jeemain-2024-04-04-s1-mat-q89": 36,
+  "jeemain-2024-04-04-s1-mat-q90": 37
+ }
+}
