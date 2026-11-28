@@ -1,0 +1,35 @@
+{
+ "notes": {
+  "jeemain-2025-01-29-s2-mat-q7": "Solution corrected: the printed working had the antiderivative as x − x^{3/2} and a garbled first term; rewritten as π − 4[x − x³/3]₀¹.",
+  "jeemain-2025-01-29-s2-mat-q11": "Solution corrected: the last rationalisation steps were printed with sign errors (denominators 4 − 6√2, 2 − 3√2, 4 − 18); rewritten as (√2 − 1)/(3√2 − 2) = (4 − √2)/14.",
+  "jeemain-2025-01-29-s2-mat-q14": "Bonus: with a = 3 the other root is x = 1, where the factor (x² − 1) makes f differentiable, so no such β exists. (Taking β = 1 anyway would give distance 39/13 = 3, option 2.) The modulus |x² − ax + 2|, lost in the printed question, is restored from the solution.",
+  "jeemain-2025-01-29-s2-mat-q22": "Solution corrected: Resonance printed β = 1720 (and √13y); 64 × 27 = 1728, which gives the stated β − α = 1328."
+ },
+ "pages": {
+  "jeemain-2025-01-29-s2-mat-q1": 2,
+  "jeemain-2025-01-29-s2-mat-q2": 2,
+  "jeemain-2025-01-29-s2-mat-q3": 2,
+  "jeemain-2025-01-29-s2-mat-q4": 3,
+  "jeemain-2025-01-29-s2-mat-q5": 3,
+  "jeemain-2025-01-29-s2-mat-q6": 3,
+  "jeemain-2025-01-29-s2-mat-q7": 4,
+  "jeemain-2025-01-29-s2-mat-q8": 4,
+  "jeemain-2025-01-29-s2-mat-q9": 4,
+  "jeemain-2025-01-29-s2-mat-q10": 5,
+  "jeemain-2025-01-29-s2-mat-q11": 6,
+  "jeemain-2025-01-29-s2-mat-q12": 7,
+  "jeemain-2025-01-29-s2-mat-q13": 8,
+  "jeemain-2025-01-29-s2-mat-q14": 9,
+  "jeemain-2025-01-29-s2-mat-q15": 9,
+  "jeemain-2025-01-29-s2-mat-q16": 9,
+  "jeemain-2025-01-29-s2-mat-q17": 9,
+  "jeemain-2025-01-29-s2-mat-q18": 10,
+  "jeemain-2025-01-29-s2-mat-q19": 10,
+  "jeemain-2025-01-29-s2-mat-q20": 11,
+  "jeemain-2025-01-29-s2-mat-q21": 11,
+  "jeemain-2025-01-29-s2-mat-q22": 12,
+  "jeemain-2025-01-29-s2-mat-q23": 12,
+  "jeemain-2025-01-29-s2-mat-q24": 13,
+  "jeemain-2025-01-29-s2-mat-q25": 13
+ }
+}

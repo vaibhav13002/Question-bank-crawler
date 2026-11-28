@@ -1,0 +1,35 @@
+{
+ "notes": {
+  "jeemain-2025-01-29-s2-phy-q27": "Own working: |dV/dP| = V/P (isothermal) > V/(γP) (adiabatic), so A true and R explains it, giving option 2, not NTA's option 3.",
+  "jeemain-2025-01-29-s2-phy-q36": "Checked: P, V data at B and C are inconsistent with an isotherm, but using T = 450 K from the figure and V_C/V_B = 4/3 gives 450R ln(4/3), option 2.",
+  "jeemain-2025-01-29-s2-phy-q38": "Checked: H is in A/m, so List-II (iv) 'Ampere meter' is a misprint; the only consistent match is option 3.",
+  "jeemain-2025-01-29-s2-phy-q50": "Own working: percentage error = 5 + 2 + 0.5 + 0.2 = 7.7%, so x/1000 = 7.7 gives x = 7700; NTA's 77 matches only the fractional error 0.077 = x/1000."
+ },
+ "pages": {
+  "jeemain-2025-01-29-s2-phy-q26": 2,
+  "jeemain-2025-01-29-s2-phy-q27": 2,
+  "jeemain-2025-01-29-s2-phy-q28": 3,
+  "jeemain-2025-01-29-s2-phy-q29": 3,
+  "jeemain-2025-01-29-s2-phy-q30": 3,
+  "jeemain-2025-01-29-s2-phy-q31": 3,
+  "jeemain-2025-01-29-s2-phy-q32": 4,
+  "jeemain-2025-01-29-s2-phy-q33": 4,
+  "jeemain-2025-01-29-s2-phy-q34": 5,
+  "jeemain-2025-01-29-s2-phy-q35": 5,
+  "jeemain-2025-01-29-s2-phy-q36": 6,
+  "jeemain-2025-01-29-s2-phy-q37": 6,
+  "jeemain-2025-01-29-s2-phy-q38": 6,
+  "jeemain-2025-01-29-s2-phy-q39": 7,
+  "jeemain-2025-01-29-s2-phy-q40": 7,
+  "jeemain-2025-01-29-s2-phy-q41": 8,
+  "jeemain-2025-01-29-s2-phy-q42": 9,
+  "jeemain-2025-01-29-s2-phy-q43": 9,
+  "jeemain-2025-01-29-s2-phy-q44": 10,
+  "jeemain-2025-01-29-s2-phy-q45": 10,
+  "jeemain-2025-01-29-s2-phy-q46": 11,
+  "jeemain-2025-01-29-s2-phy-q47": 11,
+  "jeemain-2025-01-29-s2-phy-q48": 12,
+  "jeemain-2025-01-29-s2-phy-q49": 12,
+  "jeemain-2025-01-29-s2-phy-q50": 12
+ }
+}
