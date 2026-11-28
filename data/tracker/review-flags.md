@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-26 flagged: 16 NEEDS_REVIEW, 9 DROPPED, 1 BONUS
+28 flagged: 18 NEEDS_REVIEW, 9 DROPPED, 1 BONUS
 
-## NEEDS_REVIEW (16)
+## NEEDS_REVIEW (18)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -28,6 +28,8 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 22 Jan 2025 Shift 1 | Chemistry | [64](../transcribed/jeemain/2025/2025-01-22-s1-che/preview.md) | 5 | Chemical Kinetics | Resonance prints 'NTA ans. 4, Reso ans. Bonus'. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
 | 22 Jan 2025 Shift 1 | Chemistry | [69](../transcribed/jeemain/2025/2025-01-22-s1-che/preview.md) | 7 | Organic Chemistry: Some Basic Principles and Techniques | The printed structure would be named 5-(methoxycarbonyl)-2-methylhexanoic acid, which matches no option exactly; the keyed option (1) needs the structure or name checked against the original paper. |
 | 22 Jan 2025 Shift 1 | Maths | [8](../transcribed/jeemain/2025/2025-01-22-s1-mat/preview.md) | 5 | Straight Lines | Resonance's Ans. line says (3) 24, but its own solution (checked) gives 22, which is option (2). Recorded as (2); confirm against the NTA key. |
+| 22 Jan 2025 Shift 2 | Physics | [45](../transcribed/jeemain/2025/2025-01-22-s2-phy/preview.md) | 9 | Semiconductor Electronics: Materials, Devices and Simple Circuits | Resonance says no gate gives the table (its NOR working gives Y = 1 for A = 0, B = 1); NTA's key is option 2. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 22 Jan 2025 Shift 2 | Chemistry | [54](../transcribed/jeemain/2025/2025-01-22-s2-che/preview.md) | 4 | Electrochemistry | Resonance's answer (option 3) contradicts its own solution, which calls Statement I true and Statement II false (option 2, NTA's key). (key: NTA answer as quoted by Resonance (Resonance's own answer: option 3)) |
 
 ## DROPPED (9)
 
