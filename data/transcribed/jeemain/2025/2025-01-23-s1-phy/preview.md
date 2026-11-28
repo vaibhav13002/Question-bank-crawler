@@ -715,7 +715,7 @@ $\Rightarrow n = \frac{1}{3}$
 
 ---
 
-## Q50 · Electric Charges and Fields · BONUS · PDF page 13
+## Q50 · Electric Charges and Fields · DROPPED · PDF page 13
 
 A positive ion A and a negative ion B has charges $6.67 \times 10^{-19}$ C and $9.6 \times 10^{-10}$ C, and masses $19.2 \times 10^{-27}$ kg and $9 \times 10^{-27}$ kg respectively. At an instant, the ions are separated by a certain distance r. At that instant the ratio of the magnitudes of electrostatic force to gravitational force is $P \times 10^{-13}$, where the value of P is \_\_\_\_\_\_.
 
@@ -724,7 +724,7 @@ A positive ion A and a negative ion B has charges $6.67 \times 10^{-19}$ C and $
 
 **Answer:** 5e+57 (± 0)
 
-> ⚠️ Bonus by NTA. With the data as printed F\_e/F\_g = 5 × 10^44, so P = 5 × 10^57 (the value stored); Resonance's working prints 1/2 × 10^55. The charge of B (9.6 × 10^-10 C) is presumably a misprint.
+> ⚠️ Bonus by NTA; not imported, because the misprinted data make the answer meaningless (and too large for GradeGo's numeric answer). With the data as printed F\_e/F\_g = 5 × 10^44, so P = 5 × 10^57 (the value stored); Resonance's working prints 1/2 × 10^55. The charge of B (9.6 × 10^-10 C) is presumably a misprint.
 
 **Solution:**
 

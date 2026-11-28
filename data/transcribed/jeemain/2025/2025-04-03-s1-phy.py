@@ -261,7 +261,7 @@ q(45, "Current Electricity",
     "Let R be total resistance across ends of wire, then",
     r"\(R_{eq} = \frac{R}{4} = \frac{\rho\ell}{4A} = \frac{2 \times 10^{-6} \times 25}{4 \times 5 \times 10^{-6}} = 2.5\ \Omega\)",
     "None matches the options."),
-  status="NEEDS_REVIEW",
+  status="DROPPED",
   note="Career Point: 'None matches the options'. Checked: R = ρL/A = 10 Ω, two halves of 5 Ω in parallel give 2.5 Ω, which is not an option; no answer stored. Likely dropped/bonus by NTA; confirm against NTA's final key.")
 
 q(46, "Moving Charges and Magnetism",

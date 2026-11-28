@@ -545,7 +545,7 @@ D. Distance always increases $\Rightarrow$ Correct
 
 ---
 
-## Q45 · Current Electricity · NEEDS_REVIEW · PDF page 13
+## Q45 · Current Electricity · DROPPED · PDF page 13
 
 A wire of length 25 m and cross-sectional area 5 mm<sup>2</sup> having resistivity $2 \times 10^{-6}\ \Omega$ m is bent into a complete circle. The resistance between diametrically opposite points will be
 

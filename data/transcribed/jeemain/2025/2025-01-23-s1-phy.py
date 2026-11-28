@@ -334,7 +334,7 @@ q(50, "Electric Charges and Fields",
   [], {"value": 5e57, "tolerance": 0},
   p(r"\(\frac{F_e}{F_g} = \frac{Kq_1q_2}{G\frac{m_1m_2}{r^2}} \times \frac{1}{r^2} = \frac{Kq_1q_2}{Gm_1m_2}\)",
     r"\(= \frac{1}{2} \times 10^{55}\)"),
-  status="BONUS", key="NTA: bonus (marks to all), as quoted by Resonance",
-  note="Bonus by NTA. With the data as printed F_e/F_g = 5 × 10^44, so P = 5 × 10^57 (the value stored); Resonance's working prints 1/2 × 10^55. The charge of B (9.6 × 10^-10 C) is presumably a misprint.")
+  status="DROPPED", key="NTA: bonus (marks to all), as quoted by Resonance",
+  note="Bonus by NTA; not imported, because the misprinted data make the answer meaningless (and too large for GradeGo's numeric answer). With the data as printed F_e/F_g = 5 × 10^44, so P = 5 × 10^57 (the value stored); Resonance's working prints 1/2 × 10^55. The charge of B (9.6 × 10^-10 C) is presumably a misprint.")
 
 paper.save()

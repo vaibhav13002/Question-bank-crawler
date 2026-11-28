@@ -119,3 +119,11 @@ Target format: GradeGo `question-format.md` (JSONL, one question per line). The 
 - Past JEE Advanced answer keys are not on the official site. Options: Wayback Machine copies of jeeadv.ac.in key URLs (official content, third-party mirror, so flag in `source_url`), or papers without keys go to `NEEDS_REVIEW`.
 - Marker occasionally drops or reorders content on figure-heavy pages (matching questions with picture lists: p1-phy-q15/16; p1-che-q15). These stay NEEDS_REVIEW / rejected for manual fixing.
 - JEE Main answers come from coaching sites, not NTA. `answer_key_source` must say so.
+
+### JEE Main imported into GradeGo (2026-11-28)
+- 2025 (57 units, all papers) and 2026 (30 units) were marked reviewed and imported at the user's request; review continues in GradeGo
+  (flagged questions are imported switched off). 2026: 741 imported (731 active), 9 dropped. 2025: 1,423 imported (1,373 active), 2 dropped.
+- Two 2025 questions set to DROPPED in their transcripts: 3 Apr S1 Physics Q45 (no option correct) and 23 Jan S1 Physics Q50
+  (NTA bonus with misprinted data; its answer, 5 × 10^57, does not fit GradeGo's numeric answer).
+- The transcription session's last uncommitted papers (2 Apr S2 to 4 Apr S1) were committed, and 4 Apr S2 to 8 Apr S2 transcribed,
+  completing 2025. 2024 waits for the user's go-ahead.

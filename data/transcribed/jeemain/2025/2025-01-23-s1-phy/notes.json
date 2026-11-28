@@ -3,7 +3,7 @@
   "jeemain-2025-01-23-s1-phy-q30": "The source's working uses I = (2/3)mR² (a hollow sphere); for the solid sphere I = (2/5)mR². The factor cancels in the ratio, so v₁² : v₂² = sin 30° : sin 45° = 1 : √2 either way.",
   "jeemain-2025-01-23-s1-phy-q32": "Resonance's working uses the far-axis formula for dipole 1, valid only for a < r. For a > r, P lies between the charges of dipole 1, its field is Kq[1/(a−r)² + 1/(a+r)²], and equating it to dipole 2's field gives (x² − 1)² = 2(1 + x²)^(3/2), x = a/r ≈ 3, which supports NTA's option 2.",
   "jeemain-2025-01-23-s1-phy-q46": "Ill-posed as printed: neither (0, 0) nor (4, 2) lies on the line x + y = 10, and the force is not conservative, so the work depends on the path. The key 152 comes from substituting y = 10 − x in the x-integral only.",
-  "jeemain-2025-01-23-s1-phy-q50": "Bonus by NTA. With the data as printed F_e/F_g = 5 × 10^44, so P = 5 × 10^57 (the value stored); Resonance's working prints 1/2 × 10^55. The charge of B (9.6 × 10^-10 C) is presumably a misprint."
+  "jeemain-2025-01-23-s1-phy-q50": "Bonus by NTA; not imported, because the misprinted data make the answer meaningless (and too large for GradeGo's numeric answer). With the data as printed F_e/F_g = 5 × 10^44, so P = 5 × 10^57 (the value stored); Resonance's working prints 1/2 × 10^55. The charge of B (9.6 × 10^-10 C) is presumably a misprint."
  },
  "pages": {
   "jeemain-2025-01-23-s1-phy-q26": 2,
