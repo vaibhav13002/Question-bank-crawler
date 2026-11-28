@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-50 flagged: 39 NEEDS_REVIEW, 9 DROPPED, 2 BONUS
+56 flagged: 44 NEEDS_REVIEW, 9 DROPPED, 3 BONUS
 
-## NEEDS_REVIEW (39)
+## NEEDS_REVIEW (44)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -51,6 +51,11 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 28 Jan 2025 Shift 2 | Physics | [27](../transcribed/jeemain/2025/2025-01-28-s2-phy/preview.md) | 2 | Magnetism and Matter | Resonance gets 0.5% (pole strength fixed) or 1.5% (dipole moment fixed), neither of which is an option; NTA's key is option 2 (3%). (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
 | 28 Jan 2025 Shift 2 | Chemistry | [56](../transcribed/jeemain/2025/2025-01-28-s2-che/preview.md) | 4 | Practical Chemistry | Resonance takes (NH4)2S as white and keys option 2; NTA's key is option 1 (ammonium sulphide solution is yellow). (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2)) |
 | 28 Jan 2025 Shift 2 | Chemistry | [66](../transcribed/jeemain/2025/2025-01-28-s2-che/preview.md) | 7 | Solutions | With equal mole fractions the outer solution is about 91% glucose by mass, so the cell shrinks and no option is right; Resonance says Bonus, NTA's key is option 1. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 29 Jan 2025 Shift 1 | Physics | [40](../transcribed/jeemain/2025/2025-01-29-s1-phy/preview.md) | 8 | Electromagnetic Induction | Options (1) and (2) are printed identically in the Resonance PDF (both -L1 dI1/dt + M12 dI2/dt); the original option (1) was probably -L1 dI1/dt - M12 dI2/dt, the standard result. Resonance keys (2) by assuming opposite winding. Verify options and NTA key against the official paper. |
+| 29 Jan 2025 Shift 1 | Physics | [42](../transcribed/jeemain/2025/2025-01-29-s1-phy/preview.md) | 9 | Ray Optics and Optical Instruments | Self-contradictory: with n3 > n2 > n1, sin(theta2C) = n1/n3 < sin(theta1C) = n1/n2, so sin(theta2C) - sin(theta1C) cannot be +1/2 (gives sin(theta1C) = -5/6). Only by inverting the ratio (sin theta2C/sin theta1C = 5/2) does one get sin(theta1C) = 1/3, close to NTA's option (2) but without the n1. Not settleable. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 29 Jan 2025 Shift 2 | Physics | [27](../transcribed/jeemain/2025/2025-01-29-s2-phy/preview.md) | 2 | Thermodynamics | Own working: \|dV/dP\| = V/P (isothermal) > V/(γP) (adiabatic), so A true and R explains it, giving option 2, not NTA's option 3. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2)) |
+| 29 Jan 2025 Shift 2 | Physics | [50](../transcribed/jeemain/2025/2025-01-29-s2-phy/preview.md) | 12 | Units and Measurement | Own working: percentage error = 5 + 2 + 0.5 + 0.2 = 7.7%, so x/1000 = 7.7 gives x = 7700; NTA's 77 matches only the fractional error 0.077 = x/1000. (key: NTA answer as quoted by Resonance (Resonance's own answer: 7700)) |
+| 2 Apr 2025 Shift 1 | Maths | [22](../transcribed/jeemain/2025/2025-04-02-s1-mat/preview.md) | 12 | Probability | Own working gives 2477: increasing G.P. triples (kp², kpq, kq²) with kq² ≤ 40 number 10 + 4 + 4 + 2 + 2 + 4 + 2 = 28; 28/C(40,3) = 28/9880 = 7/2470, so m + n = 2477, not NTA's 4949. (key: NTA answer as quoted by Resonance (Resonance's own answer: 2477)) |
 
 ## DROPPED (9)
 
@@ -68,7 +73,7 @@ Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
 | 24 Jan 2026 Shift 2 | Physics | [46](../transcribed/jeemain/2026/2026-01-24-s2-phy/preview.md) | 24 | Kinetic Theory | Dropped by JEE: the molar mass is not given, so the mass cannot be found (n = 0.48 mol). The answer value 0 is only a placeholder. |
 | 28 Jan 2026 Shift 1 | Maths | [25](../transcribed/jeemain/2026/2026-01-28-s1-mat/preview.md) | 14 | Vector Algebra | Dropped by JEE: no such triangle exists (the angle bisector length would need cos θ > 1, and with a = 7, b = −4 the points Q, S, R are not collinear). The answer 37 recorded here is the working's value from the given data, not a valid key. |
 
-## BONUS (2)
+## BONUS (3)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -76,3 +81,4 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 |---|---|---|---|---|---|
 | 24 Jan 2026 Shift 2 | Maths | [4](../transcribed/jeemain/2026/2026-01-24-s2-mat/preview.md) | 3 | Vector Algebra | NTA accepted all four options (marks to all): the data do not fix \(\|\vec{v}\|\), which depends on x. (key: NTA answer as quoted by Career Point (all four options accepted)) |
 | 23 Jan 2025 Shift 1 | Physics | [50](../transcribed/jeemain/2025/2025-01-23-s1-phy/preview.md) | 13 | Electric Charges and Fields | Bonus by NTA. With the data as printed F_e/F_g = 5 × 10^44, so P = 5 × 10^57 (the value stored); Resonance's working prints 1/2 × 10^55. The charge of B (9.6 × 10^-10 C) is presumably a misprint. |
+| 29 Jan 2025 Shift 2 | Maths | [14](../transcribed/jeemain/2025/2025-01-29-s2-mat/preview.md) | 9 | Continuity and Differentiability | Bonus: with a = 3 the other root is x = 1, where the factor (x² − 1) makes f differentiable, so no such β exists. (Taking β = 1 anyway would give distance 39/13 = 3, option 2.) The modulus \|x² − ax + 2\|, lost in the printed question, is restored from the solution. |

@@ -1,0 +1,37 @@
+{
+ "notes": {
+  "jeemain-2025-01-29-s1-che-q55": "Checked: low-spin CFSE I −1.6, II −1.8, IV −2.0, III −2.4 Δ0 gives I < II < IV < III",
+  "jeemain-2025-01-29-s1-che-q59": "Checked: in the 2nd orbit nλ = 2πr2 = 8πa0, so λ = 8πa0/n with n = 2 (= 4πa0)",
+  "jeemain-2025-01-29-s1-che-q66": "Checked: ionic character of E–X rises with more negative ΔHeg: B (−349) > A (−328) > C (−325) > D (−295)",
+  "jeemain-2025-01-29-s1-che-q67": "Checked: heating at constant volume gives ΔT = 500/(0.5×1.5×8.314) ≈ 80 K, T = 378 K, ΔU = 500 J; the constant-pressure reading gives 346 K, matching no option exactly",
+  "jeemain-2025-01-29-s1-che-q68": "Solution corrected: source's partial-pressure row and Kp expression were garbled (pB2 = px/2, Kp = px·√(px/2)/p)",
+  "jeemain-2025-01-29-s1-che-q69": "Solution corrected: source printed Q67's argon working under this question; wrote a short solution"
+ },
+ "pages": {
+  "jeemain-2025-01-29-s1-che-q51": 3,
+  "jeemain-2025-01-29-s1-che-q52": 3,
+  "jeemain-2025-01-29-s1-che-q53": 3,
+  "jeemain-2025-01-29-s1-che-q54": 3,
+  "jeemain-2025-01-29-s1-che-q55": 3,
+  "jeemain-2025-01-29-s1-che-q56": 4,
+  "jeemain-2025-01-29-s1-che-q57": 4,
+  "jeemain-2025-01-29-s1-che-q58": 5,
+  "jeemain-2025-01-29-s1-che-q59": 5,
+  "jeemain-2025-01-29-s1-che-q60": 6,
+  "jeemain-2025-01-29-s1-che-q61": 6,
+  "jeemain-2025-01-29-s1-che-q62": 6,
+  "jeemain-2025-01-29-s1-che-q63": 7,
+  "jeemain-2025-01-29-s1-che-q64": 7,
+  "jeemain-2025-01-29-s1-che-q65": 8,
+  "jeemain-2025-01-29-s1-che-q66": 8,
+  "jeemain-2025-01-29-s1-che-q67": 8,
+  "jeemain-2025-01-29-s1-che-q68": 8,
+  "jeemain-2025-01-29-s1-che-q69": 9,
+  "jeemain-2025-01-29-s1-che-q70": 10,
+  "jeemain-2025-01-29-s1-che-q71": 10,
+  "jeemain-2025-01-29-s1-che-q72": 10,
+  "jeemain-2025-01-29-s1-che-q73": 10,
+  "jeemain-2025-01-29-s1-che-q74": 10,
+  "jeemain-2025-01-29-s1-che-q75": 11
+ }
+}
