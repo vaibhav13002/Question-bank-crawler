@@ -1,0 +1,82 @@
+{
+ "230655": {
+  "verdict": "keep",
+  "reason": "The correct reagent is CH3COCl, but options A and C are identical, so the choice between them is ambiguous."
+ },
+ "231539": {
+  "verdict": "ok",
+  "reason": "t = (2.303/k) log 10 = 20 x 3.32 = about 66.4 min, so 66.56 is the intended option."
+ },
+ "231608": {
+  "verdict": "keep",
+  "reason": "The standard strawberry fumigant is methyl bromide (or chloropicrin), which is not among the options, so no option can be confirmed."
+ },
+ "237371": {
+  "verdict": "keep",
+  "reason": "The figure shows (p and q) or [~p and (~q or p or r)], but options A and C are identical, so the choice is ambiguous."
+ },
+ "237383": {
+  "verdict": "keep",
+  "reason": "Both (B) and (C) are true for p=T, q=T, r=F, so two options are correct."
+ },
+ "237384": {
+  "verdict": "keep",
+  "reason": "The negation is p and q and ~r (5 <= 2), but options A and D are identical, so the choice is ambiguous."
+ },
+ "237386": {
+  "verdict": "keep",
+  "reason": "p and (q or ~p) equals p and q, but options A and C are identical, so the choice is ambiguous."
+ },
+ "235661": {
+  "verdict": "keep",
+  "reason": "The integral equals 1 - 3pi/4, but options B and C are identical, so the choice is ambiguous."
+ },
+ "238393": {
+  "verdict": "keep",
+  "reason": "The lines meet at (0,4), so the line through the origin is x = 0, which is none of the options."
+ },
+ "236760": {
+  "verdict": "ok",
+  "reason": "With t = cos^-1 x the integral becomes the integral of e^t(sin t - cos t) dt = -e^t cos t = -x e^(cos^-1 x), option B."
+ },
+ "238767": {
+  "verdict": "keep",
+  "reason": "The cross product gives (4,-14,8), parallel to (2,-7,4), but options A and D are identical, so the choice is ambiguous."
+ },
+ "240973": {
+  "verdict": "keep",
+  "reason": "v is proportional to sqrt(M/R) = sqrt(3) times Ve, but options A and D are identical, so the choice is ambiguous."
+ },
+ "239854": {
+  "verdict": "keep",
+  "reason": "For n=3, KE = +1.51 eV and PE = -3.02 eV, but options A, C and D are identical, so the choice is ambiguous."
+ },
+ "241577": {
+  "verdict": "ok",
+  "reason": "Perpendicular means a1b1 + a2b2 = 0, which is exactly a1/b2 = -a2/b1, and no other option is equivalent."
+ },
+ "242040": {
+  "verdict": "ok",
+  "reason": "With N sin(alpha) = mg and N cos(alpha) = mv^2/r, cot(alpha) = v^2/(rg), and h = r cot(alpha) = v^2/g."
+ },
+ "242281": {
+  "verdict": "keep",
+  "reason": "The unit of b is kg s^-1, but options B and D are identical, so the choice is ambiguous."
+ },
+ "242691": {
+  "verdict": "keep",
+  "reason": "Mgh = 3/4 M v^2 gives h = 3v^2/4g, but options A and D are identical, so the choice is ambiguous."
+ },
+ "242813": {
+  "verdict": "keep",
+  "reason": "All four options are empty in the source and the question is a descriptive one, so no option can be verified."
+ },
+ "243007": {
+  "verdict": "keep",
+  "reason": "All options are empty and the symbols are only in a figure, so the correct option cannot be verified."
+ },
+ "243967": {
+  "verdict": "keep",
+  "reason": "The second harmonic falls from 100 Hz to 80 Hz, a 20 percent decrease, but options B and D are identical, so the choice is ambiguous."
+ }
+}
