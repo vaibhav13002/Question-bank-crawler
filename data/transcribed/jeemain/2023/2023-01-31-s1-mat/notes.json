@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2023-01-31-s1-mat-q61": "The printed working takes f(6) as 5/37 (the limit of 5/(1 + x^2) as x approaches 6); f(6) itself is 6/37. The answer key (1) is the same in NTA's and Resonance's lists.",
+  "jeemain-2023-01-31-s1-mat-q66": "Resonance prints NTA Ans. (1) but its own answer is (3), and its truth table for (S2) ends T, F, F, T, so (S2) is not a contradiction and only (S1) is correct (option 3). Answer entered is NTA's (1). The first column of the first table is headed q (should be p) and its last column shows ∧ where the question has ∨; corrected in the working.",
+  "jeemain-2023-01-31-s1-mat-q76": "The question prints the circle's area as '42', which is a misprint of A2 (the working and the quantity 2A1 + 3A2 use A2); entered as A_2."
+ },
+ "pages": {
+  "jeemain-2023-01-31-s1-mat-q61": 2,
+  "jeemain-2023-01-31-s1-mat-q62": 2,
+  "jeemain-2023-01-31-s1-mat-q63": 3,
+  "jeemain-2023-01-31-s1-mat-q64": 3,
+  "jeemain-2023-01-31-s1-mat-q65": 4,
+  "jeemain-2023-01-31-s1-mat-q66": 5,
+  "jeemain-2023-01-31-s1-mat-q67": 5,
+  "jeemain-2023-01-31-s1-mat-q68": 6,
+  "jeemain-2023-01-31-s1-mat-q69": 6,
+  "jeemain-2023-01-31-s1-mat-q70": 7,
+  "jeemain-2023-01-31-s1-mat-q71": 7,
+  "jeemain-2023-01-31-s1-mat-q72": 7,
+  "jeemain-2023-01-31-s1-mat-q73": 8,
+  "jeemain-2023-01-31-s1-mat-q74": 9,
+  "jeemain-2023-01-31-s1-mat-q75": 9,
+  "jeemain-2023-01-31-s1-mat-q76": 10,
+  "jeemain-2023-01-31-s1-mat-q77": 11,
+  "jeemain-2023-01-31-s1-mat-q78": 11,
+  "jeemain-2023-01-31-s1-mat-q79": 12,
+  "jeemain-2023-01-31-s1-mat-q80": 12,
+  "jeemain-2023-01-31-s1-mat-q81": 13,
+  "jeemain-2023-01-31-s1-mat-q82": 14,
+  "jeemain-2023-01-31-s1-mat-q83": 14,
+  "jeemain-2023-01-31-s1-mat-q84": 14,
+  "jeemain-2023-01-31-s1-mat-q85": 15,
+  "jeemain-2023-01-31-s1-mat-q86": 15,
+  "jeemain-2023-01-31-s1-mat-q87": 16,
+  "jeemain-2023-01-31-s1-mat-q88": 16,
+  "jeemain-2023-01-31-s1-mat-q89": 17,
+  "jeemain-2023-01-31-s1-mat-q90": 17
+ }
+}

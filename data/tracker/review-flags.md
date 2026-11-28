@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-38 flagged: 33 NEEDS_REVIEW, 0 DROPPED, 5 BONUS
+44 flagged: 39 NEEDS_REVIEW, 0 DROPPED, 5 BONUS
 
-## NEEDS_REVIEW (33)
+## NEEDS_REVIEW (39)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -44,7 +44,13 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 30 Jan 2023 Shift 1 | Physics | [22](../transcribed/jeemain/2023/2023-01-30-s1-phy/preview.md) | 9 | Experimental Skills | The source prints 'NTA Ans. 22 & Reso Ans 220'. NTA's answer 22 is used; Resonance's working gives 220 (2.20 mm). (key: NTA answer as quoted by Resonance (Resonance's own answer: 220)) |
 | 30 Jan 2023 Shift 1 | Physics | [30](../transcribed/jeemain/2023/2023-01-30-s1-phy/preview.md) | 14 | Current Electricity | The source prints 'NTA Answer 1 & Reso Answer is 1.5A'. NTA's answer 1 is used; Resonance's working gives 1.5 A. (key: NTA answer as quoted by Resonance (Resonance's own answer: 1.5 A)) |
 | 30 Jan 2023 Shift 1 | Chemistry | [57](../transcribed/jeemain/2023/2023-01-30-s1-che/preview.md) | 11 | Some Basic Concepts of Chemistry | The source prints NTA's answer as 221 and Resonance's own answer as 148; its working gives 148 ppm. NTA's 221 is used here; check which is right. (key: NTA answer as quoted by Resonance (Resonance's own answer: 148)) |
+| 30 Jan 2023 Shift 1 | Maths | [71](../transcribed/jeemain/2023/2023-01-30-s1-mat/preview.md) | 7 | Relations and Functions | The printed answer is (4), which is 5, but the printed solution lists 7 elements to be added (option 2). Kept as printed. |
+| 30 Jan 2023 Shift 2 | Maths | [62](../transcribed/jeemain/2023/2023-01-30-s2-mat/preview.md) | 2 | Vector Algebra | Options (2) and (4) are printed as "a + √2a + c = 1" and "a + b + √2a = 1"; the working gives a + √2b + c = 1, which is what option (2) is meant to be (option (4) is probably a + b + √2c = 1). |
+| 30 Jan 2023 Shift 2 | Maths | [66](../transcribed/jeemain/2023/2023-01-30-s2-mat/preview.md) | 4 | Inverse Trigonometric Functions | Options (2) and (3) are equal (both give tan^-1(2022) - pi/4, as the solution shows). NTA's key is option 2; Resonance gives (2, 3). (key: NTA answer as quoted by Resonance (Resonance's own answer: options 2 and 3)) |
+| 31 Jan 2023 Shift 1 | Physics | [13](../transcribed/jeemain/2023/2023-01-31-s1-phy/preview.md) | 5 | Alternating Current | Options (2) and (3) are printed identically in the source; key (2) kept as printed. |
 | 31 Jan 2023 Shift 1 | Physics | [26](../transcribed/jeemain/2023/2023-01-31-s1-phy/preview.md) | 9 | Work, Energy and Power | Resonance's answer is 10, but its own working gives K.E. = 7000 J = 7 kJ. Key kept as printed. |
+| 31 Jan 2023 Shift 1 | Maths | [61](../transcribed/jeemain/2023/2023-01-31-s1-mat/preview.md) | 2 | Relations and Functions | The printed working takes f(6) as 5/37 (the limit of 5/(1 + x^2) as x approaches 6); f(6) itself is 6/37. The answer key (1) is the same in NTA's and Resonance's lists. |
+| 31 Jan 2023 Shift 1 | Maths | [66](../transcribed/jeemain/2023/2023-01-31-s1-mat/preview.md) | 5 | Sets | Resonance prints NTA Ans. (1) but its own answer is (3), and its truth table for (S2) ends T, F, F, T, so (S2) is not a contradiction and only (S1) is correct (option 3). Answer entered is NTA's (1). The first column of the first table is headed q (should be p) and its last column shows ∧ where the question has ∨; corrected in the working. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 3)) |
 
 ## BONUS (5)
 

@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2023-01-30-s2-mat-q62": "Options (2) and (4) are printed as \"a + √2a + c = 1\" and \"a + b + √2a = 1\"; the working gives a + √2b + c = 1, which is what option (2) is meant to be (option (4) is probably a + b + √2c = 1).",
+  "jeemain-2023-01-30-s2-mat-q66": "Options (2) and (3) are equal (both give tan^-1(2022) - pi/4, as the solution shows). NTA's key is option 2; Resonance gives (2, 3)."
+ },
+ "pages": {
+  "jeemain-2023-01-30-s2-mat-q61": 2,
+  "jeemain-2023-01-30-s2-mat-q62": 2,
+  "jeemain-2023-01-30-s2-mat-q63": 3,
+  "jeemain-2023-01-30-s2-mat-q64": 3,
+  "jeemain-2023-01-30-s2-mat-q65": 4,
+  "jeemain-2023-01-30-s2-mat-q66": 4,
+  "jeemain-2023-01-30-s2-mat-q67": 5,
+  "jeemain-2023-01-30-s2-mat-q68": 5,
+  "jeemain-2023-01-30-s2-mat-q69": 6,
+  "jeemain-2023-01-30-s2-mat-q70": 6,
+  "jeemain-2023-01-30-s2-mat-q71": 6,
+  "jeemain-2023-01-30-s2-mat-q72": 7,
+  "jeemain-2023-01-30-s2-mat-q73": 8,
+  "jeemain-2023-01-30-s2-mat-q74": 8,
+  "jeemain-2023-01-30-s2-mat-q75": 8,
+  "jeemain-2023-01-30-s2-mat-q76": 9,
+  "jeemain-2023-01-30-s2-mat-q77": 10,
+  "jeemain-2023-01-30-s2-mat-q78": 10,
+  "jeemain-2023-01-30-s2-mat-q79": 11,
+  "jeemain-2023-01-30-s2-mat-q80": 11,
+  "jeemain-2023-01-30-s2-mat-q81": 12,
+  "jeemain-2023-01-30-s2-mat-q82": 12,
+  "jeemain-2023-01-30-s2-mat-q83": 12,
+  "jeemain-2023-01-30-s2-mat-q84": 13,
+  "jeemain-2023-01-30-s2-mat-q85": 13,
+  "jeemain-2023-01-30-s2-mat-q86": 13,
+  "jeemain-2023-01-30-s2-mat-q87": 13,
+  "jeemain-2023-01-30-s2-mat-q88": 14,
+  "jeemain-2023-01-30-s2-mat-q89": 14,
+  "jeemain-2023-01-30-s2-mat-q90": 14
+ }
+}
