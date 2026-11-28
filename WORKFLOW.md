@@ -10,7 +10,8 @@ so each paper is **read from page images and typed as GradeGo questions** (LaTeX
 from the page), checked automatically, reviewed by a person, then imported into GradeGo.
 
 - **Unit** = one subject of one exam paper, e.g. `2025-01-22-s1-phy` (22 Jan 2025 Shift 1, Physics).
-  486 units, 2013–2026. A session does one paper (its three units), then a fresh session starts.
+  486 units, 2013–2026. A session does papers one after another (three units each, committed after
+  each paper) until its context is getting full; then a fresh session carries on.
 - **Source** per unit: Resonance's per-subject PDF (questions, answers, solutions) where it exists,
   otherwise Career Point's whole-paper PDF (all three subjects, with answers and solutions).
   `python -m transcribe.tracker init` chose these from the download manifests.

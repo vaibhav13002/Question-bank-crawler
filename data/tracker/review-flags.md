@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-20 flagged: 11 NEEDS_REVIEW, 8 DROPPED, 1 BONUS
+22 flagged: 12 NEEDS_REVIEW, 9 DROPPED, 1 BONUS
 
-## NEEDS_REVIEW (11)
+## NEEDS_REVIEW (12)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -20,11 +20,12 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 23 Jan 2026 Shift 2 | Physics | [40](../transcribed/jeemain/2026/2026-01-23-s2-phy/preview.md) | 21 | Ray Optics and Optical Instruments | Career Point accepts options (1), (2) and (4): every angle below 25° gives TIR, so all three fit. Check NTA's final key for which options were accepted. |
 | 24 Jan 2026 Shift 1 | Physics | [29](../transcribed/jeemain/2026/2026-01-24-s1-phy/preview.md) | 17 | Thermodynamics | The source omits the density at 20 °C ('1000 kg/m³ and respectively') and prints the specific heat as '4.2 J/kg'. 998 kg/m³ and 4.2 kJ/kg K are taken from the solution; check against the original question. |
 | 24 Jan 2026 Shift 1 | Physics | [47](../transcribed/jeemain/2026/2026-01-24-s1-phy/preview.md) | 24 | Kinetic Theory | Career Point gives 3730 Pa 'as per NTA', reading 'double its temperature' as 50 °C → 100 °C. Doubling the absolute temperature (323 K → 646 K) would give 6460 Pa. (key: NTA answer as quoted by Career Point) |
+| 28 Jan 2026 Shift 1 | Physics | [31](../transcribed/jeemain/2026/2026-01-28-s1-phy/preview.md) | 18 | Nuclei | NTA's key and Career Point both give option (3), 225%, but the working shows the growth is 125% (the new area is 225% of the old one); no option says 125%. Check whether NTA dropped or changed this question. (key: NTA answer as quoted by Career Point (Career Point's own answer: option 3)) |
 | 22 Jan 2025 Shift 1 | Physics | [26](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 2 | Electric Charges and Fields | Source error: the question says 10 m/s but the solution uses 10^6 m/s; the solution writes E as 9.1 × 10^-2 where 9.1 × 10^2 V/m is needed for 16 × 10^6. |
 | 22 Jan 2025 Shift 1 | Physics | [42](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 10 | Atoms | The working gives 1/4, which is not an option; Resonance picks option (2) as 'most appropriate'. Check against NTA's final key. |
 | 22 Jan 2025 Shift 1 | Physics | [44](../transcribed/jeemain/2025/2025-01-22-s1-phy/preview.md) | 10 | Experimental Skills | NTA's answer is (1); Resonance answers (2) and its solution argues for (2). Answer set to NTA's. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2)) |
 
-## DROPPED (8)
+## DROPPED (9)
 
 Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -38,6 +39,7 @@ Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
 | 23 Jan 2026 Shift 2 | Physics | [28](../transcribed/jeemain/2026/2026-01-23-s2-phy/preview.md) | 15 | Laws of Motion | Dropped by JEE: the distance on a smooth incline is u²/(2g sin θ), which is not among the options. |
 | 23 Jan 2026 Shift 2 | Physics | [35](../transcribed/jeemain/2026/2026-01-23-s2-phy/preview.md) | 19 | Experimental Skills | Dropped by JEE: the error works out to 7/6 ≈ 1.17%, which is not among the options. |
 | 24 Jan 2026 Shift 2 | Physics | [46](../transcribed/jeemain/2026/2026-01-24-s2-phy/preview.md) | 24 | Kinetic Theory | Dropped by JEE: the molar mass is not given, so the mass cannot be found (n = 0.48 mol). The answer value 0 is only a placeholder. |
+| 28 Jan 2026 Shift 1 | Maths | [25](../transcribed/jeemain/2026/2026-01-28-s1-mat/preview.md) | 14 | Vector Algebra | Dropped by JEE: no such triangle exists (the angle bisector length would need cos θ > 1, and with a = 7, b = −4 the points Q, S, R are not collinear). The answer 37 recorded here is the working's value from the given data, not a valid key. |
 
 ## BONUS (1)
 
