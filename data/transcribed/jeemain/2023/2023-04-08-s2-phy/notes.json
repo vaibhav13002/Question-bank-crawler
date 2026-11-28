@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2023-04-08-s2-phy-q47": "'Increased by eight times' is read as the new distance being 9 times the initial value, as the printed working does (new distance = 8 times the initial value would give a different answer).",
+  "jeemain-2023-04-08-s2-phy-q48": "The printed working has slips ('a = 100/40 = 100/400 = 2.5') but the answer 0.25 is unaffected.",
+  "jeemain-2023-04-08-s2-phy-q55": "The printed question asks for the ratio of the wavelengths of H_alpha and H_beta, but the printed working and answer (27) give lambda_beta/lambda_alpha = 27/20.",
+  "jeemain-2023-04-08-s2-phy-q56": "The printed answer is 25 (both NTA and Resonance), but the printed working gives 125 × 10⁻⁶ m/s, i.e. 125 in the units asked. The answer 25 is kept as printed."
+ },
+ "pages": {
+  "jeemain-2023-04-08-s2-phy-q31": 2,
+  "jeemain-2023-04-08-s2-phy-q32": 2,
+  "jeemain-2023-04-08-s2-phy-q33": 2,
+  "jeemain-2023-04-08-s2-phy-q34": 2,
+  "jeemain-2023-04-08-s2-phy-q35": 3,
+  "jeemain-2023-04-08-s2-phy-q36": 3,
+  "jeemain-2023-04-08-s2-phy-q37": 3,
+  "jeemain-2023-04-08-s2-phy-q38": 3,
+  "jeemain-2023-04-08-s2-phy-q39": 4,
+  "jeemain-2023-04-08-s2-phy-q40": 4,
+  "jeemain-2023-04-08-s2-phy-q41": 4,
+  "jeemain-2023-04-08-s2-phy-q42": 4,
+  "jeemain-2023-04-08-s2-phy-q43": 5,
+  "jeemain-2023-04-08-s2-phy-q44": 6,
+  "jeemain-2023-04-08-s2-phy-q45": 6,
+  "jeemain-2023-04-08-s2-phy-q46": 6,
+  "jeemain-2023-04-08-s2-phy-q47": 6,
+  "jeemain-2023-04-08-s2-phy-q48": 6,
+  "jeemain-2023-04-08-s2-phy-q49": 7,
+  "jeemain-2023-04-08-s2-phy-q50": 7,
+  "jeemain-2023-04-08-s2-phy-q51": 7,
+  "jeemain-2023-04-08-s2-phy-q52": 7,
+  "jeemain-2023-04-08-s2-phy-q53": 8,
+  "jeemain-2023-04-08-s2-phy-q54": 8,
+  "jeemain-2023-04-08-s2-phy-q55": 8,
+  "jeemain-2023-04-08-s2-phy-q56": 8,
+  "jeemain-2023-04-08-s2-phy-q57": 9,
+  "jeemain-2023-04-08-s2-phy-q58": 9,
+  "jeemain-2023-04-08-s2-phy-q59": 9,
+  "jeemain-2023-04-08-s2-phy-q60": 9
+ }
+}

@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-81 flagged: 74 NEEDS_REVIEW, 0 DROPPED, 7 BONUS
+83 flagged: 76 NEEDS_REVIEW, 0 DROPPED, 7 BONUS
 
-## NEEDS_REVIEW (74)
+## NEEDS_REVIEW (76)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -86,6 +86,8 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 8 Apr 2023 Shift 2 | Chemistry | [69](../transcribed/jeemain/2023/2023-04-08-s2-che/preview.md) | 5 | Environmental Chemistry | NTA's answer is option 1; Resonance's own answer is option 4. The NTA answer is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 4)) |
 | 8 Apr 2023 Shift 2 | Chemistry | [84](../transcribed/jeemain/2023/2023-04-08-s2-che/preview.md) | 11 | Thermodynamics | NTA's answer is 1411; Resonance's own answer is 1401 (its working uses a sign of -2 for the gas-mole change, which gives 1401 with R = 8.314). The NTA answer is used. The question also says 'ethane' but writes the formula C2H4, as printed. (key: NTA answer as quoted by Resonance (Resonance's own answer: 1401)) |
 | 8 Apr 2023 Shift 2 | Chemistry | [88](../transcribed/jeemain/2023/2023-04-08-s2-che/preview.md) | 12 | Coordination Compounds | NTA and Resonance both give 4, but the printed working reaches x = 5 (it takes Mn as +1). A 6.06 BM moment means 5 unpaired electrons, i.e. Mn(II) (3d5), which gives x = 4. The working contradicts the answer; printed as the source gives it. |
+| 8 Apr 2023 Shift 2 | Maths | [9](../transcribed/jeemain/2023/2023-04-08-s2-mat/preview.md) | 6 | Integrals | Resonance prints NTA Ans. (1) but its own answer is 'Bonus', and gives no solution. Answer entered is NTA's (option 1). (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 8 Apr 2023 Shift 2 | Maths | [29](../transcribed/jeemain/2023/2023-04-08-s2-mat/preview.md) | 17 | Relations and Functions | NTA's answer is 384 but Resonance's own answer is 180, and its working gives 180. Answer entered is NTA's (384); the printed solution contradicts it. (key: NTA answer as quoted by Resonance (Resonance's own answer: 180)) |
 
 ## BONUS (7)
 
