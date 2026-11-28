@@ -1,0 +1,33 @@
+{
+ "notes": {
+  "jeemain-2025-01-23-s2-mat-q2": "Option 1 is printed as π/16; the solution's value is π²/16 and the other options are all multiples of π², so it is typed as π²/16.",
+  "jeemain-2025-01-23-s2-mat-q19": "The working calls y = b a line parallel to the y-axis; it is parallel to the x-axis. Either way it is not parallel to y = x, so the answer is unchanged."
+ },
+ "pages": {
+  "jeemain-2025-01-23-s2-mat-q1": 2,
+  "jeemain-2025-01-23-s2-mat-q2": 2,
+  "jeemain-2025-01-23-s2-mat-q3": 3,
+  "jeemain-2025-01-23-s2-mat-q4": 3,
+  "jeemain-2025-01-23-s2-mat-q5": 4,
+  "jeemain-2025-01-23-s2-mat-q6": 4,
+  "jeemain-2025-01-23-s2-mat-q7": 4,
+  "jeemain-2025-01-23-s2-mat-q8": 5,
+  "jeemain-2025-01-23-s2-mat-q9": 6,
+  "jeemain-2025-01-23-s2-mat-q10": 7,
+  "jeemain-2025-01-23-s2-mat-q11": 7,
+  "jeemain-2025-01-23-s2-mat-q12": 8,
+  "jeemain-2025-01-23-s2-mat-q13": 8,
+  "jeemain-2025-01-23-s2-mat-q14": 9,
+  "jeemain-2025-01-23-s2-mat-q15": 9,
+  "jeemain-2025-01-23-s2-mat-q16": 9,
+  "jeemain-2025-01-23-s2-mat-q17": 10,
+  "jeemain-2025-01-23-s2-mat-q18": 11,
+  "jeemain-2025-01-23-s2-mat-q19": 11,
+  "jeemain-2025-01-23-s2-mat-q20": 12,
+  "jeemain-2025-01-23-s2-mat-q21": 12,
+  "jeemain-2025-01-23-s2-mat-q22": 12,
+  "jeemain-2025-01-23-s2-mat-q23": 13,
+  "jeemain-2025-01-23-s2-mat-q24": 13,
+  "jeemain-2025-01-23-s2-mat-q25": 13
+ }
+}

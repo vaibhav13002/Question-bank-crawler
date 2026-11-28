@@ -1,0 +1,34 @@
+{
+ "notes": {
+  "jeemain-2025-01-23-s2-che-q58": "The source's solution table prints row (B) as 'ΔG = −ve, Yes; spontaneous', which contradicts its own conclusion that (B) is incorrect; for ΔH > 0, ΔS > 0 at low T, ΔG > 0 (non-spontaneous). The answer (B) and (C) is right.",
+  "jeemain-2025-01-23-s2-che-q66": "Option 3 is printed as 'K2Cr2O4 and K2Cr2O7'; corrected to K2CrO4 (chromate), as in the source's own solution.",
+  "jeemain-2025-01-23-s2-che-q67": "The working ends with a 'Rate vs Time' falling straight line, although it states that rate is constant; option 1 (concentration falling linearly) is the zero-order graph."
+ },
+ "pages": {
+  "jeemain-2025-01-23-s2-che-q51": 3,
+  "jeemain-2025-01-23-s2-che-q52": 3,
+  "jeemain-2025-01-23-s2-che-q53": 3,
+  "jeemain-2025-01-23-s2-che-q54": 3,
+  "jeemain-2025-01-23-s2-che-q55": 4,
+  "jeemain-2025-01-23-s2-che-q56": 4,
+  "jeemain-2025-01-23-s2-che-q57": 4,
+  "jeemain-2025-01-23-s2-che-q58": 5,
+  "jeemain-2025-01-23-s2-che-q59": 5,
+  "jeemain-2025-01-23-s2-che-q60": 6,
+  "jeemain-2025-01-23-s2-che-q61": 6,
+  "jeemain-2025-01-23-s2-che-q62": 7,
+  "jeemain-2025-01-23-s2-che-q63": 7,
+  "jeemain-2025-01-23-s2-che-q64": 7,
+  "jeemain-2025-01-23-s2-che-q65": 8,
+  "jeemain-2025-01-23-s2-che-q66": 8,
+  "jeemain-2025-01-23-s2-che-q67": 8,
+  "jeemain-2025-01-23-s2-che-q68": 9,
+  "jeemain-2025-01-23-s2-che-q69": 9,
+  "jeemain-2025-01-23-s2-che-q70": 9,
+  "jeemain-2025-01-23-s2-che-q71": 10,
+  "jeemain-2025-01-23-s2-che-q72": 10,
+  "jeemain-2025-01-23-s2-che-q73": 10,
+  "jeemain-2025-01-23-s2-che-q74": 11,
+  "jeemain-2025-01-23-s2-che-q75": 11
+ }
+}
