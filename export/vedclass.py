@@ -319,7 +319,8 @@ def build(year: int) -> None:
     _, issues = check(jsonl)
     write_preview(folder, year, rows, notes)
     flagged = sum(r["status"] != "OK" for r in rows)
-    print(f"MHT-CET {year}: {len(rows)} of {len(qs)} questions built (the rest are not tagged yet), "
+    untagged = f" ({len(qs) - len(rows)} not tagged yet)" if len(rows) < len(qs) else ""
+    print(f"MHT-CET {year}: {len(rows)} of {len(qs)} questions built{untagged}, "
           f"{flagged} flagged, {len(issues)} format problems")
     for i in issues[:30]:
         print("  ", i)
