@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-60 flagged: 55 NEEDS_REVIEW, 0 DROPPED, 5 BONUS
+64 flagged: 57 NEEDS_REVIEW, 0 DROPPED, 7 BONUS
 
-## NEEDS_REVIEW (55)
+## NEEDS_REVIEW (57)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -58,6 +58,7 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 1 Feb 2023 Shift 1 | Chemistry | [50](../transcribed/jeemain/2023/2023-02-01-s1-che/preview.md) | 8 | Hydrocarbons | Resonance marks this question Bonus, while NTA's key is option (3). Resonance's working ends 'The correct answer should be (C) and (D) only', which is not among the options, and its comparison table makes statements A, B and C true, which does not fit the question asking for the incorrect statements. The option printed as (3) is recorded as NTA's key. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
 | 1 Feb 2023 Shift 1 | Chemistry | [55](../transcribed/jeemain/2023/2023-02-01-s1-che/preview.md) | 11 | Equilibrium | The question prints Kp2 = 3, but the working (and the key, 12) uses Kp2 = 1. With Kp2 = 3 as printed, P1/(4 P2) = Kp1/Kp2 = 1 and x would be 4. Question left as printed; the key is as printed. |
 | 1 Feb 2023 Shift 1 | Chemistry | [60](../transcribed/jeemain/2023/2023-02-01-s1-che/preview.md) | 13 | Organic Chemistry: Some Basic Principles and Techniques | NTA's key is 2 but Resonance's own answer is 12; its working lists 12 isomers (3 + 3 counted for o, m, p positions plus 6 others) without stating how the condition 'identical hydrogenation product' is applied. (key: NTA answer as quoted by Resonance (Resonance's own answer: 12)) |
+| 1 Feb 2023 Shift 1 | Maths | [67](../transcribed/jeemain/2023/2023-02-01-s1-mat/preview.md) | 5 | Inverse Trigonometric Functions | The printed working takes cosine of both sides, which can introduce extra roots, and does not check the root x = (1 - sqrt(3))/2. For that x (about -0.366), cos^-1(2x) - 2cos^-1(sqrt(1 - x^2)) is about 1.64, not pi, and the left side is at most 2pi/3 on the whole interval, so the equation seems to have no solution (the sum would then be 0, option 1). The answer entered is the printed key (2). |
 | 1 Feb 2023 Shift 2 | Physics | [6](../transcribed/jeemain/2023/2023-02-01-s2-phy/preview.md) | 5 | Laws of Motion | The printed solution uses time values (0.1, 0.2) that do not match the figure (1.0 s and 2.0 s) and does not match the printed answer. From the figure the areas are (a) 0.25, (b) 1.0, (c) 0.375, (d) 0.5 N s, so figure (b) = option (1), which is the printed answer. |
 | 1 Feb 2023 Shift 2 | Physics | [21](../transcribed/jeemain/2023/2023-02-01-s2-phy/preview.md) | 15 | Oscillations | The source gives 'NTA Ans is 50 & Reso Ans. is 67 or 200'. NTA's answer 50 is used; Resonance's two solutions give 67 (K = 200/3) and 200. (key: NTA answer as quoted by Resonance (Resonance's own answer: 67 or 200)) |
 | 1 Feb 2023 Shift 2 | Chemistry | [35](../transcribed/jeemain/2023/2023-02-01-s2-che/preview.md) | 3 | Equilibrium | NTA's answer is option 2; Resonance's own answer is options 1 and 2 (1 is correct if the addition is at constant volume). The printed solution assumes constant pressure. (key: NTA answer as quoted by Resonance (Resonance's own answer: options 1 and 2)) |
@@ -67,8 +68,9 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 1 Feb 2023 Shift 2 | Chemistry | [54](../transcribed/jeemain/2023/2023-02-01-s2-che/preview.md) | 9 | General Principles and Processes of Isolation of Elements | The key is 3, but the printed solution says copper matte is Cu2S and FeS, which among the listed compounds gives 1 (only Cu2S); the data do not lead to the key. |
 | 1 Feb 2023 Shift 2 | Chemistry | [55](../transcribed/jeemain/2023/2023-02-01-s2-che/preview.md) | 9 | Thermodynamics | The question is cut off after 'The heat evolved during' (the process and the unit are missing); the printed solution gives the combustion enthalpy of ethane in kJ/mol, and the key is its magnitude. |
 | 1 Feb 2023 Shift 2 | Chemistry | [56](../transcribed/jeemain/2023/2023-02-01-s2-che/preview.md) | 10 | Electrochemistry | NTA's answer is 14; Resonance's own answer is 13040 (its working is shown). (key: NTA answer as quoted by Resonance (Resonance's own answer: 13040)) |
+| 1 Feb 2023 Shift 2 | Maths | [87](../transcribed/jeemain/2023/2023-02-01-s2-mat/preview.md) | 14 | Integrals | The answer key says 13 but the printed working ends with k = 26 (the working also has arithmetic slips: a factor 2 is carried wrongly and 3π/2 becomes 3π/4). Computing directly, the integral equals 13π/16, so k = 13, which matches the key. Working printed as is. |
 
-## BONUS (5)
+## BONUS (7)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -79,3 +81,5 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 30 Jan 2024 Shift 2 | Maths | [79](../transcribed/jeemain/2024/2024-01-30-s2-mat/preview.md) | 28 | Trigonometric Functions | Bonus: the identity gives tan α = −5 tan β (formally k = −5, option 2), which is impossible for α, β in (0, π/2). |
 | 31 Jan 2024 Shift 2 | Physics | [11](../transcribed/jeemain/2024/2024-01-31-s2-phy/preview.md) | 3 | Laws of Motion | Bonus: F1 − F2 = 2μmg cos30° = 5√3 N ≈ 8.66 N; none of the options (10, 5√3/2, 50√3, 25√3 N) matches. |
 | 25 Jan 2023 Shift 2 | Maths | [73](../transcribed/jeemain/2023/2023-01-25-s2-mat/preview.md) | 7 | Continuity and Differentiability | The printed question is garbled: in the first branch the exponent \(\lambda/\|\cos x\|\) is typeset as a fraction beside (1 + \|cos x\|) instead of as a power, and the third branch \(\cot 6x / e^{\cot 4x}\) is worked in the solution as \(e^{\cot 6x/\cot 4x}\). Resonance marks it Bonus (while giving option 4, value 10). Printed as is. |
+| 1 Feb 2023 Shift 2 | Maths | [69](../transcribed/jeemain/2023/2023-02-01-s2-mat/preview.md) | 5 | Vector Algebra | Resonance marks this Bonus. The projection works out to -13/sqrt(35), which matches none of the options. All four options are listed as accepted. |
+| 1 Feb 2023 Shift 2 | Maths | [73](../transcribed/jeemain/2023/2023-02-01-s2-mat/preview.md) | 7 | Complex Numbers and Quadratic Equations | Both NTA and Resonance mark this Bonus; the working finds no option correct (the value is 0 or 1/(4b)). All four options are listed as accepted. |

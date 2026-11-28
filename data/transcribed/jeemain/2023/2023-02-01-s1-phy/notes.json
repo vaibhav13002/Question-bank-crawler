@@ -1,0 +1,41 @@
+{
+ "notes": {
+  "jeemain-2023-02-01-s1-phy-q5": "The source keys option (4) (A-IV, B-II), but an AC generator works on electromagnetic induction (II) and a transformer on mutual induction (IV), which is option (2). The key is kept as printed; the answer is in doubt.",
+  "jeemain-2023-02-01-s1-phy-q8": "The printed option (3) has v1v2v3 in both numerator and denominator, a source typo; it is not the keyed option, which is option (2).",
+  "jeemain-2023-02-01-s1-phy-q9": "The source keys option (2) (A-I, B-III, C-IV, D-II). By the standard facts (microwaves: klystron; gamma rays: radioactive decay; radio waves: acceleration of electrons in aerials; X-rays: inner shell electrons) the match is A-IV, B-I, C-II, D-III, which is option (3). The printed working '(A)→(P), (B)→(S), (C)→(R), (D)→Q' does not use these lists. The key is kept as printed; the answer is in doubt.",
+  "jeemain-2023-02-01-s1-phy-q23": "The printed working stops after E2/E1 = l2/l1; with l1 = 60 cm, l2 = 100 cm, E = 1.5 × 100/60 = 2.5 V, so x = 25 as keyed.",
+  "jeemain-2023-02-01-s1-phy-q28": "The printed working has slips in the intermediate image distances (it writes the reciprocals as v), but the final length 32/3 cm and x = 32 agree with the key."
+ },
+ "pages": {
+  "jeemain-2023-02-01-s1-phy-q1": 2,
+  "jeemain-2023-02-01-s1-phy-q2": 2,
+  "jeemain-2023-02-01-s1-phy-q3": 2,
+  "jeemain-2023-02-01-s1-phy-q4": 3,
+  "jeemain-2023-02-01-s1-phy-q5": 3,
+  "jeemain-2023-02-01-s1-phy-q6": 3,
+  "jeemain-2023-02-01-s1-phy-q7": 4,
+  "jeemain-2023-02-01-s1-phy-q8": 4,
+  "jeemain-2023-02-01-s1-phy-q9": 4,
+  "jeemain-2023-02-01-s1-phy-q10": 5,
+  "jeemain-2023-02-01-s1-phy-q11": 5,
+  "jeemain-2023-02-01-s1-phy-q12": 5,
+  "jeemain-2023-02-01-s1-phy-q13": 6,
+  "jeemain-2023-02-01-s1-phy-q14": 6,
+  "jeemain-2023-02-01-s1-phy-q15": 7,
+  "jeemain-2023-02-01-s1-phy-q16": 7,
+  "jeemain-2023-02-01-s1-phy-q17": 7,
+  "jeemain-2023-02-01-s1-phy-q18": 7,
+  "jeemain-2023-02-01-s1-phy-q19": 8,
+  "jeemain-2023-02-01-s1-phy-q20": 8,
+  "jeemain-2023-02-01-s1-phy-q21": 9,
+  "jeemain-2023-02-01-s1-phy-q22": 9,
+  "jeemain-2023-02-01-s1-phy-q23": 10,
+  "jeemain-2023-02-01-s1-phy-q24": 10,
+  "jeemain-2023-02-01-s1-phy-q25": 10,
+  "jeemain-2023-02-01-s1-phy-q26": 10,
+  "jeemain-2023-02-01-s1-phy-q27": 11,
+  "jeemain-2023-02-01-s1-phy-q28": 11,
+  "jeemain-2023-02-01-s1-phy-q29": 12,
+  "jeemain-2023-02-01-s1-phy-q30": 12
+ }
+}
