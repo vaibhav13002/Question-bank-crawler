@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-67 flagged: 55 NEEDS_REVIEW, 9 DROPPED, 3 BONUS
+73 flagged: 61 NEEDS_REVIEW, 9 DROPPED, 3 BONUS
 
-## NEEDS_REVIEW (55)
+## NEEDS_REVIEW (61)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -67,6 +67,12 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 4 Apr 2025 Shift 2 | Chemistry | [55](../transcribed/jeemain/2025/2025-04-04-s2-che/preview.md) | 3 | Haloalkanes and Haloarenes | The printed key is option 2 (Statement I correct, Statement II incorrect), but the printed solution says aq. KOH gives ROH by substitution and alc. KOH gives the alkene by elimination, which makes Statement I incorrect and Statement II correct (option 1). |
 | 7 Apr 2025 Shift 1 | Physics | [35](../transcribed/jeemain/2025/2025-04-07-s1-phy/preview.md) | 5 | Atoms | NTA's answer is (2), i.e. Z = 2. Own working: 2nd excited state is n = 3, 108.8 = 13.6 Z^2 (1 - 1/9) gives Z^2 = 9, Z = 3, which is option (4), agreeing with Resonance. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 4)) |
 | 7 Apr 2025 Shift 1 | Maths | [23](../transcribed/jeemain/2025/2025-04-07-s1-mat/preview.md) | 10 | Relations and Functions | Resonance prints both: Reso answer 6 and NTA answer 5. NTA's answer (5) is used; Resonance's own working gives 6. (key: NTA answer as quoted by Resonance (Resonance's own answer: 6)) |
+| 7 Apr 2025 Shift 2 | Physics | [29](../transcribed/jeemain/2025/2025-04-07-s2-phy/preview.md) | 3 | Waves | Resonance's answer is (3) 5.0 cm, but its own solution says the minimum distance between two points of equal speed tends to 0 and that the question's language is not appropriate. Answer in doubt. |
+| 7 Apr 2025 Shift 2 | Chemistry | [62](../transcribed/jeemain/2025/2025-04-07-s2-che/preview.md) | 5 | Solutions | Resonance's key is options (1) and (3), recorded here as A and C, but its working proves only option (1). Option (3) looks false: since x_A + x_B = 1 = y_A + y_B and y_A < x_A, x_A - y_A is positive while x_B - y_B is negative, so (x_A - y_A) < (x_B - y_B) fails. Option (1) alone appears to be correct; check against NTA's key. |
+| 7 Apr 2025 Shift 2 | Chemistry | [72](../transcribed/jeemain/2025/2025-04-07-s2-che/preview.md) | 8 | Equilibrium | The question prints the unit as 10^-12, but the working gives 0.477 = 48 x 10^-2 and the answer key is 48; the exponent looks like a typo for 10^-2. Left as printed. |
+| 8 Apr 2025 Shift 2 | Physics | [37](../transcribed/jeemain/2025/2025-04-08-s2-phy/preview.md) | 6 | Electric Charges and Fields | Resonance's key is (1) A, B and C only, but its own working (sigma1 > sigma3 > sigma2 = sigma4) makes B (sigma3 = sigma4) false, which points to (3) A and C only. Key kept as printed. |
+| 8 Apr 2025 Shift 2 | Chemistry | [56](../transcribed/jeemain/2025/2025-04-08-s2-che/preview.md) | 3 | Coordination Compounds | Source key is option 2 (4). By the usual reading only \(\mathrm{SF_6}\), \(\mathrm{[CoF_6]^{3-}}\) and \(\mathrm{[MnCl_6]^{3-}}\) are sp3d2 (the Co(III), Cr(III) and cyanide-Mn(III) complexes are d2sp3), which gives 3 (option 3). Printed key kept. |
+| 8 Apr 2025 Shift 2 | Chemistry | [72](../transcribed/jeemain/2025/2025-04-08-s2-che/preview.md) | 6 | Chemical Bonding and Molecular Structure | Printed as in the source, which looks garbled: the reactant is written X=X (the resonance forms show X≡X, i.e. N2), 'X + Y' is probably X=Y, and 'Valence X : d' is probably 3. The key 98 follows only with reactant X≡X (940): 940 + 250 − 80 = 1110 actual bond energy, minus (410 + 602 = 1012) for the form X=X=Y. |
 
 ## DROPPED (9)
 

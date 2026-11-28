@@ -1,0 +1,36 @@
+{
+ "notes": {
+  "jeemain-2025-04-08-s2-che-q56": "Source key is option 2 (4). By the usual reading only \\(\\mathrm{SF_6}\\), \\(\\mathrm{[CoF_6]^{3-}}\\) and \\(\\mathrm{[MnCl_6]^{3-}}\\) are sp3d2 (the Co(III), Cr(III) and cyanide-Mn(III) complexes are d2sp3), which gives 3 (option 3). Printed key kept.",
+  "jeemain-2025-04-08-s2-che-q57": "Source prints Pd in Statement II; cis- and trans-platin are complexes of Pt. The answer (Statement II is false) is unaffected.",
+  "jeemain-2025-04-08-s2-che-q67": "Source prints 'molarity ≡ molarity' where 'molality ≡ molarity' is meant; the answer is unaffected.",
+  "jeemain-2025-04-08-s2-che-q72": "Printed as in the source, which looks garbled: the reactant is written X=X (the resonance forms show X≡X, i.e. N2), 'X + Y' is probably X=Y, and 'Valence X : d' is probably 3. The key 98 follows only with reactant X≡X (940): 940 + 250 − 80 = 1110 actual bond energy, minus (410 + 602 = 1012) for the form X=X=Y.",
+  "jeemain-2025-04-08-s2-che-q74": "Source prints '−10^−6' after the ratio, where '= 10^−6' is meant (the key 10 follows from ratio = 10^−6); also prints '2.203RT/F' for 2.303RT/F. Printed minus kept."
+ },
+ "pages": {
+  "jeemain-2025-04-08-s2-che-q51": 2,
+  "jeemain-2025-04-08-s2-che-q52": 2,
+  "jeemain-2025-04-08-s2-che-q53": 2,
+  "jeemain-2025-04-08-s2-che-q54": 3,
+  "jeemain-2025-04-08-s2-che-q55": 3,
+  "jeemain-2025-04-08-s2-che-q56": 3,
+  "jeemain-2025-04-08-s2-che-q57": 3,
+  "jeemain-2025-04-08-s2-che-q58": 3,
+  "jeemain-2025-04-08-s2-che-q59": 3,
+  "jeemain-2025-04-08-s2-che-q60": 3,
+  "jeemain-2025-04-08-s2-che-q61": 4,
+  "jeemain-2025-04-08-s2-che-q62": 4,
+  "jeemain-2025-04-08-s2-che-q63": 4,
+  "jeemain-2025-04-08-s2-che-q64": 4,
+  "jeemain-2025-04-08-s2-che-q65": 5,
+  "jeemain-2025-04-08-s2-che-q66": 5,
+  "jeemain-2025-04-08-s2-che-q67": 5,
+  "jeemain-2025-04-08-s2-che-q68": 5,
+  "jeemain-2025-04-08-s2-che-q69": 5,
+  "jeemain-2025-04-08-s2-che-q70": 6,
+  "jeemain-2025-04-08-s2-che-q71": 6,
+  "jeemain-2025-04-08-s2-che-q72": 6,
+  "jeemain-2025-04-08-s2-che-q73": 6,
+  "jeemain-2025-04-08-s2-che-q74": 6,
+  "jeemain-2025-04-08-s2-che-q75": 6
+ }
+}

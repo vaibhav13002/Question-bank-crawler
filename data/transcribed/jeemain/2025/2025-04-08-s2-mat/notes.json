@@ -1,0 +1,32 @@
+{
+ "notes": {
+  "jeemain-2025-04-08-s2-mat-q18": "The printed working lists the pairs (2,3), (3,2), (2,4), (4,2) and gets n(R) = 16, but 2 is not in the given set A = {0, 1, 3, 4, 5}; with A as printed, R has 12 elements. S1 (18 elements) is false either way and S2 is true, so the answer (2) is unaffected."
+ },
+ "pages": {
+  "jeemain-2025-04-08-s2-mat-q1": 3,
+  "jeemain-2025-04-08-s2-mat-q2": 3,
+  "jeemain-2025-04-08-s2-mat-q3": 4,
+  "jeemain-2025-04-08-s2-mat-q4": 4,
+  "jeemain-2025-04-08-s2-mat-q5": 4,
+  "jeemain-2025-04-08-s2-mat-q6": 5,
+  "jeemain-2025-04-08-s2-mat-q7": 6,
+  "jeemain-2025-04-08-s2-mat-q8": 6,
+  "jeemain-2025-04-08-s2-mat-q9": 6,
+  "jeemain-2025-04-08-s2-mat-q10": 7,
+  "jeemain-2025-04-08-s2-mat-q11": 7,
+  "jeemain-2025-04-08-s2-mat-q12": 8,
+  "jeemain-2025-04-08-s2-mat-q13": 9,
+  "jeemain-2025-04-08-s2-mat-q14": 9,
+  "jeemain-2025-04-08-s2-mat-q15": 10,
+  "jeemain-2025-04-08-s2-mat-q16": 10,
+  "jeemain-2025-04-08-s2-mat-q17": 11,
+  "jeemain-2025-04-08-s2-mat-q18": 12,
+  "jeemain-2025-04-08-s2-mat-q19": 12,
+  "jeemain-2025-04-08-s2-mat-q20": 13,
+  "jeemain-2025-04-08-s2-mat-q21": 13,
+  "jeemain-2025-04-08-s2-mat-q22": 13,
+  "jeemain-2025-04-08-s2-mat-q23": 14,
+  "jeemain-2025-04-08-s2-mat-q24": 15,
+  "jeemain-2025-04-08-s2-mat-q25": 15
+ }
+}

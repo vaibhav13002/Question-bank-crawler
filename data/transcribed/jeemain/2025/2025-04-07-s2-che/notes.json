@@ -1,0 +1,35 @@
+{
+ "notes": {
+  "jeemain-2025-04-07-s2-che-q62": "Resonance's key is options (1) and (3), recorded here as A and C, but its working proves only option (1). Option (3) looks false: since x_A + x_B = 1 = y_A + y_B and y_A < x_A, x_A - y_A is positive while x_B - y_B is negative, so (x_A - y_A) < (x_B - y_B) fails. Option (1) alone appears to be correct; check against NTA's key.",
+  "jeemain-2025-04-07-s2-che-q64": "The printed List-II has primary and secondary valency in two columns; they are shown here as 'primary and secondary'.",
+  "jeemain-2025-04-07-s2-che-q69": "Resonance's working labels the central atom of N3- as sp2, which contradicts its own answer (option 4, sp); the working here uses sp.",
+  "jeemain-2025-04-07-s2-che-q72": "The question prints the unit as 10^-12, but the working gives 0.477 = 48 x 10^-2 and the answer key is 48; the exponent looks like a typo for 10^-2. Left as printed."
+ },
+ "pages": {
+  "jeemain-2025-04-07-s2-che-q51": 2,
+  "jeemain-2025-04-07-s2-che-q52": 2,
+  "jeemain-2025-04-07-s2-che-q53": 2,
+  "jeemain-2025-04-07-s2-che-q54": 3,
+  "jeemain-2025-04-07-s2-che-q55": 3,
+  "jeemain-2025-04-07-s2-che-q56": 3,
+  "jeemain-2025-04-07-s2-che-q57": 3,
+  "jeemain-2025-04-07-s2-che-q58": 4,
+  "jeemain-2025-04-07-s2-che-q59": 4,
+  "jeemain-2025-04-07-s2-che-q60": 4,
+  "jeemain-2025-04-07-s2-che-q61": 4,
+  "jeemain-2025-04-07-s2-che-q62": 5,
+  "jeemain-2025-04-07-s2-che-q63": 5,
+  "jeemain-2025-04-07-s2-che-q64": 5,
+  "jeemain-2025-04-07-s2-che-q65": 6,
+  "jeemain-2025-04-07-s2-che-q66": 6,
+  "jeemain-2025-04-07-s2-che-q67": 7,
+  "jeemain-2025-04-07-s2-che-q68": 7,
+  "jeemain-2025-04-07-s2-che-q69": 7,
+  "jeemain-2025-04-07-s2-che-q70": 8,
+  "jeemain-2025-04-07-s2-che-q71": 8,
+  "jeemain-2025-04-07-s2-che-q72": 8,
+  "jeemain-2025-04-07-s2-che-q73": 8,
+  "jeemain-2025-04-07-s2-che-q74": 9,
+  "jeemain-2025-04-07-s2-che-q75": 9
+ }
+}

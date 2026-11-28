@@ -1,0 +1,32 @@
+{
+ "notes": {
+  "jeemain-2025-04-08-s2-phy-q37": "Resonance's key is (1) A, B and C only, but its own working (sigma1 > sigma3 > sigma2 = sigma4) makes B (sigma3 = sigma4) false, which points to (3) A and C only. Key kept as printed."
+ },
+ "pages": {
+  "jeemain-2025-04-08-s2-phy-q26": 2,
+  "jeemain-2025-04-08-s2-phy-q27": 2,
+  "jeemain-2025-04-08-s2-phy-q28": 2,
+  "jeemain-2025-04-08-s2-phy-q29": 3,
+  "jeemain-2025-04-08-s2-phy-q30": 3,
+  "jeemain-2025-04-08-s2-phy-q31": 3,
+  "jeemain-2025-04-08-s2-phy-q32": 4,
+  "jeemain-2025-04-08-s2-phy-q33": 5,
+  "jeemain-2025-04-08-s2-phy-q34": 5,
+  "jeemain-2025-04-08-s2-phy-q35": 5,
+  "jeemain-2025-04-08-s2-phy-q36": 5,
+  "jeemain-2025-04-08-s2-phy-q37": 6,
+  "jeemain-2025-04-08-s2-phy-q38": 6,
+  "jeemain-2025-04-08-s2-phy-q39": 6,
+  "jeemain-2025-04-08-s2-phy-q40": 7,
+  "jeemain-2025-04-08-s2-phy-q41": 7,
+  "jeemain-2025-04-08-s2-phy-q42": 7,
+  "jeemain-2025-04-08-s2-phy-q43": 8,
+  "jeemain-2025-04-08-s2-phy-q44": 8,
+  "jeemain-2025-04-08-s2-phy-q45": 9,
+  "jeemain-2025-04-08-s2-phy-q46": 9,
+  "jeemain-2025-04-08-s2-phy-q47": 9,
+  "jeemain-2025-04-08-s2-phy-q48": 9,
+  "jeemain-2025-04-08-s2-phy-q49": 10,
+  "jeemain-2025-04-08-s2-phy-q50": 11
+ }
+}
