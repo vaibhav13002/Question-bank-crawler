@@ -1,0 +1,37 @@
+{
+ "notes": {
+  "jeemain-2024-01-27-s2-mat-q83": "Key 20 (Career Point) comes from a conjugate slip: for z = 1/α the cross term is 2Re(α z0)/|α|², not 2Re(α z̄0)/|α|². With α = a + ib the two conditions are (a-1)²+(b-1)²=4 and a²+b²+(a-b)/7=1/14 (radius 2/7, centre distance ≈1.42 < 2-2/7), so the circles never meet and no α exists; question has no valid answer (source also notes this). Possible bonus."
+ },
+ "pages": {
+  "jeemain-2024-01-27-s2-mat-q61": 16,
+  "jeemain-2024-01-27-s2-mat-q62": 17,
+  "jeemain-2024-01-27-s2-mat-q63": 18,
+  "jeemain-2024-01-27-s2-mat-q64": 18,
+  "jeemain-2024-01-27-s2-mat-q65": 19,
+  "jeemain-2024-01-27-s2-mat-q66": 19,
+  "jeemain-2024-01-27-s2-mat-q67": 20,
+  "jeemain-2024-01-27-s2-mat-q68": 20,
+  "jeemain-2024-01-27-s2-mat-q69": 21,
+  "jeemain-2024-01-27-s2-mat-q70": 22,
+  "jeemain-2024-01-27-s2-mat-q71": 22,
+  "jeemain-2024-01-27-s2-mat-q72": 23,
+  "jeemain-2024-01-27-s2-mat-q73": 24,
+  "jeemain-2024-01-27-s2-mat-q74": 25,
+  "jeemain-2024-01-27-s2-mat-q75": 25,
+  "jeemain-2024-01-27-s2-mat-q76": 25,
+  "jeemain-2024-01-27-s2-mat-q77": 26,
+  "jeemain-2024-01-27-s2-mat-q78": 27,
+  "jeemain-2024-01-27-s2-mat-q79": 27,
+  "jeemain-2024-01-27-s2-mat-q80": 28,
+  "jeemain-2024-01-27-s2-mat-q81": 28,
+  "jeemain-2024-01-27-s2-mat-q82": 29,
+  "jeemain-2024-01-27-s2-mat-q83": 29,
+  "jeemain-2024-01-27-s2-mat-q84": 30,
+  "jeemain-2024-01-27-s2-mat-q85": 31,
+  "jeemain-2024-01-27-s2-mat-q86": 31,
+  "jeemain-2024-01-27-s2-mat-q87": 32,
+  "jeemain-2024-01-27-s2-mat-q88": 32,
+  "jeemain-2024-01-27-s2-mat-q89": 32,
+  "jeemain-2024-01-27-s2-mat-q90": 33
+ }
+}
