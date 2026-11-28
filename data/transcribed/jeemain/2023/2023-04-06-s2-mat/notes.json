@@ -1,0 +1,42 @@
+{
+ "notes": {
+  "jeemain-2023-04-06-s2-mat-q5": "The printed working shows the terms 4!5 + 4!4 + 0 + 2!2 + 0 + 2!2 + 1!1 + 1 and then the sum 480 + 96 + 4 1 + 1 = 582 (partly garbled); correct count is 480 + 96 + 0 + 4 + 1 + 0 + 1 = 582, which matches the key.",
+  "jeemain-2023-04-06-s2-mat-q8": "The upper bound in the printed working is written with exponent 1/(2n-1) in its second line and 1/(2n+1) in its first; kept as printed.",
+  "jeemain-2023-04-06-s2-mat-q11": "The question prints 'then the m^2 - n' (typed here as 'then m^2 - n^2'); the working computes m^2 - n^2 = 240, the key.",
+  "jeemain-2023-04-06-s2-mat-q14": "The printed working writes D_z = beta - 10 - 4 = beta = 14 and uses D_x in options 3 and 4; it should read D_z = beta - 14, and D_z (not D_x) is non-zero when beta is not 14. Typed with these corrections; the answer is unchanged.",
+  "jeemain-2023-04-06-s2-mat-q19": "Resonance prints NTA Ans. (2), i.e. 0, but its own answer is 'Infinite', and its working (case a = -b gives x^2 - y^2 - x = 1, infinitely many solutions) contradicts 0. Answer entered is NTA's (option 2).",
+  "jeemain-2023-04-06-s2-mat-q21": "The question prints f(x) = x/(1 + x^2)^(1/n), but the working uses f^n(x) = x/(1 + n x^n)^(1/n), which is the composition of f(x) = x/(1 + x^n)^(1/n); the question as printed probably has a typo (x^2 for x^n). Kept as printed; the answer 0 is the same in NTA's and Resonance's lists."
+ },
+ "pages": {
+  "jeemain-2023-04-06-s2-mat-q1": 2,
+  "jeemain-2023-04-06-s2-mat-q2": 2,
+  "jeemain-2023-04-06-s2-mat-q3": 3,
+  "jeemain-2023-04-06-s2-mat-q4": 3,
+  "jeemain-2023-04-06-s2-mat-q5": 3,
+  "jeemain-2023-04-06-s2-mat-q6": 4,
+  "jeemain-2023-04-06-s2-mat-q7": 4,
+  "jeemain-2023-04-06-s2-mat-q8": 4,
+  "jeemain-2023-04-06-s2-mat-q9": 5,
+  "jeemain-2023-04-06-s2-mat-q10": 5,
+  "jeemain-2023-04-06-s2-mat-q11": 6,
+  "jeemain-2023-04-06-s2-mat-q12": 6,
+  "jeemain-2023-04-06-s2-mat-q13": 6,
+  "jeemain-2023-04-06-s2-mat-q14": 7,
+  "jeemain-2023-04-06-s2-mat-q15": 8,
+  "jeemain-2023-04-06-s2-mat-q16": 8,
+  "jeemain-2023-04-06-s2-mat-q17": 9,
+  "jeemain-2023-04-06-s2-mat-q18": 9,
+  "jeemain-2023-04-06-s2-mat-q19": 10,
+  "jeemain-2023-04-06-s2-mat-q20": 10,
+  "jeemain-2023-04-06-s2-mat-q21": 11,
+  "jeemain-2023-04-06-s2-mat-q22": 11,
+  "jeemain-2023-04-06-s2-mat-q23": 12,
+  "jeemain-2023-04-06-s2-mat-q24": 12,
+  "jeemain-2023-04-06-s2-mat-q25": 13,
+  "jeemain-2023-04-06-s2-mat-q26": 13,
+  "jeemain-2023-04-06-s2-mat-q27": 13,
+  "jeemain-2023-04-06-s2-mat-q28": 14,
+  "jeemain-2023-04-06-s2-mat-q29": 14,
+  "jeemain-2023-04-06-s2-mat-q30": 15
+ }
+}

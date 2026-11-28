@@ -1,0 +1,41 @@
+{
+ "notes": {
+  "jeemain-2023-04-06-s2-che-q76": "NTA's answer is option 4, but option 2 (Potassium tris(oxalato)cobaltate(III)) is the IUPAC-style name for the same complex. Printed as the source gives it.",
+  "jeemain-2023-04-06-s2-che-q83": "The working's final step 'x = 0.48' is inconsistent: x = 0.48 exceeds 0.1, and the quadratic gives x ≈ 0.074, i.e. [PCl5] ≈ 0.474 mol/L (about 47 × 10^-2). NTA's answer 48 is kept as printed.",
+  "jeemain-2023-04-06-s2-che-q84": "The printed working shows a table of values (0.2/0.2, 0.2/0.1, 0.5/0.5, 0.8/0.8) that does not match the stated concentrations; the working here is computed from the question data and gives the same answer, 4.",
+  "jeemain-2023-04-06-s2-che-q87": "The printed working ends with '= 278 kJ/Mole'; the sign is negative (the question asks for (–)____), so the working is written as -277.9 ≈ -278.",
+  "jeemain-2023-04-06-s2-che-q88": "NTA's answer is 5; Resonance's own answer is 6 (it counts the R and S forms of 1-phenylethylamine separately). The NTA answer is used."
+ },
+ "pages": {
+  "jeemain-2023-04-06-s2-che-q61": 2,
+  "jeemain-2023-04-06-s2-che-q62": 2,
+  "jeemain-2023-04-06-s2-che-q63": 2,
+  "jeemain-2023-04-06-s2-che-q64": 2,
+  "jeemain-2023-04-06-s2-che-q65": 3,
+  "jeemain-2023-04-06-s2-che-q66": 3,
+  "jeemain-2023-04-06-s2-che-q67": 3,
+  "jeemain-2023-04-06-s2-che-q68": 3,
+  "jeemain-2023-04-06-s2-che-q69": 4,
+  "jeemain-2023-04-06-s2-che-q70": 4,
+  "jeemain-2023-04-06-s2-che-q71": 5,
+  "jeemain-2023-04-06-s2-che-q72": 5,
+  "jeemain-2023-04-06-s2-che-q73": 6,
+  "jeemain-2023-04-06-s2-che-q74": 6,
+  "jeemain-2023-04-06-s2-che-q75": 6,
+  "jeemain-2023-04-06-s2-che-q76": 6,
+  "jeemain-2023-04-06-s2-che-q77": 7,
+  "jeemain-2023-04-06-s2-che-q78": 7,
+  "jeemain-2023-04-06-s2-che-q79": 7,
+  "jeemain-2023-04-06-s2-che-q80": 7,
+  "jeemain-2023-04-06-s2-che-q81": 7,
+  "jeemain-2023-04-06-s2-che-q82": 8,
+  "jeemain-2023-04-06-s2-che-q83": 8,
+  "jeemain-2023-04-06-s2-che-q84": 8,
+  "jeemain-2023-04-06-s2-che-q85": 8,
+  "jeemain-2023-04-06-s2-che-q86": 9,
+  "jeemain-2023-04-06-s2-che-q87": 9,
+  "jeemain-2023-04-06-s2-che-q88": 10,
+  "jeemain-2023-04-06-s2-che-q89": 10,
+  "jeemain-2023-04-06-s2-che-q90": 10
+ }
+}
