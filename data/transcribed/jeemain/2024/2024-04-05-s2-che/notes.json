@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2024-04-05-s2-che-q46": "The solution writes the complex as \\(\\mathrm{FeCl_4^{2-}}\\) (Fe+2), while the question has \\([FeCl_4]^-\\); the count of 3 is unchanged. Printed as is.",
+  "jeemain-2024-04-05-s2-che-q54": "The solution's table of \\(m_\\ell\\) values is garbled (the row for \\(\\ell = 2\\) lists \\(m_\\ell\\) up to +3, and \\(\\ell = 3\\) is missing); the orbital count of 6 and the answer are right (\\(\\ell = 1, 2, 3\\) give two orbitals each). Printed as is."
+ },
+ "pages": {
+  "jeemain-2024-04-05-s2-che-q31": 11,
+  "jeemain-2024-04-05-s2-che-q32": 11,
+  "jeemain-2024-04-05-s2-che-q33": 11,
+  "jeemain-2024-04-05-s2-che-q34": 12,
+  "jeemain-2024-04-05-s2-che-q35": 12,
+  "jeemain-2024-04-05-s2-che-q36": 13,
+  "jeemain-2024-04-05-s2-che-q37": 13,
+  "jeemain-2024-04-05-s2-che-q38": 13,
+  "jeemain-2024-04-05-s2-che-q39": 13,
+  "jeemain-2024-04-05-s2-che-q40": 14,
+  "jeemain-2024-04-05-s2-che-q41": 14,
+  "jeemain-2024-04-05-s2-che-q42": 14,
+  "jeemain-2024-04-05-s2-che-q43": 15,
+  "jeemain-2024-04-05-s2-che-q44": 15,
+  "jeemain-2024-04-05-s2-che-q45": 15,
+  "jeemain-2024-04-05-s2-che-q46": 15,
+  "jeemain-2024-04-05-s2-che-q47": 16,
+  "jeemain-2024-04-05-s2-che-q48": 16,
+  "jeemain-2024-04-05-s2-che-q49": 16,
+  "jeemain-2024-04-05-s2-che-q50": 17,
+  "jeemain-2024-04-05-s2-che-q51": 17,
+  "jeemain-2024-04-05-s2-che-q52": 17,
+  "jeemain-2024-04-05-s2-che-q53": 18,
+  "jeemain-2024-04-05-s2-che-q54": 18,
+  "jeemain-2024-04-05-s2-che-q55": 18,
+  "jeemain-2024-04-05-s2-che-q56": 18,
+  "jeemain-2024-04-05-s2-che-q57": 19,
+  "jeemain-2024-04-05-s2-che-q58": 19,
+  "jeemain-2024-04-05-s2-che-q59": 20,
+  "jeemain-2024-04-05-s2-che-q60": 20
+ }
+}

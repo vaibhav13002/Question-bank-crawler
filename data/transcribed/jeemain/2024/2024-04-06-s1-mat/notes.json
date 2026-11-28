@@ -1,0 +1,41 @@
+{
+ "notes": {
+  "jeemain-2024-04-06-s1-mat-q62": "The printed solution stops after finding BD and AC and does not finish the calculation.",
+  "jeemain-2024-04-06-s1-mat-q65": "Career Point's own key is Bonus (the codomain is not stated); it quotes NTA's answer as option 3. NTA's answer is used.",
+  "jeemain-2024-04-06-s1-mat-q78": "In the printed working the line for y leaves out the division by ln x (it should be y = (-3 ln x/(2x) - 3/(2x)) / ln x); the value y(e) is unaffected.",
+  "jeemain-2024-04-06-s1-mat-q80": "In the printed working the sign of the 2x^2 ln x term in f(x) is inconsistent with the derivative that follows (it should be +2x^2 ln x); the final value is unaffected.",
+  "jeemain-2024-04-06-s1-mat-q82": "The printed figure labels the point on the parabola as (7, 11), but the question and the working use the point (7, 1)."
+ },
+ "pages": {
+  "jeemain-2024-04-06-s1-mat-q61": 21,
+  "jeemain-2024-04-06-s1-mat-q62": 21,
+  "jeemain-2024-04-06-s1-mat-q63": 21,
+  "jeemain-2024-04-06-s1-mat-q64": 22,
+  "jeemain-2024-04-06-s1-mat-q65": 22,
+  "jeemain-2024-04-06-s1-mat-q66": 23,
+  "jeemain-2024-04-06-s1-mat-q67": 24,
+  "jeemain-2024-04-06-s1-mat-q68": 24,
+  "jeemain-2024-04-06-s1-mat-q69": 25,
+  "jeemain-2024-04-06-s1-mat-q70": 25,
+  "jeemain-2024-04-06-s1-mat-q71": 26,
+  "jeemain-2024-04-06-s1-mat-q72": 26,
+  "jeemain-2024-04-06-s1-mat-q73": 26,
+  "jeemain-2024-04-06-s1-mat-q74": 27,
+  "jeemain-2024-04-06-s1-mat-q75": 27,
+  "jeemain-2024-04-06-s1-mat-q76": 27,
+  "jeemain-2024-04-06-s1-mat-q77": 28,
+  "jeemain-2024-04-06-s1-mat-q78": 28,
+  "jeemain-2024-04-06-s1-mat-q79": 29,
+  "jeemain-2024-04-06-s1-mat-q80": 29,
+  "jeemain-2024-04-06-s1-mat-q81": 30,
+  "jeemain-2024-04-06-s1-mat-q82": 30,
+  "jeemain-2024-04-06-s1-mat-q83": 31,
+  "jeemain-2024-04-06-s1-mat-q84": 32,
+  "jeemain-2024-04-06-s1-mat-q85": 32,
+  "jeemain-2024-04-06-s1-mat-q86": 33,
+  "jeemain-2024-04-06-s1-mat-q87": 34,
+  "jeemain-2024-04-06-s1-mat-q88": 35,
+  "jeemain-2024-04-06-s1-mat-q89": 36,
+  "jeemain-2024-04-06-s1-mat-q90": 36
+ }
+}

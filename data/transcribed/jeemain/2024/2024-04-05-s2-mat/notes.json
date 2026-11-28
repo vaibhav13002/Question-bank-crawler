@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2024-04-05-s2-mat-q82": "The question prints the exponent of f(x) as +1/(1+x^2), but the solution uses f(x) = y(x) e^(-1/(1+x^2)) = x^2/2 (the integrating factor is e^(-1/(1+x^2))); the sign looks lost in print. Printed text kept. The solution figure labels the line 'y = x/4' where y = x + 4 is meant. Answer 18 agrees with the solution.",
+  "jeemain-2024-04-05-s2-mat-q86": "The denominator is printed as (1 - ax^2) but the solution uses (1 - ax)^2 (its factor a^2(x - 1/a)^2); with (1 - ax^2) the limit would not be a form of 0/0. Printed text kept. The answer 170 agrees with (1 - ax)^2."
+ },
+ "pages": {
+  "jeemain-2024-04-05-s2-mat-q61": 21,
+  "jeemain-2024-04-05-s2-mat-q62": 21,
+  "jeemain-2024-04-05-s2-mat-q63": 21,
+  "jeemain-2024-04-05-s2-mat-q64": 22,
+  "jeemain-2024-04-05-s2-mat-q65": 22,
+  "jeemain-2024-04-05-s2-mat-q66": 23,
+  "jeemain-2024-04-05-s2-mat-q67": 23,
+  "jeemain-2024-04-05-s2-mat-q68": 24,
+  "jeemain-2024-04-05-s2-mat-q69": 24,
+  "jeemain-2024-04-05-s2-mat-q70": 25,
+  "jeemain-2024-04-05-s2-mat-q71": 25,
+  "jeemain-2024-04-05-s2-mat-q72": 25,
+  "jeemain-2024-04-05-s2-mat-q73": 25,
+  "jeemain-2024-04-05-s2-mat-q74": 26,
+  "jeemain-2024-04-05-s2-mat-q75": 26,
+  "jeemain-2024-04-05-s2-mat-q76": 26,
+  "jeemain-2024-04-05-s2-mat-q77": 27,
+  "jeemain-2024-04-05-s2-mat-q78": 27,
+  "jeemain-2024-04-05-s2-mat-q79": 28,
+  "jeemain-2024-04-05-s2-mat-q80": 28,
+  "jeemain-2024-04-05-s2-mat-q81": 28,
+  "jeemain-2024-04-05-s2-mat-q82": 29,
+  "jeemain-2024-04-05-s2-mat-q83": 30,
+  "jeemain-2024-04-05-s2-mat-q84": 30,
+  "jeemain-2024-04-05-s2-mat-q85": 31,
+  "jeemain-2024-04-05-s2-mat-q86": 31,
+  "jeemain-2024-04-05-s2-mat-q87": 32,
+  "jeemain-2024-04-05-s2-mat-q88": 33,
+  "jeemain-2024-04-05-s2-mat-q89": 33,
+  "jeemain-2024-04-05-s2-mat-q90": 34
+ }
+}

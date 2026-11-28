@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-130 flagged: 120 NEEDS_REVIEW, 0 DROPPED, 10 BONUS
+136 flagged: 125 NEEDS_REVIEW, 0 DROPPED, 11 BONUS
 
-## NEEDS_REVIEW (120)
+## NEEDS_REVIEW (125)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -19,6 +19,11 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 31 Jan 2024 Shift 2 | Chemistry | [54](../transcribed/jeemain/2024/2024-01-31-s2-che/preview.md) | 17 | Chemical Bonding and Molecular Structure | Source key 1.2 × 10^-9 is not an integer answer; q = μ/d = 1.2×10^-10 esu, which as a fraction of e (4.8×10^-10 esu) is 0.25 = 2.5×10^-1 (would round to 3, or 0 if read literally). NTA key not available to settle. |
 | 4 Apr 2024 Shift 1 | Chemistry | [51](../transcribed/jeemain/2024/2024-04-04-s1-che/preview.md) | 21 | Thermodynamics | The printed answer is 125 but the working ends with -125 kJ (the enthalpy of formation is negative). |
 | 5 Apr 2024 Shift 1 | Maths | [83](../transcribed/jeemain/2024/2024-04-05-s1-mat/preview.md) | 33 | Application of Integrals | The source prints its own answer 72 (which its working gives) and also 'NTA Ans. (198)'; NTA's answer 198 is used here as the key. The source does not explain 198. (key: NTA answer as quoted by Career Point (Career Point's own answer: 72)) |
+| 5 Apr 2024 Shift 2 | Maths | [82](../transcribed/jeemain/2024/2024-04-05-s2-mat/preview.md) | 29 | Differential Equations | The question prints the exponent of f(x) as +1/(1+x^2), but the solution uses f(x) = y(x) e^(-1/(1+x^2)) = x^2/2 (the integrating factor is e^(-1/(1+x^2))); the sign looks lost in print. Printed text kept. The solution figure labels the line 'y = x/4' where y = x + 4 is meant. Answer 18 agrees with the solution. |
+| 5 Apr 2024 Shift 2 | Maths | [86](../transcribed/jeemain/2024/2024-04-05-s2-mat/preview.md) | 31 | Limits and Derivatives | The denominator is printed as (1 - ax^2) but the solution uses (1 - ax)^2 (its factor a^2(x - 1/a)^2); with (1 - ax^2) the limit would not be a form of 0/0. Printed text kept. The answer 170 agrees with (1 - ax)^2. |
+| 6 Apr 2024 Shift 1 | Chemistry | [58](../transcribed/jeemain/2024/2024-04-06-s1-che/preview.md) | 19 | Hydrocarbons | The printed answer is 8, but the working does not support it: A has one C≡C (4 π electrons) and B is drawn as benzene (6 π electrons), which gives 10. Answer key kept as printed. |
+| 6 Apr 2024 Shift 1 | Maths | [65](../transcribed/jeemain/2024/2024-04-06-s1-mat/preview.md) | 22 | Relations and Functions | Career Point's own key is Bonus (the codomain is not stated); it quotes NTA's answer as option 3. NTA's answer is used. (key: NTA answer as quoted by Career Point (Career Point's own answer: Bonus)) |
+| 6 Apr 2024 Shift 2 | Chemistry | [55](../transcribed/jeemain/2024/2024-04-06-s2-che/preview.md) | 21 | Organic Chemistry: Some Basic Principles and Techniques | The figure of carbocations in the question is garbled (labels '(tert.-Butyl)' appear beside structures) and does not match the five structures drawn in the solution, so the count of 5 could not be checked against the figure. |
 | 24 Jan 2023 Shift 1 | Chemistry | [46](../transcribed/jeemain/2023/2023-01-24-s1-che/preview.md) | 7 | Organic Chemistry: Some Basic Principles and Techniques | The source quotes NTA's key as option 4 (C, D, A, B) but says none of the options is correct, the correct order being C < A < B < D. (key: NTA answer as quoted by Resonance (Resonance's own answer: none of the given options is correct; it gives the order C < A < B < D)) |
 | 24 Jan 2023 Shift 1 | Maths | [63](../transcribed/jeemain/2023/2023-01-24-s1-mat/preview.md) | 3 | Probability | The source gives option (1) with the one-line justification 'both (S1) and (S2) are true'. For a general sample space an event of probability 0 (or 1) need not be empty (or the whole space), so the key may be disputed; check against NTA's official key. |
 | 24 Jan 2023 Shift 1 | Maths | [79](../transcribed/jeemain/2023/2023-01-24-s1-mat/preview.md) | 11 | Relations and Functions | The printed working ignores the condition 2a ≠ b and never examines transitivity. With that condition (2, 1) is in R but (1, 2) is not, so R does not look symmetric, which would make option (4) the answer; the source key is option (3). Check against NTA's official key. |
@@ -133,7 +138,7 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 15 Apr 2023 Shift 1 | Physics | [32](../transcribed/jeemain/2023/2023-04-15-s1-phy/preview.md) | 2 | Kinetic Theory | NTA's answer is (1), but Resonance's own answer is Bonus: the question does not say whether the average kinetic energy is the total or only the translational part, and the working gives 5/3 for the total and 1 for the translational part. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
 | 15 Apr 2023 Shift 1 | Physics | [60](../transcribed/jeemain/2023/2023-04-15-s1-phy/preview.md) | 13 | Mechanical Properties of Fluids | The question prints the surface tension as 0.0075 N/m, but the working (and the answer 1150 Pa) use 0.075 N/m. With 0.0075 the answer would be 1015 Pa. |
 
-## BONUS (10)
+## BONUS (11)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -146,6 +151,7 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 1 Feb 2024 Shift 2 | Physics | [8](../transcribed/jeemain/2024/2024-02-01-s2-phy/preview.md) | 2 | Current Electricity | Bonus: the working gives the ammeter resistance as G/20, which is not among the options (200 G, G/199, 199 G, G/200); Career Point's answer is 'None of these'. |
 | 1 Feb 2024 Shift 2 | Maths | [80](../transcribed/jeemain/2024/2024-02-01-s2-mat/preview.md) | 27 | Differential Equations | Bonus: no function satisfies f(0) = 2, f'(x) = αf(x) + 3 and lim f(x) = 1 as x → −∞ (it forces α = −3, for which the limit is not 1, or f ≡ 2), so the question has no valid answer. |
 | 4 Apr 2024 Shift 1 | Maths | [85](../transcribed/jeemain/2024/2024-04-04-s1-mat/preview.md) | 35 | Matrices | Bonus: Career Point's answer is Bonus because the data fix only x = 3 and y = 2, which does not determine a hyperbola; NTA's answer as quoted by Career Point is 25. (key: Career Point: Bonus (NTA answer 25)) |
+| 6 Apr 2024 Shift 2 | Maths | [82](../transcribed/jeemain/2024/2024-04-06-s2-mat/preview.md) | 33 | Conic Sections | Bonus: Career Point's answer is Bonus because the printed directrix x = ±4/√3 gives a/e = 4/√3 with a = 2, so e = √3/2, which is less than 1; the directrix should read x = ±4/√13. NTA's answer as quoted by Career Point is 61. (key: Career Point: Bonus (NTA answer 61)) |
 | 25 Jan 2023 Shift 2 | Maths | [73](../transcribed/jeemain/2023/2023-01-25-s2-mat/preview.md) | 7 | Continuity and Differentiability | The printed question is garbled: in the first branch the exponent \(\lambda/\|\cos x\|\) is typeset as a fraction beside (1 + \|cos x\|) instead of as a power, and the third branch \(\cot 6x / e^{\cot 4x}\) is worked in the solution as \(e^{\cot 6x/\cot 4x}\). Resonance marks it Bonus (while giving option 4, value 10). Printed as is. |
 | 1 Feb 2023 Shift 2 | Maths | [69](../transcribed/jeemain/2023/2023-02-01-s2-mat/preview.md) | 5 | Vector Algebra | Resonance marks this Bonus. The projection works out to -13/sqrt(35), which matches none of the options. All four options are listed as accepted. |
 | 1 Feb 2023 Shift 2 | Maths | [73](../transcribed/jeemain/2023/2023-02-01-s2-mat/preview.md) | 7 | Complex Numbers and Quadratic Equations | Both NTA and Resonance mark this Bonus; the working finds no option correct (the value is 0 or 1/(4b)). All four options are listed as accepted. |
