@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2023-04-13-s1-mat-q11": "NTA's answer is option 3 (value 5), but Resonance marks the question Bonus: the working shows f is defined only for t >= 1, so f(0) is not defined. The NTA answer is kept here.",
+  "jeemain-2023-04-13-s1-mat-q18": "The printed working writes c as 2i - 4j + 4k in one line; c = 2i - j + 4k, and the sum d = 8i - 5j + 18k that follows is correct.",
+  "jeemain-2023-04-13-s1-mat-q20": "The printed working writes the factorisation steps with cos^3 x in two places where cos^2 x is meant (4cos^3 x - 4cos^2 x - 3cos x + 3 = 0, then 4cos^2 x (cos x - 1) - 3 (cos x - 1) = 0); these are typed in corrected form."
+ },
+ "pages": {
+  "jeemain-2023-04-13-s1-mat-q1": 2,
+  "jeemain-2023-04-13-s1-mat-q2": 2,
+  "jeemain-2023-04-13-s1-mat-q3": 3,
+  "jeemain-2023-04-13-s1-mat-q4": 4,
+  "jeemain-2023-04-13-s1-mat-q5": 4,
+  "jeemain-2023-04-13-s1-mat-q6": 5,
+  "jeemain-2023-04-13-s1-mat-q7": 6,
+  "jeemain-2023-04-13-s1-mat-q8": 6,
+  "jeemain-2023-04-13-s1-mat-q9": 7,
+  "jeemain-2023-04-13-s1-mat-q10": 7,
+  "jeemain-2023-04-13-s1-mat-q11": 8,
+  "jeemain-2023-04-13-s1-mat-q12": 8,
+  "jeemain-2023-04-13-s1-mat-q13": 8,
+  "jeemain-2023-04-13-s1-mat-q14": 9,
+  "jeemain-2023-04-13-s1-mat-q15": 9,
+  "jeemain-2023-04-13-s1-mat-q16": 10,
+  "jeemain-2023-04-13-s1-mat-q17": 11,
+  "jeemain-2023-04-13-s1-mat-q18": 11,
+  "jeemain-2023-04-13-s1-mat-q19": 12,
+  "jeemain-2023-04-13-s1-mat-q20": 12,
+  "jeemain-2023-04-13-s1-mat-q21": 13,
+  "jeemain-2023-04-13-s1-mat-q22": 14,
+  "jeemain-2023-04-13-s1-mat-q23": 14,
+  "jeemain-2023-04-13-s1-mat-q24": 15,
+  "jeemain-2023-04-13-s1-mat-q25": 15,
+  "jeemain-2023-04-13-s1-mat-q26": 16,
+  "jeemain-2023-04-13-s1-mat-q27": 16,
+  "jeemain-2023-04-13-s1-mat-q28": 17,
+  "jeemain-2023-04-13-s1-mat-q29": 18,
+  "jeemain-2023-04-13-s1-mat-q30": 18
+ }
+}

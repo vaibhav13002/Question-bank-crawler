@@ -1,0 +1,43 @@
+{
+ "notes": {
+  "jeemain-2023-04-13-s2-phy-q32": "NTA and Resonance both print option (1), positive z-axis, as the answer. But the printed working says the wave travels along E x B, and with E along -z and B along +x, E x B = (-k) x i = -j, the negative y-axis (option 3). The printed answer (A) is kept.",
+  "jeemain-2023-04-13-s2-phy-q37": "The PDF prints no question statement for Q37, only the two input waveforms and four output waveforms. The working uses the NAND truth table, so the question is presumably 'the output of a NAND gate for the given inputs is'. The printed answer (1) is kept.",
+  "jeemain-2023-04-13-s2-phy-q40": "NTA and Resonance both print option (3), 2 : 3, as the answer. But the printed working gives g_B/g_A = 3/4, which is option (4) 3 : 4. The printed answer (C) is kept.",
+  "jeemain-2023-04-13-s2-phy-q44": "The question lists only statements (A) to (D), but options (2) and (4) refer to a statement (E) that is not printed. NTA and Resonance both print option (2), B and E only. The printed working (force along negative y, circular path) matches statements B and D, which is option (3). The printed answer (B) is kept.",
+  "jeemain-2023-04-13-s2-phy-q45": "In the PDF, option (1) is printed with a stray extra 'P0 (4)' before the expression; it is read as P0(4)^(1/gamma).",
+  "jeemain-2023-04-13-s2-phy-q51": "The question asks for the charge in microcoulombs and the key is 60, but the printed working ends with 60 mC (and 2NBA/R = 2 x 100 x 1.5 x 24e-4 / 12 = 0.06 C = 60 mC = 60000 microcoulomb). The printed answer 60 is kept.",
+  "jeemain-2023-04-13-s2-phy-q52": "The printed working gives the unit of the answer as rad/m^2; it should be rad/s^2. The value 15 is unaffected."
+ },
+ "pages": {
+  "jeemain-2023-04-13-s2-phy-q31": 2,
+  "jeemain-2023-04-13-s2-phy-q32": 2,
+  "jeemain-2023-04-13-s2-phy-q33": 2,
+  "jeemain-2023-04-13-s2-phy-q34": 2,
+  "jeemain-2023-04-13-s2-phy-q35": 2,
+  "jeemain-2023-04-13-s2-phy-q36": 3,
+  "jeemain-2023-04-13-s2-phy-q37": 3,
+  "jeemain-2023-04-13-s2-phy-q38": 4,
+  "jeemain-2023-04-13-s2-phy-q39": 4,
+  "jeemain-2023-04-13-s2-phy-q40": 5,
+  "jeemain-2023-04-13-s2-phy-q41": 5,
+  "jeemain-2023-04-13-s2-phy-q42": 5,
+  "jeemain-2023-04-13-s2-phy-q43": 6,
+  "jeemain-2023-04-13-s2-phy-q44": 6,
+  "jeemain-2023-04-13-s2-phy-q45": 7,
+  "jeemain-2023-04-13-s2-phy-q46": 7,
+  "jeemain-2023-04-13-s2-phy-q47": 7,
+  "jeemain-2023-04-13-s2-phy-q48": 8,
+  "jeemain-2023-04-13-s2-phy-q49": 8,
+  "jeemain-2023-04-13-s2-phy-q50": 8,
+  "jeemain-2023-04-13-s2-phy-q51": 8,
+  "jeemain-2023-04-13-s2-phy-q52": 9,
+  "jeemain-2023-04-13-s2-phy-q53": 9,
+  "jeemain-2023-04-13-s2-phy-q54": 9,
+  "jeemain-2023-04-13-s2-phy-q55": 10,
+  "jeemain-2023-04-13-s2-phy-q56": 10,
+  "jeemain-2023-04-13-s2-phy-q57": 10,
+  "jeemain-2023-04-13-s2-phy-q58": 11,
+  "jeemain-2023-04-13-s2-phy-q59": 11,
+  "jeemain-2023-04-13-s2-phy-q60": 12
+ }
+}
