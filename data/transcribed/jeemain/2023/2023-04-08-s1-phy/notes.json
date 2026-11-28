@@ -1,0 +1,41 @@
+{
+ "notes": {
+  "jeemain-2023-04-08-s1-phy-q32": "The printed working uses a source speed of 120 and a frequency of 300 Hz, which are not in the question, and ends at 464 Hz, which is not the keyed answer. The passenger is moving with the source, so the heard frequency is 400 Hz (option 3), as keyed by NTA and Resonance. Answer kept as printed; the solution does not match the question.",
+  "jeemain-2023-04-08-s1-phy-q40": "The printed working substitutes values (0.3, 0.5, 0.6 with errors 0.003, 0.005, 0.006) that are not those in the question, but the ratios are the same (1%, 0.5%, 0.5%), so the result of 4% is unaffected.",
+  "jeemain-2023-04-08-s1-phy-q44": "The printed working names the constants differently from the question (it writes the surface term with a2, the Coulomb term with a3 and the volume term with a1, and uses A^{1/3} for the Coulomb term). The keyed answer (C, D only) is unaffected.",
+  "jeemain-2023-04-08-s1-phy-q47": "The printed working uses Y = 1.6 x 10^7 instead of the 7.0 x 10^10 given in the question and ends at 1.28 J/m^3, which is not any option. With Y = 7.0 x 10^10 the energy density is 5600 J/m^3 (option 1), as keyed by NTA and Resonance. Answer kept as printed; the solution does not match the question.",
+  "jeemain-2023-04-08-s1-phy-q53": "The question data (H = 1.6 x 10^3 A/m, n = 8 per cm = 800 per m) give I = 2 A, not 5. The printed working substitutes H = 4 and gets 5.0 mA. Answer kept as printed (NTA and Resonance both 5); the question, working and key do not agree."
+ },
+ "pages": {
+  "jeemain-2023-04-08-s1-phy-q31": 2,
+  "jeemain-2023-04-08-s1-phy-q32": 2,
+  "jeemain-2023-04-08-s1-phy-q33": 2,
+  "jeemain-2023-04-08-s1-phy-q34": 3,
+  "jeemain-2023-04-08-s1-phy-q35": 3,
+  "jeemain-2023-04-08-s1-phy-q36": 4,
+  "jeemain-2023-04-08-s1-phy-q37": 4,
+  "jeemain-2023-04-08-s1-phy-q38": 4,
+  "jeemain-2023-04-08-s1-phy-q39": 5,
+  "jeemain-2023-04-08-s1-phy-q40": 5,
+  "jeemain-2023-04-08-s1-phy-q41": 5,
+  "jeemain-2023-04-08-s1-phy-q42": 6,
+  "jeemain-2023-04-08-s1-phy-q43": 6,
+  "jeemain-2023-04-08-s1-phy-q44": 7,
+  "jeemain-2023-04-08-s1-phy-q45": 7,
+  "jeemain-2023-04-08-s1-phy-q46": 7,
+  "jeemain-2023-04-08-s1-phy-q47": 8,
+  "jeemain-2023-04-08-s1-phy-q48": 8,
+  "jeemain-2023-04-08-s1-phy-q49": 8,
+  "jeemain-2023-04-08-s1-phy-q50": 9,
+  "jeemain-2023-04-08-s1-phy-q51": 9,
+  "jeemain-2023-04-08-s1-phy-q52": 9,
+  "jeemain-2023-04-08-s1-phy-q53": 10,
+  "jeemain-2023-04-08-s1-phy-q54": 10,
+  "jeemain-2023-04-08-s1-phy-q55": 10,
+  "jeemain-2023-04-08-s1-phy-q56": 10,
+  "jeemain-2023-04-08-s1-phy-q57": 11,
+  "jeemain-2023-04-08-s1-phy-q58": 11,
+  "jeemain-2023-04-08-s1-phy-q59": 11,
+  "jeemain-2023-04-08-s1-phy-q60": 11
+ }
+}

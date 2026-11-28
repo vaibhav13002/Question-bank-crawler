@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-73 flagged: 66 NEEDS_REVIEW, 0 DROPPED, 7 BONUS
+81 flagged: 74 NEEDS_REVIEW, 0 DROPPED, 7 BONUS
 
-## NEEDS_REVIEW (66)
+## NEEDS_REVIEW (74)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -78,6 +78,14 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 6 Apr 2023 Shift 2 | Chemistry | [88](../transcribed/jeemain/2023/2023-04-06-s2-che/preview.md) | 10 | Amines | NTA's answer is 5; Resonance's own answer is 6 (it counts the R and S forms of 1-phenylethylamine separately). The NTA answer is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: 6)) |
 | 6 Apr 2023 Shift 2 | Maths | [19](../transcribed/jeemain/2023/2023-04-06-s2-mat/preview.md) | 10 | Complex Numbers and Quadratic Equations | Resonance prints NTA Ans. (2), i.e. 0, but its own answer is 'Infinite', and its working (case a = -b gives x^2 - y^2 - x = 1, infinitely many solutions) contradicts 0. Answer entered is NTA's (option 2). (key: NTA answer as quoted by Resonance (Resonance's own answer: Infinite)) |
 | 6 Apr 2023 Shift 2 | Maths | [21](../transcribed/jeemain/2023/2023-04-06-s2-mat/preview.md) | 11 | Integrals | The question prints f(x) = x/(1 + x^2)^(1/n), but the working uses f^n(x) = x/(1 + n x^n)^(1/n), which is the composition of f(x) = x/(1 + x^n)^(1/n); the question as printed probably has a typo (x^2 for x^n). Kept as printed; the answer 0 is the same in NTA's and Resonance's lists. |
+| 8 Apr 2023 Shift 1 | Physics | [32](../transcribed/jeemain/2023/2023-04-08-s1-phy/preview.md) | 2 | Waves | The printed working uses a source speed of 120 and a frequency of 300 Hz, which are not in the question, and ends at 464 Hz, which is not the keyed answer. The passenger is moving with the source, so the heard frequency is 400 Hz (option 3), as keyed by NTA and Resonance. Answer kept as printed; the solution does not match the question. |
+| 8 Apr 2023 Shift 1 | Physics | [47](../transcribed/jeemain/2023/2023-04-08-s1-phy/preview.md) | 8 | Mechanical Properties of Solids | The printed working uses Y = 1.6 x 10^7 instead of the 7.0 x 10^10 given in the question and ends at 1.28 J/m^3, which is not any option. With Y = 7.0 x 10^10 the energy density is 5600 J/m^3 (option 1), as keyed by NTA and Resonance. Answer kept as printed; the solution does not match the question. |
+| 8 Apr 2023 Shift 1 | Physics | [53](../transcribed/jeemain/2023/2023-04-08-s1-phy/preview.md) | 10 | Magnetism and Matter | The question data (H = 1.6 x 10^3 A/m, n = 8 per cm = 800 per m) give I = 2 A, not 5. The printed working substitutes H = 4 and gets 5.0 mA. Answer kept as printed (NTA and Resonance both 5); the question, working and key do not agree. |
+| 8 Apr 2023 Shift 1 | Chemistry | [82](../transcribed/jeemain/2023/2023-04-08-s1-che/preview.md) | 10 | Some Basic Concepts of Chemistry | The exponent of 10 in the question is cut off in the source ('x 10<sup>−</sup> g'). The answer 11 matches 1.1 g only if the unit is x 10<sup>−1</sup> g. |
+| 8 Apr 2023 Shift 2 | Physics | [56](../transcribed/jeemain/2023/2023-04-08-s2-phy/preview.md) | 8 | Current Electricity | The printed answer is 25 (both NTA and Resonance), but the printed working gives 125 × 10⁻⁶ m/s, i.e. 125 in the units asked. The answer 25 is kept as printed. |
+| 8 Apr 2023 Shift 2 | Chemistry | [69](../transcribed/jeemain/2023/2023-04-08-s2-che/preview.md) | 5 | Environmental Chemistry | NTA's answer is option 1; Resonance's own answer is option 4. The NTA answer is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 4)) |
+| 8 Apr 2023 Shift 2 | Chemistry | [84](../transcribed/jeemain/2023/2023-04-08-s2-che/preview.md) | 11 | Thermodynamics | NTA's answer is 1411; Resonance's own answer is 1401 (its working uses a sign of -2 for the gas-mole change, which gives 1401 with R = 8.314). The NTA answer is used. The question also says 'ethane' but writes the formula C2H4, as printed. (key: NTA answer as quoted by Resonance (Resonance's own answer: 1401)) |
+| 8 Apr 2023 Shift 2 | Chemistry | [88](../transcribed/jeemain/2023/2023-04-08-s2-che/preview.md) | 12 | Coordination Compounds | NTA and Resonance both give 4, but the printed working reaches x = 5 (it takes Mn as +1). A 6.06 BM moment means 5 unpaired electrons, i.e. Mn(II) (3d5), which gives x = 4. The working contradicts the answer; printed as the source gives it. |
 
 ## BONUS (7)
 

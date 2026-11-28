@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2023-04-08-s1-mat-q17": "The working starts from PQ^2007 P^T and uses Q = P^T A P, whereas the question defines Q = P A P^T and asks for P^T Q^2007 P. The working's conventions are inconsistent with the question, but the answer (2005) is the same.",
+  "jeemain-2023-04-08-s1-mat-q21": "The question says \"a is equal to\" but the source's own key says \"In question a should be n\"; the answer is 5.",
+  "jeemain-2023-04-08-s1-mat-q26": "The working writes the image point as x = g, y = f, which is the wrong way round for the centre (f, g). It does not affect the answer, since only f squared + g squared is used.",
+  "jeemain-2023-04-08-s1-mat-q28": "The limits of the second to fourth integrals in the printed working are misprinted; they are given here as the consecutive intervals pi/6 to pi/4, pi/4 to pi/2, pi/2 to 3pi/4 and 3pi/4 to 5pi/6, which is what the value 14 requires."
+ },
+ "pages": {
+  "jeemain-2023-04-08-s1-mat-q1": 2,
+  "jeemain-2023-04-08-s1-mat-q2": 2,
+  "jeemain-2023-04-08-s1-mat-q3": 2,
+  "jeemain-2023-04-08-s1-mat-q4": 3,
+  "jeemain-2023-04-08-s1-mat-q5": 3,
+  "jeemain-2023-04-08-s1-mat-q6": 4,
+  "jeemain-2023-04-08-s1-mat-q7": 5,
+  "jeemain-2023-04-08-s1-mat-q8": 5,
+  "jeemain-2023-04-08-s1-mat-q9": 6,
+  "jeemain-2023-04-08-s1-mat-q10": 6,
+  "jeemain-2023-04-08-s1-mat-q11": 6,
+  "jeemain-2023-04-08-s1-mat-q12": 7,
+  "jeemain-2023-04-08-s1-mat-q13": 8,
+  "jeemain-2023-04-08-s1-mat-q14": 8,
+  "jeemain-2023-04-08-s1-mat-q15": 9,
+  "jeemain-2023-04-08-s1-mat-q16": 11,
+  "jeemain-2023-04-08-s1-mat-q17": 12,
+  "jeemain-2023-04-08-s1-mat-q18": 13,
+  "jeemain-2023-04-08-s1-mat-q19": 14,
+  "jeemain-2023-04-08-s1-mat-q20": 15,
+  "jeemain-2023-04-08-s1-mat-q21": 15,
+  "jeemain-2023-04-08-s1-mat-q22": 16,
+  "jeemain-2023-04-08-s1-mat-q23": 17,
+  "jeemain-2023-04-08-s1-mat-q24": 17,
+  "jeemain-2023-04-08-s1-mat-q25": 18,
+  "jeemain-2023-04-08-s1-mat-q26": 19,
+  "jeemain-2023-04-08-s1-mat-q27": 20,
+  "jeemain-2023-04-08-s1-mat-q28": 20,
+  "jeemain-2023-04-08-s1-mat-q29": 21,
+  "jeemain-2023-04-08-s1-mat-q30": 22
+ }
+}
