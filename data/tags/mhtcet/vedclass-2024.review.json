@@ -1,0 +1,88 @@
+{
+ "231725": {
+  "verdict": "ok",
+  "reason": "In the spectrochemical series en is stronger than EDTA4-, OH- and S2-, so en has the highest field strength."
+ },
+ "233335": {
+  "verdict": "keep",
+  "reason": "Options A and C are identical (both F2 > Cl2 > Br2 > I2, the correct order), so the choice between them is ambiguous."
+ },
+ "232740": {
+  "verdict": "ok",
+  "reason": "CH3F has the weakest van der Waals forces and the lowest boiling point (about -78 C)."
+ },
+ "233483": {
+  "verdict": "ok",
+  "reason": "The figure asks about the amide (-CONH-) linkage; PAN has only a nitrile group, whereas all the nylons are polyamides, so PAN is the one without it (the N-atom wording is a misprint)."
+ },
+ "234104": {
+  "verdict": "keep",
+  "reason": "Options A and D are identical and both are the correct formula M2 = 1000 Kb W2/(dTb W1), so the choice is ambiguous."
+ },
+ "234121": {
+  "verdict": "keep",
+  "reason": "Raoult's law gives P = 24 x 0.9/1.0 = 21.6 mmHg, which is not an option; 21.3 is reached only by an approximation that is not valid here."
+ },
+ "237272": {
+  "verdict": "ok",
+  "reason": "The converse of A -> B is B -> A, i.e. r -> (p and ~q), which is option D."
+ },
+ "235535": {
+  "verdict": "keep",
+  "reason": "Continuity gives a = +-sqrt2; for a = sqrt2, b^2 - 2b - 1 = 0 so b = 1 +- sqrt2, and for a = -sqrt2, b = 1; no option matches."
+ },
+ "236590": {
+  "verdict": "ok",
+  "reason": "Writing 4e^x - 25 = 5(2e^x - 5) - 3(2e^x) gives 5x - 3 log(2e^x - 5), so A = 5, B = -3."
+ },
+ "236814": {
+  "verdict": "ok",
+  "reason": "With t = sin(theta) the integral is of e^t(log t + 1/t^2), and d/dt[e^t(log t - 1/t)] = e^t(log t + 1/t^2), so the result is e^sin(theta)(log sin(theta) - cosec(theta))."
+ },
+ "237451": {
+  "verdict": "ok",
+  "reason": "The condition is evidently A.adjA = A.A^T (typo); then 15a - 2b = 0 and 10a + 3b = 13 give a = 2/5, b = 3, so 5a + b = 5."
+ },
+ "241131": {
+  "verdict": "answer",
+  "answer": "A",
+  "solution_ok": false,
+  "reason": "At constant volume the mean free path lambda = V/(sqrt2 pi d^2 N) does not depend on temperature, so it stays 1500 d."
+ },
+ "242000": {
+  "verdict": "ok",
+  "reason": "N sin(t) = mg and N cos(t) = mV^2/R give tan(t) = gR/V^2, and tan(t) = R/h, so h = V^2/g."
+ },
+ "240594": {
+  "verdict": "keep",
+  "reason": "EMF = (1/2)B w R^2 equals B pi F R^2/60 for F in rpm and B pi F R^2 for F in rps; option A (half of that) is wrong either way, so no option fits as stated."
+ },
+ "243070": {
+  "verdict": "keep",
+  "reason": "With equal emissive power and equal emissivity the temperatures would be equal; the data needed for any of the given ratios is missing."
+ },
+ "243078": {
+  "verdict": "ok",
+  "reason": "Emissive power is per unit area and proportional to T^4, i.e. to 1/lambda^4, so it is largest for the smallest wavelength: Ex > Ey > Ez."
+ },
+ "240825": {
+  "verdict": "ok",
+  "reason": "Energy conservation gives m v^2 = q^2/(4 pi eps0 r), so v = q/sqrt(4 pi eps0 m r), option A (this holds for the attracting case; like charges could not approach to r/2)."
+ },
+ "243279": {
+  "verdict": "ok",
+  "reason": "V P^2 = const with PV proportional to T gives T^2 proportional to V, so T2 = sqrt2 T; options A and D are duplicates but option C is the unique correct one."
+ },
+ "241294": {
+  "verdict": "keep",
+  "reason": "T1 = 2 s and doubling B gives T = 2/sqrt2 = sqrt2 s, which is not an option; 2/sqrt3 s needs B tripled."
+ },
+ "241334": {
+  "verdict": "keep",
+  "reason": "The figure is too small to read the current directions; C (fields add) or D (fields oppose) depends on it."
+ },
+ "242913": {
+  "verdict": "keep",
+  "reason": "All four options (truth tables) are empty, so the correct choice cannot be identified."
+ }
+}

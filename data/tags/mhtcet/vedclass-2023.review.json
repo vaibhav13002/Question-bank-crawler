@@ -1,0 +1,40 @@
+{
+ "232229": {
+  "verdict": "keep",
+  "reason": "A2B3 gives 2 A3+ and 3 B2-, so 2\u03bb(A3+)+3\u03bb(B2-) is right, but options A and C are identical so the choice between them is ambiguous."
+ },
+ "234712": {
+  "verdict": "ok",
+  "reason": "4 SO2 + 2 O2 -> 4 SO3 gives delta n(g) = -2, so |w| = 2RT = 4.988 kJ; only option D has this magnitude, and its negative sign is the work-by-system (delta n RT) convention."
+ },
+ "240869": {
+  "verdict": "answer",
+  "answer": "B",
+  "solution_ok": true,
+  "reason": "Doubling both resistances keeps the ratio P/Q, and interchanging them inverts it, so l'/(100-l') = (100-l)/l, giving l' = 100-l."
+ },
+ "236855": {
+  "verdict": "keep",
+  "reason": "Writing 2x-7 = (2/3)(3x-2) - 25/3 gives (4/27)(3x-2)^(3/2) - (50/9)(3x-2)^(1/2), and no option has the 50/9 coefficient."
+ },
+ "238827": {
+  "verdict": "keep",
+  "reason": "The line direction is along (0,1,-1), whose angle with (2,1,-2) is pi/4 or 3pi/4 depending on the sign chosen; pi/4 is not offered and 3pi/4 holds only for one arbitrary sign."
+ },
+ "239299": {
+  "verdict": "keep",
+  "reason": "|b x c| = 5*4*sin(60) = 10*sqrt(3), so |a x (b x c)| = 30*sqrt(3), which is not among the options."
+ },
+ "241054": {
+  "verdict": "ok",
+  "reason": "For polyatomic gases Cv = (3+f)R and Cp = (4+f)R with f the vibrational modes, so gamma = (4+f)/(3+f), option D."
+ },
+ "241755": {
+  "verdict": "ok",
+  "reason": "Surface energy released T*4*pi*R^3(1/r-1/R) equals m*s*J*dT, giving dT = 3T/(rho*s*J)(1/r-1/R), which is option C with rho*s taken as 1 in the units used."
+ },
+ "241943": {
+  "verdict": "keep",
+  "reason": "Free fall of 1.5 m takes 0.55 s with v = 5.42 m/s, leaving 0.95 s in glycerine where the ball is still moving, so depth is about 3.9 m, which matches no option (3.2 is not supported)."
+ }
+}
