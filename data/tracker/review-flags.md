@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-28 flagged: 26 NEEDS_REVIEW, 0 DROPPED, 2 BONUS
+38 flagged: 33 NEEDS_REVIEW, 0 DROPPED, 5 BONUS
 
-## NEEDS_REVIEW (26)
+## NEEDS_REVIEW (33)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -15,6 +15,8 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 27 Jan 2024 Shift 2 | Chemistry | [58](../transcribed/jeemain/2024/2024-01-27-s2-che/preview.md) | 16 | Structure of Atom | Own working gives 2: Sr2+ = [Kr] and Cs+ = [Xe] are noble-gas; Yb2+ = [Xe]4f14 and Pb2+ = [Xe]4f14 5d10 6s2 are not, La2+ = [Xe]5d1, Fe2+ = [Ar]3d6. Career Point's key 3 counts Yb2+; check NTA's final key. |
 | 27 Jan 2024 Shift 2 | Maths | [83](../transcribed/jeemain/2024/2024-01-27-s2-mat/preview.md) | 29 | Complex Numbers and Quadratic Equations | Key 20 (Career Point) comes from a conjugate slip: for z = 1/α the cross term is 2Re(α z0)/\|α\|², not 2Re(α z̄0)/\|α\|². With α = a + ib the two conditions are (a-1)²+(b-1)²=4 and a²+b²+(a-b)/7=1/14 (radius 2/7, centre distance ≈1.42 < 2-2/7), so the circles never meet and no α exists; question has no valid answer (source also notes this). Possible bonus. |
 | 29 Jan 2024 Shift 1 | Physics | [14](../transcribed/jeemain/2024/2024-01-29-s1-phy/preview.md) | 4 | Thermodynamics | Career Point gives no answer (None). Area of triangle ABC = ½ × 4 m³ × 4000 dyne/cm² = 8000 × 0.1 = 800 J, not among the options; NTA's final key status for this question not confirmed (likely bonus). |
+| 30 Jan 2024 Shift 1 | Physics | [3](../transcribed/jeemain/2024/2024-01-30-s1-phy/preview.md) | 1 | Thermodynamics | Solution corrected: source had swapped the slopes of A and B. As drawn (positive slopes γ and 1) no option matches; options (2) and (3) are the same statement (intended reading: A adiabatic C=0, B isothermal C=∞), stored both; NTA's final key not available in source. |
+| 31 Jan 2024 Shift 2 | Chemistry | [54](../transcribed/jeemain/2024/2024-01-31-s2-che/preview.md) | 17 | Chemical Bonding and Molecular Structure | Source key 1.2 × 10^-9 is not an integer answer; q = μ/d = 1.2×10^-10 esu, which as a fraction of e (4.8×10^-10 esu) is 0.25 = 2.5×10^-1 (would round to 3, or 0 if read literally). NTA key not available to settle. |
 | 24 Jan 2023 Shift 1 | Chemistry | [46](../transcribed/jeemain/2023/2023-01-24-s1-che/preview.md) | 7 | Organic Chemistry: Some Basic Principles and Techniques | The source quotes NTA's key as option 4 (C, D, A, B) but says none of the options is correct, the correct order being C < A < B < D. (key: NTA answer as quoted by Resonance (Resonance's own answer: none of the given options is correct; it gives the order C < A < B < D)) |
 | 24 Jan 2023 Shift 1 | Maths | [63](../transcribed/jeemain/2023/2023-01-24-s1-mat/preview.md) | 3 | Probability | The source gives option (1) with the one-line justification 'both (S1) and (S2) are true'. For a general sample space an event of probability 0 (or 1) need not be empty (or the whole space), so the key may be disputed; check against NTA's official key. |
 | 24 Jan 2023 Shift 1 | Maths | [79](../transcribed/jeemain/2023/2023-01-24-s1-mat/preview.md) | 11 | Relations and Functions | The printed working ignores the condition 2a ≠ b and never examines transitivity. With that condition (2, 1) is in R but (1, 2) is not, so R does not look symmetric, which would make option (4) the answer; the source key is option (3). Check against NTA's official key. |
@@ -38,12 +40,20 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 29 Jan 2023 Shift 2 | Physics | [18](../transcribed/jeemain/2023/2023-01-29-s2-phy/preview.md) | 8 | Alternating Current | The figure carries no (a)/(b) labels; taking the left circuit (with L and C) as (a), the right as (b), but the working uses Z_a = 40 and Z_b = sqrt(40^2 + (X_L - X_C)^2), i.e. the labels (a) and (b) are swapped relative to the figure. The key (option 3) follows the working's labelling (b = the circuit with L and C). Check the figure against the key. |
 | 29 Jan 2023 Shift 2 | Maths | [67](../transcribed/jeemain/2023/2023-01-29-s2-mat/preview.md) | 5 | Sets | The source prints NTA's answer as option (1) and its own answer as option (2) or (3) or (4). The statement is a tautology, as are options (2), (3) and (4); option (1) is not, so NTA's key looks wrong. Check against NTA's official key. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2 or 3 or 4)) |
 | 29 Jan 2023 Shift 2 | Maths | [83](../transcribed/jeemain/2023/2023-01-29-s2-mat/preview.md) | 15 | Matrices | As printed, the question's first matrix has 1/2 in its last entry, but the printed working uses 3/2 (and only 3/2 gives the key 5; with 1/2 the same steps give alpha = 2, beta = 0 and the value 0). The question text is kept as printed. Check against NTA's official paper. |
+| 30 Jan 2023 Shift 1 | Physics | [10](../transcribed/jeemain/2023/2023-01-30-s1-phy/preview.md) | 6 | Laws of Motion | The p-t graph with regions a, b and c is not printed in the source, and the condition after 'If' is garbled ('(t3 – t2)t1', a relation sign is missing), so the question cannot be answered from what is printed. Printed text kept. |
+| 30 Jan 2023 Shift 1 | Physics | [22](../transcribed/jeemain/2023/2023-01-30-s1-phy/preview.md) | 9 | Experimental Skills | The source prints 'NTA Ans. 22 & Reso Ans 220'. NTA's answer 22 is used; Resonance's working gives 220 (2.20 mm). (key: NTA answer as quoted by Resonance (Resonance's own answer: 220)) |
+| 30 Jan 2023 Shift 1 | Physics | [30](../transcribed/jeemain/2023/2023-01-30-s1-phy/preview.md) | 14 | Current Electricity | The source prints 'NTA Answer 1 & Reso Answer is 1.5A'. NTA's answer 1 is used; Resonance's working gives 1.5 A. (key: NTA answer as quoted by Resonance (Resonance's own answer: 1.5 A)) |
+| 30 Jan 2023 Shift 1 | Chemistry | [57](../transcribed/jeemain/2023/2023-01-30-s1-che/preview.md) | 11 | Some Basic Concepts of Chemistry | The source prints NTA's answer as 221 and Resonance's own answer as 148; its working gives 148 ppm. NTA's 221 is used here; check which is right. (key: NTA answer as quoted by Resonance (Resonance's own answer: 148)) |
+| 31 Jan 2023 Shift 1 | Physics | [26](../transcribed/jeemain/2023/2023-01-31-s1-phy/preview.md) | 9 | Work, Energy and Power | Resonance's answer is 10, but its own working gives K.E. = 7000 J = 7 kJ. Key kept as printed. |
 
-## BONUS (2)
+## BONUS (5)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
 | Paper | Subject | Q | PDF page | Chapter | Note |
 |---|---|---|---|---|---|
 | 27 Jan 2024 Shift 2 | Physics | [8](../transcribed/jeemain/2024/2024-01-27-s2-phy/preview.md) | 2 | Motion in a Straight Line | Bonus: 5u²/9 = 2a(4 cm) and 4u²/9 = 2aD give D = 3.2 cm = 32 × 10⁻³ m; none of the options (5, 3, 4, 2) matches. |
+| 30 Jan 2024 Shift 2 | Maths | [78](../transcribed/jeemain/2024/2024-01-30-s2-mat/preview.md) | 28 | Binomial Theorem | Bonus: nCr + nC(r+1) = 2 forces n + 1 = 2, r = 0, but then nC(r+2) + nC(r+3) = 0 ≠ 2, so no such n exists. |
+| 30 Jan 2024 Shift 2 | Maths | [79](../transcribed/jeemain/2024/2024-01-30-s2-mat/preview.md) | 28 | Trigonometric Functions | Bonus: the identity gives tan α = −5 tan β (formally k = −5, option 2), which is impossible for α, β in (0, π/2). |
+| 31 Jan 2024 Shift 2 | Physics | [11](../transcribed/jeemain/2024/2024-01-31-s2-phy/preview.md) | 3 | Laws of Motion | Bonus: F1 − F2 = 2μmg cos30° = 5√3 N ≈ 8.66 N; none of the options (10, 5√3/2, 50√3, 25√3 N) matches. |
 | 25 Jan 2023 Shift 2 | Maths | [73](../transcribed/jeemain/2023/2023-01-25-s2-mat/preview.md) | 7 | Continuity and Differentiability | The printed question is garbled: in the first branch the exponent \(\lambda/\|\cos x\|\) is typeset as a fraction beside (1 + \|cos x\|) instead of as a power, and the third branch \(\cot 6x / e^{\cot 4x}\) is worked in the solution as \(e^{\cot 6x/\cot 4x}\). Resonance marks it Bonus (while giving option 4, value 10). Printed as is. |
