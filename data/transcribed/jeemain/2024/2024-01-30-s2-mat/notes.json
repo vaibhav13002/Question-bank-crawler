@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2024-01-30-s2-mat-q70": "Checked: x, y, z are all non-zero and x + y + z ≠ 0, so trace(R) ≠ 0 and trace(adj(adj R)) = xyz(x + y + z) ≠ 0; key (4) as printed.",
+  "jeemain-2024-01-30-s2-mat-q78": "Bonus: nCr + nC(r+1) = 2 forces n + 1 = 2, r = 0, but then nC(r+2) + nC(r+3) = 0 ≠ 2, so no such n exists.",
+  "jeemain-2024-01-30-s2-mat-q79": "Bonus: the identity gives tan α = −5 tan β (formally k = −5, option 2), which is impossible for α, β in (0, π/2)."
+ },
+ "pages": {
+  "jeemain-2024-01-30-s2-mat-q61": 19,
+  "jeemain-2024-01-30-s2-mat-q62": 19,
+  "jeemain-2024-01-30-s2-mat-q63": 19,
+  "jeemain-2024-01-30-s2-mat-q64": 20,
+  "jeemain-2024-01-30-s2-mat-q65": 21,
+  "jeemain-2024-01-30-s2-mat-q66": 21,
+  "jeemain-2024-01-30-s2-mat-q67": 22,
+  "jeemain-2024-01-30-s2-mat-q68": 22,
+  "jeemain-2024-01-30-s2-mat-q69": 23,
+  "jeemain-2024-01-30-s2-mat-q70": 23,
+  "jeemain-2024-01-30-s2-mat-q71": 24,
+  "jeemain-2024-01-30-s2-mat-q72": 25,
+  "jeemain-2024-01-30-s2-mat-q73": 25,
+  "jeemain-2024-01-30-s2-mat-q74": 26,
+  "jeemain-2024-01-30-s2-mat-q75": 26,
+  "jeemain-2024-01-30-s2-mat-q76": 26,
+  "jeemain-2024-01-30-s2-mat-q77": 27,
+  "jeemain-2024-01-30-s2-mat-q78": 28,
+  "jeemain-2024-01-30-s2-mat-q79": 28,
+  "jeemain-2024-01-30-s2-mat-q80": 28,
+  "jeemain-2024-01-30-s2-mat-q81": 29,
+  "jeemain-2024-01-30-s2-mat-q82": 29,
+  "jeemain-2024-01-30-s2-mat-q83": 29,
+  "jeemain-2024-01-30-s2-mat-q84": 30,
+  "jeemain-2024-01-30-s2-mat-q85": 30,
+  "jeemain-2024-01-30-s2-mat-q86": 31,
+  "jeemain-2024-01-30-s2-mat-q87": 31,
+  "jeemain-2024-01-30-s2-mat-q88": 32,
+  "jeemain-2024-01-30-s2-mat-q89": 32,
+  "jeemain-2024-01-30-s2-mat-q90": 32
+ }
+}
