@@ -1,0 +1,43 @@
+{
+ "notes": {
+  "jeemain-2022-06-27-s1-mat-q70": "The printed question reads e^x|x| in the denominator; the solution (and the intended integrand) is e^{x|x|}, which is how it is typed here.",
+  "jeemain-2022-06-27-s1-mat-q74": "The printed key is option (1) = 6, but the printed solution ends at c = 4 (option 2). The solution factorises c^2 - 4c - 12 wrongly; (c - 6)(c + 2) = 0 gives c = 6, so the key (option 1) is correct and the working is wrong.",
+  "jeemain-2022-06-27-s1-mat-q80": "In the printed truth table the first row of the column for (~(p ∧ q)) ∨ q is F, which is a slip: with p = q = T the expression is T, so the column is T, T, T, T and matches p → (p ∨ q). The header of the fourth column is printed as ~p ∧ q but holds the values of ~(p ∧ q). The key (option 4) is correct.",
+  "jeemain-2022-06-27-s1-mat-q81": "The solution writes the denominator as e^{2x} + e^x (and e^{1-x} for f(1-x)), but the question has e^{2x} + e; the answer 99 follows from the question's function.",
+  "jeemain-2022-06-27-s1-mat-q83": "The determinant expansion in the source is garbled; the expansion typed here is the correct one and gives the same final value.",
+  "jeemain-2022-06-27-s1-mat-q84": "The source's figure shows five red boxes with labels x_1 ... x_6 for the gaps and ends; it is described in words in the solution instead of being cropped. The solution's step 'x_2 + ... + x_5 >= 2' means each of the four inner gaps holds at least 2 blue cubes (the source's statement is loose).",
+  "jeemain-2022-06-27-s1-mat-q86": "The key is marked 6.00* in the source. The solution takes only the part of A_1 above the x-axis (as the source's own remark says, A_1 would otherwise be unbounded or larger), which the question does not state. Kept as printed, k = 6."
+ },
+ "pages": {
+  "jeemain-2022-06-27-s1-mat-q61": 24,
+  "jeemain-2022-06-27-s1-mat-q62": 24,
+  "jeemain-2022-06-27-s1-mat-q63": 25,
+  "jeemain-2022-06-27-s1-mat-q64": 25,
+  "jeemain-2022-06-27-s1-mat-q65": 26,
+  "jeemain-2022-06-27-s1-mat-q66": 26,
+  "jeemain-2022-06-27-s1-mat-q67": 27,
+  "jeemain-2022-06-27-s1-mat-q68": 28,
+  "jeemain-2022-06-27-s1-mat-q69": 28,
+  "jeemain-2022-06-27-s1-mat-q70": 29,
+  "jeemain-2022-06-27-s1-mat-q71": 29,
+  "jeemain-2022-06-27-s1-mat-q72": 30,
+  "jeemain-2022-06-27-s1-mat-q73": 30,
+  "jeemain-2022-06-27-s1-mat-q74": 31,
+  "jeemain-2022-06-27-s1-mat-q75": 31,
+  "jeemain-2022-06-27-s1-mat-q76": 32,
+  "jeemain-2022-06-27-s1-mat-q77": 32,
+  "jeemain-2022-06-27-s1-mat-q78": 32,
+  "jeemain-2022-06-27-s1-mat-q79": 33,
+  "jeemain-2022-06-27-s1-mat-q80": 33,
+  "jeemain-2022-06-27-s1-mat-q81": 33,
+  "jeemain-2022-06-27-s1-mat-q82": 34,
+  "jeemain-2022-06-27-s1-mat-q83": 34,
+  "jeemain-2022-06-27-s1-mat-q84": 34,
+  "jeemain-2022-06-27-s1-mat-q85": 34,
+  "jeemain-2022-06-27-s1-mat-q86": 35,
+  "jeemain-2022-06-27-s1-mat-q87": 36,
+  "jeemain-2022-06-27-s1-mat-q88": 36,
+  "jeemain-2022-06-27-s1-mat-q89": 37,
+  "jeemain-2022-06-27-s1-mat-q90": 37
+ }
+}

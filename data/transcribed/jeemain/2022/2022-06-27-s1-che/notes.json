@@ -1,0 +1,42 @@
+{
+ "notes": {
+  "jeemain-2022-06-27-s1-che-q3": "The solution writes ΔT < 0 and ΔP < 0 for isothermal and isobaric processes where ΔT = 0 and ΔP = 0 is meant; the printed answer is unaffected.",
+  "jeemain-2022-06-27-s1-che-q17": "The source marks the answer \"(D) (BONUS)\", so marks are given to all. Its solution says both statements are incorrect, which does not match option D.",
+  "jeemain-2022-06-27-s1-che-q19": "The question gives the formula C4H8O4, while the solution starts from C6H8O4; the structures are four-carbon sugars (tetroses), so the solution's formula is a typo.",
+  "jeemain-2022-06-27-s1-che-q22": "The solution uses a velocity uncertainty of 2.4 × 10^-24 where the question gives 2.4 × 10^-26 (and its mass conversion is likewise inconsistent). With the question's data the mass is about 22 g, matching the printed answer.",
+  "jeemain-2022-06-27-s1-che-q27": "The solution's third item is labelled (C) but discusses Fehling's solution (statement D); the printed key is 3.",
+  "jeemain-2022-06-27-s1-che-q30": "No solution is printed. Counting the 1,2- and 1,3-dimethylcyclopentanes (cis and trans) gives 6 stereoisomers, matching the key."
+ },
+ "pages": {
+  "jeemain-2022-06-27-s1-che-q1": 2,
+  "jeemain-2022-06-27-s1-che-q2": 2,
+  "jeemain-2022-06-27-s1-che-q3": 3,
+  "jeemain-2022-06-27-s1-che-q4": 4,
+  "jeemain-2022-06-27-s1-che-q5": 4,
+  "jeemain-2022-06-27-s1-che-q6": 5,
+  "jeemain-2022-06-27-s1-che-q7": 5,
+  "jeemain-2022-06-27-s1-che-q8": 5,
+  "jeemain-2022-06-27-s1-che-q9": 6,
+  "jeemain-2022-06-27-s1-che-q10": 6,
+  "jeemain-2022-06-27-s1-che-q11": 7,
+  "jeemain-2022-06-27-s1-che-q12": 7,
+  "jeemain-2022-06-27-s1-che-q13": 8,
+  "jeemain-2022-06-27-s1-che-q14": 8,
+  "jeemain-2022-06-27-s1-che-q15": 9,
+  "jeemain-2022-06-27-s1-che-q16": 10,
+  "jeemain-2022-06-27-s1-che-q17": 11,
+  "jeemain-2022-06-27-s1-che-q18": 11,
+  "jeemain-2022-06-27-s1-che-q19": 12,
+  "jeemain-2022-06-27-s1-che-q20": 13,
+  "jeemain-2022-06-27-s1-che-q21": 13,
+  "jeemain-2022-06-27-s1-che-q22": 14,
+  "jeemain-2022-06-27-s1-che-q23": 14,
+  "jeemain-2022-06-27-s1-che-q24": 14,
+  "jeemain-2022-06-27-s1-che-q25": 15,
+  "jeemain-2022-06-27-s1-che-q26": 15,
+  "jeemain-2022-06-27-s1-che-q27": 16,
+  "jeemain-2022-06-27-s1-che-q28": 16,
+  "jeemain-2022-06-27-s1-che-q29": 16,
+  "jeemain-2022-06-27-s1-che-q30": 16
+ }
+}

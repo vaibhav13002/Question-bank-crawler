@@ -1,0 +1,41 @@
+{
+ "notes": {
+  "jeemain-2022-06-27-s2-phy-q5": "The PDF prints no options for this question; only 'Ans. B'. From the working, |Δv| = sqrt(2(u^2 - gL)), so x = 2, which is entered as a numeric answer. The options (and which value option B is) should be checked against the original paper.",
+  "jeemain-2022-06-27-s2-phy-q11": "The PDF prints no options and gives the answer as 'Bonus' with the remark 'Flux should be zero'. The numeric answer 0 is entered only because an answer is required; the question is a bonus.",
+  "jeemain-2022-06-27-s2-phy-q12": "The PDF prints no options for this question; only 'Ans. D'. From the working the ratio is the square root of 3, entered as a numeric answer (1.7321). The options should be checked against the original paper.",
+  "jeemain-2022-06-27-s2-phy-q21": "The printed working takes theta as the angle of the rope with the horizontal, which gives tan = 10/3; the question asks for the angle with the vertical, whose tangent is 30/100 = 0.3 = x × 10^-1, so x = 3, matching the printed answer 3.00.",
+  "jeemain-2022-06-27-s2-phy-q22": "Resonance's answer is Bonus because the moment of inertia of the wheel is not given. With I = mr^2 the working gives v = sqrt(2gh/3), i.e. x = 8/3, which is entered (2.6667) only because an answer is required."
+ },
+ "pages": {
+  "jeemain-2022-06-27-s2-phy-q1": 2,
+  "jeemain-2022-06-27-s2-phy-q2": 2,
+  "jeemain-2022-06-27-s2-phy-q3": 3,
+  "jeemain-2022-06-27-s2-phy-q4": 3,
+  "jeemain-2022-06-27-s2-phy-q5": 4,
+  "jeemain-2022-06-27-s2-phy-q6": 4,
+  "jeemain-2022-06-27-s2-phy-q7": 5,
+  "jeemain-2022-06-27-s2-phy-q8": 6,
+  "jeemain-2022-06-27-s2-phy-q9": 6,
+  "jeemain-2022-06-27-s2-phy-q10": 7,
+  "jeemain-2022-06-27-s2-phy-q11": 7,
+  "jeemain-2022-06-27-s2-phy-q12": 8,
+  "jeemain-2022-06-27-s2-phy-q13": 9,
+  "jeemain-2022-06-27-s2-phy-q14": 10,
+  "jeemain-2022-06-27-s2-phy-q15": 10,
+  "jeemain-2022-06-27-s2-phy-q16": 11,
+  "jeemain-2022-06-27-s2-phy-q17": 12,
+  "jeemain-2022-06-27-s2-phy-q18": 12,
+  "jeemain-2022-06-27-s2-phy-q19": 12,
+  "jeemain-2022-06-27-s2-phy-q20": 13,
+  "jeemain-2022-06-27-s2-phy-q21": 13,
+  "jeemain-2022-06-27-s2-phy-q22": 14,
+  "jeemain-2022-06-27-s2-phy-q23": 14,
+  "jeemain-2022-06-27-s2-phy-q24": 15,
+  "jeemain-2022-06-27-s2-phy-q25": 15,
+  "jeemain-2022-06-27-s2-phy-q26": 15,
+  "jeemain-2022-06-27-s2-phy-q27": 16,
+  "jeemain-2022-06-27-s2-phy-q28": 16,
+  "jeemain-2022-06-27-s2-phy-q29": 17,
+  "jeemain-2022-06-27-s2-phy-q30": 17
+ }
+}

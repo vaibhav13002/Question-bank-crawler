@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-164 flagged: 149 NEEDS_REVIEW, 0 DROPPED, 15 BONUS
+173 flagged: 155 NEEDS_REVIEW, 0 DROPPED, 18 BONUS
 
-## NEEDS_REVIEW (149)
+## NEEDS_REVIEW (155)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -161,8 +161,14 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 26 Jun 2022 Shift 1 | Chemistry | [17](../transcribed/jeemain/2022/2022-06-26-s1-che/preview.md) | 9 | Amines | The source prints "NTA answer is (C), Reso answer is (B)". NTA's answer (C) is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: option B)) |
 | 26 Jun 2022 Shift 1 | Maths | [70](../transcribed/jeemain/2022/2022-06-26-s1-mat/preview.md) | 21 | Application of Integrals | Career Point's answer is "(*)" and its working ends at 8(2√6 + 4√3 − 9), which matches none of the options. Taking only the two small regions between the curve and y = 3 (leaving out the cap of the arch above y = 3) gives 8(4√3 + √6 − 9), option 4, so D is recorded; the intended answer is to be confirmed. |
 | 26 Jun 2022 Shift 2 | Chemistry | [23](../transcribed/jeemain/2022/2022-06-26-s2-che/preview.md) | 11 | Chemical Bonding and Molecular Structure | Resonance prints "NTA answer is (3), Reso answer is (2)". Its working shows two lone pairs on XeF4 and on H2O only (SF4 has one, CF4 none), which gives 2; NTA's key of 3 is used here. (key: NTA answer as quoted by Resonance (Resonance's own answer: 2)) |
+| 27 Jun 2022 Shift 1 | Maths | [74](../transcribed/jeemain/2022/2022-06-27-s1-mat/preview.md) | 31 | Three Dimensional Geometry | The printed key is option (1) = 6, but the printed solution ends at c = 4 (option 2). The solution factorises c^2 - 4c - 12 wrongly; (c - 6)(c + 2) = 0 gives c = 6, so the key (option 1) is correct and the working is wrong. |
+| 27 Jun 2022 Shift 1 | Maths | [86](../transcribed/jeemain/2022/2022-06-27-s1-mat/preview.md) | 35 | Application of Integrals | The key is marked 6.00* in the source. The solution takes only the part of A_1 above the x-axis (as the source's own remark says, A_1 would otherwise be unbounded or larger), which the question does not state. Kept as printed, k = 6. |
+| 27 Jun 2022 Shift 2 | Physics | [5](../transcribed/jeemain/2022/2022-06-27-s2-phy/preview.md) | 4 | Laws of Motion | The PDF prints no options for this question; only 'Ans. B'. From the working, \|Δv\| = sqrt(2(u^2 - gL)), so x = 2, which is entered as a numeric answer. The options (and which value option B is) should be checked against the original paper. |
+| 27 Jun 2022 Shift 2 | Physics | [12](../transcribed/jeemain/2022/2022-06-27-s2-phy/preview.md) | 8 | Electric Charges and Fields | The PDF prints no options for this question; only 'Ans. D'. From the working the ratio is the square root of 3, entered as a numeric answer (1.7321). The options should be checked against the original paper. |
+| 27 Jun 2022 Shift 2 | Chemistry | [27](../transcribed/jeemain/2022/2022-06-27-s2-che/preview.md) | 16 | Electrochemistry | The printed working writes -1 x 96500 x 0.5332 = 51453.8 (the sign is lost: the product is -51453.8 J) and gives the answer as 51, although -nFE would be about -51 kJ per mol. The sign of the key should be checked against NTA's key. |
+| 27 Jun 2022 Shift 2 | Maths | [83](../transcribed/jeemain/2022/2022-06-27-s2-mat/preview.md) | 35 | Permutations and Combinations | The question prints the set as {0, 1, 3, 4, 5}, but the working uses the entry 2 (for example (0, 0, 1, 2) and (0, 1, 2, 2)); the printed answer 180 is obtained only with 2 in the set, so the set is probably misprinted as {0, 1, 2, 3, 4, 5}. With the set as printed the count would differ. |
 
-## BONUS (15)
+## BONUS (18)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -183,3 +189,6 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 24 Jun 2022 Shift 2 | Chemistry | [13](../transcribed/jeemain/2022/2022-06-24-s2-che/preview.md) | 7 | Organic Chemistry: Some Basic Principles and Techniques | Resonance marks this Bonus: none of the four options is correct. Its working gives the correct order as B > A > C, which is not among the options. All four options are listed as accepted. |
 | 25 Jun 2022 Shift 1 | Maths | [21](../transcribed/jeemain/2022/2022-06-25-s1-mat/preview.md) | 13 | Binomial Theorem | NTA's final key for this question is Bonus; Resonance prints its own answer 147.5. No solution is printed. (key: NTA answer: Bonus (marks to all); Resonance's own answer: 147.5) |
 | 26 Jun 2022 Shift 2 | Physics | [7](../transcribed/jeemain/2022/2022-06-26-s2-phy/preview.md) | 6 | Kinetic Theory | Resonance's answer is Bonus: the working gives 3 : 5 for the total average kinetic energy per molecule, which is not an option, and 1 : 1 for the translational part (option D). The question as printed ends at 'respectively' without saying which ratio is asked (argon : oxygen is meant). |
+| 27 Jun 2022 Shift 1 | Chemistry | [17](../transcribed/jeemain/2022/2022-06-27-s1-che/preview.md) | 11 | Amines | The source marks the answer "(D) (BONUS)", so marks are given to all. Its solution says both statements are incorrect, which does not match option D. |
+| 27 Jun 2022 Shift 2 | Physics | [11](../transcribed/jeemain/2022/2022-06-27-s2-phy/preview.md) | 7 | Electric Charges and Fields | The PDF prints no options and gives the answer as 'Bonus' with the remark 'Flux should be zero'. The numeric answer 0 is entered only because an answer is required; the question is a bonus. |
+| 27 Jun 2022 Shift 2 | Physics | [22](../transcribed/jeemain/2022/2022-06-27-s2-phy/preview.md) | 14 | System of Particles and Rotational Motion | Resonance's answer is Bonus because the moment of inertia of the wheel is not given. With I = mr^2 the working gives v = sqrt(2gh/3), i.e. x = 8/3, which is entered (2.6667) only because an answer is required. |
