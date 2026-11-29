@@ -1,0 +1,42 @@
+{
+ "notes": {
+  "jeemain-2022-07-25-s1-phy-q3": "The printed working is garbled (for example \\(\\theta = \\pi/R\\) and the factor \\(\\frac{1}{2}\\) in the root); it is kept as printed. The answer 47 m is correct: chord = 2R sin 67.5° with R = 80/π m.",
+  "jeemain-2022-07-25-s1-phy-q8": "Statement (D) as printed says \"at constant pressure\", which is wrong (pressure rises with temperature at constant volume); the solution itself says there is a mistake in option (D). NTA's key and Resonance's key are both (A) 'A and D only', which includes this faulty statement.",
+  "jeemain-2022-07-25-s1-phy-q10": "The question says the charge goes from 0 to 5 C, while the graph axes and the solution use 5 µC (V = 2.5 V); the options show V in units of 10^6 V. Kept as printed; the key (A) is the straight line to 2.5.",
+  "jeemain-2022-07-25-s1-phy-q14": "The printed working uses 6.9 × 10⁻¹⁰ A for the current (the question says 6.9 µA), inserts an extra factor 2π and ends at 7.93 pF, which is not any option. The key (B) 50 pF is what the question's data give: C = I/(Vω) = 6.9×10⁻⁶/(230×600) = 50 pF.",
+  "jeemain-2022-07-25-s1-phy-q26": "The printed working is incomplete and does not reach 45. The key is right: flux per unit area = ρR/(3ε0) = 2 × 6/(3 × 8.85×10⁻¹²) ≈ 4.5 × 10¹¹ = 45 × 10¹⁰ N/C.",
+  "jeemain-2022-07-25-s1-phy-q27": "The working ends with \"V0 = 1 V\" and a sketch with cells 5V0 and 4V0, which contradict the key and its own result εeq = 4 V. The key is 4 (NTA and Resonance), which is the equivalent emf of the three branches."
+ },
+ "pages": {
+  "jeemain-2022-07-25-s1-phy-q1": 2,
+  "jeemain-2022-07-25-s1-phy-q2": 2,
+  "jeemain-2022-07-25-s1-phy-q3": 3,
+  "jeemain-2022-07-25-s1-phy-q4": 3,
+  "jeemain-2022-07-25-s1-phy-q5": 4,
+  "jeemain-2022-07-25-s1-phy-q6": 4,
+  "jeemain-2022-07-25-s1-phy-q7": 4,
+  "jeemain-2022-07-25-s1-phy-q8": 6,
+  "jeemain-2022-07-25-s1-phy-q9": 6,
+  "jeemain-2022-07-25-s1-phy-q10": 7,
+  "jeemain-2022-07-25-s1-phy-q11": 8,
+  "jeemain-2022-07-25-s1-phy-q12": 8,
+  "jeemain-2022-07-25-s1-phy-q13": 9,
+  "jeemain-2022-07-25-s1-phy-q14": 10,
+  "jeemain-2022-07-25-s1-phy-q15": 10,
+  "jeemain-2022-07-25-s1-phy-q16": 11,
+  "jeemain-2022-07-25-s1-phy-q17": 11,
+  "jeemain-2022-07-25-s1-phy-q18": 12,
+  "jeemain-2022-07-25-s1-phy-q19": 12,
+  "jeemain-2022-07-25-s1-phy-q20": 13,
+  "jeemain-2022-07-25-s1-phy-q21": 14,
+  "jeemain-2022-07-25-s1-phy-q22": 15,
+  "jeemain-2022-07-25-s1-phy-q23": 15,
+  "jeemain-2022-07-25-s1-phy-q24": 16,
+  "jeemain-2022-07-25-s1-phy-q25": 16,
+  "jeemain-2022-07-25-s1-phy-q26": 16,
+  "jeemain-2022-07-25-s1-phy-q27": 17,
+  "jeemain-2022-07-25-s1-phy-q28": 17,
+  "jeemain-2022-07-25-s1-phy-q29": 18,
+  "jeemain-2022-07-25-s1-phy-q30": 18
+ }
+}

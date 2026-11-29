@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-182 flagged: 163 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
+192 flagged: 173 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
 
-## NEEDS_REVIEW (163)
+## NEEDS_REVIEW (173)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -175,6 +175,16 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 29 Jun 2022 Shift 2 | Physics | [11](../transcribed/jeemain/2022/2022-06-29-s2-phy/preview.md) | 8 | Electromagnetic Waves | The key is (D) 500 m, but the working gives the new height h' = 500 m, so the height must be increased by 375 m (option C); the source's key and working disagree on what the question asks. |
 | 29 Jun 2022 Shift 2 | Chemistry | [6](../transcribed/jeemain/2022/2022-06-29-s2-che/preview.md) | 4 | Classification of Elements and Periodicity in Properties | Resonance's solution says its own answer is (B) and NTA's is (A). The key shown is NTA's (A). (key: NTA answer as quoted by Resonance (Resonance's own answer: option B)) |
 | 29 Jun 2022 Shift 2 | Chemistry | [29](../transcribed/jeemain/2022/2022-06-29-s2-che/preview.md) | 15 | Alcohols, Phenols and Ethers | The printed answer is 8, which fits the question's reagent C6H5MgBr (product 1-phenylcyclohexene: 6 + 2 sp2 carbons). The solution works with a CH3 group instead (1-methylcyclohexene) and says 2 sp2 carbons, contradicting the key. |
+| 25 Jul 2022 Shift 1 | Physics | [8](../transcribed/jeemain/2022/2022-07-25-s1-phy/preview.md) | 6 | Kinetic Theory | Statement (D) as printed says "at constant pressure", which is wrong (pressure rises with temperature at constant volume); the solution itself says there is a mistake in option (D). NTA's key and Resonance's key are both (A) 'A and D only', which includes this faulty statement. |
+| 25 Jul 2022 Shift 1 | Physics | [14](../transcribed/jeemain/2022/2022-07-25-s1-phy/preview.md) | 10 | Alternating Current | The printed working uses 6.9 × 10⁻¹⁰ A for the current (the question says 6.9 µA), inserts an extra factor 2π and ends at 7.93 pF, which is not any option. The key (B) 50 pF is what the question's data give: C = I/(Vω) = 6.9×10⁻⁶/(230×600) = 50 pF. |
+| 25 Jul 2022 Shift 1 | Physics | [27](../transcribed/jeemain/2022/2022-07-25-s1-phy/preview.md) | 17 | Current Electricity | The working ends with "V0 = 1 V" and a sketch with cells 5V0 and 4V0, which contradict the key and its own result εeq = 4 V. The key is 4 (NTA and Resonance), which is the equivalent emf of the three branches. |
+| 25 Jul 2022 Shift 1 | Maths | [3](../transcribed/jeemain/2022/2022-07-25-s1-mat/preview.md) | 3 | Complex Numbers and Quadratic Equations | NTA's answer is D but Resonance prints Bonus. NTA's answer is kept. No solution is printed. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 25 Jul 2022 Shift 1 | Maths | [14](../transcribed/jeemain/2022/2022-07-25-s1-mat/preview.md) | 8 | Three Dimensional Geometry | NTA's answer is D but Resonance prints C. NTA's answer is kept. No solution is printed. (key: NTA answer as quoted by Resonance (Resonance's own answer: option C)) |
+| 25 Jul 2022 Shift 1 | Maths | [15](../transcribed/jeemain/2022/2022-07-25-s1-mat/preview.md) | 9 | Vector Algebra | NTA's answer is D but Resonance prints C. NTA's answer is kept. No solution is printed. (key: NTA answer as quoted by Resonance (Resonance's own answer: option C)) |
+| 25 Jul 2022 Shift 1 | Maths | [30](../transcribed/jeemain/2022/2022-07-25-s1-mat/preview.md) | 14 | Three Dimensional Geometry | NTA's answer is 3 but Resonance prints Bonus. NTA's answer is kept. No solution is printed. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 25 Jul 2022 Shift 2 | Chemistry | [5](../transcribed/jeemain/2022/2022-07-25-s2-che/preview.md) | 5 | Surface Chemistry | The printed answer is option A (A and D), but the printed solution says the entropy change is positive and the enthalpy change is positive, which corresponds to statements B and C (option C). The question contradicts its solution; the key is kept as printed. |
+| 25 Jul 2022 Shift 2 | Chemistry | [22](../transcribed/jeemain/2022/2022-07-25-s2-che/preview.md) | 12 | States of Matter | The question asks for the temperature in degrees Celsius, but the printed working and the answer 1655 are the temperature in kelvin (T = 1654.7 K, which is about 1382 degrees Celsius). The key is kept as printed. |
+| 25 Jul 2022 Shift 2 | Chemistry | [23](../transcribed/jeemain/2022/2022-07-25-s2-che/preview.md) | 12 | Structure of Atom | The source prints "NTA answer (10), Resonance answer (4)". NTA's answer 10 is kept (the number of lines from all possible transitions in a sample of atoms); the printed working gives 4, for a single atom dropping step by step. (key: NTA answer as quoted by Resonance (Resonance's own answer: 4)) |
 
 ## BONUS (19)
 

@@ -1,0 +1,37 @@
+{
+ "notes": {
+  "jeemain-2022-07-25-s1-che-q23": "The solution prints \"= 22 atm\" before \"= 22 × 10⁻¹\"; the total pressure is 2.2 atm, so that is a typo and the answer 22 is correct."
+ },
+ "pages": {
+  "jeemain-2022-07-25-s1-che-q1": 2,
+  "jeemain-2022-07-25-s1-che-q2": 2,
+  "jeemain-2022-07-25-s1-che-q3": 3,
+  "jeemain-2022-07-25-s1-che-q4": 3,
+  "jeemain-2022-07-25-s1-che-q5": 4,
+  "jeemain-2022-07-25-s1-che-q6": 5,
+  "jeemain-2022-07-25-s1-che-q7": 5,
+  "jeemain-2022-07-25-s1-che-q8": 5,
+  "jeemain-2022-07-25-s1-che-q9": 6,
+  "jeemain-2022-07-25-s1-che-q10": 6,
+  "jeemain-2022-07-25-s1-che-q11": 6,
+  "jeemain-2022-07-25-s1-che-q12": 7,
+  "jeemain-2022-07-25-s1-che-q13": 7,
+  "jeemain-2022-07-25-s1-che-q14": 8,
+  "jeemain-2022-07-25-s1-che-q15": 8,
+  "jeemain-2022-07-25-s1-che-q16": 9,
+  "jeemain-2022-07-25-s1-che-q17": 9,
+  "jeemain-2022-07-25-s1-che-q18": 10,
+  "jeemain-2022-07-25-s1-che-q19": 10,
+  "jeemain-2022-07-25-s1-che-q20": 11,
+  "jeemain-2022-07-25-s1-che-q21": 11,
+  "jeemain-2022-07-25-s1-che-q22": 11,
+  "jeemain-2022-07-25-s1-che-q23": 12,
+  "jeemain-2022-07-25-s1-che-q24": 12,
+  "jeemain-2022-07-25-s1-che-q25": 13,
+  "jeemain-2022-07-25-s1-che-q26": 13,
+  "jeemain-2022-07-25-s1-che-q27": 13,
+  "jeemain-2022-07-25-s1-che-q28": 13,
+  "jeemain-2022-07-25-s1-che-q29": 14,
+  "jeemain-2022-07-25-s1-che-q30": 14
+ }
+}
