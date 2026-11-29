@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2024-04-08-s2-mat-q69": "The solution prints b = 27, but its own working gives (17√5 − 24)/11, so b = 24 and a + b + c = 17 + 24 + 11 = 52. The answer (option 3) is unaffected.",
+  "jeemain-2024-04-08-s2-mat-q72": "The printed solution omits the denominator 1 + m1·m2 in the tan formula (its working jumps to 1 = |(4 − 5a)/(10 + 2a)|); the result is unaffected.",
+  "jeemain-2024-04-08-s2-mat-q83": "The figure labels B as (2√8 − √6, 2√5); from A the midpoint of SB it should be (2√6 − √8, 2√5). Only the label is wrong; the area and the answer 40 are unaffected."
+ },
+ "pages": {
+  "jeemain-2024-04-08-s2-mat-q61": 21,
+  "jeemain-2024-04-08-s2-mat-q62": 22,
+  "jeemain-2024-04-08-s2-mat-q63": 22,
+  "jeemain-2024-04-08-s2-mat-q64": 22,
+  "jeemain-2024-04-08-s2-mat-q65": 23,
+  "jeemain-2024-04-08-s2-mat-q66": 23,
+  "jeemain-2024-04-08-s2-mat-q67": 24,
+  "jeemain-2024-04-08-s2-mat-q68": 24,
+  "jeemain-2024-04-08-s2-mat-q69": 24,
+  "jeemain-2024-04-08-s2-mat-q70": 25,
+  "jeemain-2024-04-08-s2-mat-q71": 25,
+  "jeemain-2024-04-08-s2-mat-q72": 26,
+  "jeemain-2024-04-08-s2-mat-q73": 26,
+  "jeemain-2024-04-08-s2-mat-q74": 27,
+  "jeemain-2024-04-08-s2-mat-q75": 27,
+  "jeemain-2024-04-08-s2-mat-q76": 27,
+  "jeemain-2024-04-08-s2-mat-q77": 28,
+  "jeemain-2024-04-08-s2-mat-q78": 29,
+  "jeemain-2024-04-08-s2-mat-q79": 29,
+  "jeemain-2024-04-08-s2-mat-q80": 30,
+  "jeemain-2024-04-08-s2-mat-q81": 30,
+  "jeemain-2024-04-08-s2-mat-q82": 31,
+  "jeemain-2024-04-08-s2-mat-q83": 31,
+  "jeemain-2024-04-08-s2-mat-q84": 31,
+  "jeemain-2024-04-08-s2-mat-q85": 32,
+  "jeemain-2024-04-08-s2-mat-q86": 32,
+  "jeemain-2024-04-08-s2-mat-q87": 33,
+  "jeemain-2024-04-08-s2-mat-q88": 33,
+  "jeemain-2024-04-08-s2-mat-q89": 34,
+  "jeemain-2024-04-08-s2-mat-q90": 34
+ }
+}

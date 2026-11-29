@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2024-04-08-s2-che-q51": "The question gives the enthalpy of vapourisation as +40.49 kJ/mol but the solution uses 40.79 kJ/mol. With 40.49 the result would be about 37.4, not 38; the answer 38 matches 40.79 only.",
+  "jeemain-2024-04-08-s2-che-q52": "The solution prints the bond order of N2 as 6 (10-4)/2 = 6; the correct value is 3. This does not change the answer (2)."
+ },
+ "pages": {
+  "jeemain-2024-04-08-s2-che-q31": 12,
+  "jeemain-2024-04-08-s2-che-q32": 12,
+  "jeemain-2024-04-08-s2-che-q33": 12,
+  "jeemain-2024-04-08-s2-che-q34": 12,
+  "jeemain-2024-04-08-s2-che-q35": 13,
+  "jeemain-2024-04-08-s2-che-q36": 13,
+  "jeemain-2024-04-08-s2-che-q37": 13,
+  "jeemain-2024-04-08-s2-che-q38": 14,
+  "jeemain-2024-04-08-s2-che-q39": 14,
+  "jeemain-2024-04-08-s2-che-q40": 15,
+  "jeemain-2024-04-08-s2-che-q41": 15,
+  "jeemain-2024-04-08-s2-che-q42": 15,
+  "jeemain-2024-04-08-s2-che-q43": 15,
+  "jeemain-2024-04-08-s2-che-q44": 16,
+  "jeemain-2024-04-08-s2-che-q45": 16,
+  "jeemain-2024-04-08-s2-che-q46": 16,
+  "jeemain-2024-04-08-s2-che-q47": 17,
+  "jeemain-2024-04-08-s2-che-q48": 17,
+  "jeemain-2024-04-08-s2-che-q49": 17,
+  "jeemain-2024-04-08-s2-che-q50": 18,
+  "jeemain-2024-04-08-s2-che-q51": 18,
+  "jeemain-2024-04-08-s2-che-q52": 19,
+  "jeemain-2024-04-08-s2-che-q53": 19,
+  "jeemain-2024-04-08-s2-che-q54": 20,
+  "jeemain-2024-04-08-s2-che-q55": 20,
+  "jeemain-2024-04-08-s2-che-q56": 20,
+  "jeemain-2024-04-08-s2-che-q57": 20,
+  "jeemain-2024-04-08-s2-che-q58": 21,
+  "jeemain-2024-04-08-s2-che-q59": 21,
+  "jeemain-2024-04-08-s2-che-q60": 21
+ }
+}

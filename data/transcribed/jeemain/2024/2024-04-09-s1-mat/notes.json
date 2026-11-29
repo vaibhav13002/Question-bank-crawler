@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2024-04-09-s1-mat-q74": "The printed working has slips in the centre and radius (2/25 for 2/5, and a radius of sqrt(161)/25); they are corrected here. The final equation, option 1, is as printed.",
+  "jeemain-2024-04-09-s1-mat-q81": "The printed working writes '16 - ac >= 0' for b = 4 (it should be 16 - 4ac >= 0); the cases listed are correct.",
+  "jeemain-2024-04-09-s1-mat-q84": "The printed working writes the upper limit of the sum as infinity; it is n, as typed here.",
+  "jeemain-2024-04-09-s1-mat-q87": "The printed working writes the quantity as 2^(-m) 3^(-n) and gets m = -4, n = -1, while the question has 2^m 3^n (m = 4, n = 1); |3m + 2n| = 14 either way."
+ },
+ "pages": {
+  "jeemain-2024-04-09-s1-mat-q61": 21,
+  "jeemain-2024-04-09-s1-mat-q62": 22,
+  "jeemain-2024-04-09-s1-mat-q63": 23,
+  "jeemain-2024-04-09-s1-mat-q64": 23,
+  "jeemain-2024-04-09-s1-mat-q65": 24,
+  "jeemain-2024-04-09-s1-mat-q66": 24,
+  "jeemain-2024-04-09-s1-mat-q67": 25,
+  "jeemain-2024-04-09-s1-mat-q68": 25,
+  "jeemain-2024-04-09-s1-mat-q69": 26,
+  "jeemain-2024-04-09-s1-mat-q70": 27,
+  "jeemain-2024-04-09-s1-mat-q71": 27,
+  "jeemain-2024-04-09-s1-mat-q72": 28,
+  "jeemain-2024-04-09-s1-mat-q73": 28,
+  "jeemain-2024-04-09-s1-mat-q74": 28,
+  "jeemain-2024-04-09-s1-mat-q75": 29,
+  "jeemain-2024-04-09-s1-mat-q76": 30,
+  "jeemain-2024-04-09-s1-mat-q77": 30,
+  "jeemain-2024-04-09-s1-mat-q78": 31,
+  "jeemain-2024-04-09-s1-mat-q79": 32,
+  "jeemain-2024-04-09-s1-mat-q80": 32,
+  "jeemain-2024-04-09-s1-mat-q81": 33,
+  "jeemain-2024-04-09-s1-mat-q82": 33,
+  "jeemain-2024-04-09-s1-mat-q83": 34,
+  "jeemain-2024-04-09-s1-mat-q84": 35,
+  "jeemain-2024-04-09-s1-mat-q85": 36,
+  "jeemain-2024-04-09-s1-mat-q86": 36,
+  "jeemain-2024-04-09-s1-mat-q87": 37,
+  "jeemain-2024-04-09-s1-mat-q88": 37,
+  "jeemain-2024-04-09-s1-mat-q89": 38,
+  "jeemain-2024-04-09-s1-mat-q90": 38
+ }
+}
