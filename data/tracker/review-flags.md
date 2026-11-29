@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-142 flagged: 130 NEEDS_REVIEW, 0 DROPPED, 12 BONUS
+150 flagged: 137 NEEDS_REVIEW, 0 DROPPED, 13 BONUS
 
-## NEEDS_REVIEW (130)
+## NEEDS_REVIEW (137)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -142,8 +142,15 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 13 Apr 2023 Shift 2 | Chemistry | [77](../transcribed/jeemain/2023/2023-04-13-s2-che/preview.md) | 7 | Electrochemistry | NTA's answer is option (1) (I- only), but the printed working concludes that I- and Br- ions will get oxidised, which is option (2). NTA's answer is used. (key: NTA answer as quoted by Resonance (Resonance's working indicates option 2)) |
 | 15 Apr 2023 Shift 1 | Physics | [32](../transcribed/jeemain/2023/2023-04-15-s1-phy/preview.md) | 2 | Kinetic Theory | NTA's answer is (1), but Resonance's own answer is Bonus: the question does not say whether the average kinetic energy is the total or only the translational part, and the working gives 5/3 for the total and 1 for the translational part. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
 | 15 Apr 2023 Shift 1 | Physics | [60](../transcribed/jeemain/2023/2023-04-15-s1-phy/preview.md) | 13 | Mechanical Properties of Fluids | The question prints the surface tension as 0.0075 N/m, but the working (and the answer 1150 Pa) use 0.075 N/m. With 0.0075 the answer would be 1015 Pa. |
+| 24 Jun 2022 Shift 1 | Chemistry | [19](../transcribed/jeemain/2022/2022-06-24-s1-che/preview.md) | 14 | Chemistry in Everyday Life | Resonance's key is (D) Penicillin G, as printed. Vancomycin is also a narrow-spectrum antibiotic (active only against Gram-positive bacteria), so option (A) could be argued as well; the printed key is kept. |
+| 24 Jun 2022 Shift 1 | Chemistry | [30](../transcribed/jeemain/2022/2022-06-24-s1-che/preview.md) | 19 | Hydrocarbons | The printed key is 2, but the final structure drawn in the solution is a saturated cyclopentane (gem-dimethyl and isopropyl), which has no sp2 carbon; the working does not show the step (loss of H+) that would give two sp2 carbons. Key kept as printed. |
+| 24 Jun 2022 Shift 1 | Maths | [18](../transcribed/jeemain/2022/2022-06-24-s1-mat/preview.md) | 10 | Relations and Functions | Resonance prints "(D) or (BONUS)". Working it out, the domain is [-1/2, 1) U (2, infinity) minus {(3 + sqrt5)/2, (3 - sqrt5)/2, 3}; option D leaves x = 3 in (the fraction is undefined there), which is why a bonus was possible. NTA's answer D is kept. (key: NTA answer as quoted by Resonance (Resonance's own answer: option D or BONUS)) |
+| 24 Jun 2022 Shift 1 | Maths | [20](../transcribed/jeemain/2022/2022-06-24-s1-mat/preview.md) | 11 | Sets | Option (D) is blank in the source PDF (its text is missing). The answer, option B, does not depend on it. |
+| 24 Jun 2022 Shift 1 | Maths | [25](../transcribed/jeemain/2022/2022-06-24-s1-mat/preview.md) | 12 | Continuity and Differentiability | NTA's answer is 7 but Resonance prints 8. NTA's answer is kept. No working is printed. (key: NTA answer as quoted by Resonance (Resonance's own answer: 8)) |
+| 24 Jun 2022 Shift 2 | Physics | [14](../transcribed/jeemain/2022/2022-06-24-s2-phy/preview.md) | 8 | Thermal Properties of Matter | The printed key is (3) 16.07 degrees C, which is correct for the data in the question: (1/4)(1/2)(1.5)(60)^2 = 675 J, divided by (100 g)(0.42) = 42 J per degree C, gives 16.07 degrees C. The printed working uses v = 20 m/s instead of 60 m/s and ends at 17.85 degrees C, which is not an option and does not match the key. |
+| 24 Jun 2022 Shift 2 | Physics | [17](../transcribed/jeemain/2022/2022-06-24-s2-phy/preview.md) | 9 | Electromagnetic Waves | Resonance prints both answers: NTA's is (2) and its own is (1). NTA's answer is used. Resonance's working takes the power as 100 W instead of the 200 W in the question, which gives 1.2 x 10^-8 T (option 1); with 200 W, 3.5% of it is 7 W and B0 = 1.71 x 10^-8 T (option 2), matching NTA. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 1)) |
 
-## BONUS (12)
+## BONUS (13)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -161,3 +168,4 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 25 Jan 2023 Shift 2 | Maths | [73](../transcribed/jeemain/2023/2023-01-25-s2-mat/preview.md) | 7 | Continuity and Differentiability | The printed question is garbled: in the first branch the exponent \(\lambda/\|\cos x\|\) is typeset as a fraction beside (1 + \|cos x\|) instead of as a power, and the third branch \(\cot 6x / e^{\cot 4x}\) is worked in the solution as \(e^{\cot 6x/\cot 4x}\). Resonance marks it Bonus (while giving option 4, value 10). Printed as is. |
 | 1 Feb 2023 Shift 2 | Maths | [69](../transcribed/jeemain/2023/2023-02-01-s2-mat/preview.md) | 5 | Vector Algebra | Resonance marks this Bonus. The projection works out to -13/sqrt(35), which matches none of the options. All four options are listed as accepted. |
 | 1 Feb 2023 Shift 2 | Maths | [73](../transcribed/jeemain/2023/2023-02-01-s2-mat/preview.md) | 7 | Complex Numbers and Quadratic Equations | Both NTA and Resonance mark this Bonus; the working finds no option correct (the value is 0 or 1/(4b)). All four options are listed as accepted. |
+| 24 Jun 2022 Shift 2 | Chemistry | [13](../transcribed/jeemain/2022/2022-06-24-s2-che/preview.md) | 7 | Organic Chemistry: Some Basic Principles and Techniques | Resonance marks this Bonus: none of the four options is correct. Its working gives the correct order as B > A > C, which is not among the options. All four options are listed as accepted. |

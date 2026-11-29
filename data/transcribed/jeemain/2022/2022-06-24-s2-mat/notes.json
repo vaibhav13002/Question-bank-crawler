@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2022-06-24-s2-mat-q1": "The printed working is garbled in the first lines (for example '(x^2+1)*1 = -x(2)', '(x^2+1) = 1 = x^2+8'); typed here as the evident intended steps, which lead to the same printed result.",
+  "jeemain-2022-06-24-s2-mat-q8": "Option (D) is printed as focus (0, 3/3); possibly a misprint, kept as printed. The answer (A) is unaffected. The NTA answer line is missing in the source; only Resonance's answer (A) is printed."
+ },
+ "pages": {
+  "jeemain-2022-06-24-s2-mat-q1": 2,
+  "jeemain-2022-06-24-s2-mat-q2": 2,
+  "jeemain-2022-06-24-s2-mat-q3": 3,
+  "jeemain-2022-06-24-s2-mat-q4": 3,
+  "jeemain-2022-06-24-s2-mat-q5": 3,
+  "jeemain-2022-06-24-s2-mat-q6": 4,
+  "jeemain-2022-06-24-s2-mat-q7": 5,
+  "jeemain-2022-06-24-s2-mat-q8": 6,
+  "jeemain-2022-06-24-s2-mat-q9": 7,
+  "jeemain-2022-06-24-s2-mat-q10": 7,
+  "jeemain-2022-06-24-s2-mat-q11": 7,
+  "jeemain-2022-06-24-s2-mat-q12": 8,
+  "jeemain-2022-06-24-s2-mat-q13": 8,
+  "jeemain-2022-06-24-s2-mat-q14": 9,
+  "jeemain-2022-06-24-s2-mat-q15": 9,
+  "jeemain-2022-06-24-s2-mat-q16": 9,
+  "jeemain-2022-06-24-s2-mat-q17": 10,
+  "jeemain-2022-06-24-s2-mat-q18": 11,
+  "jeemain-2022-06-24-s2-mat-q19": 11,
+  "jeemain-2022-06-24-s2-mat-q20": 11,
+  "jeemain-2022-06-24-s2-mat-q21": 12,
+  "jeemain-2022-06-24-s2-mat-q22": 12,
+  "jeemain-2022-06-24-s2-mat-q23": 12,
+  "jeemain-2022-06-24-s2-mat-q24": 12,
+  "jeemain-2022-06-24-s2-mat-q25": 13,
+  "jeemain-2022-06-24-s2-mat-q26": 13,
+  "jeemain-2022-06-24-s2-mat-q27": 13,
+  "jeemain-2022-06-24-s2-mat-q28": 14,
+  "jeemain-2022-06-24-s2-mat-q29": 14,
+  "jeemain-2022-06-24-s2-mat-q30": 14
+ }
+}
