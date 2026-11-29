@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2022-06-25-s1-mat-q10": "The PDF prints only three options (A to C), but its solution works through four, (1) to (4); the fourth option is missing from the printed question (it appears to be \\(P(E_1' \\cap E_2) = P(E_1)\\cdot P(E_2)\\), the solution's (3)). The solution's (4), \\(P(E_1 \\cap E_2') = P(E_1)P(E_2)\\), is the printed option C, which matches the key.",
+  "jeemain-2022-06-25-s1-mat-q21": "NTA's final key for this question is Bonus; Resonance prints its own answer 147.5. No solution is printed.",
+  "jeemain-2022-06-25-s1-mat-q22": "After Q29's answer, the PDF prints a second working for this question that omits the cases with a zero digit and totals 57; it contradicts the answer 63 (which the working above, and the key, give), so it is not reproduced."
+ },
+ "pages": {
+  "jeemain-2022-06-25-s1-mat-q1": 2,
+  "jeemain-2022-06-25-s1-mat-q2": 2,
+  "jeemain-2022-06-25-s1-mat-q3": 3,
+  "jeemain-2022-06-25-s1-mat-q4": 4,
+  "jeemain-2022-06-25-s1-mat-q5": 4,
+  "jeemain-2022-06-25-s1-mat-q6": 5,
+  "jeemain-2022-06-25-s1-mat-q7": 5,
+  "jeemain-2022-06-25-s1-mat-q8": 6,
+  "jeemain-2022-06-25-s1-mat-q9": 6,
+  "jeemain-2022-06-25-s1-mat-q10": 7,
+  "jeemain-2022-06-25-s1-mat-q11": 8,
+  "jeemain-2022-06-25-s1-mat-q12": 8,
+  "jeemain-2022-06-25-s1-mat-q13": 9,
+  "jeemain-2022-06-25-s1-mat-q14": 9,
+  "jeemain-2022-06-25-s1-mat-q15": 10,
+  "jeemain-2022-06-25-s1-mat-q16": 10,
+  "jeemain-2022-06-25-s1-mat-q17": 11,
+  "jeemain-2022-06-25-s1-mat-q18": 12,
+  "jeemain-2022-06-25-s1-mat-q19": 12,
+  "jeemain-2022-06-25-s1-mat-q20": 13,
+  "jeemain-2022-06-25-s1-mat-q21": 13,
+  "jeemain-2022-06-25-s1-mat-q22": 13,
+  "jeemain-2022-06-25-s1-mat-q23": 14,
+  "jeemain-2022-06-25-s1-mat-q24": 14,
+  "jeemain-2022-06-25-s1-mat-q25": 14,
+  "jeemain-2022-06-25-s1-mat-q26": 14,
+  "jeemain-2022-06-25-s1-mat-q27": 15,
+  "jeemain-2022-06-25-s1-mat-q28": 15,
+  "jeemain-2022-06-25-s1-mat-q29": 15,
+  "jeemain-2022-06-25-s1-mat-q30": 16
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "notes": {
+  "jeemain-2022-06-25-s2-che-q3": "The working uses 2.0 for the depression (the question says 0.2 °C) and 7 for the mass (the question says 0.7 g); the two slips cancel, giving the same i = 0.6. The answer D is unaffected.",
+  "jeemain-2022-06-25-s2-che-q4": "The source prints the sulphide ion as 3s^2- (lower-case s) in the working; corrected to S.",
+  "jeemain-2022-06-25-s2-che-q6": "The options printed for this question are the numerical options of Question 4 (1.0 x 10^-15, 2.7 x 10^-12, 3.2 x 10^-10, 4.2 x 10^-8) and do not fit it; the real options are not in the source. The key gives B, and the working shows the order Cl > F > Te > Po. The options need to be restored from the original paper.",
+  "jeemain-2022-06-25-s2-che-q9": "The working lists the potentials in the order A, B, C, D, E, which gives A > C > B > D > E, option A. The source's printed answer matches this.",
+  "jeemain-2022-06-25-s2-che-q18": "The solution's scheme runs the reaction in reverse (the acetal with H+ gives the alcohol and dihydropyran), which is the deprotection of the protecting group; the answer D is the THP ether formed in the forward reaction.",
+  "jeemain-2022-06-25-s2-che-q26": "The key is 2, but the working solves a different problem (it starts from PCl5 and POCl3, ending with H3PO4 and 3 ionisable hydrogens), so it contradicts the printed answer. Starting from PCl3 as in the question, the products are P(OH)Cl2 or H3PO3-type species, and H3PO3, which has 2 ionisable protons, is consistent with the key of 2.",
+  "jeemain-2022-06-25-s2-che-q29": "The working says only the tripeptide gives the biuret test, which would make the count 1, but the printed answer is 2 (tripeptide and biuret itself, which has the two peptide-like -CO-NH- linkages); the working is loosely worded."
+ },
+ "pages": {
+  "jeemain-2022-06-25-s2-che-q1": 2,
+  "jeemain-2022-06-25-s2-che-q2": 2,
+  "jeemain-2022-06-25-s2-che-q3": 3,
+  "jeemain-2022-06-25-s2-che-q4": 3,
+  "jeemain-2022-06-25-s2-che-q5": 4,
+  "jeemain-2022-06-25-s2-che-q6": 4,
+  "jeemain-2022-06-25-s2-che-q7": 5,
+  "jeemain-2022-06-25-s2-che-q8": 5,
+  "jeemain-2022-06-25-s2-che-q9": 6,
+  "jeemain-2022-06-25-s2-che-q10": 6,
+  "jeemain-2022-06-25-s2-che-q11": 7,
+  "jeemain-2022-06-25-s2-che-q12": 7,
+  "jeemain-2022-06-25-s2-che-q13": 8,
+  "jeemain-2022-06-25-s2-che-q14": 8,
+  "jeemain-2022-06-25-s2-che-q15": 9,
+  "jeemain-2022-06-25-s2-che-q16": 9,
+  "jeemain-2022-06-25-s2-che-q17": 10,
+  "jeemain-2022-06-25-s2-che-q18": 10,
+  "jeemain-2022-06-25-s2-che-q19": 11,
+  "jeemain-2022-06-25-s2-che-q20": 12,
+  "jeemain-2022-06-25-s2-che-q21": 12,
+  "jeemain-2022-06-25-s2-che-q22": 12,
+  "jeemain-2022-06-25-s2-che-q23": 13,
+  "jeemain-2022-06-25-s2-che-q24": 13,
+  "jeemain-2022-06-25-s2-che-q25": 13,
+  "jeemain-2022-06-25-s2-che-q26": 14,
+  "jeemain-2022-06-25-s2-che-q27": 14,
+  "jeemain-2022-06-25-s2-che-q28": 14,
+  "jeemain-2022-06-25-s2-che-q29": 15,
+  "jeemain-2022-06-25-s2-che-q30": 15
+ }
+}

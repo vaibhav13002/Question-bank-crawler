@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2022-06-25-s1-phy-q10": "The printed working writes the distance as n (B_in = (mu_0 i / 2 pi R^2) n, B_in proportional to n) where the question uses r; it is typed here with r.",
+  "jeemain-2022-06-25-s1-phy-q19": "The printed working puts the given 1.47 in the place of medium A's index and solves for n_B = 1.67, which does not match the question (n_B = 1.47 is given). With n_B = 1.47 the ratio n_B/n_A is also about 1.13, so the answer (C) is unchanged.",
+  "jeemain-2022-06-25-s1-phy-q22": "The printed working writes (0.9) where (0.3)^2 = 0.09 is meant; the answer 600 is correct."
+ },
+ "pages": {
+  "jeemain-2022-06-25-s1-phy-q1": 2,
+  "jeemain-2022-06-25-s1-phy-q2": 2,
+  "jeemain-2022-06-25-s1-phy-q3": 3,
+  "jeemain-2022-06-25-s1-phy-q4": 4,
+  "jeemain-2022-06-25-s1-phy-q5": 4,
+  "jeemain-2022-06-25-s1-phy-q6": 5,
+  "jeemain-2022-06-25-s1-phy-q7": 5,
+  "jeemain-2022-06-25-s1-phy-q8": 6,
+  "jeemain-2022-06-25-s1-phy-q9": 6,
+  "jeemain-2022-06-25-s1-phy-q10": 7,
+  "jeemain-2022-06-25-s1-phy-q11": 7,
+  "jeemain-2022-06-25-s1-phy-q12": 8,
+  "jeemain-2022-06-25-s1-phy-q13": 8,
+  "jeemain-2022-06-25-s1-phy-q14": 9,
+  "jeemain-2022-06-25-s1-phy-q15": 9,
+  "jeemain-2022-06-25-s1-phy-q16": 10,
+  "jeemain-2022-06-25-s1-phy-q17": 10,
+  "jeemain-2022-06-25-s1-phy-q18": 10,
+  "jeemain-2022-06-25-s1-phy-q19": 11,
+  "jeemain-2022-06-25-s1-phy-q20": 11,
+  "jeemain-2022-06-25-s1-phy-q21": 12,
+  "jeemain-2022-06-25-s1-phy-q22": 13,
+  "jeemain-2022-06-25-s1-phy-q23": 13,
+  "jeemain-2022-06-25-s1-phy-q24": 13,
+  "jeemain-2022-06-25-s1-phy-q25": 13,
+  "jeemain-2022-06-25-s1-phy-q26": 14,
+  "jeemain-2022-06-25-s1-phy-q27": 14,
+  "jeemain-2022-06-25-s1-phy-q28": 14,
+  "jeemain-2022-06-25-s1-phy-q29": 15,
+  "jeemain-2022-06-25-s1-phy-q30": 15
+ }
+}

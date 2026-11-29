@@ -1,0 +1,43 @@
+{
+ "notes": {
+  "jeemain-2022-06-25-s1-che-q6": "The solution's order of ionic mobility ends with Ba2+ (not an option), so among the options Sr2+ is the highest, matching the printed answer (D).",
+  "jeemain-2022-06-25-s1-che-q21": "The solution misprints the formula as C6H5N3O6 and uses 645 g and 215 g/mol instead of 681 g and 227 g/mol for C7H5N3O6; the mole count (3) and the answer 5418 are correct.",
+  "jeemain-2022-06-25-s1-che-q24": "The solution writes the product as 3Fe2O3 (the question has 2Fe2O3) and labels the enthalpy change as ΔS_r; the working and the answer 300 are unaffected.",
+  "jeemain-2022-06-25-s1-che-q25": "The source prints \"NTA answer is 15, but Reso answer is 20.\" The answer here is NTA's (15); the printed solution leads to 20.",
+  "jeemain-2022-06-25-s1-che-q28": "The printed solution stops at the ratios of the stoichiometric coefficients and does not show the final step. The printed answer is 1.",
+  "jeemain-2022-06-25-s1-che-q29": "The printed answer is 745, but the printed solution (with c = 3.08 × 10^8 m/s as given) works out to about 766 × 10^-21 J. 745 follows from using c = 3 × 10^8 m/s. The answer key and the solution disagree.",
+  "jeemain-2022-06-25-s1-che-q30": "The source prints \"NTA Answer is 1136, Reso answer is 1142.\" The answer here is NTA's (1136); the printed solution gives 1142."
+ },
+ "pages": {
+  "jeemain-2022-06-25-s1-che-q1": 2,
+  "jeemain-2022-06-25-s1-che-q2": 2,
+  "jeemain-2022-06-25-s1-che-q3": 3,
+  "jeemain-2022-06-25-s1-che-q4": 3,
+  "jeemain-2022-06-25-s1-che-q5": 3,
+  "jeemain-2022-06-25-s1-che-q6": 4,
+  "jeemain-2022-06-25-s1-che-q7": 4,
+  "jeemain-2022-06-25-s1-che-q8": 5,
+  "jeemain-2022-06-25-s1-che-q9": 5,
+  "jeemain-2022-06-25-s1-che-q10": 5,
+  "jeemain-2022-06-25-s1-che-q11": 6,
+  "jeemain-2022-06-25-s1-che-q12": 6,
+  "jeemain-2022-06-25-s1-che-q13": 7,
+  "jeemain-2022-06-25-s1-che-q14": 7,
+  "jeemain-2022-06-25-s1-che-q15": 8,
+  "jeemain-2022-06-25-s1-che-q16": 8,
+  "jeemain-2022-06-25-s1-che-q17": 9,
+  "jeemain-2022-06-25-s1-che-q18": 10,
+  "jeemain-2022-06-25-s1-che-q19": 11,
+  "jeemain-2022-06-25-s1-che-q20": 11,
+  "jeemain-2022-06-25-s1-che-q21": 11,
+  "jeemain-2022-06-25-s1-che-q22": 12,
+  "jeemain-2022-06-25-s1-che-q23": 12,
+  "jeemain-2022-06-25-s1-che-q24": 13,
+  "jeemain-2022-06-25-s1-che-q25": 13,
+  "jeemain-2022-06-25-s1-che-q26": 13,
+  "jeemain-2022-06-25-s1-che-q27": 14,
+  "jeemain-2022-06-25-s1-che-q28": 14,
+  "jeemain-2022-06-25-s1-che-q29": 15,
+  "jeemain-2022-06-25-s1-che-q30": 15
+ }
+}
