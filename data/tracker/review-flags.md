@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-200 flagged: 181 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
+206 flagged: 187 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
 
-## NEEDS_REVIEW (181)
+## NEEDS_REVIEW (187)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -193,6 +193,12 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 26 Jul 2022 Shift 2 | Maths | [13](../transcribed/jeemain/2022/2022-07-26-s2-mat/preview.md) | 9 | Conic Sections | The options are missing from the source PDF; only the key (A) and the working are printed. The working gives 12, so the question is entered as a numerical answer. Restore the options if they are available. |
 | 26 Jul 2022 Shift 2 | Maths | [19](../transcribed/jeemain/2022/2022-07-26-s2-mat/preview.md) | 13 | Integrals | The key is disputed: NTA's answer is (A) but Resonance's own answer is (D). No solution is printed. (key: NTA answer as quoted by Resonance (Resonance's own answer: option D)) |
 | 26 Jul 2022 Shift 2 | Maths | [22](../transcribed/jeemain/2022/2022-07-26-s2-mat/preview.md) | 15 | Three Dimensional Geometry | The key is disputed: NTA's answer is 20 but Resonance's own answer is 2. No solution is printed. (key: NTA answer as quoted by Resonance (Resonance's own answer: 2)) |
+| 27 Jul 2022 Shift 1 | Chemistry | [14](../transcribed/jeemain/2022/2022-07-27-s1-che/preview.md) | 8 | Organic Chemistry: Some Basic Principles and Techniques | The source prints "NTA Answer (A), Reso answer (D)". NTA's answer, option A, is used here. (key: NTA answer as quoted by Resonance (Resonance's own answer: option D)) |
+| 27 Jul 2022 Shift 1 | Chemistry | [27](../transcribed/jeemain/2022/2022-07-27-s1-che/preview.md) | 15 | Coordination Compounds | The source prints "NTA answer (1), Reso answer (3)" and its solution works out 3. NTA's answer, 1, is used here. (key: NTA answer as quoted by Resonance (Resonance's own answer: 3)) |
+| 27 Jul 2022 Shift 2 | Chemistry | [1](../transcribed/jeemain/2022/2022-07-27-s2-che/preview.md) | 2 | Structure of Atom | The printed answer is option B, (B) > (D) > (C) > (A), i.e. 4s > 3d > 3p > 3s. The solution's own order, 3d > 4s > 3p > 3s, is (D) > (B) > (C) > (A), which is option A. The key contradicts the solution. |
+| 27 Jul 2022 Shift 2 | Chemistry | [24](../transcribed/jeemain/2022/2022-07-27-s2-che/preview.md) | 13 | Solutions | The source prints "NTA answer (3), Resonance Answer (6)". NTA's answer, 3, is used. The printed solution gives 5.55, which rounds to 6, and so agrees with Resonance's answer, not NTA's. (key: NTA answer as quoted by Resonance (Resonance's own answer: 6)) |
+| 27 Jul 2022 Shift 2 | Maths | [3](../transcribed/jeemain/2022/2022-07-27-s2-mat/preview.md) | 23 | Complex Numbers and Quadratic Equations | The question as printed does not match its solution: the equation lacks the 'x' in the middle term (the solution notes this), and the printed second exponential is \(3^{\sqrt{\log_5 3}}\) while the solution works with \(5^{\sqrt{\log_5 3}}\). Kept as printed; the answer (option 2) follows the solution's reading. |
+| 27 Jul 2022 Shift 2 | Maths | [30](../transcribed/jeemain/2022/2022-07-27-s2-mat/preview.md) | 38 | Vector Algebra | The source's own working ends with \(\sqrt{\alpha} = -43/36\), which is impossible for \(\alpha \gt 0\), yet its printed answer is [00]. Kept as 0; the question has no valid answer (it was likely a dropped or bonus question). |
 
 ## BONUS (19)
 

@@ -1,0 +1,37 @@
+{
+ "notes": {
+  "jeemain-2022-07-27-s2-phy-q8": "The working's last step, (Q2/2)/(Q2 + 2Q2), is printed as 1/4 although it evaluates to 1/6; the conclusion that the combination is less efficient than the first case still holds, so the answer is unaffected."
+ },
+ "pages": {
+  "jeemain-2022-07-27-s2-phy-q1": 2,
+  "jeemain-2022-07-27-s2-phy-q2": 2,
+  "jeemain-2022-07-27-s2-phy-q3": 3,
+  "jeemain-2022-07-27-s2-phy-q4": 4,
+  "jeemain-2022-07-27-s2-phy-q5": 4,
+  "jeemain-2022-07-27-s2-phy-q6": 5,
+  "jeemain-2022-07-27-s2-phy-q7": 6,
+  "jeemain-2022-07-27-s2-phy-q8": 7,
+  "jeemain-2022-07-27-s2-phy-q9": 8,
+  "jeemain-2022-07-27-s2-phy-q10": 8,
+  "jeemain-2022-07-27-s2-phy-q11": 9,
+  "jeemain-2022-07-27-s2-phy-q12": 9,
+  "jeemain-2022-07-27-s2-phy-q13": 10,
+  "jeemain-2022-07-27-s2-phy-q14": 10,
+  "jeemain-2022-07-27-s2-phy-q15": 11,
+  "jeemain-2022-07-27-s2-phy-q16": 11,
+  "jeemain-2022-07-27-s2-phy-q17": 12,
+  "jeemain-2022-07-27-s2-phy-q18": 13,
+  "jeemain-2022-07-27-s2-phy-q19": 13,
+  "jeemain-2022-07-27-s2-phy-q20": 14,
+  "jeemain-2022-07-27-s2-phy-q21": 14,
+  "jeemain-2022-07-27-s2-phy-q22": 15,
+  "jeemain-2022-07-27-s2-phy-q23": 15,
+  "jeemain-2022-07-27-s2-phy-q24": 16,
+  "jeemain-2022-07-27-s2-phy-q25": 16,
+  "jeemain-2022-07-27-s2-phy-q26": 17,
+  "jeemain-2022-07-27-s2-phy-q27": 17,
+  "jeemain-2022-07-27-s2-phy-q28": 18,
+  "jeemain-2022-07-27-s2-phy-q29": 18,
+  "jeemain-2022-07-27-s2-phy-q30": 19
+ }
+}

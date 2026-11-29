@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2022-07-27-s2-mat-q2": "The last step of the printed solution is garbled in the source (it prints \"2 + 1 2i over i - 2 = 1\"); the answer is unaffected.",
+  "jeemain-2022-07-27-s2-mat-q3": "The question as printed does not match its solution: the equation lacks the 'x' in the middle term (the solution notes this), and the printed second exponential is \\(3^{\\sqrt{\\log_5 3}}\\) while the solution works with \\(5^{\\sqrt{\\log_5 3}}\\). Kept as printed; the answer (option 2) follows the solution's reading.",
+  "jeemain-2022-07-27-s2-mat-q23": "The printed working has some garbled fractions in the inequality step; the final values n0 = 10 and k = 14 are consistent with the answer 24.",
+  "jeemain-2022-07-27-s2-mat-q30": "The source's own working ends with \\(\\sqrt{\\alpha} = -43/36\\), which is impossible for \\(\\alpha \\gt 0\\), yet its printed answer is [00]. Kept as 0; the question has no valid answer (it was likely a dropped or bonus question)."
+ },
+ "pages": {
+  "jeemain-2022-07-27-s2-mat-q1": 22,
+  "jeemain-2022-07-27-s2-mat-q2": 22,
+  "jeemain-2022-07-27-s2-mat-q3": 23,
+  "jeemain-2022-07-27-s2-mat-q4": 23,
+  "jeemain-2022-07-27-s2-mat-q5": 23,
+  "jeemain-2022-07-27-s2-mat-q6": 24,
+  "jeemain-2022-07-27-s2-mat-q7": 25,
+  "jeemain-2022-07-27-s2-mat-q8": 25,
+  "jeemain-2022-07-27-s2-mat-q9": 26,
+  "jeemain-2022-07-27-s2-mat-q10": 26,
+  "jeemain-2022-07-27-s2-mat-q11": 27,
+  "jeemain-2022-07-27-s2-mat-q12": 28,
+  "jeemain-2022-07-27-s2-mat-q13": 28,
+  "jeemain-2022-07-27-s2-mat-q14": 29,
+  "jeemain-2022-07-27-s2-mat-q15": 29,
+  "jeemain-2022-07-27-s2-mat-q16": 30,
+  "jeemain-2022-07-27-s2-mat-q17": 30,
+  "jeemain-2022-07-27-s2-mat-q18": 31,
+  "jeemain-2022-07-27-s2-mat-q19": 31,
+  "jeemain-2022-07-27-s2-mat-q20": 31,
+  "jeemain-2022-07-27-s2-mat-q21": 33,
+  "jeemain-2022-07-27-s2-mat-q22": 34,
+  "jeemain-2022-07-27-s2-mat-q23": 34,
+  "jeemain-2022-07-27-s2-mat-q24": 35,
+  "jeemain-2022-07-27-s2-mat-q25": 35,
+  "jeemain-2022-07-27-s2-mat-q26": 36,
+  "jeemain-2022-07-27-s2-mat-q27": 36,
+  "jeemain-2022-07-27-s2-mat-q28": 37,
+  "jeemain-2022-07-27-s2-mat-q29": 37,
+  "jeemain-2022-07-27-s2-mat-q30": 38
+ }
+}
