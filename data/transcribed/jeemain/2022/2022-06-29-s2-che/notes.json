@@ -1,0 +1,43 @@
+{
+ "notes": {
+  "jeemain-2022-06-29-s2-che-q1": "The printed working has misplaced decimal points (0.00285 for 0.02858, and a final value of 0.000561); the correct value is 0.00561, which is option B.",
+  "jeemain-2022-06-29-s2-che-q5": "The solution uses 42.14 where the question says 42.12 (both give 7.2 M), and it converts to a 2-hour value that the question does not mention; the key is option D.",
+  "jeemain-2022-06-29-s2-che-q6": "Resonance's solution says its own answer is (B) and NTA's is (A). The key shown is NTA's (A).",
+  "jeemain-2022-06-29-s2-che-q7": "The solution lists Carnalite where the question has Sphalerite (ZnS); the match A-I, B-II, C-III, D-IV is unaffected.",
+  "jeemain-2022-06-29-s2-che-q25": "The solution writes the pre-exponential factor as 6.5 x 10^-12; the question gives 6.5 x 10^12. This does not affect the activation energy.",
+  "jeemain-2022-06-29-s2-che-q28": "The solution names only one chiral alcohol, 2-butanol, but counts its two enantiomers (R and S), giving the printed answer 2.",
+  "jeemain-2022-06-29-s2-che-q29": "The printed answer is 8, which fits the question's reagent C6H5MgBr (product 1-phenylcyclohexene: 6 + 2 sp2 carbons). The solution works with a CH3 group instead (1-methylcyclohexene) and says 2 sp2 carbons, contradicting the key."
+ },
+ "pages": {
+  "jeemain-2022-06-29-s2-che-q1": 2,
+  "jeemain-2022-06-29-s2-che-q2": 2,
+  "jeemain-2022-06-29-s2-che-q3": 3,
+  "jeemain-2022-06-29-s2-che-q4": 3,
+  "jeemain-2022-06-29-s2-che-q5": 4,
+  "jeemain-2022-06-29-s2-che-q6": 4,
+  "jeemain-2022-06-29-s2-che-q7": 5,
+  "jeemain-2022-06-29-s2-che-q8": 6,
+  "jeemain-2022-06-29-s2-che-q9": 6,
+  "jeemain-2022-06-29-s2-che-q10": 7,
+  "jeemain-2022-06-29-s2-che-q11": 7,
+  "jeemain-2022-06-29-s2-che-q12": 7,
+  "jeemain-2022-06-29-s2-che-q13": 8,
+  "jeemain-2022-06-29-s2-che-q14": 8,
+  "jeemain-2022-06-29-s2-che-q15": 9,
+  "jeemain-2022-06-29-s2-che-q16": 10,
+  "jeemain-2022-06-29-s2-che-q17": 10,
+  "jeemain-2022-06-29-s2-che-q18": 11,
+  "jeemain-2022-06-29-s2-che-q19": 11,
+  "jeemain-2022-06-29-s2-che-q20": 11,
+  "jeemain-2022-06-29-s2-che-q21": 12,
+  "jeemain-2022-06-29-s2-che-q22": 12,
+  "jeemain-2022-06-29-s2-che-q23": 13,
+  "jeemain-2022-06-29-s2-che-q24": 13,
+  "jeemain-2022-06-29-s2-che-q25": 14,
+  "jeemain-2022-06-29-s2-che-q26": 14,
+  "jeemain-2022-06-29-s2-che-q27": 14,
+  "jeemain-2022-06-29-s2-che-q28": 15,
+  "jeemain-2022-06-29-s2-che-q29": 15,
+  "jeemain-2022-06-29-s2-che-q30": 15
+ }
+}

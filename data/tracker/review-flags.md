@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-177 flagged: 159 NEEDS_REVIEW, 0 DROPPED, 18 BONUS
+182 flagged: 163 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
 
-## NEEDS_REVIEW (159)
+## NEEDS_REVIEW (163)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -171,8 +171,12 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 28 Jun 2022 Shift 1 | Maths | [74](../transcribed/jeemain/2022/2022-06-28-s1-mat/preview.md) | 23 | Conic Sections | The printed working ends with an area of 5(3 + √5)/2, which does not equal option 3, (5 + 3√5)/2. A direct check gives (5 + 3√5)/2, so the key is right and the printed working has an error. |
 | 28 Jun 2022 Shift 2 | Physics | [24](../transcribed/jeemain/2022/2022-06-28-s2-phy/preview.md) | 14 | Alternating Current | Resonance prints "JEE main answer is zero" while its working gives K = 0.01 (0.01 is rounded to the nearest integer, zero). The printed working also has slips ("L = 10/100\(\pi\) = 1/10\(\pi\) Hz", "\(I_{rms}\) = 444" in the alternate solution). Answer entered as 0 (NTA's); the exact value is 0.01. (key: NTA answer as quoted by Resonance (Resonance's own working: K = 0.01, "nearest integer zero")) |
 | 28 Jun 2022 Shift 2 | Chemistry | [26](../transcribed/jeemain/2022/2022-06-28-s2-che/preview.md) | 16 | Coordination Compounds | The solution's table lists [Ni(CN)6]4- (an octahedral Ni2+ complex with 2 unpaired electrons), but the question has [Ni(CN)4]2-, which is square planar and diamagnetic. Counting the question's complexes gives 2 paramagnetic ones (Fe3+ and Ti3+), matching the printed answer 2; counting by the solution's own table would give 3. Printed as in the source. |
+| 29 Jun 2022 Shift 1 | Chemistry | [7](../transcribed/jeemain/2022/2022-06-29-s1-che/preview.md) | 5 | General Principles and Processes of Isolation of Elements | The source's answer is (D) Copper, with a solution about self-reduction of copper pyrites that does not mention cyanide. Cyanide leaching is the standard process for gold and silver (options B and C), so the key looks wrong. The printed answer is kept for review. The question text is also cut off at the right edge of the page ("cyanide salt"); completed as "cyanide salt is commonly involved". |
+| 29 Jun 2022 Shift 2 | Physics | [11](../transcribed/jeemain/2022/2022-06-29-s2-phy/preview.md) | 8 | Electromagnetic Waves | The key is (D) 500 m, but the working gives the new height h' = 500 m, so the height must be increased by 375 m (option C); the source's key and working disagree on what the question asks. |
+| 29 Jun 2022 Shift 2 | Chemistry | [6](../transcribed/jeemain/2022/2022-06-29-s2-che/preview.md) | 4 | Classification of Elements and Periodicity in Properties | Resonance's solution says its own answer is (B) and NTA's is (A). The key shown is NTA's (A). (key: NTA answer as quoted by Resonance (Resonance's own answer: option B)) |
+| 29 Jun 2022 Shift 2 | Chemistry | [29](../transcribed/jeemain/2022/2022-06-29-s2-che/preview.md) | 15 | Alcohols, Phenols and Ethers | The printed answer is 8, which fits the question's reagent C6H5MgBr (product 1-phenylcyclohexene: 6 + 2 sp2 carbons). The solution works with a CH3 group instead (1-methylcyclohexene) and says 2 sp2 carbons, contradicting the key. |
 
-## BONUS (18)
+## BONUS (19)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -196,3 +200,4 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 27 Jun 2022 Shift 1 | Chemistry | [17](../transcribed/jeemain/2022/2022-06-27-s1-che/preview.md) | 11 | Amines | The source marks the answer "(D) (BONUS)", so marks are given to all. Its solution says both statements are incorrect, which does not match option D. |
 | 27 Jun 2022 Shift 2 | Physics | [11](../transcribed/jeemain/2022/2022-06-27-s2-phy/preview.md) | 7 | Electric Charges and Fields | The PDF prints no options and gives the answer as 'Bonus' with the remark 'Flux should be zero'. The numeric answer 0 is entered only because an answer is required; the question is a bonus. |
 | 27 Jun 2022 Shift 2 | Physics | [22](../transcribed/jeemain/2022/2022-06-27-s2-phy/preview.md) | 14 | System of Particles and Rotational Motion | Resonance's answer is Bonus because the moment of inertia of the wheel is not given. With I = mr^2 the working gives v = sqrt(2gh/3), i.e. x = 8/3, which is entered (2.6667) only because an answer is required. |
+| 29 Jun 2022 Shift 2 | Maths | [11](../transcribed/jeemain/2022/2022-06-29-s2-mat/preview.md) | 6 | Conic Sections | Both NTA and Resonance give Bonus. No solution is printed. (The circle has radius 1, so \(BC = 2\) and \(AC = \sqrt{2}\), giving area 1, which is not among the options.) |

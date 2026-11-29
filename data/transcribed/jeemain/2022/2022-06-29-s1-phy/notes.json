@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2022-06-29-s1-phy-q8": "The working as printed does not square b (v squared is b squared times x to the 5, i.e. 0.0625 x 4^5 = 64, giving W = 16 J); the printed answer 16 J is right.",
+  "jeemain-2022-06-29-s1-phy-q14": "The printed working writes the volume as (4/3)πR^2 instead of (4/3)πR^3; the proportionality and the answer are unaffected.",
+  "jeemain-2022-06-29-s1-phy-q23": "The printed working drops the 1 from \\(K_{eq} = (1 + 5/\\alpha)K\\) in its last lines (26/21 = 1 + 5/21); the printed answer 21 is right."
+ },
+ "pages": {
+  "jeemain-2022-06-29-s1-phy-q1": 2,
+  "jeemain-2022-06-29-s1-phy-q2": 2,
+  "jeemain-2022-06-29-s1-phy-q3": 3,
+  "jeemain-2022-06-29-s1-phy-q4": 3,
+  "jeemain-2022-06-29-s1-phy-q5": 4,
+  "jeemain-2022-06-29-s1-phy-q6": 4,
+  "jeemain-2022-06-29-s1-phy-q7": 5,
+  "jeemain-2022-06-29-s1-phy-q8": 5,
+  "jeemain-2022-06-29-s1-phy-q9": 5,
+  "jeemain-2022-06-29-s1-phy-q10": 6,
+  "jeemain-2022-06-29-s1-phy-q11": 6,
+  "jeemain-2022-06-29-s1-phy-q12": 7,
+  "jeemain-2022-06-29-s1-phy-q13": 7,
+  "jeemain-2022-06-29-s1-phy-q14": 8,
+  "jeemain-2022-06-29-s1-phy-q15": 8,
+  "jeemain-2022-06-29-s1-phy-q16": 8,
+  "jeemain-2022-06-29-s1-phy-q17": 9,
+  "jeemain-2022-06-29-s1-phy-q18": 9,
+  "jeemain-2022-06-29-s1-phy-q19": 10,
+  "jeemain-2022-06-29-s1-phy-q20": 10,
+  "jeemain-2022-06-29-s1-phy-q21": 10,
+  "jeemain-2022-06-29-s1-phy-q22": 11,
+  "jeemain-2022-06-29-s1-phy-q23": 11,
+  "jeemain-2022-06-29-s1-phy-q24": 12,
+  "jeemain-2022-06-29-s1-phy-q25": 12,
+  "jeemain-2022-06-29-s1-phy-q26": 12,
+  "jeemain-2022-06-29-s1-phy-q27": 12,
+  "jeemain-2022-06-29-s1-phy-q28": 13,
+  "jeemain-2022-06-29-s1-phy-q29": 13,
+  "jeemain-2022-06-29-s1-phy-q30": 14
+ }
+}
