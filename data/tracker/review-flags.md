@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-192 flagged: 173 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
+200 flagged: 181 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
 
-## NEEDS_REVIEW (173)
+## NEEDS_REVIEW (181)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -185,6 +185,14 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 25 Jul 2022 Shift 2 | Chemistry | [5](../transcribed/jeemain/2022/2022-07-25-s2-che/preview.md) | 5 | Surface Chemistry | The printed answer is option A (A and D), but the printed solution says the entropy change is positive and the enthalpy change is positive, which corresponds to statements B and C (option C). The question contradicts its solution; the key is kept as printed. |
 | 25 Jul 2022 Shift 2 | Chemistry | [22](../transcribed/jeemain/2022/2022-07-25-s2-che/preview.md) | 12 | States of Matter | The question asks for the temperature in degrees Celsius, but the printed working and the answer 1655 are the temperature in kelvin (T = 1654.7 K, which is about 1382 degrees Celsius). The key is kept as printed. |
 | 25 Jul 2022 Shift 2 | Chemistry | [23](../transcribed/jeemain/2022/2022-07-25-s2-che/preview.md) | 12 | Structure of Atom | The source prints "NTA answer (10), Resonance answer (4)". NTA's answer 10 is kept (the number of lines from all possible transitions in a sample of atoms); the printed working gives 4, for a single atom dropping step by step. (key: NTA answer as quoted by Resonance (Resonance's own answer: 4)) |
+| 26 Jul 2022 Shift 1 | Physics | [1](../transcribed/jeemain/2022/2022-07-26-s1-phy/preview.md) | 2 | Laws of Motion | NTA's answer is (C) 3120 N, but Resonance's own answer is (A) 3360 N, which is what its working gives if m2 stays in contact with M (2840 N if it does not). The question does not say. (key: NTA answer as quoted by Resonance (Resonance's own answer: option A)) |
+| 26 Jul 2022 Shift 1 | Physics | [25](../transcribed/jeemain/2022/2022-07-26-s1-phy/preview.md) | 15 | Electrostatic Potential and Capacitance | NTA's answer is 60, but Resonance's own answer is Bonus: it says the voltage of the conducting foil with respect to the lower plate of the capacitor is 60 V, and that the question asked is not clear (which plate the foil's voltage is measured from). (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 26 Jul 2022 Shift 1 | Chemistry | [27](../transcribed/jeemain/2022/2022-07-26-s1-che/preview.md) | 15 | Electrochemistry | The source prints "NTA answer 8, Resonance answer 3". Its own working gives 8/3 F = 2.67 F, which rounds to 3; NTA's answer 8 is used as the key. (key: NTA answer as quoted by Resonance (Resonance's own answer: 3)) |
+| 26 Jul 2022 Shift 1 | Maths | [23](../transcribed/jeemain/2022/2022-07-26-s1-mat/preview.md) | 10 | Sequences and Series | The printed answer (NTA and Resonance) is 6963, but the printed solution works out to 21 × 333 = 6993, and 21 × 333 is indeed 6993. The printed key and the solution disagree. |
+| 26 Jul 2022 Shift 2 | Maths | [4](../transcribed/jeemain/2022/2022-07-26-s2-mat/preview.md) | 4 | Binomial Theorem | The key is disputed: NTA's answer is (B) but Resonance's own answer is (A). No solution is printed. (key: NTA answer as quoted by Resonance (Resonance's own answer: option A)) |
+| 26 Jul 2022 Shift 2 | Maths | [13](../transcribed/jeemain/2022/2022-07-26-s2-mat/preview.md) | 9 | Conic Sections | The options are missing from the source PDF; only the key (A) and the working are printed. The working gives 12, so the question is entered as a numerical answer. Restore the options if they are available. |
+| 26 Jul 2022 Shift 2 | Maths | [19](../transcribed/jeemain/2022/2022-07-26-s2-mat/preview.md) | 13 | Integrals | The key is disputed: NTA's answer is (A) but Resonance's own answer is (D). No solution is printed. (key: NTA answer as quoted by Resonance (Resonance's own answer: option D)) |
+| 26 Jul 2022 Shift 2 | Maths | [22](../transcribed/jeemain/2022/2022-07-26-s2-mat/preview.md) | 15 | Three Dimensional Geometry | The key is disputed: NTA's answer is 20 but Resonance's own answer is 2. No solution is printed. (key: NTA answer as quoted by Resonance (Resonance's own answer: 2)) |
 
 ## BONUS (19)
 

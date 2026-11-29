@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2022-07-26-s1-che-q26": "The source's solution first writes K = 2 × 10^16, but the question gives 2 × 10^15 and the working then uses 2 × 10^15; the answer 2 follows from 2 × 10^15.",
+  "jeemain-2022-07-26-s1-che-q27": "The source prints \"NTA answer 8, Resonance answer 3\". Its own working gives 8/3 F = 2.67 F, which rounds to 3; NTA's answer 8 is used as the key."
+ },
+ "pages": {
+  "jeemain-2022-07-26-s1-che-q1": 2,
+  "jeemain-2022-07-26-s1-che-q2": 3,
+  "jeemain-2022-07-26-s1-che-q3": 3,
+  "jeemain-2022-07-26-s1-che-q4": 4,
+  "jeemain-2022-07-26-s1-che-q5": 4,
+  "jeemain-2022-07-26-s1-che-q6": 5,
+  "jeemain-2022-07-26-s1-che-q7": 5,
+  "jeemain-2022-07-26-s1-che-q8": 6,
+  "jeemain-2022-07-26-s1-che-q9": 6,
+  "jeemain-2022-07-26-s1-che-q10": 6,
+  "jeemain-2022-07-26-s1-che-q11": 7,
+  "jeemain-2022-07-26-s1-che-q12": 7,
+  "jeemain-2022-07-26-s1-che-q13": 7,
+  "jeemain-2022-07-26-s1-che-q14": 8,
+  "jeemain-2022-07-26-s1-che-q15": 9,
+  "jeemain-2022-07-26-s1-che-q16": 10,
+  "jeemain-2022-07-26-s1-che-q17": 11,
+  "jeemain-2022-07-26-s1-che-q18": 11,
+  "jeemain-2022-07-26-s1-che-q19": 11,
+  "jeemain-2022-07-26-s1-che-q20": 12,
+  "jeemain-2022-07-26-s1-che-q21": 13,
+  "jeemain-2022-07-26-s1-che-q22": 13,
+  "jeemain-2022-07-26-s1-che-q23": 13,
+  "jeemain-2022-07-26-s1-che-q24": 14,
+  "jeemain-2022-07-26-s1-che-q25": 14,
+  "jeemain-2022-07-26-s1-che-q26": 15,
+  "jeemain-2022-07-26-s1-che-q27": 15,
+  "jeemain-2022-07-26-s1-che-q28": 15,
+  "jeemain-2022-07-26-s1-che-q29": 16,
+  "jeemain-2022-07-26-s1-che-q30": 16
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2022-07-26-s1-phy-q1": "NTA's answer is (C) 3120 N, but Resonance's own answer is (A) 3360 N, which is what its working gives if m2 stays in contact with M (2840 N if it does not). The question does not say.",
+  "jeemain-2022-07-26-s1-phy-q25": "NTA's answer is 60, but Resonance's own answer is Bonus: it says the voltage of the conducting foil with respect to the lower plate of the capacitor is 60 V, and that the question asked is not clear (which plate the foil's voltage is measured from).",
+  "jeemain-2022-07-26-s1-phy-q28": "The printed working ends 'R = 10 m'; the unit is cm (the question asks for cm and the working gives 1/f = 0.1 cm^-1).",
+  "jeemain-2022-07-26-s1-phy-q30": "The printed working reads 'Voltage across zener diode = 40 volt' and 'I(40 kΩ) = 40'; these are typos for 60 V and 10 kΩ, as the rest of the working uses."
+ },
+ "pages": {
+  "jeemain-2022-07-26-s1-phy-q1": 2,
+  "jeemain-2022-07-26-s1-phy-q2": 2,
+  "jeemain-2022-07-26-s1-phy-q3": 3,
+  "jeemain-2022-07-26-s1-phy-q4": 3,
+  "jeemain-2022-07-26-s1-phy-q5": 4,
+  "jeemain-2022-07-26-s1-phy-q6": 5,
+  "jeemain-2022-07-26-s1-phy-q7": 5,
+  "jeemain-2022-07-26-s1-phy-q8": 6,
+  "jeemain-2022-07-26-s1-phy-q9": 6,
+  "jeemain-2022-07-26-s1-phy-q10": 7,
+  "jeemain-2022-07-26-s1-phy-q11": 8,
+  "jeemain-2022-07-26-s1-phy-q12": 8,
+  "jeemain-2022-07-26-s1-phy-q13": 9,
+  "jeemain-2022-07-26-s1-phy-q14": 9,
+  "jeemain-2022-07-26-s1-phy-q15": 10,
+  "jeemain-2022-07-26-s1-phy-q16": 10,
+  "jeemain-2022-07-26-s1-phy-q17": 11,
+  "jeemain-2022-07-26-s1-phy-q18": 12,
+  "jeemain-2022-07-26-s1-phy-q19": 12,
+  "jeemain-2022-07-26-s1-phy-q20": 13,
+  "jeemain-2022-07-26-s1-phy-q21": 13,
+  "jeemain-2022-07-26-s1-phy-q22": 14,
+  "jeemain-2022-07-26-s1-phy-q23": 14,
+  "jeemain-2022-07-26-s1-phy-q24": 14,
+  "jeemain-2022-07-26-s1-phy-q25": 15,
+  "jeemain-2022-07-26-s1-phy-q26": 16,
+  "jeemain-2022-07-26-s1-phy-q27": 16,
+  "jeemain-2022-07-26-s1-phy-q28": 17,
+  "jeemain-2022-07-26-s1-phy-q29": 18,
+  "jeemain-2022-07-26-s1-phy-q30": 19
+ }
+}
