@@ -1,0 +1,41 @@
+{
+ "notes": {
+  "jeemain-2022-06-28-s2-che-q4": "The last line of the printed solution says antilog(-0.886) = 0.3, but antilog(-0.886) is 0.13, which is the answer printed and option B. The source's \"0.3\" is a slip for 0.13; the answer is unaffected.",
+  "jeemain-2022-06-28-s2-che-q5": "The solution says \"Position colloide\" for the first line, which is a typo for positive colloid (sol (C)).",
+  "jeemain-2022-06-28-s2-che-q17": "The solution writes the reagent as H2SO3 in its scheme, which is a typo for H2SO4.",
+  "jeemain-2022-06-28-s2-che-q26": "The solution's table lists [Ni(CN)6]4- (an octahedral Ni2+ complex with 2 unpaired electrons), but the question has [Ni(CN)4]2-, which is square planar and diamagnetic. Counting the question's complexes gives 2 paramagnetic ones (Fe3+ and Ti3+), matching the printed answer 2; counting by the solution's own table would give 3. Printed as in the source.",
+  "jeemain-2022-06-28-s2-che-q28": "The printed working has small slips (0.792 for 0.793 g of CO2, 48 for the molar mass of water, which is 18, and 0.2249 for 0.2269); with the correct values the oxygen is about 46%, as in the printed answer."
+ },
+ "pages": {
+  "jeemain-2022-06-28-s2-che-q1": 2,
+  "jeemain-2022-06-28-s2-che-q2": 2,
+  "jeemain-2022-06-28-s2-che-q3": 3,
+  "jeemain-2022-06-28-s2-che-q4": 3,
+  "jeemain-2022-06-28-s2-che-q5": 4,
+  "jeemain-2022-06-28-s2-che-q6": 4,
+  "jeemain-2022-06-28-s2-che-q7": 5,
+  "jeemain-2022-06-28-s2-che-q8": 5,
+  "jeemain-2022-06-28-s2-che-q9": 6,
+  "jeemain-2022-06-28-s2-che-q10": 6,
+  "jeemain-2022-06-28-s2-che-q11": 7,
+  "jeemain-2022-06-28-s2-che-q12": 7,
+  "jeemain-2022-06-28-s2-che-q13": 7,
+  "jeemain-2022-06-28-s2-che-q14": 8,
+  "jeemain-2022-06-28-s2-che-q15": 9,
+  "jeemain-2022-06-28-s2-che-q16": 10,
+  "jeemain-2022-06-28-s2-che-q17": 11,
+  "jeemain-2022-06-28-s2-che-q18": 12,
+  "jeemain-2022-06-28-s2-che-q19": 12,
+  "jeemain-2022-06-28-s2-che-q20": 13,
+  "jeemain-2022-06-28-s2-che-q21": 14,
+  "jeemain-2022-06-28-s2-che-q22": 14,
+  "jeemain-2022-06-28-s2-che-q23": 14,
+  "jeemain-2022-06-28-s2-che-q24": 15,
+  "jeemain-2022-06-28-s2-che-q25": 15,
+  "jeemain-2022-06-28-s2-che-q26": 16,
+  "jeemain-2022-06-28-s2-che-q27": 16,
+  "jeemain-2022-06-28-s2-che-q28": 16,
+  "jeemain-2022-06-28-s2-che-q29": 17,
+  "jeemain-2022-06-28-s2-che-q30": 17
+ }
+}

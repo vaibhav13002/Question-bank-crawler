@@ -1,0 +1,42 @@
+{
+ "notes": {
+  "jeemain-2022-06-28-s1-mat-q67": "The printed limits of the second and third integrals (1/4 to 3/4 and 1/2 to 3/4) are slips: the value of [-8x^2 + 6x - 1] is 0 on [1/4, 1/2] and -1 on [1/2, 3/4]. The final value and key (option 3) are correct.",
+  "jeemain-2022-06-28-s1-mat-q69": "The printed working has typos (16√3/3 where 32√2/3 is meant in the first term); the final value and key (option 2) are correct.",
+  "jeemain-2022-06-28-s1-mat-q71": "The printed working has small slips in the integrand (x(x^2 - x) for x(x^2 - 1)); the result and key (option 1) are correct.",
+  "jeemain-2022-06-28-s1-mat-q74": "The printed working ends with an area of 5(3 + √5)/2, which does not equal option 3, (5 + 3√5)/2. A direct check gives (5 + 3√5)/2, so the key is right and the printed working has an error.",
+  "jeemain-2022-06-28-s1-mat-q75": "The printed working writes PQ . (i + j + k) = 0 with the unknown foot T on the line (it should be PT); the result and key are correct.",
+  "jeemain-2022-06-28-s1-mat-q90": "In the printed working the term 5√77/3 in the numerator of r is printed as √77/3, and the factor 4 in r = 4√(7/5) is printed like a root index; both are typesetting slips, the result (r^2 = 112/5) and key are correct."
+ },
+ "pages": {
+  "jeemain-2022-06-28-s1-mat-q61": 18,
+  "jeemain-2022-06-28-s1-mat-q62": 18,
+  "jeemain-2022-06-28-s1-mat-q63": 19,
+  "jeemain-2022-06-28-s1-mat-q64": 19,
+  "jeemain-2022-06-28-s1-mat-q65": 19,
+  "jeemain-2022-06-28-s1-mat-q66": 20,
+  "jeemain-2022-06-28-s1-mat-q67": 20,
+  "jeemain-2022-06-28-s1-mat-q68": 21,
+  "jeemain-2022-06-28-s1-mat-q69": 21,
+  "jeemain-2022-06-28-s1-mat-q70": 22,
+  "jeemain-2022-06-28-s1-mat-q71": 22,
+  "jeemain-2022-06-28-s1-mat-q72": 23,
+  "jeemain-2022-06-28-s1-mat-q73": 23,
+  "jeemain-2022-06-28-s1-mat-q74": 23,
+  "jeemain-2022-06-28-s1-mat-q75": 24,
+  "jeemain-2022-06-28-s1-mat-q76": 25,
+  "jeemain-2022-06-28-s1-mat-q77": 25,
+  "jeemain-2022-06-28-s1-mat-q78": 26,
+  "jeemain-2022-06-28-s1-mat-q79": 26,
+  "jeemain-2022-06-28-s1-mat-q80": 27,
+  "jeemain-2022-06-28-s1-mat-q81": 27,
+  "jeemain-2022-06-28-s1-mat-q82": 27,
+  "jeemain-2022-06-28-s1-mat-q83": 27,
+  "jeemain-2022-06-28-s1-mat-q84": 28,
+  "jeemain-2022-06-28-s1-mat-q85": 28,
+  "jeemain-2022-06-28-s1-mat-q86": 29,
+  "jeemain-2022-06-28-s1-mat-q87": 29,
+  "jeemain-2022-06-28-s1-mat-q88": 29,
+  "jeemain-2022-06-28-s1-mat-q89": 30,
+  "jeemain-2022-06-28-s1-mat-q90": 30
+ }
+}

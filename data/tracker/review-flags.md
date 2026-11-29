@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-173 flagged: 155 NEEDS_REVIEW, 0 DROPPED, 18 BONUS
+177 flagged: 159 NEEDS_REVIEW, 0 DROPPED, 18 BONUS
 
-## NEEDS_REVIEW (155)
+## NEEDS_REVIEW (159)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -167,6 +167,10 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 27 Jun 2022 Shift 2 | Physics | [12](../transcribed/jeemain/2022/2022-06-27-s2-phy/preview.md) | 8 | Electric Charges and Fields | The PDF prints no options for this question; only 'Ans. D'. From the working the ratio is the square root of 3, entered as a numeric answer (1.7321). The options should be checked against the original paper. |
 | 27 Jun 2022 Shift 2 | Chemistry | [27](../transcribed/jeemain/2022/2022-06-27-s2-che/preview.md) | 16 | Electrochemistry | The printed working writes -1 x 96500 x 0.5332 = 51453.8 (the sign is lost: the product is -51453.8 J) and gives the answer as 51, although -nFE would be about -51 kJ per mol. The sign of the key should be checked against NTA's key. |
 | 27 Jun 2022 Shift 2 | Maths | [83](../transcribed/jeemain/2022/2022-06-27-s2-mat/preview.md) | 35 | Permutations and Combinations | The question prints the set as {0, 1, 3, 4, 5}, but the working uses the entry 2 (for example (0, 0, 1, 2) and (0, 1, 2, 2)); the printed answer 180 is obtained only with 2 in the set, so the set is probably misprinted as {0, 1, 2, 3, 4, 5}. With the set as printed the count would differ. |
+| 28 Jun 2022 Shift 1 | Physics | [4](../transcribed/jeemain/2022/2022-06-28-s1-phy/preview.md) | 3 | System of Particles and Rotational Motion | The PDF prints the question and its answer (A) but not the four options. Option A is worked out from the matching (A-II, B-I, C-IV, D-III), which agrees with the printed answer; options B, C and D are not available in the source and need to be filled in from the official paper. |
+| 28 Jun 2022 Shift 1 | Maths | [74](../transcribed/jeemain/2022/2022-06-28-s1-mat/preview.md) | 23 | Conic Sections | The printed working ends with an area of 5(3 + √5)/2, which does not equal option 3, (5 + 3√5)/2. A direct check gives (5 + 3√5)/2, so the key is right and the printed working has an error. |
+| 28 Jun 2022 Shift 2 | Physics | [24](../transcribed/jeemain/2022/2022-06-28-s2-phy/preview.md) | 14 | Alternating Current | Resonance prints "JEE main answer is zero" while its working gives K = 0.01 (0.01 is rounded to the nearest integer, zero). The printed working also has slips ("L = 10/100\(\pi\) = 1/10\(\pi\) Hz", "\(I_{rms}\) = 444" in the alternate solution). Answer entered as 0 (NTA's); the exact value is 0.01. (key: NTA answer as quoted by Resonance (Resonance's own working: K = 0.01, "nearest integer zero")) |
+| 28 Jun 2022 Shift 2 | Chemistry | [26](../transcribed/jeemain/2022/2022-06-28-s2-che/preview.md) | 16 | Coordination Compounds | The solution's table lists [Ni(CN)6]4- (an octahedral Ni2+ complex with 2 unpaired electrons), but the question has [Ni(CN)4]2-, which is square planar and diamagnetic. Counting the question's complexes gives 2 paramagnetic ones (Fe3+ and Ti3+), matching the printed answer 2; counting by the solution's own table would give 3. Printed as in the source. |
 
 ## BONUS (18)
 

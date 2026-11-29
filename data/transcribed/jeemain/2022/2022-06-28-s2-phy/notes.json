@@ -1,0 +1,43 @@
+{
+ "notes": {
+  "jeemain-2022-06-28-s2-phy-q3": "The printed working drops a minus sign and a factor 2 in the integral (it should be \\(-6x\\,dx\\), giving \\(\\frac{v^2-16}{2} = -\\frac{6}{2}[2.25-0.25]\\)); the result v = 2 m/s is correct.",
+  "jeemain-2022-06-28-s2-phy-q8": "The printed working calls 1650 J the internal energy \"at B\"; it is the internal energy at C (A to B adds 40 J at constant volume, B to C adds 50 J of work on the gas). The result 30 J is unchanged.",
+  "jeemain-2022-06-28-s2-phy-q10": "The printed working ends with \\(d^2 = 3\\) m; the value is \\(d^2 = 9\\ \\mathrm{m^2}\\), so d = 3 m, which is option B.",
+  "jeemain-2022-06-28-s2-phy-q12": "The printed working has \\(\\mu_r = \\chi - 1\\); it should be \\(\\mu_r = 1 + \\chi\\). The answer (fractional increase = \\(\\chi\\)) is unaffected.",
+  "jeemain-2022-06-28-s2-phy-q13": "The printed working has \\(i^2 = \\sqrt{2} = 1.4\\); it should be \\(i^2 = 2\\), so \\(i = \\sqrt{2} = 1.4\\) A. The answer is correct.",
+  "jeemain-2022-06-28-s2-phy-q22": "The printed working labels the values loosely: 8/10 k\\(\\Omega\\) is the maximum load resistance and 8/20 k\\(\\Omega\\) the minimum; the ratio 2 is correct.",
+  "jeemain-2022-06-28-s2-phy-q24": "Resonance prints \"JEE main answer is zero\" while its working gives K = 0.01 (0.01 is rounded to the nearest integer, zero). The printed working also has slips (\"L = 10/100\\(\\pi\\) = 1/10\\(\\pi\\) Hz\", \"\\(I_{rms}\\) = 444\" in the alternate solution). Answer entered as 0 (NTA's); the exact value is 0.01."
+ },
+ "pages": {
+  "jeemain-2022-06-28-s2-phy-q1": 2,
+  "jeemain-2022-06-28-s2-phy-q2": 3,
+  "jeemain-2022-06-28-s2-phy-q3": 4,
+  "jeemain-2022-06-28-s2-phy-q4": 5,
+  "jeemain-2022-06-28-s2-phy-q5": 6,
+  "jeemain-2022-06-28-s2-phy-q6": 6,
+  "jeemain-2022-06-28-s2-phy-q7": 7,
+  "jeemain-2022-06-28-s2-phy-q8": 7,
+  "jeemain-2022-06-28-s2-phy-q9": 8,
+  "jeemain-2022-06-28-s2-phy-q10": 8,
+  "jeemain-2022-06-28-s2-phy-q11": 8,
+  "jeemain-2022-06-28-s2-phy-q12": 9,
+  "jeemain-2022-06-28-s2-phy-q13": 9,
+  "jeemain-2022-06-28-s2-phy-q14": 10,
+  "jeemain-2022-06-28-s2-phy-q15": 10,
+  "jeemain-2022-06-28-s2-phy-q16": 11,
+  "jeemain-2022-06-28-s2-phy-q17": 11,
+  "jeemain-2022-06-28-s2-phy-q18": 12,
+  "jeemain-2022-06-28-s2-phy-q19": 12,
+  "jeemain-2022-06-28-s2-phy-q20": 13,
+  "jeemain-2022-06-28-s2-phy-q21": 13,
+  "jeemain-2022-06-28-s2-phy-q22": 13,
+  "jeemain-2022-06-28-s2-phy-q23": 14,
+  "jeemain-2022-06-28-s2-phy-q24": 14,
+  "jeemain-2022-06-28-s2-phy-q25": 15,
+  "jeemain-2022-06-28-s2-phy-q26": 16,
+  "jeemain-2022-06-28-s2-phy-q27": 16,
+  "jeemain-2022-06-28-s2-phy-q28": 16,
+  "jeemain-2022-06-28-s2-phy-q29": 17,
+  "jeemain-2022-06-28-s2-phy-q30": 17
+ }
+}
