@@ -1,0 +1,691 @@
+# 29 Jul 2022 Shift 1 · Chemistry
+
+30 questions, 5 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-29-s1/resonance_Chemistry.pdf`
+
+
+---
+
+## Q1 · Chemical Bonding and Molecular Structure · OK · PDF page 2
+
+Which of the following pair of molecules contain odd electron molecule and an expanded octet molecule ?
+
+- **(A)** $\mathrm{BCl_3}$ and $\mathrm{SF_6}$
+- **(B)** NO and $\mathrm{H_2SO_4}$ ✅
+- **(C)** $\mathrm{SF_6}$ and $\mathrm{H_2SO_4}$
+- **(D)** $\mathrm{BCl_3}$ and NO
+
+**Answer:** B
+
+**Solution:**
+
+(A) $\mathrm{BCl_3}$ - even electron molecule; $\mathrm{SF_6}$ - expanded octet molecule.
+
+(B) NO - odd electron molecule; $\mathrm{H_2SO_4}$ - expanded octet.
+
+(C) $\mathrm{SF_6}$ - even electron molecule; $\mathrm{H_2SO_4}$ - expanded octet.
+
+(D) $\mathrm{BCl_3}$ - even electron molecule; NO - odd electron molecule.
+
+
+---
+
+## Q2 · Some Basic Concepts of Chemistry · OK · PDF page 2
+
+$\mathrm{N_{2(g)} + 3H_{2(g)} \rightleftharpoons 2NH_{3(g)}}$
+
+20 g &nbsp;&nbsp;&nbsp; 5 g
+
+Consider the above reaction, the limiting reagent of the reaction and number of moles of $\mathrm{NH_3}$ formed respectively are :
+
+- **(A)** $\mathrm{H_2}$, 1.42 moles
+- **(B)** $\mathrm{H_2}$, 0.71 moles
+- **(C)** $\mathrm{N_2}$, 1.42 moles ✅
+- **(D)** $\mathrm{N_2}$, 0.71 moles
+
+**Answer:** C
+
+**Solution:**
+
+$\mathrm{N_2(g) + 3H_2(g) \rightleftharpoons 2NH_3(g)}$
+
+Moles: $\mathrm{N_2} = \frac{20}{28}$, $\mathrm{H_2} = \frac{5}{2}$
+
+Stoichiometric amount: $\mathrm{N_2} = \frac{20/28}{1} = \frac{20}{28}$, $\mathrm{H_2} = \frac{5/2}{3} = \frac{5}{6}$
+
+$\therefore$ $\mathrm{N_2}$ is the limiting reagent
+
+$\therefore$ $n(\mathrm{NH_3}) = 2 \times n(\mathrm{N_2}) = 2 \times \frac{20}{28} = 1.42$
+
+
+---
+
+## Q3 · Surface Chemistry · OK · PDF page 3
+
+100 mL of 5% (w/v) solution of NaCl in water was prepared in 250 mL beaker. Albumin from the egg was poured into NaCl solution and stirred well. This resulted in a/an :
+
+- **(A)** Lyophilic sol ✅
+- **(B)** Lyophobic sol
+- **(C)** Emulsion
+- **(D)** Precipitate
+
+**Answer:** A
+
+**Solution:**
+
+Given in Lab manual
+
+This is process of Lyophilic sol formation.
+
+
+---
+
+## Q4 · Classification of Elements and Periodicity in Properties · OK · PDF page 3
+
+The first ionization enthalpy of Na, Mg and Si, respectively, are : 496, 737 and 786 kJ $\mathrm{mol^{-1}}$. The first ionization enthalpy (kJ $\mathrm{mol^{-1}}$) of Al is :
+
+- **(A)** 487
+- **(B)** 768
+- **(C)** 577 ✅
+- **(D)** 856
+
+**Answer:** C
+
+**Solution:**
+
+I.E. Na $\lt$ Al $\lt$ Mg $\lt$ Si
+
+$\because$ $496 \lt \text{I.E. (Al)} \lt 737$
+
+Option (C), matches the condition, i.e. I.E. (Al) = 577 kJ $\mathrm{mol^{-1}}$
+
+
+---
+
+## Q5 · General Principles and Processes of Isolation of Elements · OK · PDF page 3
+
+In metallurgy the term “gangue” is used for :
+
+- **(A)** Contamination of undesired earthy materials. ✅
+- **(B)** Contamination of metals, other than desired metal.
+- **(C)** Minerals which are naturally occuring in pure form
+- **(D)** Magnetic impurities in an ore.
+
+**Answer:** A
+
+**Solution:**
+
+Earthy and undesired materials present in the ore other then the desired metal is known as gangue.
+
+
+---
+
+## Q6 · The d- and f-Block Elements · NEEDS_REVIEW · PDF page 4
+
+The reaction of zinc with excess of aqueous alkali, evolves hydrogen gas and gives :
+
+- **(A)** $\mathrm{Zn(OH)_2}$
+- **(B)** ZnO
+- **(C)** $\mathrm{[Zn(OH)_4]^{2-}}$
+- **(D)** $\mathrm{[ZnO_2]^{2-}}$ ✅
+
+**Answer:** D
+
+> ⚠️ The source prints "NTA answer D, Resonance answer C & D". NTA's answer D is used; the solution argues that C is the best answer in aqueous medium.
+
+**Solution:**
+
+Zinc dissolves in excess of aqueous alkali.
+
+$\mathrm{Zn + 2OH^- + 2H_2O \longrightarrow [Zn(OH)_4]^{2-} + H_2\uparrow}$ (tetrahydroxozincate(II) ion)
+
+However, this reaction in NCERT is given as
+
+$\mathrm{Zn + 2NaOH \longrightarrow Na_2ZnO_2 + H_2\uparrow}$
+
+$\mathrm{ZnO_2^{2-}}$ is anhydrous form of $\mathrm{[Zn(OH)_4]^{2-}}$.
+
+$\mathrm{ZnO_2^{2-} + 2H_2O \rightleftharpoons [Zn(OH)_4]^{2-}}$
+
+So in aqueous medium best answer of this question is $\mathrm{[Zn(OH)_4]^{2-}}$.
+
+
+---
+
+## Q7 · The s-Block Elements · OK · PDF page 4
+
+Lithium nitrate and sodium nitrate, when heated separately, respectively, give :
+
+- **(A)** $\mathrm{LiNO_2}$ and $\mathrm{NaNO_2}$
+- **(B)** $\mathrm{Li_2O}$ and $\mathrm{Na_2O}$
+- **(C)** $\mathrm{Li_2O}$ and $\mathrm{NaNO_2}$ ✅
+- **(D)** $\mathrm{LiNO_2}$ and $\mathrm{Na_2O}$
+
+**Answer:** C
+
+**Solution:**
+
+$\mathrm{Li_2O}$, $\mathrm{NaNO_2}$
+
+As per NCERT lithium nitrate when heated gives lithium oxide, $\mathrm{Li_2O}$. Whereas other alkali metal nitrates decompose to give the corresponding nitrite.
+
+$\mathrm{4LiNO_3 \longrightarrow 2Li_2O + 4NO_2 + O_2}$
+
+$\mathrm{2NaNO_3 \longrightarrow 2NaNO_2 + O_2}$
+
+However, the decomposition product of $\mathrm{NaNO_3}$ are temperature dependent process as shown in the below reaction.
+
+$\mathrm{NaNO_3 \xrightarrow[500\,^\circ C]{\Delta} NaNO_2(s) + \frac{1}{2}O_2(g)}$, and on heating further to 800$^\circ$C, $\mathrm{Na_2O(s) + N_2(g) + O_2(g)}$.
+
+As temperature is not mentioned, we can go by answer. (C)
+
+
+---
+
+## Q8 · Chemical Bonding and Molecular Structure · OK · PDF page 5
+
+Number of lone pairs of electrons in the central atom of $\mathrm{SCl_2}$, $\mathrm{O_3}$, $\mathrm{ClF_3}$ and $\mathrm{SF_6}$, respectively, are :
+
+- **(A)** 0, 1, 2 and 2
+- **(B)** 2, 1, 2 and 0 ✅
+- **(C)** 1, 2, 2 and 0
+- **(D)** 2, 1, 0 and 2
+
+**Answer:** B
+
+**Solution:**
+
+<img src="images/jeemain-2022-07-29-s1-che-q8/1.png" alt="Lewis structures: SCl2 with two lone pairs on S (2 l.p.), O3 with one lone pair on the central O (1 l.p.), ClF3 with two lone pairs on Cl (2 l.p.), SF6 with no lone pair on S (0 l.p.)">
+
+
+---
+
+## Q9 · The d- and f-Block Elements · OK · PDF page 5
+
+In following pairs, the one in which both transition metal ions are colourless is :
+
+- **(A)** $\mathrm{Sc^{3+}}$, $\mathrm{Zn^{2+}}$ ✅
+- **(B)** $\mathrm{Ti^{4+}}$, $\mathrm{Cu^{2+}}$
+- **(C)** $\mathrm{V^{2+}}$, $\mathrm{Ti^{3+}}$
+- **(D)** $\mathrm{Zn^{2+}}$, $\mathrm{Mn^{2+}}$
+
+**Answer:** A
+
+**Solution:**
+
+(A) $\mathrm{Sc^{3+}}$, $\mathrm{Zn^{2+}}$: $3d^0$, $3d^{10}$
+
+(B) $\mathrm{Ti^{4+}}$, $\mathrm{Cu^{2+}}$: $3d^0$, $3d^9$
+
+(C) $\mathrm{V^{2+}}$, $\mathrm{Ti^{3+}}$: $3d^3$, $3d^1$
+
+(D) $\mathrm{Zn^{2+}}$, $\mathrm{Mn^{2+}}$: $3d^{10}$, $3d^5$
+
+
+---
+
+## Q10 · The d- and f-Block Elements · OK · PDF page 5
+
+In neutral or faintly alkaline medium, $\mathrm{KMnO_4}$ being a powerful oxidant can oxidize, thiosulphate almost quantitatively, to sulphate. In this reaction overall change in oxidation state of manganese will be :
+
+- **(A)** 5
+- **(B)** 1
+- **(C)** 0
+- **(D)** 3 ✅
+
+**Answer:** D
+
+**Solution:**
+
+$\mathrm{8MnO_4^- + 3S_2O_3^{2-} + H_2O \longrightarrow 8MnO_2 + 6SO_4^{2-} + 2OH^-}$
+
+Change in oxidation state of Mn is from +7 to +4 which is 3.
+
+
+---
+
+## Q11 · Chemistry in Everyday Life · OK · PDF page 6
+
+Which among the following pairs has only herbicides ?
+
+- **(A)** Aldrin and Dieldrin
+- **(B)** Sodium chlorate and Aldrin
+- **(C)** Sodium arsinate and Dieldrin
+- **(D)** Sodium chlorate and sodium arsinite. ✅
+
+**Answer:** D
+
+> ⚠️ The solution says "sodium arsenate" where option D has "sodium arsinite"; kept as printed. It does not change the answer.
+
+**Solution:**
+
+Both sodium chlorate and sodium arsenate behave as herbicide.
+
+
+---
+
+## Q12 · Amines · NEEDS_REVIEW · PDF page 6
+
+Which among the following is the strongest Bronsted base ?
+
+- **(A)** <img src="images/jeemain-2022-07-29-s1-che-q12/1.png" alt="triethylamine: N bearing three ethyl groups">
+- **(B)** <img src="images/jeemain-2022-07-29-s1-che-q12/2.png" alt="diethylamine: N bearing H and two ethyl groups">
+- **(C)** <img src="images/jeemain-2022-07-29-s1-che-q12/3.png" alt="N-methyl-2,3-dihydropyrrole: a five-membered ring containing N-CH3 and one C=C double bond">
+- **(D)** <img src="images/jeemain-2022-07-29-s1-che-q12/4.png" alt="quinuclidine: a bicyclic tertiary amine with N at the bridgehead"> ✅
+
+**Answer:** D
+
+> ⚠️ The source prints "NTA answer D; Reso Answer B". NTA's answer D is used. The solution compares only the conjugate-acid pKa values of options D (11) and B (10.98).
+
+**Solution:**
+
+$\mathrm{p}K_a$ of conjugate acid of <img src="images/jeemain-2022-07-29-s1-che-q12/5.png" alt="quinuclidine"> = 11
+
+$\mathrm{p}K_a$ of conjugate acid of <img src="images/jeemain-2022-07-29-s1-che-q12/6.png" alt="diethylamine: N bearing H and two ethyl groups"> = 10.98
+
+
+---
+
+## Q13 · Hydrocarbons · OK · PDF page 7
+
+Which among the following pairs of the structures will give different products on ozonolysis ? (Consider the double bonds in the structures are rigid and not delocalized.)
+
+- **(A)** <img src="images/jeemain-2022-07-29-s1-che-q13/1.png" alt="pair of resonance structures of m-xylene (1,3-dimethylbenzene) joined by a double-headed arrow">
+- **(B)** <img src="images/jeemain-2022-07-29-s1-che-q13/2.png" alt="pair of resonance structures of p-xylene (1,4-dimethylbenzene) joined by a double-headed arrow">
+- **(C)** <img src="images/jeemain-2022-07-29-s1-che-q13/3.png" alt="pair of resonance structures of o-xylene (1,2-dimethylbenzene) joined by a double-headed arrow"> ✅
+- **(D)** <img src="images/jeemain-2022-07-29-s1-che-q13/4.png" alt="pair of resonance structures of toluene joined by a double-headed arrow">
+
+**Answer:** C
+
+**Solution:**
+
+O-xylene has different resonating structures which will produce different ozonolysis products. m-xylene, p-xylene and toluene have identical resonating structures which will give identical ozonolysis products.
+
+
+---
+
+## Q14 · Haloalkanes and Haloarenes · OK · PDF page 8
+
+<img src="images/jeemain-2022-07-29-s1-che-q14/1.png" alt="1-chloropropane: with AgCN in C2H5OH-H2O it gives 'A' (major product), with NaCN in C2H5OH-H2O it gives 'B' (major product)">
+
+Considering the above reactions, the compound ‘A’ and compound ‘B’ respectively are :
+
+- **(A)** <img src="images/jeemain-2022-07-29-s1-che-q14/2.png" alt="A is propyl isocyanide (propyl-N+≡C-) and B is propyl isocyanide">
+- **(B)** <img src="images/jeemain-2022-07-29-s1-che-q14/3.png" alt="A is propyl cyanide (propyl-C≡N) and B is propyl cyanide">
+- **(C)** <img src="images/jeemain-2022-07-29-s1-che-q14/4.png" alt="A is propyl isocyanide (propyl-N+≡C-) and B is propyl cyanide (propyl-C≡N)"> ✅
+- **(D)** <img src="images/jeemain-2022-07-29-s1-che-q14/5.png" alt="A is propyl cyanide (propyl-C≡N) and B is propyl isocyanide (propyl-N+≡C-)">
+
+**Answer:** C
+
+**Solution:**
+
+<img src="images/jeemain-2022-07-29-s1-che-q14/6.png" alt="1-chloropropane + AgCN gives propyl isocyanide (major) + AgCl; 1-chloropropane + NaCN gives propyl cyanide (major) + NaCl">
+
+
+---
+
+## Q15 · Aldehydes, Ketones and Carboxylic Acids · OK · PDF page 8
+
+<img src="images/jeemain-2022-07-29-s1-che-q15/1.png" alt="4-hydroxybenzaldehyde treated with Br2 to give A, then with NH2OH to give B, then with P2O5 and heat to give C">
+
+Consider the above reaction sequence, the Product ‘C’ is :
+
+- **(A)** <img src="images/jeemain-2022-07-29-s1-che-q15/2.png" alt="benzene ring with Br at positions 3 and 5 and CN at position 1">
+- **(B)** <img src="images/jeemain-2022-07-29-s1-che-q15/3.png" alt="benzene ring with OH at the top, Br at both positions next to it, and CHO opposite OH">
+- **(C)** <img src="images/jeemain-2022-07-29-s1-che-q15/4.png" alt="benzene ring with Br at positions 3 and 5 and CHO at position 1">
+- **(D)** <img src="images/jeemain-2022-07-29-s1-che-q15/5.png" alt="benzene ring with OH at the top, Br at both positions next to it, and CN opposite OH"> ✅
+
+**Answer:** D
+
+**Solution:**
+
+<img src="images/jeemain-2022-07-29-s1-che-q15/6.png" alt="4-hydroxybenzaldehyde with Br2 gives 3,5-dibromo-4-hydroxybenzaldehyde; NH2OH gives the oxime (CH=N-OH); P2O5/heat gives 3,5-dibromo-4-hydroxybenzonitrile (CN)">
+
+
+---
+
+## Q16 · Amines · OK · PDF page 9
+
+<img src="images/jeemain-2022-07-29-s1-che-q16/1.png" alt="compound A (C8H6Cl2O) with NH3 gives C8H8ClNO, which with Br2/NaOH gives 4-chloro-3-methylaniline (benzene ring with NH2, Cl and CH3)">
+
+Consider the above reaction, the compound ‘A’ is :
+
+- **(A)** <img src="images/jeemain-2022-07-29-s1-che-q16/2.png" alt="benzoyl chloride ring with Cl para to COCl and CH3 ortho to COCl">
+- **(B)** <img src="images/jeemain-2022-07-29-s1-che-q16/3.png" alt="benzoyl chloride ring with Cl at position 3 (meta) and CH3 at position 4 (para to COCl)">
+- **(C)** <img src="images/jeemain-2022-07-29-s1-che-q16/4.png" alt="benzoyl chloride ring with Cl at position 4 and CH3 at position 3"> ✅
+- **(D)** <img src="images/jeemain-2022-07-29-s1-che-q16/5.png" alt="benzaldehyde ring with Cl at position 4 and CH2Cl at position 3">
+
+**Answer:** C
+
+**Solution:**
+
+<img src="images/jeemain-2022-07-29-s1-che-q16/6.png" alt="4-chloro-3-methylbenzoyl chloride with NH3 gives 4-chloro-3-methylbenzamide; Br2/OH- gives 4-chloro-3-methylaniline">
+
+
+---
+
+## Q17 · Amines · OK · PDF page 10
+
+<img src="images/jeemain-2022-07-29-s1-che-q17/1.png" alt="benzenediazonium chloride + reagent A with NaOH gives a product (orange-red dye)">
+
+Which among the following represent reagent ‘A’ ?
+
+- **(A)** <img src="images/jeemain-2022-07-29-s1-che-q17/2.png" alt="2-naphthol (naphthalene with OH at position 2)"> ✅
+- **(B)** <img src="images/jeemain-2022-07-29-s1-che-q17/3.png" alt="1-naphthol (naphthalene with OH at position 1)">
+- **(C)** <img src="images/jeemain-2022-07-29-s1-che-q17/4.png" alt="aniline">
+- **(D)** <img src="images/jeemain-2022-07-29-s1-che-q17/5.png" alt="1-naphthylamine">
+
+**Answer:** A
+
+**Solution:**
+
+<img src="images/jeemain-2022-07-29-s1-che-q17/6.png" alt="benzenediazonium chloride + beta-naphthol gives the red-orange azo dye (1-phenylazo-2-naphthol)">
+
+
+---
+
+## Q18 · Aldehydes, Ketones and Carboxylic Acids · NEEDS_REVIEW · PDF page 11
+
+<img src="images/jeemain-2022-07-29-s1-che-q18/1.png" alt="4-aminobenzonitrile treated with (i) AlH(i-Bu)2 and (ii) H2O to give A, then with CH3CHO and dil. NaOH with heating to give B (major product)">
+
+The product ‘B’ is :
+
+- **(A)** <img src="images/jeemain-2022-07-29-s1-che-q18/2.png" alt="OHC-C6H4-N=CH-CH3 (4-(ethylideneamino)benzaldehyde)">
+- **(B)** <img src="images/jeemain-2022-07-29-s1-che-q18/3.png" alt="H2N-C6H4-CH=CH-CHO (4-aminocinnamaldehyde)"> ✅
+- **(C)** <img src="images/jeemain-2022-07-29-s1-che-q18/4.png" alt="H2N-C6H4-CH2-N=CH-CH3">
+- **(D)** <img src="images/jeemain-2022-07-29-s1-che-q18/5.png" alt="H2N-C6H4-C(=O)-N=CH-CHO">
+
+**Answer:** B
+
+> ⚠️ The printed solution does not match the question: it shows DIBAL-H giving the aldehyde but then continues with NH2OH, the oxime and a Beckmann rearrangement, whereas the question's second step is CH3CHO / dil. NaOH (aldol condensation), which gives option B, the printed answer.
+
+**Solution:**
+
+<img src="images/jeemain-2022-07-29-s1-che-q18/6.png" alt="the printed working: 4-aminobenzonitrile, DIBAL-H, 4-aminobenzaldehyde, NH2-OH, the oxime CH=N-OH, then P2O5 (Beckmann rearrangement) to the formamide NH-C(=O)-H">
+
+
+---
+
+## Q19 · Chemistry in Everyday Life · OK · PDF page 12
+
+Which of the following compounds is an example of hypnotic drug ?
+
+- **(A)** Seldane
+- **(B)** Amytal ✅
+- **(C)** Aspartame
+- **(D)** Prontosil
+
+**Answer:** B
+
+**Solution:**
+
+<img src="images/jeemain-2022-07-29-s1-che-q19/1.png" alt="structure of Amytal (sodium salt of amobarbital): a barbiturate ring with an ethyl and an isopentyl group on the carbon between the two carbonyls and O-Na+ on the ring">
+
+
+---
+
+## Q20 · Alcohols, Phenols and Ethers · OK · PDF page 12
+
+A compound ‘X’ is acidic and it is soluble in NaOH solution, but insoluble in $\mathrm{NaHCO_3}$ solution. Compound ‘X’ also gives violet colour with neutral $\mathrm{FeCl_3}$ solution. The compound ‘X’ is :
+
+- **(A)** <img src="images/jeemain-2022-07-29-s1-che-q20/1.png" alt="cyclohexanol">
+- **(B)** <img src="images/jeemain-2022-07-29-s1-che-q20/2.png" alt="phenol"> ✅
+- **(C)** <img src="images/jeemain-2022-07-29-s1-che-q20/3.png" alt="benzyl alcohol (benzene ring with CH2OH)">
+- **(D)** <img src="images/jeemain-2022-07-29-s1-che-q20/4.png" alt="cyclohexylmethanol (cyclohexane ring with CH2OH)">
+
+**Answer:** B
+
+**Solution:**
+
+$\mathrm{6\,C_6H_5OH + FeCl_3 \longrightarrow [(C_6H_5O)_6Fe]^{3-}}$ (violet colour)
+
+
+---
+
+## Q21 · Electrochemistry · OK · PDF page 12
+
+Resistance of a conductivity cell (cell constant 129 $\mathrm{m^{-1}}$) filled with 74.5 ppm solution of KCl is 100 $\Omega$ (labelled as solution 1). When the same cell is filled with KCl solution of 149 ppm, the resistance is 50 $\Omega$ (labelled as solution 2). The ratio of molar conductivity of solution 1 and solution 2 is i.e. $\frac{\Lambda_1}{\Lambda_2} = x \times 10^{-3}$. The value of $x$ is \_\_\_\_\_\_\_\_. (Nearest integer)
+
+Given, molar mass of KCl is 74.5 g $\mathrm{mol^{-1}}$.
+
+
+**Answer:** 1000 (± 0)
+
+> ⚠️ The printed solution writes the concentration ratio as M₁/M₂ and then uses M₁/M₂ in the conductivity ratio where it needs M₂/M₁; transcribed with the corrected ratio so the working agrees with the answer, 1000.
+
+**Solution:**
+
+$\frac{l}{A} = 129\ \mathrm{m^{-1}}$
+
+KCl solution 1: 74.5 ppm, $R_1 = 100\ \Omega$; KCl solution 2: 149 ppm, $R_2 = 50\ \Omega$
+
+Here, $\frac{ppm_1}{ppm_2} = \frac{M_1}{M_2} = \left(\frac{w_1/M_0}{V} \times \frac{V}{w_2/M_0}\right)$
+
+$\frac{\Lambda_1}{\Lambda_2} = \frac{k_1 \times \frac{1000}{M_1}}{k_2 \times \frac{1000}{M_2}} = \frac{k_1}{k_2} \times \frac{M_2}{M_1} = \frac{50}{100} \times 2$
+
+$\frac{\Lambda_1}{\Lambda_2} = 1000 \times 10^{-3}$
+
+Ans. 1000
+
+
+---
+
+## Q22 · The Solid State · NEEDS_REVIEW · PDF page 13
+
+Ionic radii of cation $\mathrm{A^+}$ and anion $\mathrm{B^-}$ are 102 and 181 pm respectively. These ions are allowed to crystallize into an ionic solid. This crystal has cubic close packing for $\mathrm{B^-}$. $\mathrm{A^+}$ is present in all octahedral voids. The edge length of the unit cell of the crystal AB is \_\_\_\_\_\_\_\_ pm. (Nearest Integer)
+
+
+**Answer:** 512 (± 0)
+
+> ⚠️ The source prints "NTA answer 512, Resonance answer 566". NTA's answer 512 is used; the printed solution gives 566.
+
+**Solution:**
+
+$a = 2(r_+ + r_-)$
+
+$a = 2(102 + 181)$
+
+$a = 2(283)$
+
+$a = 566$ pm
+
+
+---
+
+## Q23 · Structure of Atom · OK · PDF page 13
+
+The minimum uncertainty in the speed of an electron in an one dimensional region of length $2a_0$ (Where $a_0$ = Bohr radius 52.9 pm) is \_\_\_\_\_\_\_\_ km $\mathrm{s^{-1}}$.
+
+(Given : Mass of electron = $9.1 \times 10^{-31}$ kg, Planck's constant h = $6.63 \times 10^{-34}$ Js)
+
+
+**Answer:** 548 (± 0)
+
+**Solution:**
+
+Heisenberg's uncertainty principle
+
+$\Delta x \times \Delta P_x \geq \frac{h}{4\pi}$
+
+$\Rightarrow 2a_0 \times m\Delta v_x = \frac{h}{4\pi}$ (minimum)
+
+$\Rightarrow \Delta v_x = \frac{h}{4\pi} \times \frac{1}{2a_0} \times \frac{1}{m}$
+
+$= \frac{6.63 \times 10^{-34}}{4 \times 3.14 \times 2 \times 52.9 \times 10^{-12} \times 9.1 \times 10^{-31}}$
+
+$= 548273\ \mathrm{m\,s^{-1}} = 548.273\ \mathrm{km\,s^{-1}} = 548\ \mathrm{km\,s^{-1}}$
+
+
+---
+
+## Q24 · Thermodynamics · OK · PDF page 13
+
+When 600 mL of 0.2 M $\mathrm{HNO_3}$ is mixed with 400 mL of 0.1 M NaOH solution in a flask, the rise in temperature of the flask is \_\_\_\_\_\_\_\_ $\times 10^{-2}$ $^\circ$C.
+
+(Enthalpy of neutralisation = 57 kJ $\mathrm{mol^{-1}}$ and Specific heat of water = 4.2 $\mathrm{J\,K^{-1}\,g^{-1}}$)
+
+(Neglect heat capacity of flask)
+
+
+**Answer:** 54 (± 0)
+
+**Solution:**
+
+$\mathrm{HNO_3}$: 600 mL $\times$ 0.2 M = 120 m mol; NaOH: 400 mL $\times$ 0.1 M = 40 m mol
+
+$\mathrm{HNO_3 + NaOH \longrightarrow NaNO_3 + H_2O}$
+
+Before: 120, 40; after: 80, 0, 40 m mol
+
+$\Delta_r H = 40\ \mathrm{m\,mol} \times (57 \times 10^3)\ \mathrm{J/mol} = 40 \times 10^{-3}\ \mathrm{mol} \times 57 \times 10^3\ \mathrm{J/mol} = 2280\ \mathrm{J}$
+
+$mS\Delta T = 2280$
+
+$\Rightarrow 1000\ \mathrm{mL} \times \frac{1\ \mathrm{g}}{\mathrm{mL}} \times 4.2 \times \Delta T = 2280$
+
+$\Delta T = \frac{2280}{4.2} \times 10^{-3} = \frac{22800}{42} \times 10^{-3} = 542.86 \times 10^{-3}$
+
+$\Delta T = 54.286 \times 10^{-2}$ K $= 54.286 \times 10^{-2}\ ^\circ$C
+
+Ans. $54.286 \approx 54$
+
+
+---
+
+## Q25 · Solutions · OK · PDF page 14
+
+If $\mathrm{O_2}$ gas is bubbled through water at 303 K, the number of millimoles of $\mathrm{O_2}$ gas that dissolve in 1 litre of water is \_\_\_\_\_\_\_\_. (Nearest Integer)
+
+(Given : Henry's Law constant for $\mathrm{O_2}$ at 303 K is 46.82 k bar and partial pressure of $\mathrm{O_2}$ = 0.920 bar)
+
+(Assume solubility of $\mathrm{O_2}$ in water is too small, nearly negligible)
+
+
+**Answer:** 1 (± 0)
+
+**Solution:**
+
+$P = K_H \times X$
+
+$0.920\ \mathrm{bar} = 46.82 \times 10^3\ \mathrm{bar} \times \frac{\mathrm{mol\ of\ O_2}}{\mathrm{mol\ of\ H_2O}}$
+
+$0.920 = 46.82 \times 10^3 \times \frac{\mathrm{mol\ of\ O_2}}{1000/18}$
+
+$0.920 = 46.82 \times n_{O_2}$
+
+$n_{O_2} = \frac{0.920}{46.82 \times 18} \Rightarrow 1.09 \times 10^{-3}$
+
+$\Rightarrow$ m mol of $\mathrm{O_2}$ = 1
+
+
+---
+
+## Q26 · Equilibrium · OK · PDF page 14
+
+If the solubility product of PbS is $8 \times 10^{-28}$, then the solubility of PbS in pure water at 298 K is $x \times 10^{-16}$ mol $\mathrm{L^{-1}}$. The value of $x$ is \_\_\_\_\_\_\_\_. (Nearest Integer)
+
+[Given : $\sqrt{2} = 1.41$]
+
+
+**Answer:** 282 (± 0)
+
+**Solution:**
+
+$K_{sp} = S^2$
+
+$S = \sqrt{K_{sp}} = \sqrt{8 \times 10^{-28}} = 2\sqrt{2} \times 10^{-14}$
+
+$= 2.82 \times 10^{-14} = 282 \times 10^{-16}$
+
+Ans. 282
+
+
+---
+
+## Q27 · Chemical Kinetics · OK · PDF page 15
+
+The reaction between X and Y is first order with respect to X and zero order with respect to Y.
+
+<table><thead><tr><th>Experiment</th><th>[X] / mol L<sup>-1</sup></th><th>[Y] / mol L<sup>-1</sup></th><th>Initial rate / mol L<sup>-1</sup> min<sup>-1</sup></th></tr></thead><tbody><tr><td>I</td><td>0.1</td><td>0.1</td><td>$2 \times 10^{-3}$</td></tr><tr><td>II</td><td>L</td><td>0.2</td><td>$4 \times 10^{-3}$</td></tr><tr><td>III</td><td>0.4</td><td>0.4</td><td>$M \times 10^{-3}$</td></tr><tr><td>IV</td><td>0.1</td><td>0.2</td><td>$2 \times 10^{-3}$</td></tr></tbody></table>
+
+Examine the data of table and calculate ratio of numerical values of M and L. (Nearest Integer)
+
+
+**Answer:** 40 (± 0)
+
+**Solution:**
+
+$r = k[X][Y]^0 = k[X]$
+
+Using I &amp; II: $\frac{4 \times 10^{-3}}{2 \times 10^{-3}} = \left(\frac{L}{0.1}\right) \Rightarrow L = 0.2$
+
+Using I &amp; III: $\frac{M \times 10^{-3}}{2 \times 10^{-3}} = \frac{0.4}{0.1} \Rightarrow M = 8$
+
+$\frac{M}{L} = \frac{8}{0.2} = 40$
+
+Ans. 40
+
+
+---
+
+## Q28 · Biomolecules · OK · PDF page 15
+
+In a linear tetrapeptide (Constituted with different amino acids), (number of amino acids) − (number of peptide bonds) is \_\_\_\_\_\_\_\_.
+
+
+**Answer:** 1 (± 0)
+
+**Solution:**
+
+In tetrapeptide
+
+No. of amino acids = 4
+
+No. of peptide bonds = 3
+
+Hence, (1)
+
+
+---
+
+## Q29 · Hydrocarbons · OK · PDF page 15
+
+In bromination of Propyne, with Bromine 1, 1, 2, 2-tetrabromopropane is obtained in 27% yield. The amount of 1, 1, 2, 2-tetrabromopropane obtained from 1 g of Bromine in this reaction is \_\_\_\_\_\_\_\_ $\times 10^{-1}$ g. (Nearest integer)
+
+(Molar Mass : Bromine = 80 g/mol )
+
+
+**Answer:** 3 (± 0)
+
+**Solution:**
+
+$\mathrm{CH_3{-}C{\equiv}CH + 2Br_2 \xrightarrow{27\%\ yield} CH_3{-}CBr_2{-}CHBr_2}$
+
+$= \frac{1}{160} \times \frac{1}{2} \times 360 \times 0.27$
+
+$= 0.30375 = 3.0375 \times 10^{-1}$
+
+Ans. 3
+
+
+---
+
+## Q30 · Coordination Compounds · NEEDS_REVIEW · PDF page 16
+
+$\mathrm{[Fe(CN)_6]^{3-}}$ should be an inner orbital complex. Ignoring the pairing energy, the value of crystal field stabilization energy for this complex is ($-$) \_\_\_\_\_\_\_\_ $\Delta_o$. (Nearest integer)
+
+
+**Answer:** 2 (± 0)
+
+> ⚠️ The answer line prints "(1)" but the solution works out CFSE = −2.0 Δₒ and ends "Ans. (2)". The value 2, which matches the working, is used.
+
+**Solution:**
+
+$\mathrm{[Fe(CN)_6]^{3-}}$
+
+$\mathrm{CN^-}$ is strong field ligand
+
+$\mathrm{Fe^{+3}}$ $3d^5$ ($t_{2g}^5 e_g^0$): three orbitals of $t_{2g}$ holding 2, 2 and 1 electrons; $e_g$ empty
+
+CFSE = 5 ($-0.4\Delta_o$) = $-2.0\ \Delta_o$
+
+Ans. (2)

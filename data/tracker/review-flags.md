@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-211 flagged: 192 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
+217 flagged: 198 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
 
-## NEEDS_REVIEW (192)
+## NEEDS_REVIEW (198)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -204,6 +204,12 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 28 Jul 2022 Shift 2 | Chemistry | [8](../transcribed/jeemain/2022/2022-07-28-s2-che/preview.md) | 5 | The d- and f-Block Elements | The source prints "NTA answer (D), Resonance answer (A, D)". By the configurations in its own solution, option A (Sm2+ 4f6, Er3+ 4f11) is also not isoelectronic. NTA's answer D is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: options A and D)) |
 | 28 Jul 2022 Shift 2 | Maths | [10](../transcribed/jeemain/2022/2022-07-28-s2-mat/preview.md) | 26 | Application of Integrals | Career Point prints the answer as 2*: it gives NTA's answer (option 2, area A2 = 1 + e - ln 2) but says the region the question describes is A1, whose area is not in any option. (key: NTA answer as quoted by Career Point (Career Point's own region A1 gives a value that is in no option)) |
 | 28 Jul 2022 Shift 2 | Maths | [26](../transcribed/jeemain/2022/2022-07-28-s2-mat/preview.md) | 34 | Sequences and Series | The question asks for m - n, which would be 1 - 12 = -11, but the solution finds m = 1, n = 12 and gives m . n = 12, and the key is 12. The question was probably meant to ask for m . n. |
+| 29 Jul 2022 Shift 1 | Physics | [21](../transcribed/jeemain/2022/2022-07-29-s1-phy/preview.md) | 15 | Motion in a Plane | NTA's answer is 15, but Resonance says 15 degrees and 75 degrees are both correct (the same range is obtained at both angles), so a numeric answer of 15 alone may mark 75 wrong. (key: NTA answer as quoted by Resonance (Resonance's own answer: 15 and 75 degrees both correct)) |
+| 29 Jul 2022 Shift 1 | Chemistry | [6](../transcribed/jeemain/2022/2022-07-29-s1-che/preview.md) | 4 | The d- and f-Block Elements | The source prints "NTA answer D, Resonance answer C & D". NTA's answer D is used; the solution argues that C is the best answer in aqueous medium. (key: NTA answer as quoted by Resonance (Resonance's own answer: options C and D)) |
+| 29 Jul 2022 Shift 1 | Chemistry | [12](../transcribed/jeemain/2022/2022-07-29-s1-che/preview.md) | 6 | Amines | The source prints "NTA answer D; Reso Answer B". NTA's answer D is used. The solution compares only the conjugate-acid pKa values of options D (11) and B (10.98). (key: NTA answer as quoted by Resonance (Resonance's own answer: option B)) |
+| 29 Jul 2022 Shift 1 | Chemistry | [18](../transcribed/jeemain/2022/2022-07-29-s1-che/preview.md) | 11 | Aldehydes, Ketones and Carboxylic Acids | The printed solution does not match the question: it shows DIBAL-H giving the aldehyde but then continues with NH2OH, the oxime and a Beckmann rearrangement, whereas the question's second step is CH3CHO / dil. NaOH (aldol condensation), which gives option B, the printed answer. |
+| 29 Jul 2022 Shift 1 | Chemistry | [22](../transcribed/jeemain/2022/2022-07-29-s1-che/preview.md) | 13 | The Solid State | The source prints "NTA answer 512, Resonance answer 566". NTA's answer 512 is used; the printed solution gives 566. (key: NTA answer as quoted by Resonance (Resonance's own answer: 566)) |
+| 29 Jul 2022 Shift 1 | Chemistry | [30](../transcribed/jeemain/2022/2022-07-29-s1-che/preview.md) | 16 | Coordination Compounds | The answer line prints "(1)" but the solution works out CFSE = −2.0 Δₒ and ends "Ans. (2)". The value 2, which matches the working, is used. |
 
 ## BONUS (19)
 

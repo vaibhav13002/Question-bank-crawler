@@ -1,0 +1,43 @@
+{
+ "notes": {
+  "jeemain-2022-07-29-s1-mat-q9": "The printed working stops after finding m = 1 and n = 3; it does not show the final distance (the answer, option 2, is as printed).",
+  "jeemain-2022-07-29-s1-mat-q13": "The printed working reads the midpoint of BC as 'af/2'; it is (a - 1)/2, as typed here.",
+  "jeemain-2022-07-29-s1-mat-q15": "The printed working writes the limits of the last integral inconsistently (upper limit 3 for the t-integral, lower limit 1 for the r-integral); they are e^3 and 0, as typed here.",
+  "jeemain-2022-07-29-s1-mat-q17": "The printed working has a stray '111' in the denominator of the area step; it is omitted as it is only a typing slip (the area, 2 root 14, is as printed).",
+  "jeemain-2022-07-29-s1-mat-q19": "The printed working has typing slips in the set C (it lists 20222 for 2022 and says 1022 for 2022) and marks the already-counted elements by arrows; these are corrected here.",
+  "jeemain-2022-07-29-s1-mat-q20": "The printed working says 'x = 6 is point of local min' (it is x = 0) and draws a sign line for f' that does not match f' = k x (x^2 - 2)^2 e^(...) (negative only for x < 0); both are corrected here. The final answer, option 4, is as printed.",
+  "jeemain-2022-07-29-s1-mat-q23": "In the printed working the line '3a + 4a - 14b = 0' (the dot product with 3, -1, 2b, which gives a = 2b) is placed under the second perpendicularity condition; the results a = 2b, b^2 = 1 and the answer 10 are as printed."
+ },
+ "pages": {
+  "jeemain-2022-07-29-s1-mat-q1": 24,
+  "jeemain-2022-07-29-s1-mat-q2": 24,
+  "jeemain-2022-07-29-s1-mat-q3": 24,
+  "jeemain-2022-07-29-s1-mat-q4": 24,
+  "jeemain-2022-07-29-s1-mat-q5": 25,
+  "jeemain-2022-07-29-s1-mat-q6": 25,
+  "jeemain-2022-07-29-s1-mat-q7": 25,
+  "jeemain-2022-07-29-s1-mat-q8": 26,
+  "jeemain-2022-07-29-s1-mat-q9": 26,
+  "jeemain-2022-07-29-s1-mat-q10": 27,
+  "jeemain-2022-07-29-s1-mat-q11": 27,
+  "jeemain-2022-07-29-s1-mat-q12": 28,
+  "jeemain-2022-07-29-s1-mat-q13": 29,
+  "jeemain-2022-07-29-s1-mat-q14": 30,
+  "jeemain-2022-07-29-s1-mat-q15": 31,
+  "jeemain-2022-07-29-s1-mat-q16": 33,
+  "jeemain-2022-07-29-s1-mat-q17": 33,
+  "jeemain-2022-07-29-s1-mat-q18": 33,
+  "jeemain-2022-07-29-s1-mat-q19": 35,
+  "jeemain-2022-07-29-s1-mat-q20": 35,
+  "jeemain-2022-07-29-s1-mat-q21": 36,
+  "jeemain-2022-07-29-s1-mat-q22": 37,
+  "jeemain-2022-07-29-s1-mat-q23": 37,
+  "jeemain-2022-07-29-s1-mat-q24": 38,
+  "jeemain-2022-07-29-s1-mat-q25": 38,
+  "jeemain-2022-07-29-s1-mat-q26": 38,
+  "jeemain-2022-07-29-s1-mat-q27": 39,
+  "jeemain-2022-07-29-s1-mat-q28": 39,
+  "jeemain-2022-07-29-s1-mat-q29": 39,
+  "jeemain-2022-07-29-s1-mat-q30": 40
+ }
+}

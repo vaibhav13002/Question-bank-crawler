@@ -1,0 +1,43 @@
+{
+ "notes": {
+  "jeemain-2022-07-29-s1-che-q6": "The source prints \"NTA answer D, Resonance answer C & D\". NTA's answer D is used; the solution argues that C is the best answer in aqueous medium.",
+  "jeemain-2022-07-29-s1-che-q11": "The solution says \"sodium arsenate\" where option D has \"sodium arsinite\"; kept as printed. It does not change the answer.",
+  "jeemain-2022-07-29-s1-che-q12": "The source prints \"NTA answer D; Reso Answer B\". NTA's answer D is used. The solution compares only the conjugate-acid pKa values of options D (11) and B (10.98).",
+  "jeemain-2022-07-29-s1-che-q18": "The printed solution does not match the question: it shows DIBAL-H giving the aldehyde but then continues with NH2OH, the oxime and a Beckmann rearrangement, whereas the question's second step is CH3CHO / dil. NaOH (aldol condensation), which gives option B, the printed answer.",
+  "jeemain-2022-07-29-s1-che-q21": "The printed solution writes the concentration ratio as M₁/M₂ and then uses M₁/M₂ in the conductivity ratio where it needs M₂/M₁; transcribed with the corrected ratio so the working agrees with the answer, 1000.",
+  "jeemain-2022-07-29-s1-che-q22": "The source prints \"NTA answer 512, Resonance answer 566\". NTA's answer 512 is used; the printed solution gives 566.",
+  "jeemain-2022-07-29-s1-che-q30": "The answer line prints \"(1)\" but the solution works out CFSE = −2.0 Δₒ and ends \"Ans. (2)\". The value 2, which matches the working, is used."
+ },
+ "pages": {
+  "jeemain-2022-07-29-s1-che-q1": 2,
+  "jeemain-2022-07-29-s1-che-q2": 2,
+  "jeemain-2022-07-29-s1-che-q3": 3,
+  "jeemain-2022-07-29-s1-che-q4": 3,
+  "jeemain-2022-07-29-s1-che-q5": 3,
+  "jeemain-2022-07-29-s1-che-q6": 4,
+  "jeemain-2022-07-29-s1-che-q7": 4,
+  "jeemain-2022-07-29-s1-che-q8": 5,
+  "jeemain-2022-07-29-s1-che-q9": 5,
+  "jeemain-2022-07-29-s1-che-q10": 5,
+  "jeemain-2022-07-29-s1-che-q11": 6,
+  "jeemain-2022-07-29-s1-che-q12": 6,
+  "jeemain-2022-07-29-s1-che-q13": 7,
+  "jeemain-2022-07-29-s1-che-q14": 8,
+  "jeemain-2022-07-29-s1-che-q15": 8,
+  "jeemain-2022-07-29-s1-che-q16": 9,
+  "jeemain-2022-07-29-s1-che-q17": 10,
+  "jeemain-2022-07-29-s1-che-q18": 11,
+  "jeemain-2022-07-29-s1-che-q19": 12,
+  "jeemain-2022-07-29-s1-che-q20": 12,
+  "jeemain-2022-07-29-s1-che-q21": 12,
+  "jeemain-2022-07-29-s1-che-q22": 13,
+  "jeemain-2022-07-29-s1-che-q23": 13,
+  "jeemain-2022-07-29-s1-che-q24": 13,
+  "jeemain-2022-07-29-s1-che-q25": 14,
+  "jeemain-2022-07-29-s1-che-q26": 14,
+  "jeemain-2022-07-29-s1-che-q27": 15,
+  "jeemain-2022-07-29-s1-che-q28": 15,
+  "jeemain-2022-07-29-s1-che-q29": 15,
+  "jeemain-2022-07-29-s1-che-q30": 16
+ }
+}
