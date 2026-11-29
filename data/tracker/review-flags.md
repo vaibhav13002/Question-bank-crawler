@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-206 flagged: 187 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
+211 flagged: 192 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
 
-## NEEDS_REVIEW (187)
+## NEEDS_REVIEW (192)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -199,6 +199,11 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 27 Jul 2022 Shift 2 | Chemistry | [24](../transcribed/jeemain/2022/2022-07-27-s2-che/preview.md) | 13 | Solutions | The source prints "NTA answer (3), Resonance Answer (6)". NTA's answer, 3, is used. The printed solution gives 5.55, which rounds to 6, and so agrees with Resonance's answer, not NTA's. (key: NTA answer as quoted by Resonance (Resonance's own answer: 6)) |
 | 27 Jul 2022 Shift 2 | Maths | [3](../transcribed/jeemain/2022/2022-07-27-s2-mat/preview.md) | 23 | Complex Numbers and Quadratic Equations | The question as printed does not match its solution: the equation lacks the 'x' in the middle term (the solution notes this), and the printed second exponential is \(3^{\sqrt{\log_5 3}}\) while the solution works with \(5^{\sqrt{\log_5 3}}\). Kept as printed; the answer (option 2) follows the solution's reading. |
 | 27 Jul 2022 Shift 2 | Maths | [30](../transcribed/jeemain/2022/2022-07-27-s2-mat/preview.md) | 38 | Vector Algebra | The source's own working ends with \(\sqrt{\alpha} = -43/36\), which is impossible for \(\alpha \gt 0\), yet its printed answer is [00]. Kept as 0; the question has no valid answer (it was likely a dropped or bonus question). |
+| 28 Jul 2022 Shift 1 | Chemistry | [29](../transcribed/jeemain/2022/2022-07-28-s1-che/preview.md) | 14 | Coordination Compounds | The source prints "NTA Answer is 3, Reso Answer is 6" and gives no solution. NTA's answer, 3, is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: 6)) |
+| 28 Jul 2022 Shift 1 | Maths | [9](../transcribed/jeemain/2022/2022-07-28-s1-mat/preview.md) | 6 | Probability | NTA's answer is (A) 3/4, but Resonance's working gives 2/3, which is not among the options, and Resonance marks the question as Bonus. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 28 Jul 2022 Shift 2 | Chemistry | [8](../transcribed/jeemain/2022/2022-07-28-s2-che/preview.md) | 5 | The d- and f-Block Elements | The source prints "NTA answer (D), Resonance answer (A, D)". By the configurations in its own solution, option A (Sm2+ 4f6, Er3+ 4f11) is also not isoelectronic. NTA's answer D is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: options A and D)) |
+| 28 Jul 2022 Shift 2 | Maths | [10](../transcribed/jeemain/2022/2022-07-28-s2-mat/preview.md) | 26 | Application of Integrals | Career Point prints the answer as 2*: it gives NTA's answer (option 2, area A2 = 1 + e - ln 2) but says the region the question describes is A1, whose area is not in any option. (key: NTA answer as quoted by Career Point (Career Point's own region A1 gives a value that is in no option)) |
+| 28 Jul 2022 Shift 2 | Maths | [26](../transcribed/jeemain/2022/2022-07-28-s2-mat/preview.md) | 34 | Sequences and Series | The question asks for m - n, which would be 1 - 12 = -11, but the solution finds m = 1, n = 12 and gives m . n = 12, and the key is 12. The question was probably meant to ask for m . n. |
 
 ## BONUS (19)
 

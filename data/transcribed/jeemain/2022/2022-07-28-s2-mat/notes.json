@@ -1,0 +1,42 @@
+{
+ "notes": {
+  "jeemain-2022-07-28-s2-mat-q10": "Career Point prints the answer as 2*: it gives NTA's answer (option 2, area A2 = 1 + e - ln 2) but says the region the question describes is A1, whose area is not in any option.",
+  "jeemain-2022-07-28-s2-mat-q19": "The question prints P(B\\A) and P(A\\B) with a backslash; the solution reads them as the conditional probabilities P(B/A) and P(A/B).",
+  "jeemain-2022-07-28-s2-mat-q20": "The taxonomy has no Mathematical Reasoning chapter, so this question is filed under Sets.",
+  "jeemain-2022-07-28-s2-mat-q26": "The question asks for m - n, which would be 1 - 12 = -11, but the solution finds m = 1, n = 12 and gives m . n = 12, and the key is 12. The question was probably meant to ask for m . n.",
+  "jeemain-2022-07-28-s2-mat-q27": "In the working, n = 0, 1, 2, 3, 4 does not exactly fit the interval (n = 4 gives a value below -pi, and n = -1 gives an admissible value), but there are five solutions either way, matching the key.",
+  "jeemain-2022-07-28-s2-mat-q28": "The solution refers to an equation (3) that is not printed, and its last line (1 + root 3 i)/z does not equal 1 + 1/z as written (z + 1 is 1/2 + (root 3 / 2) i); the answer 6 is still correct."
+ },
+ "pages": {
+  "jeemain-2022-07-28-s2-mat-q1": 22,
+  "jeemain-2022-07-28-s2-mat-q2": 22,
+  "jeemain-2022-07-28-s2-mat-q3": 23,
+  "jeemain-2022-07-28-s2-mat-q4": 23,
+  "jeemain-2022-07-28-s2-mat-q5": 24,
+  "jeemain-2022-07-28-s2-mat-q6": 24,
+  "jeemain-2022-07-28-s2-mat-q7": 24,
+  "jeemain-2022-07-28-s2-mat-q8": 25,
+  "jeemain-2022-07-28-s2-mat-q9": 25,
+  "jeemain-2022-07-28-s2-mat-q10": 26,
+  "jeemain-2022-07-28-s2-mat-q11": 27,
+  "jeemain-2022-07-28-s2-mat-q12": 27,
+  "jeemain-2022-07-28-s2-mat-q13": 28,
+  "jeemain-2022-07-28-s2-mat-q14": 28,
+  "jeemain-2022-07-28-s2-mat-q15": 29,
+  "jeemain-2022-07-28-s2-mat-q16": 29,
+  "jeemain-2022-07-28-s2-mat-q17": 30,
+  "jeemain-2022-07-28-s2-mat-q18": 30,
+  "jeemain-2022-07-28-s2-mat-q19": 31,
+  "jeemain-2022-07-28-s2-mat-q20": 31,
+  "jeemain-2022-07-28-s2-mat-q21": 32,
+  "jeemain-2022-07-28-s2-mat-q22": 32,
+  "jeemain-2022-07-28-s2-mat-q23": 32,
+  "jeemain-2022-07-28-s2-mat-q24": 33,
+  "jeemain-2022-07-28-s2-mat-q25": 33,
+  "jeemain-2022-07-28-s2-mat-q26": 34,
+  "jeemain-2022-07-28-s2-mat-q27": 34,
+  "jeemain-2022-07-28-s2-mat-q28": 34,
+  "jeemain-2022-07-28-s2-mat-q29": 35,
+  "jeemain-2022-07-28-s2-mat-q30": 36
+ }
+}

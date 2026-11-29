@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2022-07-28-s1-mat-q5": "The source's working labels do not follow the option order (its first block is the case of option D, its third and fourth blocks are both labelled (C)); the answer (B) is correct.",
+  "jeemain-2022-07-28-s1-mat-q9": "NTA's answer is (A) 3/4, but Resonance's working gives 2/3, which is not among the options, and Resonance marks the question as Bonus.",
+  "jeemain-2022-07-28-s1-mat-q12": "The source prints the last step as 2/√2 + 2/2 = 2√2; it is typed as 2/√2 + 2/√2 so that it adds up.",
+  "jeemain-2022-07-28-s1-mat-q18": "The printed question is cut off at the right edge of the page (\"g : R→\" and \"arithmetic progression wit\"); the missing words are completed."
+ },
+ "pages": {
+  "jeemain-2022-07-28-s1-mat-q1": 2,
+  "jeemain-2022-07-28-s1-mat-q2": 2,
+  "jeemain-2022-07-28-s1-mat-q3": 3,
+  "jeemain-2022-07-28-s1-mat-q4": 3,
+  "jeemain-2022-07-28-s1-mat-q5": 4,
+  "jeemain-2022-07-28-s1-mat-q6": 4,
+  "jeemain-2022-07-28-s1-mat-q7": 5,
+  "jeemain-2022-07-28-s1-mat-q8": 5,
+  "jeemain-2022-07-28-s1-mat-q9": 6,
+  "jeemain-2022-07-28-s1-mat-q10": 6,
+  "jeemain-2022-07-28-s1-mat-q11": 7,
+  "jeemain-2022-07-28-s1-mat-q12": 7,
+  "jeemain-2022-07-28-s1-mat-q13": 7,
+  "jeemain-2022-07-28-s1-mat-q14": 8,
+  "jeemain-2022-07-28-s1-mat-q15": 8,
+  "jeemain-2022-07-28-s1-mat-q16": 9,
+  "jeemain-2022-07-28-s1-mat-q17": 9,
+  "jeemain-2022-07-28-s1-mat-q18": 10,
+  "jeemain-2022-07-28-s1-mat-q19": 10,
+  "jeemain-2022-07-28-s1-mat-q20": 11,
+  "jeemain-2022-07-28-s1-mat-q21": 11,
+  "jeemain-2022-07-28-s1-mat-q22": 11,
+  "jeemain-2022-07-28-s1-mat-q23": 11,
+  "jeemain-2022-07-28-s1-mat-q24": 11,
+  "jeemain-2022-07-28-s1-mat-q25": 12,
+  "jeemain-2022-07-28-s1-mat-q26": 12,
+  "jeemain-2022-07-28-s1-mat-q27": 12,
+  "jeemain-2022-07-28-s1-mat-q28": 12,
+  "jeemain-2022-07-28-s1-mat-q29": 12,
+  "jeemain-2022-07-28-s1-mat-q30": 12
+ }
+}
