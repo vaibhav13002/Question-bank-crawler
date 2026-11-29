@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-159 flagged: 145 NEEDS_REVIEW, 0 DROPPED, 14 BONUS
+164 flagged: 149 NEEDS_REVIEW, 0 DROPPED, 15 BONUS
 
-## NEEDS_REVIEW (145)
+## NEEDS_REVIEW (149)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -157,8 +157,12 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 25 Jun 2022 Shift 2 | Chemistry | [26](../transcribed/jeemain/2022/2022-06-25-s2-che/preview.md) | 14 | The p-Block Elements | The key is 2, but the working solves a different problem (it starts from PCl5 and POCl3, ending with H3PO4 and 3 ionisable hydrogens), so it contradicts the printed answer. Starting from PCl3 as in the question, the products are P(OH)Cl2 or H3PO3-type species, and H3PO3, which has 2 ionisable protons, is consistent with the key of 2. |
 | 25 Jun 2022 Shift 2 | Chemistry | [29](../transcribed/jeemain/2022/2022-06-25-s2-che/preview.md) | 15 | Biomolecules | The working says only the tripeptide gives the biuret test, which would make the count 1, but the printed answer is 2 (tripeptide and biuret itself, which has the two peptide-like -CO-NH- linkages); the working is loosely worded. |
 | 25 Jun 2022 Shift 2 | Maths | [16](../transcribed/jeemain/2022/2022-06-25-s2-mat/preview.md) | 10 | Probability | The printed solution ends at \(\frac{7}{2^{12}}\) (option B), but both the NTA and Resonance keys say D, \(\frac{13}{2^{12}}\). The key D is obtained when the face 32 (which appears twice) is given probability \(\frac{2}{32} = \frac{1}{16}\): \(\frac{1}{2^{12}} + 3 \cdot \frac{1}{8} \cdot \frac{1}{8} \cdot \frac{1}{16} = \frac{13}{2^{12}}\). The solution contradicts the key, so this question needs a person to check it. |
+| 26 Jun 2022 Shift 1 | Chemistry | [12](../transcribed/jeemain/2022/2022-06-26-s1-che/preview.md) | 6 | Environmental Chemistry | The source prints "NTA answer is (B), Reso answer is (C)". NTA's answer (B) is used. The printed solution (PSCs convert chlorine reservoirs into ClO radicals) supports Resonance's option C. (key: NTA answer as quoted by Resonance (Resonance's own answer: option C)) |
+| 26 Jun 2022 Shift 1 | Chemistry | [17](../transcribed/jeemain/2022/2022-06-26-s1-che/preview.md) | 9 | Amines | The source prints "NTA answer is (C), Reso answer is (B)". NTA's answer (C) is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: option B)) |
+| 26 Jun 2022 Shift 1 | Maths | [70](../transcribed/jeemain/2022/2022-06-26-s1-mat/preview.md) | 21 | Application of Integrals | Career Point's answer is "(*)" and its working ends at 8(2√6 + 4√3 − 9), which matches none of the options. Taking only the two small regions between the curve and y = 3 (leaving out the cap of the arch above y = 3) gives 8(4√3 + √6 − 9), option 4, so D is recorded; the intended answer is to be confirmed. |
+| 26 Jun 2022 Shift 2 | Chemistry | [23](../transcribed/jeemain/2022/2022-06-26-s2-che/preview.md) | 11 | Chemical Bonding and Molecular Structure | Resonance prints "NTA answer is (3), Reso answer is (2)". Its working shows two lone pairs on XeF4 and on H2O only (SF4 has one, CF4 none), which gives 2; NTA's key of 3 is used here. (key: NTA answer as quoted by Resonance (Resonance's own answer: 2)) |
 
-## BONUS (14)
+## BONUS (15)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -178,3 +182,4 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 1 Feb 2023 Shift 2 | Maths | [73](../transcribed/jeemain/2023/2023-02-01-s2-mat/preview.md) | 7 | Complex Numbers and Quadratic Equations | Both NTA and Resonance mark this Bonus; the working finds no option correct (the value is 0 or 1/(4b)). All four options are listed as accepted. |
 | 24 Jun 2022 Shift 2 | Chemistry | [13](../transcribed/jeemain/2022/2022-06-24-s2-che/preview.md) | 7 | Organic Chemistry: Some Basic Principles and Techniques | Resonance marks this Bonus: none of the four options is correct. Its working gives the correct order as B > A > C, which is not among the options. All four options are listed as accepted. |
 | 25 Jun 2022 Shift 1 | Maths | [21](../transcribed/jeemain/2022/2022-06-25-s1-mat/preview.md) | 13 | Binomial Theorem | NTA's final key for this question is Bonus; Resonance prints its own answer 147.5. No solution is printed. (key: NTA answer: Bonus (marks to all); Resonance's own answer: 147.5) |
+| 26 Jun 2022 Shift 2 | Physics | [7](../transcribed/jeemain/2022/2022-06-26-s2-phy/preview.md) | 6 | Kinetic Theory | Resonance's answer is Bonus: the working gives 3 : 5 for the total average kinetic energy per molecule, which is not an option, and 1 : 1 for the translational part (option D). The question as printed ends at 'respectively' without saying which ratio is asked (argon : oxygen is meant). |

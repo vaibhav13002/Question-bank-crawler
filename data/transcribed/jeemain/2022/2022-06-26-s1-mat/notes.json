@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2022-06-26-s1-mat-q61": "The question prints \"f^6(6) = f^7(7)\"; the solution evaluates the sum f^6(6) + f^7(7), so the sign is typed as +.",
+  "jeemain-2022-06-26-s1-mat-q70": "Career Point's answer is \"(*)\" and its working ends at 8(2√6 + 4√3 − 9), which matches none of the options. Taking only the two small regions between the curve and y = 3 (leaving out the cap of the arch above y = 3) gives 8(4√3 + √6 − 9), option 4, so D is recorded; the intended answer is to be confirmed."
+ },
+ "pages": {
+  "jeemain-2022-06-26-s1-mat-q61": 18,
+  "jeemain-2022-06-26-s1-mat-q62": 18,
+  "jeemain-2022-06-26-s1-mat-q63": 19,
+  "jeemain-2022-06-26-s1-mat-q64": 19,
+  "jeemain-2022-06-26-s1-mat-q65": 19,
+  "jeemain-2022-06-26-s1-mat-q66": 19,
+  "jeemain-2022-06-26-s1-mat-q67": 20,
+  "jeemain-2022-06-26-s1-mat-q68": 20,
+  "jeemain-2022-06-26-s1-mat-q69": 21,
+  "jeemain-2022-06-26-s1-mat-q70": 21,
+  "jeemain-2022-06-26-s1-mat-q71": 22,
+  "jeemain-2022-06-26-s1-mat-q72": 22,
+  "jeemain-2022-06-26-s1-mat-q73": 23,
+  "jeemain-2022-06-26-s1-mat-q74": 23,
+  "jeemain-2022-06-26-s1-mat-q75": 23,
+  "jeemain-2022-06-26-s1-mat-q76": 24,
+  "jeemain-2022-06-26-s1-mat-q77": 24,
+  "jeemain-2022-06-26-s1-mat-q78": 25,
+  "jeemain-2022-06-26-s1-mat-q79": 25,
+  "jeemain-2022-06-26-s1-mat-q80": 25,
+  "jeemain-2022-06-26-s1-mat-q81": 26,
+  "jeemain-2022-06-26-s1-mat-q82": 26,
+  "jeemain-2022-06-26-s1-mat-q83": 26,
+  "jeemain-2022-06-26-s1-mat-q84": 26,
+  "jeemain-2022-06-26-s1-mat-q85": 27,
+  "jeemain-2022-06-26-s1-mat-q86": 27,
+  "jeemain-2022-06-26-s1-mat-q87": 27,
+  "jeemain-2022-06-26-s1-mat-q88": 28,
+  "jeemain-2022-06-26-s1-mat-q89": 28,
+  "jeemain-2022-06-26-s1-mat-q90": 28
+ }
+}

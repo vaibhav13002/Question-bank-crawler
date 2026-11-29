@@ -1,0 +1,41 @@
+{
+ "notes": {
+  "jeemain-2022-06-26-s2-phy-q7": "Resonance's answer is Bonus: the working gives 3 : 5 for the total average kinetic energy per molecule, which is not an option, and 1 : 1 for the translational part (option D). The question as printed ends at 'respectively' without saying which ratio is asked (argon : oxygen is meant).",
+  "jeemain-2022-06-26-s2-phy-q12": "The working ends with -14 (it takes cos 60 minus cos 0 with the wrong sign); the magnitude 14 J matches option A, the printed answer.",
+  "jeemain-2022-06-26-s2-phy-q14": "The PDF's working leaves the value of B_H blank; it is filled in here from the question.",
+  "jeemain-2022-06-26-s2-phy-q24": "The working's last line says 0.7 g/min; it should read 0.7 g/s, which is 42 g/min (the printed answer).",
+  "jeemain-2022-06-26-s2-phy-q26": "The PDF's working writes f_b = 3 but then uses 4 beats (4 × 19) as the question states; the answer 152 follows from 4."
+ },
+ "pages": {
+  "jeemain-2022-06-26-s2-phy-q1": 2,
+  "jeemain-2022-06-26-s2-phy-q2": 2,
+  "jeemain-2022-06-26-s2-phy-q3": 3,
+  "jeemain-2022-06-26-s2-phy-q4": 4,
+  "jeemain-2022-06-26-s2-phy-q5": 5,
+  "jeemain-2022-06-26-s2-phy-q6": 5,
+  "jeemain-2022-06-26-s2-phy-q7": 6,
+  "jeemain-2022-06-26-s2-phy-q8": 6,
+  "jeemain-2022-06-26-s2-phy-q9": 7,
+  "jeemain-2022-06-26-s2-phy-q10": 7,
+  "jeemain-2022-06-26-s2-phy-q11": 8,
+  "jeemain-2022-06-26-s2-phy-q12": 9,
+  "jeemain-2022-06-26-s2-phy-q13": 10,
+  "jeemain-2022-06-26-s2-phy-q14": 10,
+  "jeemain-2022-06-26-s2-phy-q15": 11,
+  "jeemain-2022-06-26-s2-phy-q16": 11,
+  "jeemain-2022-06-26-s2-phy-q17": 11,
+  "jeemain-2022-06-26-s2-phy-q18": 12,
+  "jeemain-2022-06-26-s2-phy-q19": 13,
+  "jeemain-2022-06-26-s2-phy-q20": 13,
+  "jeemain-2022-06-26-s2-phy-q21": 13,
+  "jeemain-2022-06-26-s2-phy-q22": 14,
+  "jeemain-2022-06-26-s2-phy-q23": 14,
+  "jeemain-2022-06-26-s2-phy-q24": 14,
+  "jeemain-2022-06-26-s2-phy-q25": 15,
+  "jeemain-2022-06-26-s2-phy-q26": 15,
+  "jeemain-2022-06-26-s2-phy-q27": 16,
+  "jeemain-2022-06-26-s2-phy-q28": 16,
+  "jeemain-2022-06-26-s2-phy-q29": 17,
+  "jeemain-2022-06-26-s2-phy-q30": 17
+ }
+}

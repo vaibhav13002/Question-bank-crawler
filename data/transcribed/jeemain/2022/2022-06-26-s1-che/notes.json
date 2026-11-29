@@ -1,0 +1,42 @@
+{
+ "notes": {
+  "jeemain-2022-06-26-s1-che-q2": "The solution uses R = 0.0821 although the question gives R = 0.082.",
+  "jeemain-2022-06-26-s1-che-q12": "The source prints \"NTA answer is (B), Reso answer is (C)\". NTA's answer (B) is used. The printed solution (PSCs convert chlorine reservoirs into ClO radicals) supports Resonance's option C.",
+  "jeemain-2022-06-26-s1-che-q16": "The solution refers to the compound as (4), but it is the structure in option C (cyclohexane-1,3,5-trione).",
+  "jeemain-2022-06-26-s1-che-q17": "The source prints \"NTA answer is (C), Reso answer is (B)\". NTA's answer (C) is used.",
+  "jeemain-2022-06-26-s1-che-q18": "The question line is cut off at the end in the source (\"regarding polyme\"); completed as \"regarding polymers\".",
+  "jeemain-2022-06-26-s1-che-q29": "The solution's scheme labels the starting phenol A and the two nitrophenols P and Q, whereas the question calls the starting compound P and the isomers A and B."
+ },
+ "pages": {
+  "jeemain-2022-06-26-s1-che-q1": 2,
+  "jeemain-2022-06-26-s1-che-q2": 2,
+  "jeemain-2022-06-26-s1-che-q3": 3,
+  "jeemain-2022-06-26-s1-che-q4": 3,
+  "jeemain-2022-06-26-s1-che-q5": 4,
+  "jeemain-2022-06-26-s1-che-q6": 4,
+  "jeemain-2022-06-26-s1-che-q7": 4,
+  "jeemain-2022-06-26-s1-che-q8": 5,
+  "jeemain-2022-06-26-s1-che-q9": 5,
+  "jeemain-2022-06-26-s1-che-q10": 6,
+  "jeemain-2022-06-26-s1-che-q11": 6,
+  "jeemain-2022-06-26-s1-che-q12": 6,
+  "jeemain-2022-06-26-s1-che-q13": 7,
+  "jeemain-2022-06-26-s1-che-q14": 7,
+  "jeemain-2022-06-26-s1-che-q15": 8,
+  "jeemain-2022-06-26-s1-che-q16": 9,
+  "jeemain-2022-06-26-s1-che-q17": 9,
+  "jeemain-2022-06-26-s1-che-q18": 10,
+  "jeemain-2022-06-26-s1-che-q19": 10,
+  "jeemain-2022-06-26-s1-che-q20": 11,
+  "jeemain-2022-06-26-s1-che-q21": 11,
+  "jeemain-2022-06-26-s1-che-q22": 12,
+  "jeemain-2022-06-26-s1-che-q23": 12,
+  "jeemain-2022-06-26-s1-che-q24": 12,
+  "jeemain-2022-06-26-s1-che-q25": 13,
+  "jeemain-2022-06-26-s1-che-q26": 13,
+  "jeemain-2022-06-26-s1-che-q27": 13,
+  "jeemain-2022-06-26-s1-che-q28": 14,
+  "jeemain-2022-06-26-s1-che-q29": 14,
+  "jeemain-2022-06-26-s1-che-q30": 14
+ }
+}
