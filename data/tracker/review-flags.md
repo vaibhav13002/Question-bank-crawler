@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-35 flagged: 25 NEEDS_REVIEW, 0 DROPPED, 10 BONUS
+36 flagged: 26 NEEDS_REVIEW, 0 DROPPED, 10 BONUS
 
-## NEEDS_REVIEW (25)
+## NEEDS_REVIEW (26)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -37,6 +37,7 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | JEE Advanced | 2014 Paper 1 | Physics | [18](../transcribed/jeeadv/2014/2014-p1-phy/preview.md) | 9 | Motion in a Straight Line | The official answer is printed as '2 OR 8'. Value 8 stored (in the rocket frame both balls move uniformly, relative speed 0.5 m/s over 4 m, so t = 8 s); check how the alternative should be handled. |
 | JEE Advanced | 2014 Paper 1 | Chemistry | [26](../transcribed/jeeadv/2014/2014-p1-che/preview.md) | 14 | Electrochemistry | The official answer is printed as '(A) and (C) or only (A)'; the fuller set (A) and (C) is stored. |
 | JEE Advanced | 2014 Paper 1 | Chemistry | [29](../transcribed/jeeadv/2014/2014-p1-che/preview.md) | 15 | Redox Reactions | The official answer is printed as '(A), (B) and (D) OR (A) and (D)', the second set accepted because of a minor error in option (B) of the Hindi version; the fuller set (A), (B) and (D) is stored. |
+| JEE Advanced | 2014 Paper 2 | Maths | [57](../transcribed/jeeadv/2014/2014-p2-mat/preview.md) | 36 | Complex Numbers and Quadratic Equations | The printed paper's List I is cut off in items P and Q (it reads 'such that z_k . z_j' and 'z_1 . z = z_k has no solution z' with the right-hand part missing). The missing '= 1' in P was supplied from the standard version of the question; check against the official paper. |
 
 ## BONUS (10)
 
