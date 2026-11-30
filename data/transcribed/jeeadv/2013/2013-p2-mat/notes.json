@@ -1,0 +1,29 @@
+{
+ "notes": {
+  "jeeadv-2013-p2-mat-q45": "Resonance's answer: B, D (its working gives a = 7 and a = -17/2). The official answer is B only: for a < -1 the sum does not tend to the integral, so a = -17/2 does not satisfy the limit.",
+  "jeeadv-2013-p2-mat-q50": "Resonance's working writes the line as \\(\\sqrt{3}x + 4y = 0\\); the line bounding \\(S_2\\) is \\(\\sqrt{3}x + y = 0\\), which gives the answer shown.",
+  "jeeadv-2013-p2-mat-q59": "Resonance's working writes the point-plane step as (y + 7) and \\(b = 3\\); these are typos of \\((y + 2)\\) and \\(b = -3\\), corrected here."
+ },
+ "pages": {
+  "jeeadv-2013-p2-mat-q41": 30,
+  "jeeadv-2013-p2-mat-q42": 30,
+  "jeeadv-2013-p2-mat-q43": 31,
+  "jeeadv-2013-p2-mat-q44": 31,
+  "jeeadv-2013-p2-mat-q45": 31,
+  "jeeadv-2013-p2-mat-q46": 32,
+  "jeeadv-2013-p2-mat-q47": 32,
+  "jeeadv-2013-p2-mat-q48": 32,
+  "jeeadv-2013-p2-mat-q49": 33,
+  "jeeadv-2013-p2-mat-q50": 33,
+  "jeeadv-2013-p2-mat-q51": 34,
+  "jeeadv-2013-p2-mat-q52": 34,
+  "jeeadv-2013-p2-mat-q53": 35,
+  "jeeadv-2013-p2-mat-q54": 35,
+  "jeeadv-2013-p2-mat-q55": 36,
+  "jeeadv-2013-p2-mat-q56": 36,
+  "jeeadv-2013-p2-mat-q57": 37,
+  "jeeadv-2013-p2-mat-q58": 38,
+  "jeeadv-2013-p2-mat-q59": 39,
+  "jeeadv-2013-p2-mat-q60": 40
+ }
+}
