@@ -1,0 +1,34 @@
+{
+ "notes": {
+  "jeemain-2020-01-07-s2-che-q21": "The printed working writes 250 ml of solution needing (15/4) x 10^-3 (m mol); it means 15/4 m mol = 3.75 m mol, i.e. 3.75 x 10^-3 mol x 98 g/mol = 0.3675 g.",
+  "jeemain-2020-01-07-s2-che-q22": "The printed working has typos: the acid left is 0.5 m mol (the ratio should be 1.5/0.5, not (3/2)/2) and pKa is written 4.74 instead of 4.75. The printed answer 5.22 is kept.",
+  "jeemain-2020-01-07-s2-che-q23": "The printed working writes B as NaCrO4 (but counts 7 atoms); corrected to Na2CrO4, which has 7 atoms."
+ },
+ "pages": {
+  "jeemain-2020-01-07-s2-che-q1": 13,
+  "jeemain-2020-01-07-s2-che-q2": 13,
+  "jeemain-2020-01-07-s2-che-q3": 14,
+  "jeemain-2020-01-07-s2-che-q4": 14,
+  "jeemain-2020-01-07-s2-che-q5": 14,
+  "jeemain-2020-01-07-s2-che-q6": 14,
+  "jeemain-2020-01-07-s2-che-q7": 15,
+  "jeemain-2020-01-07-s2-che-q8": 15,
+  "jeemain-2020-01-07-s2-che-q9": 15,
+  "jeemain-2020-01-07-s2-che-q10": 16,
+  "jeemain-2020-01-07-s2-che-q11": 16,
+  "jeemain-2020-01-07-s2-che-q12": 16,
+  "jeemain-2020-01-07-s2-che-q13": 16,
+  "jeemain-2020-01-07-s2-che-q14": 17,
+  "jeemain-2020-01-07-s2-che-q15": 17,
+  "jeemain-2020-01-07-s2-che-q16": 17,
+  "jeemain-2020-01-07-s2-che-q17": 18,
+  "jeemain-2020-01-07-s2-che-q18": 18,
+  "jeemain-2020-01-07-s2-che-q19": 18,
+  "jeemain-2020-01-07-s2-che-q20": 18,
+  "jeemain-2020-01-07-s2-che-q21": 19,
+  "jeemain-2020-01-07-s2-che-q22": 19,
+  "jeemain-2020-01-07-s2-che-q23": 19,
+  "jeemain-2020-01-07-s2-che-q24": 20,
+  "jeemain-2020-01-07-s2-che-q25": 20
+ }
+}

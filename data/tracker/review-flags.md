@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-294 flagged: 272 NEEDS_REVIEW, 0 DROPPED, 22 BONUS
+302 flagged: 278 NEEDS_REVIEW, 0 DROPPED, 24 BONUS
 
-## NEEDS_REVIEW (272)
+## NEEDS_REVIEW (278)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -284,8 +284,14 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 1 Sep 2021 Shift 2 | Physics | [28](../transcribed/jeemain/2021/2021-09-01-s2-phy/preview.md) | 16 | Wave Optics | The PDF numbers the numerical-value questions 1 to 10 again after the single-choice questions 1 to 20; they are numbered 21 to 30 here. The question asks for the ratio of minimum to maximum intensity as x : 4, which with the intensity ratio of 4 : 1 gives x = 1; the working instead takes I<sub>max</sub>/I<sub>min</sub> = 4 = x/4 and answers x = 16, which is the answer key. |
 | 1 Sep 2021 Shift 2 | Chemistry | [27](../transcribed/jeemain/2021/2021-09-01-s2-che/preview.md) | 9 | Thermodynamics | The source's working uses values that are not in the question (-158.73, -58.1) and ends at 141.4 kJ, which does not match its printed answer 5. With the question's data, ΔG = -57.8 + 298 × 176/1000 = -5.35 kJ/mol, magnitude 5, so the printed answer is kept. |
 | 1 Sep 2021 Shift 2 | Chemistry | [30](../transcribed/jeemain/2021/2021-09-01-s2-che/preview.md) | 10 | Structure of Atom | The source's working uses data that differ from the question (power 120 J/s instead of 50 W, wavelength 920 nm instead of 795 nm, h = 6.62) and gives 5.5589 × 10^20, which does not match its printed answer 2. With the question's data, n = 50 × 795 × 10^-9 / (6.63 × 10^-34 × 3 × 10^8) ≈ 2.0 × 10^20, so the printed answer 2 is kept. |
+| 7 Jan 2020 Shift 1 | Chemistry | [1](../transcribed/jeemain/2020/2020-01-07-s1-che/preview.md) | 15 | Amines | The printed key is option 2, but the printed working gives the order (B) > (A) > (C), which leads to option 3 for increasing pKb. |
+| 7 Jan 2020 Shift 1 | Chemistry | [10](../transcribed/jeemain/2020/2020-01-07-s1-che/preview.md) | 17 | Hydrogen | The printed key is option 1 (exchange only cations), but synthetic resins exchange both cations and anions (option 3), so the key looks doubtful. |
+| 7 Jan 2020 Shift 1 | Chemistry | [12](../transcribed/jeemain/2020/2020-01-07-s1-che/preview.md) | 18 | Hydrocarbons | The printed key is option 3 (a seven-carbon chain with a C=C double bond), but the printed working ends in the alkyne acid CH3CH2C≡CCH2CH2COOH; no option shows that exactly, so key and working disagree. |
+| 7 Jan 2020 Shift 2 | Physics | [3](../transcribed/jeemain/2020/2020-01-07-s2-phy/preview.md) | 2 | Electromagnetic Induction | With the data as printed (L = 10 mH, R = 5 ohm, t = 40 s) the exponent is -20000 and the ratio is 1, as the source's own working says, yet the source picks 1.06 (the hint e^2 = 7.389 suggests the intended data differ). Answer B is kept as printed. |
+| 7 Jan 2020 Shift 2 | Maths | [3](../transcribed/jeemain/2020/2020-01-07-s2-mat/preview.md) | 22 | Application of Derivatives | The printed answer is [4], but the printed working shows minima at x = -1 and maxima at x = 1, which makes option (4) true and option (3) the one that is not true. The answer key and the working disagree; check against the NTA key. |
+| 7 Jan 2020 Shift 2 | Maths | [24](../transcribed/jeemain/2020/2020-01-07-s2-mat/preview.md) | 30 | Determinants | The printed answer key is empty (Ans. []). The value 13 is taken from the printed working (lambda = 1, mu = 14); confirm against the NTA key. |
 
-## BONUS (22)
+## BONUS (24)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -313,3 +319,5 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 17 Mar 2021 Shift 2 | Physics | [17](../transcribed/jeemain/2021/2021-03-17-s2-phy/preview.md) | 9 | Oscillations | The PDF gives the answer as "Bonus": the working gives b = 1.16 × 10⁻² kg s⁻¹, which is not among the options. |
 | 26 Aug 2021 Shift 1 | Maths | [6](../transcribed/jeemain/2021/2021-08-26-s1-mat/preview.md) | 4 | Sequences and Series | The PDF gives the answer as "Bonus": the working gives S = 1 - 2^101 / (2^(2^101) - 1), which is not among the options. |
 | 27 Aug 2021 Shift 2 | Maths | [22](../transcribed/jeemain/2021/2021-08-27-s2-mat/preview.md) | 12 | Conic Sections | The source prints the answer as BONUS (the conditions cannot hold together, as its working shows). The numeric answer 0 is a placeholder only. |
+| 7 Jan 2020 Shift 1 | Maths | [20](../transcribed/jeemain/2020/2020-01-07-s1-mat/preview.md) | 31 | Vector Algebra | The source marks the answer as Bonus; its solution gets a = 4i + 2j + 4k, which satisfies none of the options. Recorded as BONUS with all four options accepted. |
+| 7 Jan 2020 Shift 2 | Physics | [20](../transcribed/jeemain/2020/2020-01-07-s2-phy/preview.md) | 9 | Kinetic Theory | The PDF gives the answer as [BONUS] (NTA answer is [1]). The working gives tau2/tau1 = 2^((gamma+1)/2), which is not among the options (option 1 is its reciprocal form). Option A, NTA's answer, is entered. |

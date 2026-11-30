@@ -1,0 +1,33 @@
+{
+ "notes": {
+  "jeemain-2020-01-07-s2-phy-q3": "With the data as printed (L = 10 mH, R = 5 ohm, t = 40 s) the exponent is -20000 and the ratio is 1, as the source's own working says, yet the source picks 1.06 (the hint e^2 = 7.389 suggests the intended data differ). Answer B is kept as printed.",
+  "jeemain-2020-01-07-s2-phy-q20": "The PDF gives the answer as [BONUS] (NTA answer is [1]). The working gives tau2/tau1 = 2^((gamma+1)/2), which is not among the options (option 1 is its reciprocal form). Option A, NTA's answer, is entered."
+ },
+ "pages": {
+  "jeemain-2020-01-07-s2-phy-q1": 1,
+  "jeemain-2020-01-07-s2-phy-q2": 1,
+  "jeemain-2020-01-07-s2-phy-q3": 2,
+  "jeemain-2020-01-07-s2-phy-q4": 2,
+  "jeemain-2020-01-07-s2-phy-q5": 2,
+  "jeemain-2020-01-07-s2-phy-q6": 3,
+  "jeemain-2020-01-07-s2-phy-q7": 3,
+  "jeemain-2020-01-07-s2-phy-q8": 3,
+  "jeemain-2020-01-07-s2-phy-q9": 4,
+  "jeemain-2020-01-07-s2-phy-q10": 5,
+  "jeemain-2020-01-07-s2-phy-q11": 5,
+  "jeemain-2020-01-07-s2-phy-q12": 6,
+  "jeemain-2020-01-07-s2-phy-q13": 6,
+  "jeemain-2020-01-07-s2-phy-q14": 7,
+  "jeemain-2020-01-07-s2-phy-q15": 7,
+  "jeemain-2020-01-07-s2-phy-q16": 7,
+  "jeemain-2020-01-07-s2-phy-q17": 8,
+  "jeemain-2020-01-07-s2-phy-q18": 8,
+  "jeemain-2020-01-07-s2-phy-q19": 8,
+  "jeemain-2020-01-07-s2-phy-q20": 9,
+  "jeemain-2020-01-07-s2-phy-q21": 9,
+  "jeemain-2020-01-07-s2-phy-q22": 10,
+  "jeemain-2020-01-07-s2-phy-q23": 10,
+  "jeemain-2020-01-07-s2-phy-q24": 11,
+  "jeemain-2020-01-07-s2-phy-q25": 11
+ }
+}
