@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-46 flagged: 32 NEEDS_REVIEW, 2 DROPPED, 12 BONUS
+47 flagged: 33 NEEDS_REVIEW, 2 DROPPED, 12 BONUS
 
-## NEEDS_REVIEW (32)
+## NEEDS_REVIEW (33)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -44,6 +44,7 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | JEE Advanced | 2011 Paper 1 | Physics | [32](../transcribed/jeeadv/2011/2011-p1-phy/preview.md) | 13 | Moving Charges and Magnetism | The paper prints three alternative answers: BC, BD, BCD. The fuller set BCD is stored. Check which the official key accepts (C and D contradict each other, so a single set cannot be right for both). |
 | JEE Advanced | 2011 Paper 1 | Maths | [57](../transcribed/jeeadv/2011/2011-p1-mat/preview.md) | 26 | Continuity and Differentiability | The printed answer gives two alternatives, BC and BCD; the fuller set BCD is stored. Decide which is to be accepted. |
 | JEE Advanced | 2011 Paper 1 | Maths | [64](../transcribed/jeeadv/2011/2011-p1-mat/preview.md) | 29 | Sequences and Series | The printed answer reads '3, 9, 3 & 9 both': both 3 and 9 are accepted (a_2 = 3 for common difference 0, 9 for common difference 6). 3 is stored; accept 9 as well. |
+| JEE Advanced | 2011 Paper 2 | Physics | [32](../transcribed/jeeadv/2011/2011-p2-phy/preview.md) | 14 | System of Particles and Rotational Motion | The printed answer is 'A OR AC' (two alternative option sets); the fuller set A, C is stored. Check which the official key accepts. |
 
 ## DROPPED (2)
 

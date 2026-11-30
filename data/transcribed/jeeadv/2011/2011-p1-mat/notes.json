@@ -1,0 +1,33 @@
+{
+ "notes": {
+  "jeeadv-2011-p1-mat-q55": "Official answer: marks to all (a 3x3 skew-symmetric matrix is always singular, so the data is inconsistent).",
+  "jeeadv-2011-p1-mat-q57": "The printed answer gives two alternatives, BC and BCD; the fuller set BCD is stored. Decide which is to be accepted.",
+  "jeeadv-2011-p1-mat-q64": "The printed answer reads '3, 9, 3 & 9 both': both 3 and 9 are accepted (a_2 = 3 for common difference 0, 9 for common difference 6). 3 is stored; accept 9 as well.",
+  "jeeadv-2011-p1-mat-q66": "Official answer: marks to all (the condition at x = 1 is inconsistent with f(1) = 2). Differentiating gives f(x) = x^2 + x, so f(2) = 6."
+ },
+ "pages": {
+  "jeeadv-2011-p1-mat-q47": 22,
+  "jeeadv-2011-p1-mat-q48": 22,
+  "jeeadv-2011-p1-mat-q49": 23,
+  "jeeadv-2011-p1-mat-q50": 23,
+  "jeeadv-2011-p1-mat-q51": 23,
+  "jeeadv-2011-p1-mat-q52": 24,
+  "jeeadv-2011-p1-mat-q53": 24,
+  "jeeadv-2011-p1-mat-q54": 25,
+  "jeeadv-2011-p1-mat-q55": 25,
+  "jeeadv-2011-p1-mat-q56": 25,
+  "jeeadv-2011-p1-mat-q57": 26,
+  "jeeadv-2011-p1-mat-q58": 27,
+  "jeeadv-2011-p1-mat-q59": 27,
+  "jeeadv-2011-p1-mat-q60": 27,
+  "jeeadv-2011-p1-mat-q61": 28,
+  "jeeadv-2011-p1-mat-q62": 28,
+  "jeeadv-2011-p1-mat-q63": 29,
+  "jeeadv-2011-p1-mat-q64": 29,
+  "jeeadv-2011-p1-mat-q65": 29,
+  "jeeadv-2011-p1-mat-q66": 30,
+  "jeeadv-2011-p1-mat-q67": 30,
+  "jeeadv-2011-p1-mat-q68": 30,
+  "jeeadv-2011-p1-mat-q69": 30
+ }
+}

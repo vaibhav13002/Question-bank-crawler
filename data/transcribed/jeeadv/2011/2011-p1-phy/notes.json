@@ -1,0 +1,30 @@
+{
+ "notes": {
+  "jeeadv-2011-p1-phy-q32": "The paper prints three alternative answers: BC, BD, BCD. The fuller set BCD is stored. Check which the official key accepts (C and D contradict each other, so a single set cannot be right for both)."
+ },
+ "pages": {
+  "jeeadv-2011-p1-phy-q24": 10,
+  "jeeadv-2011-p1-phy-q25": 10,
+  "jeeadv-2011-p1-phy-q26": 10,
+  "jeeadv-2011-p1-phy-q27": 11,
+  "jeeadv-2011-p1-phy-q28": 11,
+  "jeeadv-2011-p1-phy-q29": 12,
+  "jeeadv-2011-p1-phy-q30": 12,
+  "jeeadv-2011-p1-phy-q31": 13,
+  "jeeadv-2011-p1-phy-q32": 13,
+  "jeeadv-2011-p1-phy-q33": 14,
+  "jeeadv-2011-p1-phy-q34": 14,
+  "jeeadv-2011-p1-phy-q35": 16,
+  "jeeadv-2011-p1-phy-q36": 17,
+  "jeeadv-2011-p1-phy-q37": 17,
+  "jeeadv-2011-p1-phy-q38": 18,
+  "jeeadv-2011-p1-phy-q39": 18,
+  "jeeadv-2011-p1-phy-q40": 19,
+  "jeeadv-2011-p1-phy-q41": 19,
+  "jeeadv-2011-p1-phy-q42": 20,
+  "jeeadv-2011-p1-phy-q43": 20,
+  "jeeadv-2011-p1-phy-q44": 20,
+  "jeeadv-2011-p1-phy-q45": 21,
+  "jeeadv-2011-p1-phy-q46": 21
+ }
+}
