@@ -1,0 +1,29 @@
+{
+ "notes": {
+  "jeeadv-2024-p2-phy-q5": "Resonance's solution concludes that the answer is A and D, but its own working shows that oscillations occur only for r > R (so B, not A) and gives the D expression for r = 10R; the official key (B), (D) is used.",
+  "jeeadv-2024-p2-phy-q6": "Resonance's answer: (A), (B). Its solution ends by arguing that the speed with viscosity would be less than 7 m/s, so the ratio would not be 500/9; that last remark is left out because it contradicts the official key (A), (B), (D), which accepts D.",
+  "jeeadv-2024-p2-phy-q14": "The official key accepts 598.00 to 602.00.",
+  "jeeadv-2024-p2-phy-q15": "The official key accepts 23.50 to 24.50.",
+  "jeeadv-2024-p2-phy-q16": "The official key accepts 0.74 to 0.76.",
+  "jeeadv-2024-p2-phy-q17": "The official key accepts 4.20 to 4.30."
+ },
+ "pages": {
+  "jeeadv-2024-p2-phy-q1": 3,
+  "jeeadv-2024-p2-phy-q2": 5,
+  "jeeadv-2024-p2-phy-q3": 6,
+  "jeeadv-2024-p2-phy-q4": 7,
+  "jeeadv-2024-p2-phy-q5": 8,
+  "jeeadv-2024-p2-phy-q6": 10,
+  "jeeadv-2024-p2-phy-q7": 11,
+  "jeeadv-2024-p2-phy-q8": 13,
+  "jeeadv-2024-p2-phy-q9": 13,
+  "jeeadv-2024-p2-phy-q10": 14,
+  "jeeadv-2024-p2-phy-q11": 14,
+  "jeeadv-2024-p2-phy-q12": 15,
+  "jeeadv-2024-p2-phy-q13": 16,
+  "jeeadv-2024-p2-phy-q14": 18,
+  "jeeadv-2024-p2-phy-q15": 18,
+  "jeeadv-2024-p2-phy-q16": 19,
+  "jeeadv-2024-p2-phy-q17": 20
+ }
+}
