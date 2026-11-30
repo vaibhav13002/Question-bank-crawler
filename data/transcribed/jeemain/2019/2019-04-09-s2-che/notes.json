@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2019-04-09-s2-che-q9": "The printed answer is option 4, quoted as NTA's official answer, but the working gives C > D > B > A, which is option 1: (A) < (B) < (D) < (C). The solution also says 'rate of SN2' in its last line.",
+  "jeemain-2019-04-09-s2-che-q24": "The question as printed ends 'at T.' and the four gases follow with no question sentence (the source is memory based). The working (Z = 1 + Pb/RT, Z proportional to b, Xe has the largest b) suggests it asked which gas has the highest compressibility factor, but that is not printed."
+ },
+ "pages": {
+  "jeemain-2019-04-09-s2-che-q1": 12,
+  "jeemain-2019-04-09-s2-che-q2": 12,
+  "jeemain-2019-04-09-s2-che-q3": 12,
+  "jeemain-2019-04-09-s2-che-q4": 13,
+  "jeemain-2019-04-09-s2-che-q5": 13,
+  "jeemain-2019-04-09-s2-che-q6": 13,
+  "jeemain-2019-04-09-s2-che-q7": 13,
+  "jeemain-2019-04-09-s2-che-q8": 14,
+  "jeemain-2019-04-09-s2-che-q9": 14,
+  "jeemain-2019-04-09-s2-che-q10": 14,
+  "jeemain-2019-04-09-s2-che-q11": 15,
+  "jeemain-2019-04-09-s2-che-q12": 15,
+  "jeemain-2019-04-09-s2-che-q13": 15,
+  "jeemain-2019-04-09-s2-che-q14": 16,
+  "jeemain-2019-04-09-s2-che-q15": 16,
+  "jeemain-2019-04-09-s2-che-q16": 16,
+  "jeemain-2019-04-09-s2-che-q17": 16,
+  "jeemain-2019-04-09-s2-che-q18": 17,
+  "jeemain-2019-04-09-s2-che-q19": 17,
+  "jeemain-2019-04-09-s2-che-q20": 17,
+  "jeemain-2019-04-09-s2-che-q21": 18,
+  "jeemain-2019-04-09-s2-che-q22": 18,
+  "jeemain-2019-04-09-s2-che-q23": 18,
+  "jeemain-2019-04-09-s2-che-q24": 18,
+  "jeemain-2019-04-09-s2-che-q25": 19,
+  "jeemain-2019-04-09-s2-che-q26": 19,
+  "jeemain-2019-04-09-s2-che-q27": 19,
+  "jeemain-2019-04-09-s2-che-q28": 19,
+  "jeemain-2019-04-09-s2-che-q29": 19,
+  "jeemain-2019-04-09-s2-che-q30": 20
+ }
+}

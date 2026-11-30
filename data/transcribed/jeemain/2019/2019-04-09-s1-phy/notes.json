@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2019-04-09-s1-phy-q5": "The source marks the answer as Bonus. Its solution says the answer should be option (4) while NTA gave option (2), so NTA should give the marks to all. Recorded as BONUS with all four options accepted.",
+  "jeemain-2019-04-09-s1-phy-q7": "The source marks the answer as Bonus. Its solution gets 20 : 15 : 14, which matches none of the options (NTA gave 10 : 15 : 7). Recorded as BONUS with all four options accepted.",
+  "jeemain-2019-04-09-s1-phy-q14": "The source marks the answer as Bonus. Its solution gets 0.31 as the relative error in density, not the error in density itself, so no option is right. Recorded as BONUS with all four options accepted.",
+  "jeemain-2019-04-09-s1-phy-q15": "The source marks the answer as Bonus. Its solution gets t = nλ/(μ−1), which matches none of the options (NTA gave nDλ/(a(μ−1))). Recorded as BONUS with all four options accepted."
+ },
+ "pages": {
+  "jeemain-2019-04-09-s1-phy-q1": 1,
+  "jeemain-2019-04-09-s1-phy-q2": 1,
+  "jeemain-2019-04-09-s1-phy-q3": 2,
+  "jeemain-2019-04-09-s1-phy-q4": 2,
+  "jeemain-2019-04-09-s1-phy-q5": 2,
+  "jeemain-2019-04-09-s1-phy-q6": 3,
+  "jeemain-2019-04-09-s1-phy-q7": 3,
+  "jeemain-2019-04-09-s1-phy-q8": 4,
+  "jeemain-2019-04-09-s1-phy-q9": 4,
+  "jeemain-2019-04-09-s1-phy-q10": 4,
+  "jeemain-2019-04-09-s1-phy-q11": 5,
+  "jeemain-2019-04-09-s1-phy-q12": 5,
+  "jeemain-2019-04-09-s1-phy-q13": 5,
+  "jeemain-2019-04-09-s1-phy-q14": 6,
+  "jeemain-2019-04-09-s1-phy-q15": 6,
+  "jeemain-2019-04-09-s1-phy-q16": 7,
+  "jeemain-2019-04-09-s1-phy-q17": 7,
+  "jeemain-2019-04-09-s1-phy-q18": 7,
+  "jeemain-2019-04-09-s1-phy-q19": 7,
+  "jeemain-2019-04-09-s1-phy-q20": 8,
+  "jeemain-2019-04-09-s1-phy-q21": 8,
+  "jeemain-2019-04-09-s1-phy-q22": 8,
+  "jeemain-2019-04-09-s1-phy-q23": 8,
+  "jeemain-2019-04-09-s1-phy-q24": 9,
+  "jeemain-2019-04-09-s1-phy-q25": 9,
+  "jeemain-2019-04-09-s1-phy-q26": 10,
+  "jeemain-2019-04-09-s1-phy-q27": 10,
+  "jeemain-2019-04-09-s1-phy-q28": 11,
+  "jeemain-2019-04-09-s1-phy-q29": 11,
+  "jeemain-2019-04-09-s1-phy-q30": 11
+ }
+}

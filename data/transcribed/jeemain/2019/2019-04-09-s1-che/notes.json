@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2019-04-09-s1-che-q20": "The printed answer is option 3, but the printed solution (sp3d2 hybridization, none of the options correct) contradicts it. In an octahedral complex the d(xz) and d(yz) orbitals are degenerate (t2g), so option 3 may be right.",
+  "jeemain-2019-04-09-s1-che-q25": "The printed answer is option 2, '(A) and (B)', but the printed solution says (A) is a state function and (B) and (C) are path functions, so the correct set (B) and (C) is not among the printed options. The options and key may be misprinted.",
+  "jeemain-2019-04-09-s1-che-q29": "In the PDF the sentence 'The glycosidic linkage is present' is printed at the end of option (2) and continues on the next line as option (3) 'between C1 of alpha-glucose and C1 of beta-fructose'; it is joined here into option (3), as the answer and solution show."
+ },
+ "pages": {
+  "jeemain-2019-04-09-s1-che-q1": 12,
+  "jeemain-2019-04-09-s1-che-q2": 12,
+  "jeemain-2019-04-09-s1-che-q3": 13,
+  "jeemain-2019-04-09-s1-che-q4": 13,
+  "jeemain-2019-04-09-s1-che-q5": 14,
+  "jeemain-2019-04-09-s1-che-q6": 14,
+  "jeemain-2019-04-09-s1-che-q7": 14,
+  "jeemain-2019-04-09-s1-che-q8": 14,
+  "jeemain-2019-04-09-s1-che-q9": 15,
+  "jeemain-2019-04-09-s1-che-q10": 15,
+  "jeemain-2019-04-09-s1-che-q11": 15,
+  "jeemain-2019-04-09-s1-che-q12": 15,
+  "jeemain-2019-04-09-s1-che-q13": 15,
+  "jeemain-2019-04-09-s1-che-q14": 16,
+  "jeemain-2019-04-09-s1-che-q15": 16,
+  "jeemain-2019-04-09-s1-che-q16": 16,
+  "jeemain-2019-04-09-s1-che-q17": 16,
+  "jeemain-2019-04-09-s1-che-q18": 17,
+  "jeemain-2019-04-09-s1-che-q19": 17,
+  "jeemain-2019-04-09-s1-che-q20": 17,
+  "jeemain-2019-04-09-s1-che-q21": 17,
+  "jeemain-2019-04-09-s1-che-q22": 17,
+  "jeemain-2019-04-09-s1-che-q23": 17,
+  "jeemain-2019-04-09-s1-che-q24": 18,
+  "jeemain-2019-04-09-s1-che-q25": 19,
+  "jeemain-2019-04-09-s1-che-q26": 19,
+  "jeemain-2019-04-09-s1-che-q27": 19,
+  "jeemain-2019-04-09-s1-che-q28": 20,
+  "jeemain-2019-04-09-s1-che-q29": 20,
+  "jeemain-2019-04-09-s1-che-q30": 20
+ }
+}

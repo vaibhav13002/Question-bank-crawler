@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-417 flagged: 372 NEEDS_REVIEW, 2 DROPPED, 43 BONUS
+427 flagged: 378 NEEDS_REVIEW, 2 DROPPED, 47 BONUS
 
-## NEEDS_REVIEW (372)
+## NEEDS_REVIEW (378)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -384,6 +384,12 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 8 Apr 2019 Shift 1 | Maths | [25](../transcribed/jeemain/2019/2019-04-08-s1-mat/preview.md) | 31 | Application of Integrals | The question prints the bound as y ≤ x² + 3, but the solution and figure use y ≤ x² + 3x (the answer 59/6 only works for x² + 3x). Printed as in the source. |
 | 8 Apr 2019 Shift 1 | Maths | [26](../transcribed/jeemain/2019/2019-04-08-s1-mat/preview.md) | 32 | Inverse Trigonometric Functions | The argument of β = tan⁻¹ is missing in the printed question; the solution takes β = tan⁻¹(1/3). Printed as in the source. |
 | 8 Apr 2019 Shift 2 | Chemistry | [3](../transcribed/jeemain/2019/2019-04-08-s2-che/preview.md) | 13 | Coordination Compounds | The question asks for the anionic and cationic species 'respectively', which would give 0 and 4.9 (option C), but the printed answer is option D (4.9 and 0), which is cation then anion as in the solution. The question wording and the key do not agree. |
+| 9 Apr 2019 Shift 1 | Chemistry | [20](../transcribed/jeemain/2019/2019-04-09-s1-che/preview.md) | 17 | Coordination Compounds | The printed answer is option 3, but the printed solution (sp3d2 hybridization, none of the options correct) contradicts it. In an octahedral complex the d(xz) and d(yz) orbitals are degenerate (t2g), so option 3 may be right. |
+| 9 Apr 2019 Shift 1 | Chemistry | [25](../transcribed/jeemain/2019/2019-04-09-s1-che/preview.md) | 19 | Thermodynamics | The printed answer is option 2, '(A) and (B)', but the printed solution says (A) is a state function and (B) and (C) are path functions, so the correct set (B) and (C) is not among the printed options. The options and key may be misprinted. |
+| 9 Apr 2019 Shift 2 | Physics | [21](../transcribed/jeemain/2019/2019-04-09-s2-phy/preview.md) | 8 | Units and Measurement | Career Point's own answer is (1) 37.03 cm^2; it quotes NTA's answer as (4). (key: NTA answer as quoted by Career Point (Career Point's own answer: option 1)) |
+| 9 Apr 2019 Shift 2 | Chemistry | [9](../transcribed/jeemain/2019/2019-04-09-s2-che/preview.md) | 14 | Haloalkanes and Haloarenes | The printed answer is option 4, quoted as NTA's official answer, but the working gives C > D > B > A, which is option 1: (A) < (B) < (D) < (C). The solution also says 'rate of SN2' in its last line. (key: NTA answer as quoted by Career Point (Career Point's own working, C > D > B > A, i.e. (A) < (B) < (D) < (C), matches option 1)) |
+| 9 Apr 2019 Shift 2 | Chemistry | [24](../transcribed/jeemain/2019/2019-04-09-s2-che/preview.md) | 18 | States of Matter | The question as printed ends 'at T.' and the four gases follow with no question sentence (the source is memory based). The working (Z = 1 + Pb/RT, Z proportional to b, Xe has the largest b) suggests it asked which gas has the highest compressibility factor, but that is not printed. |
+| 9 Apr 2019 Shift 2 | Maths | [18](../transcribed/jeemain/2019/2019-04-09-s2-mat/preview.md) | 28 | Complex Numbers and Quadratic Equations | The question as printed has the constant term -(m^2 + 1)^2, which gives product of roots -1 and \|a^3 - b^3\| = 10 sqrt(13), not among the options. The solution instead works with a constant term (m + 1)^2 (product of roots 1 at m = 0) and reaches 8 sqrt(5), option 4. The question (a sign or the form of the constant term) looks misprinted in the source; the printed question is kept. |
 
 ## DROPPED (2)
 
@@ -394,7 +400,7 @@ Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
 | 10 Jan 2019 Shift 1 | Chemistry | [13](../transcribed/jeemain/2019/2019-01-10-s1-che/preview.md) | 20 | Amines | The source marks this question as dropped (no answer key). Its solution works to option (4), the ring-expanded alcohol, which is stored as the answer. |
 | 12 Jan 2019 Shift 1 | Chemistry | [10](../transcribed/jeemain/2019/2019-01-12-s1-che/preview.md) | 23 | Some Basic Concepts of Chemistry | The source marks this question as dropped ([DROP], no answer key). Its solution works to 4 g, which is not among the options, so no answer is stored. |
 
-## BONUS (43)
+## BONUS (47)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -443,3 +449,7 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 12 Jan 2019 Shift 2 | Physics | [26](../transcribed/jeemain/2019/2019-01-12-s2-phy/preview.md) | 15 | Alternating Current | The source marks the answer as Bonus and says the data is not correct (R2 should be 20 kilo-ohm); even then its working does not give one of the printed angles. Recorded as BONUS with all four options accepted. The two phasor sketches in the working are not reproduced. |
 | 8 Apr 2019 Shift 2 | Chemistry | [26](../transcribed/jeemain/2019/2019-04-08-s2-che/preview.md) | 21 | Biomolecules | The source marks this question 'Bonus'. It also prints 'Official answer according to NTA: 1', but its own solution scheme shows the product of option 2. |
 | 8 Apr 2019 Shift 2 | Maths | [11](../transcribed/jeemain/2019/2019-04-08-s2-mat/preview.md) | 27 | Binomial Theorem | The source gives the answer as '[1, Bonus]'. Its own solution reaches 6t^2 + 5t + 4 = 0 with negative discriminant, so no real x exists and the question is a Bonus. Recorded as BONUS with all four options accepted. |
+| 9 Apr 2019 Shift 1 | Physics | [5](../transcribed/jeemain/2019/2019-04-09-s1-phy/preview.md) | 2 | Kinetic Theory | The source marks the answer as Bonus. Its solution says the answer should be option (4) while NTA gave option (2), so NTA should give the marks to all. Recorded as BONUS with all four options accepted. |
+| 9 Apr 2019 Shift 1 | Physics | [7](../transcribed/jeemain/2019/2019-04-09-s1-phy/preview.md) | 3 | System of Particles and Rotational Motion | The source marks the answer as Bonus. Its solution gets 20 : 15 : 14, which matches none of the options (NTA gave 10 : 15 : 7). Recorded as BONUS with all four options accepted. |
+| 9 Apr 2019 Shift 1 | Physics | [14](../transcribed/jeemain/2019/2019-04-09-s1-phy/preview.md) | 6 | Units and Measurement | The source marks the answer as Bonus. Its solution gets 0.31 as the relative error in density, not the error in density itself, so no option is right. Recorded as BONUS with all four options accepted. |
+| 9 Apr 2019 Shift 1 | Physics | [15](../transcribed/jeemain/2019/2019-04-09-s1-phy/preview.md) | 6 | Wave Optics | The source marks the answer as Bonus. Its solution gets t = nλ/(μ−1), which matches none of the options (NTA gave nDλ/(a(μ−1))). Recorded as BONUS with all four options accepted. |

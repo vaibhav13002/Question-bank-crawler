@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2019-04-09-s2-phy-q9": "The solution's last line reads '+Vc' as printed; by its own formula the current at t = 0 is negative, which matches option (2).",
+  "jeemain-2019-04-09-s2-phy-q14": "The solution prints 4264 where 200 + 4184 = 4384; the order of magnitude, and so the answer, is unchanged.",
+  "jeemain-2019-04-09-s2-phy-q21": "Career Point's own answer is (1) 37.03 cm^2; it quotes NTA's answer as (4).",
+  "jeemain-2019-04-09-s2-phy-q26": "The printed working has a few slips in the exponents and signs of the expansion; the final result 9Kqd^2/D^4 and the answer (3) are consistent."
+ },
+ "pages": {
+  "jeemain-2019-04-09-s2-phy-q1": 1,
+  "jeemain-2019-04-09-s2-phy-q2": 1,
+  "jeemain-2019-04-09-s2-phy-q3": 1,
+  "jeemain-2019-04-09-s2-phy-q4": 2,
+  "jeemain-2019-04-09-s2-phy-q5": 2,
+  "jeemain-2019-04-09-s2-phy-q6": 2,
+  "jeemain-2019-04-09-s2-phy-q7": 3,
+  "jeemain-2019-04-09-s2-phy-q8": 3,
+  "jeemain-2019-04-09-s2-phy-q9": 4,
+  "jeemain-2019-04-09-s2-phy-q10": 4,
+  "jeemain-2019-04-09-s2-phy-q11": 4,
+  "jeemain-2019-04-09-s2-phy-q12": 5,
+  "jeemain-2019-04-09-s2-phy-q13": 5,
+  "jeemain-2019-04-09-s2-phy-q14": 5,
+  "jeemain-2019-04-09-s2-phy-q15": 5,
+  "jeemain-2019-04-09-s2-phy-q16": 6,
+  "jeemain-2019-04-09-s2-phy-q17": 6,
+  "jeemain-2019-04-09-s2-phy-q18": 6,
+  "jeemain-2019-04-09-s2-phy-q19": 7,
+  "jeemain-2019-04-09-s2-phy-q20": 7,
+  "jeemain-2019-04-09-s2-phy-q21": 8,
+  "jeemain-2019-04-09-s2-phy-q22": 8,
+  "jeemain-2019-04-09-s2-phy-q23": 9,
+  "jeemain-2019-04-09-s2-phy-q24": 9,
+  "jeemain-2019-04-09-s2-phy-q25": 9,
+  "jeemain-2019-04-09-s2-phy-q26": 9,
+  "jeemain-2019-04-09-s2-phy-q27": 10,
+  "jeemain-2019-04-09-s2-phy-q28": 10,
+  "jeemain-2019-04-09-s2-phy-q29": 10,
+  "jeemain-2019-04-09-s2-phy-q30": 11
+ }
+}
