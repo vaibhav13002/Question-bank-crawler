@@ -1,0 +1,42 @@
+{
+ "notes": {
+  "jeemain-2019-04-08-s1-mat-q3": "The printed solution writes dy/dz in its first line; read as dy/dx.",
+  "jeemain-2019-04-08-s1-mat-q16": "The printed solution writes the first slope factor as (−y/2); the slope at (1, 2) is −4·1/2, which is what is typed here.",
+  "jeemain-2019-04-08-s1-mat-q20": "The printed solution writes the third ratio of the line as 3/1 = λ; it is z/1 = λ.",
+  "jeemain-2019-04-08-s1-mat-q21": "In the printed solution the last step of the decreasing case reads x > 1 where x < 1 is meant.",
+  "jeemain-2019-04-08-s1-mat-q25": "The question prints the bound as y ≤ x² + 3, but the solution and figure use y ≤ x² + 3x (the answer 59/6 only works for x² + 3x). Printed as in the source.",
+  "jeemain-2019-04-08-s1-mat-q26": "The argument of β = tan⁻¹ is missing in the printed question; the solution takes β = tan⁻¹(1/3). Printed as in the source."
+ },
+ "pages": {
+  "jeemain-2019-04-08-s1-mat-q1": 21,
+  "jeemain-2019-04-08-s1-mat-q2": 21,
+  "jeemain-2019-04-08-s1-mat-q3": 22,
+  "jeemain-2019-04-08-s1-mat-q4": 22,
+  "jeemain-2019-04-08-s1-mat-q5": 23,
+  "jeemain-2019-04-08-s1-mat-q6": 23,
+  "jeemain-2019-04-08-s1-mat-q7": 24,
+  "jeemain-2019-04-08-s1-mat-q8": 24,
+  "jeemain-2019-04-08-s1-mat-q9": 25,
+  "jeemain-2019-04-08-s1-mat-q10": 25,
+  "jeemain-2019-04-08-s1-mat-q11": 25,
+  "jeemain-2019-04-08-s1-mat-q12": 26,
+  "jeemain-2019-04-08-s1-mat-q13": 26,
+  "jeemain-2019-04-08-s1-mat-q14": 26,
+  "jeemain-2019-04-08-s1-mat-q15": 27,
+  "jeemain-2019-04-08-s1-mat-q16": 27,
+  "jeemain-2019-04-08-s1-mat-q17": 28,
+  "jeemain-2019-04-08-s1-mat-q18": 28,
+  "jeemain-2019-04-08-s1-mat-q19": 28,
+  "jeemain-2019-04-08-s1-mat-q20": 29,
+  "jeemain-2019-04-08-s1-mat-q21": 29,
+  "jeemain-2019-04-08-s1-mat-q22": 30,
+  "jeemain-2019-04-08-s1-mat-q23": 30,
+  "jeemain-2019-04-08-s1-mat-q24": 31,
+  "jeemain-2019-04-08-s1-mat-q25": 31,
+  "jeemain-2019-04-08-s1-mat-q26": 32,
+  "jeemain-2019-04-08-s1-mat-q27": 32,
+  "jeemain-2019-04-08-s1-mat-q28": 33,
+  "jeemain-2019-04-08-s1-mat-q29": 33,
+  "jeemain-2019-04-08-s1-mat-q30": 33
+ }
+}

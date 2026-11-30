@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2019-04-08-s1-phy-q19": "Career Point's solution says the NTA option is [4] but its own option is 'bonus'. The question prints the focal length of the lens as 2 cm, while the figure in the solution shows 20 cm.",
+  "jeemain-2019-04-08-s1-phy-q27": "Career Point's solution gives P = 2 N/m², which matches none of the options, and says 'NTA answer is [4]; Career Point option [Bonus]'."
+ },
+ "pages": {
+  "jeemain-2019-04-08-s1-phy-q1": 1,
+  "jeemain-2019-04-08-s1-phy-q2": 1,
+  "jeemain-2019-04-08-s1-phy-q3": 1,
+  "jeemain-2019-04-08-s1-phy-q4": 2,
+  "jeemain-2019-04-08-s1-phy-q5": 2,
+  "jeemain-2019-04-08-s1-phy-q6": 2,
+  "jeemain-2019-04-08-s1-phy-q7": 3,
+  "jeemain-2019-04-08-s1-phy-q8": 3,
+  "jeemain-2019-04-08-s1-phy-q9": 4,
+  "jeemain-2019-04-08-s1-phy-q10": 4,
+  "jeemain-2019-04-08-s1-phy-q11": 5,
+  "jeemain-2019-04-08-s1-phy-q12": 5,
+  "jeemain-2019-04-08-s1-phy-q13": 5,
+  "jeemain-2019-04-08-s1-phy-q14": 5,
+  "jeemain-2019-04-08-s1-phy-q15": 5,
+  "jeemain-2019-04-08-s1-phy-q16": 6,
+  "jeemain-2019-04-08-s1-phy-q17": 6,
+  "jeemain-2019-04-08-s1-phy-q18": 6,
+  "jeemain-2019-04-08-s1-phy-q19": 6,
+  "jeemain-2019-04-08-s1-phy-q20": 7,
+  "jeemain-2019-04-08-s1-phy-q21": 7,
+  "jeemain-2019-04-08-s1-phy-q22": 7,
+  "jeemain-2019-04-08-s1-phy-q23": 8,
+  "jeemain-2019-04-08-s1-phy-q24": 8,
+  "jeemain-2019-04-08-s1-phy-q25": 9,
+  "jeemain-2019-04-08-s1-phy-q26": 9,
+  "jeemain-2019-04-08-s1-phy-q27": 9,
+  "jeemain-2019-04-08-s1-phy-q28": 10,
+  "jeemain-2019-04-08-s1-phy-q29": 10,
+  "jeemain-2019-04-08-s1-phy-q30": 10
+ }
+}
