@@ -1,0 +1,25 @@
+{
+ "notes": {
+  "jeeadv-2024-p1-phy-q7": "Resonance's printed working for (C) and (D) has typos (it writes 50 for 65 and gets n = 1.42, 1.49); with h = 65 cm n = 1.46, with h = 85 cm n = 1.49. The answer (A), (B) is unchanged.",
+  "jeeadv-2024-p1-phy-q11": "Resonance's working calls the sought frequency h; the question calls it n."
+ },
+ "pages": {
+  "jeeadv-2024-p1-phy-q1": 3,
+  "jeeadv-2024-p1-phy-q2": 4,
+  "jeeadv-2024-p1-phy-q3": 4,
+  "jeeadv-2024-p1-phy-q4": 4,
+  "jeeadv-2024-p1-phy-q5": 6,
+  "jeeadv-2024-p1-phy-q6": 8,
+  "jeeadv-2024-p1-phy-q7": 8,
+  "jeeadv-2024-p1-phy-q8": 10,
+  "jeeadv-2024-p1-phy-q9": 10,
+  "jeeadv-2024-p1-phy-q10": 10,
+  "jeeadv-2024-p1-phy-q11": 10,
+  "jeeadv-2024-p1-phy-q12": 10,
+  "jeeadv-2024-p1-phy-q13": 10,
+  "jeeadv-2024-p1-phy-q14": 15,
+  "jeeadv-2024-p1-phy-q15": 15,
+  "jeeadv-2024-p1-phy-q16": 15,
+  "jeeadv-2024-p1-phy-q17": 15
+ }
+}

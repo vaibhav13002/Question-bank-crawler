@@ -1,0 +1,29 @@
+{
+ "notes": {
+  "jeeadv-2025-p2-phy-q4": "Official key: marks to all. Resonance's answer: Bonus or B.",
+  "jeeadv-2025-p2-phy-q7": "Resonance's working is garbled in places; the solution is reproduced with the field values cleaned up. Only (A) is correct: in configuration I the field in region 4 is zero, the potential difference between the end sheets is 3 V (not 5 V), and in configuration II the field in region 3 is sigma0/(2 epsilon0) and the potential difference is 0.5 V.",
+  "jeeadv-2025-p2-phy-q9": "Official answer range 1.65 to 1.67 (5/3). Resonance prints 6.67 on its answer line, but its own working gives 5/3.",
+  "jeeadv-2025-p2-phy-q10": "Official answer range 11.7 to 11.9.",
+  "jeeadv-2025-p2-phy-q12": "Official answer range 2.3 to 2.4.",
+  "jeeadv-2025-p2-phy-q15": "Official answer range 167 to 171.",
+  "jeeadv-2025-p2-phy-q16": "Official answer range 26 to 33."
+ },
+ "pages": {
+  "jeeadv-2025-p2-phy-q1": 2,
+  "jeeadv-2025-p2-phy-q2": 3,
+  "jeeadv-2025-p2-phy-q3": 4,
+  "jeeadv-2025-p2-phy-q4": 5,
+  "jeeadv-2025-p2-phy-q5": 6,
+  "jeeadv-2025-p2-phy-q6": 7,
+  "jeeadv-2025-p2-phy-q7": 8,
+  "jeeadv-2025-p2-phy-q8": 9,
+  "jeeadv-2025-p2-phy-q9": 11,
+  "jeeadv-2025-p2-phy-q10": 11,
+  "jeeadv-2025-p2-phy-q11": 12,
+  "jeeadv-2025-p2-phy-q12": 13,
+  "jeeadv-2025-p2-phy-q13": 13,
+  "jeeadv-2025-p2-phy-q14": 14,
+  "jeeadv-2025-p2-phy-q15": 15,
+  "jeeadv-2025-p2-phy-q16": 16
+ }
+}
