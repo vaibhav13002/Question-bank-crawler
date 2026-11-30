@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-258 flagged: 238 NEEDS_REVIEW, 0 DROPPED, 20 BONUS
+259 flagged: 239 NEEDS_REVIEW, 0 DROPPED, 20 BONUS
 
-## NEEDS_REVIEW (238)
+## NEEDS_REVIEW (239)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -250,6 +250,7 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 18 Mar 2021 Shift 2 | Physics | [30](../transcribed/jeemain/2021/2021-03-18-s2-phy/preview.md) | 13 | Work, Energy and Power | The PDF restarts the numerical-value section at 1; it is numbered 21-30 here (printed number 10). The working writes \(100 \times x^2\) for \(\frac{1}{2}kx^2\), which does not match k = 10 N/m (that gives \(x = \sqrt{40} \approx 6.3\) m compression); the printed answer 6 follows only from the printed working. |
 | 18 Mar 2021 Shift 2 | Chemistry | [23](../transcribed/jeemain/2021/2021-03-18-s2-che/preview.md) | 8 | The p-Block Elements | The source prints "NTA answer is (1), Reso answer is (19)". NTA's key (1) is kept; the solution given works out 19. (key: NTA answer as quoted by Resonance (Resonance's own answer: 19)) |
 | 18 Mar 2021 Shift 2 | Chemistry | [27](../transcribed/jeemain/2021/2021-03-18-s2-che/preview.md) | 9 | Solutions | The question gives a boiling point of 100.25°C (elevation 0.25 K), but the solution works with an elevation of 0.52 K, which does not match the data as printed. The key (100) follows the solution. |
+| 20 Jul 2021 Shift 1 | Chemistry | [21](../transcribed/jeemain/2021/2021-07-20-s1-che/preview.md) | 8 | Coordination Compounds | The source notes: "Answer given by NTA (2) but Reso answer should be (1.73). Since nearest integer not mentioned in the question." NTA's answer, 2, is used. The source restarts the numbering in Section B at 1; this is Section B question 1, numbered 21 here so that it does not share a number with a Section A question. (key: NTA answer as quoted by Resonance (Resonance's own answer: 1.73)) |
 
 ## BONUS (20)
 

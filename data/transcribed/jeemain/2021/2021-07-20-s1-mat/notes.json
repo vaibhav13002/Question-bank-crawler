@@ -1,0 +1,42 @@
+{
+ "notes": {
+  "jeemain-2021-07-20-s1-mat-q3": "The printed working has a slip: the term after \\(x^{255}\\) in the series should be \\(x^{258}\\), not \\(x^{256}\\); the coefficient \\({}^{100}C_{85} = {}^{100}C_{15}\\) is correct.",
+  "jeemain-2021-07-20-s1-mat-q6": "The question prints \"The the function\" (typo for \"Then the function\"); kept as printed.",
+  "jeemain-2021-07-20-s1-mat-q12": "The question prints the domain as \\((-\\infty, a) \\cup [b, c] \\cup [4, \\infty)\\), but the working (and the Hindi version, which has \\([b, c)\\)) gives \\([-2, 3)\\); the working also writes \\((4, \\infty)\\) for the last interval. The answer is unaffected.",
+  "jeemain-2021-07-20-s1-mat-q25": "The printed working writes the exponent as 20 in its last line instead of 120; the answer 21 is correct.",
+  "jeemain-2021-07-20-s1-mat-q28": "The printed working's middle steps contain small slips in the bracketing and in the term \\(\\sqrt{5 - x^2}\\) (the factor \\(x\\) is missing); the final values and the answer 1.25 are correct.",
+  "jeemain-2021-07-20-s1-mat-q29": "The solution printed in the PDF for this question is a repeat of the working of Q10 (the determinant question) and does not belong here, so no solution is given. The answer 34 is as printed and checks: the focus is (-16, 0), so \\(c = 16m\\), tangency to the circle gives \\(m^2 = \\frac{1}{8}\\), and \\(4\\sqrt{2}(m + c) = 34\\)."
+ },
+ "pages": {
+  "jeemain-2021-07-20-s1-mat-q1": 2,
+  "jeemain-2021-07-20-s1-mat-q2": 3,
+  "jeemain-2021-07-20-s1-mat-q3": 4,
+  "jeemain-2021-07-20-s1-mat-q4": 4,
+  "jeemain-2021-07-20-s1-mat-q5": 4,
+  "jeemain-2021-07-20-s1-mat-q6": 6,
+  "jeemain-2021-07-20-s1-mat-q7": 7,
+  "jeemain-2021-07-20-s1-mat-q8": 7,
+  "jeemain-2021-07-20-s1-mat-q9": 8,
+  "jeemain-2021-07-20-s1-mat-q10": 8,
+  "jeemain-2021-07-20-s1-mat-q11": 9,
+  "jeemain-2021-07-20-s1-mat-q12": 9,
+  "jeemain-2021-07-20-s1-mat-q13": 10,
+  "jeemain-2021-07-20-s1-mat-q14": 10,
+  "jeemain-2021-07-20-s1-mat-q15": 11,
+  "jeemain-2021-07-20-s1-mat-q16": 12,
+  "jeemain-2021-07-20-s1-mat-q17": 12,
+  "jeemain-2021-07-20-s1-mat-q18": 13,
+  "jeemain-2021-07-20-s1-mat-q19": 13,
+  "jeemain-2021-07-20-s1-mat-q20": 14,
+  "jeemain-2021-07-20-s1-mat-q21": 15,
+  "jeemain-2021-07-20-s1-mat-q22": 15,
+  "jeemain-2021-07-20-s1-mat-q23": 16,
+  "jeemain-2021-07-20-s1-mat-q24": 16,
+  "jeemain-2021-07-20-s1-mat-q25": 17,
+  "jeemain-2021-07-20-s1-mat-q26": 17,
+  "jeemain-2021-07-20-s1-mat-q27": 18,
+  "jeemain-2021-07-20-s1-mat-q28": 19,
+  "jeemain-2021-07-20-s1-mat-q29": 20,
+  "jeemain-2021-07-20-s1-mat-q30": 20
+ }
+}
