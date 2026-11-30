@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-240 flagged: 221 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
+246 flagged: 227 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
 
-## NEEDS_REVIEW (221)
+## NEEDS_REVIEW (227)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -233,6 +233,12 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 26 Feb 2021 Shift 1 | Chemistry | [26](../transcribed/jeemain/2021/2021-02-26-s1-che/preview.md) | 9 | Solutions | The source prints "Reso answer is 2382 but NTA answer is 12"; its working gives 2382 (and is garbled: it calls the lowering of vapour pressure 23.82 mm of Hg). NTA's answer, 12, is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: 2382)) |
 | 26 Feb 2021 Shift 1 | Chemistry | [28](../transcribed/jeemain/2021/2021-02-26-s1-che/preview.md) | 10 | Equilibrium | The source prints "Ans. (73)" and "Reso answer is 73 but NTA answer is 74"; its working gives 72.7, rounded to 73. NTA's answer, 74, is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: 73)) |
 | 26 Feb 2021 Shift 2 | Chemistry | [15](../transcribed/jeemain/2021/2021-02-26-s2-che/preview.md) | 7 | Practical Chemistry | The question's answer key is option (2) (alcohol, phenol), but the printed solution says CHCl3/KOH identifies primary amines, which is option (3) (alcohol, amine). The question and its solution disagree. |
+| 16 Mar 2021 Shift 1 | Chemistry | [24](../transcribed/jeemain/2021/2021-03-16-s1-che/preview.md) | 9 | Chemical Kinetics | The question asks for the value in units of \(\times 10^{-1}\), but the solution works out \(K_2 = 10 \times 10^{-5}\ \mathrm{s^{-1}}\) (= \(10^{-4}\ \mathrm{s^{-1}}\)) and gives the answer 10. The printed unit \(10^{-1}\) does not match the working (the original question probably reads \(\times 10^{-5}\)). The printed question and answer are kept. |
+| 16 Mar 2021 Shift 1 | Chemistry | [29](../transcribed/jeemain/2021/2021-03-16-s1-che/preview.md) | 10 | Solutions | The question calls the 6.50 value a "molar" solution and asks for the molarity, but the solution treats 6.50 as the molality (it finds the molarity 9 from the molality 6.50). As printed the question is inconsistent with its own answer (the original most likely says 6.50 molal). |
+| 16 Mar 2021 Shift 2 | Physics | [5](../transcribed/jeemain/2021/2021-03-16-s2-phy/preview.md) | 4 | Nuclei | The printed answer is (2) 357 Ci, but the working gives 366 Ci, which is not one of the options (357 Ci is the nearest). |
+| 16 Mar 2021 Shift 2 | Physics | [11](../transcribed/jeemain/2021/2021-03-16-s2-phy/preview.md) | 7 | Mechanical Properties of Fluids | The answer line is blank in the PDF. The working shows laminar flow (Re = 2290) becoming turbulent (Re = 6111), which best fits option (3), so (3) is entered here; the source does not say which option it intended. |
+| 16 Mar 2021 Shift 2 | Physics | [15](../transcribed/jeemain/2021/2021-03-16-s2-phy/preview.md) | 9 | Motion in a Plane | The answer line is blank in the PDF and the working says none of the options matches. |
+| 16 Mar 2021 Shift 2 | Physics | [29](../transcribed/jeemain/2021/2021-03-16-s2-phy/preview.md) | 17 | Thermodynamics | The PDF restarts the numerical-value section at 1; it is numbered 21-30 here (printed number 9). The printed answer is 113, but the working gives the sink temperature as &minus;113 &deg;C, so the correct answer is probably &minus;113. |
 
 ## BONUS (19)
 

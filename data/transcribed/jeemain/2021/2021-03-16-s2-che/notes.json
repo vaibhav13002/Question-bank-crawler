@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2021-03-16-s2-che-q22": "The source's list for \\(\\ell = 4\\) omits \\(m = -1\\) (a typing slip in the working); the answer 3 (one orbital each for \\(\\ell = 2, 3, 4\\)) is unaffected.",
+  "jeemain-2021-03-16-s2-che-q27": "The question asks for the work done by the gas, but the source's working gives \\(-2217.92\\) J (work done on the system, the sign of the IUPAC convention) and its answer key prints 2218 (the magnitude)."
+ },
+ "pages": {
+  "jeemain-2021-03-16-s2-che-q1": 2,
+  "jeemain-2021-03-16-s2-che-q2": 2,
+  "jeemain-2021-03-16-s2-che-q3": 2,
+  "jeemain-2021-03-16-s2-che-q4": 2,
+  "jeemain-2021-03-16-s2-che-q5": 3,
+  "jeemain-2021-03-16-s2-che-q6": 3,
+  "jeemain-2021-03-16-s2-che-q7": 3,
+  "jeemain-2021-03-16-s2-che-q8": 3,
+  "jeemain-2021-03-16-s2-che-q9": 4,
+  "jeemain-2021-03-16-s2-che-q10": 4,
+  "jeemain-2021-03-16-s2-che-q11": 4,
+  "jeemain-2021-03-16-s2-che-q12": 5,
+  "jeemain-2021-03-16-s2-che-q13": 5,
+  "jeemain-2021-03-16-s2-che-q14": 5,
+  "jeemain-2021-03-16-s2-che-q15": 5,
+  "jeemain-2021-03-16-s2-che-q16": 6,
+  "jeemain-2021-03-16-s2-che-q17": 6,
+  "jeemain-2021-03-16-s2-che-q18": 6,
+  "jeemain-2021-03-16-s2-che-q19": 6,
+  "jeemain-2021-03-16-s2-che-q20": 6,
+  "jeemain-2021-03-16-s2-che-q21": 7,
+  "jeemain-2021-03-16-s2-che-q22": 7,
+  "jeemain-2021-03-16-s2-che-q23": 7,
+  "jeemain-2021-03-16-s2-che-q24": 8,
+  "jeemain-2021-03-16-s2-che-q25": 8,
+  "jeemain-2021-03-16-s2-che-q26": 8,
+  "jeemain-2021-03-16-s2-che-q27": 9,
+  "jeemain-2021-03-16-s2-che-q28": 9,
+  "jeemain-2021-03-16-s2-che-q29": 9,
+  "jeemain-2021-03-16-s2-che-q30": 9
+ }
+}
