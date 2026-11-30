@@ -1,0 +1,27 @@
+{
+ "notes": {
+  "jeeadv-2013-p2-che-q39": "Resonance's own working gives -0.36 V for R, but only -0.18 V is listed; R still matches option 1 (-0.18 V) because it is the nearest value and the official key is D."
+ },
+ "pages": {
+  "jeeadv-2013-p2-che-q21": 16,
+  "jeeadv-2013-p2-che-q22": 16,
+  "jeeadv-2013-p2-che-q23": 17,
+  "jeeadv-2013-p2-che-q24": 17,
+  "jeeadv-2013-p2-che-q25": 18,
+  "jeeadv-2013-p2-che-q26": 18,
+  "jeeadv-2013-p2-che-q27": 19,
+  "jeeadv-2013-p2-che-q28": 20,
+  "jeeadv-2013-p2-che-q29": 21,
+  "jeeadv-2013-p2-che-q30": 21,
+  "jeeadv-2013-p2-che-q31": 22,
+  "jeeadv-2013-p2-che-q32": 22,
+  "jeeadv-2013-p2-che-q33": 23,
+  "jeeadv-2013-p2-che-q34": 23,
+  "jeeadv-2013-p2-che-q35": 24,
+  "jeeadv-2013-p2-che-q36": 25,
+  "jeeadv-2013-p2-che-q37": 26,
+  "jeeadv-2013-p2-che-q38": 27,
+  "jeeadv-2013-p2-che-q39": 28,
+  "jeeadv-2013-p2-che-q40": 29
+ }
+}
