@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2020-09-02-s1-phy-q6": "Option (1) is printed as \"2.87\" with no unit; kept as printed.",
+  "jeemain-2020-09-02-s1-phy-q7": "Resonance's answer is (2), 5/2 V and 8 V, but its own working gives the minimum amplitude as 2 V, which is not 5/2 V and matches no option.",
+  "jeemain-2020-09-02-s1-phy-q11": "The question gives the parabola as y = Cx^2, but Resonance's working starts from y = 4cx^2 and reaches option (4). With y = Cx^2 as printed, the same working would give option (1), so the question and its answer disagree.",
+  "jeemain-2020-09-02-s1-phy-q14": "The working leaves out the factor 10^6 of MeV and ends with the unit W instead of MW; kept as printed. The answer (2), 60 MW, is the option that matches.",
+  "jeemain-2020-09-02-s1-phy-q20": "NTA's answer is (1), inverted, real and magnified, but Resonance's own answer is (3), inverted, real and unmagnified, and its ray diagram shows an image smaller than the object.",
+  "jeemain-2020-09-02-s1-phy-q21": "NTA's answer is 36, but Resonance's own working gives 4 and says so in a note at the end of the solution.",
+  "jeemain-2020-09-02-s1-phy-q23": "The working is printed in this loose form (\"ΔV = 5/2 nR\" with R written as 3, then a different number string); kept as printed. The final answer 46 kJ is as printed."
+ },
+ "pages": {
+  "jeemain-2020-09-02-s1-phy-q1": 3,
+  "jeemain-2020-09-02-s1-phy-q2": 3,
+  "jeemain-2020-09-02-s1-phy-q3": 4,
+  "jeemain-2020-09-02-s1-phy-q4": 4,
+  "jeemain-2020-09-02-s1-phy-q5": 5,
+  "jeemain-2020-09-02-s1-phy-q6": 5,
+  "jeemain-2020-09-02-s1-phy-q7": 5,
+  "jeemain-2020-09-02-s1-phy-q8": 5,
+  "jeemain-2020-09-02-s1-phy-q9": 6,
+  "jeemain-2020-09-02-s1-phy-q10": 6,
+  "jeemain-2020-09-02-s1-phy-q11": 7,
+  "jeemain-2020-09-02-s1-phy-q12": 8,
+  "jeemain-2020-09-02-s1-phy-q13": 8,
+  "jeemain-2020-09-02-s1-phy-q14": 9,
+  "jeemain-2020-09-02-s1-phy-q15": 9,
+  "jeemain-2020-09-02-s1-phy-q16": 9,
+  "jeemain-2020-09-02-s1-phy-q17": 10,
+  "jeemain-2020-09-02-s1-phy-q18": 10,
+  "jeemain-2020-09-02-s1-phy-q19": 10,
+  "jeemain-2020-09-02-s1-phy-q20": 11,
+  "jeemain-2020-09-02-s1-phy-q21": 11,
+  "jeemain-2020-09-02-s1-phy-q22": 12,
+  "jeemain-2020-09-02-s1-phy-q23": 12,
+  "jeemain-2020-09-02-s1-phy-q24": 13,
+  "jeemain-2020-09-02-s1-phy-q25": 13
+ }
+}

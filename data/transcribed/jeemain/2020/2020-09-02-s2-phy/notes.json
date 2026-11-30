@@ -1,0 +1,34 @@
+{
+ "notes": {
+  "jeemain-2020-09-02-s2-phy-q10": "The source's last line says 'option (i) is the Answer', but its answer key and its truth table (X = 0, 0, 1, 0 for the inputs in the order asked) both give option (4).",
+  "jeemain-2020-09-02-s2-phy-q17": "The working prints the factor as \\(10^{-4}\\); it should be \\(10^{4}\\) to give 9.7 x 10^-28 kg. The answer is unaffected.",
+  "jeemain-2020-09-02-s2-phy-q19": "The printed working has '20 + C' where it should be '10 + C'; the value C = 15 uF is correct."
+ },
+ "pages": {
+  "jeemain-2020-09-02-s2-phy-q1": 3,
+  "jeemain-2020-09-02-s2-phy-q2": 3,
+  "jeemain-2020-09-02-s2-phy-q3": 3,
+  "jeemain-2020-09-02-s2-phy-q4": 4,
+  "jeemain-2020-09-02-s2-phy-q5": 4,
+  "jeemain-2020-09-02-s2-phy-q6": 5,
+  "jeemain-2020-09-02-s2-phy-q7": 5,
+  "jeemain-2020-09-02-s2-phy-q8": 5,
+  "jeemain-2020-09-02-s2-phy-q9": 6,
+  "jeemain-2020-09-02-s2-phy-q10": 7,
+  "jeemain-2020-09-02-s2-phy-q11": 7,
+  "jeemain-2020-09-02-s2-phy-q12": 8,
+  "jeemain-2020-09-02-s2-phy-q13": 8,
+  "jeemain-2020-09-02-s2-phy-q14": 9,
+  "jeemain-2020-09-02-s2-phy-q15": 9,
+  "jeemain-2020-09-02-s2-phy-q16": 10,
+  "jeemain-2020-09-02-s2-phy-q17": 10,
+  "jeemain-2020-09-02-s2-phy-q18": 10,
+  "jeemain-2020-09-02-s2-phy-q19": 11,
+  "jeemain-2020-09-02-s2-phy-q20": 11,
+  "jeemain-2020-09-02-s2-phy-q21": 12,
+  "jeemain-2020-09-02-s2-phy-q22": 12,
+  "jeemain-2020-09-02-s2-phy-q23": 13,
+  "jeemain-2020-09-02-s2-phy-q24": 13,
+  "jeemain-2020-09-02-s2-phy-q25": 13
+ }
+}

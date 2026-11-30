@@ -1,0 +1,33 @@
+{
+ "notes": {
+  "jeemain-2020-09-02-s2-che-q7": "Resonance prints \"Reso Answer 4 Given NTA Answer 2\". NTA's answer, option 2, is used. Resonance's own working (dipole-dipole is 1/r^3, option 4) differs from NTA's (1/r^2).",
+  "jeemain-2020-09-02-s2-che-q23": "The source's working writes the reaction as C2H5OH + O2 -> 2O2 + 3H2O and uses Delta n_g = +1 (1 x 2 x 300). The reaction is C2H5OH + 3O2 -> 2CO2 + 3H2O, so Delta n_g = -1; the working is written with the corrected values and the answer, -326400, is the same as printed."
+ },
+ "pages": {
+  "jeemain-2020-09-02-s2-che-q1": 3,
+  "jeemain-2020-09-02-s2-che-q2": 3,
+  "jeemain-2020-09-02-s2-che-q3": 3,
+  "jeemain-2020-09-02-s2-che-q4": 3,
+  "jeemain-2020-09-02-s2-che-q5": 4,
+  "jeemain-2020-09-02-s2-che-q6": 4,
+  "jeemain-2020-09-02-s2-che-q7": 5,
+  "jeemain-2020-09-02-s2-che-q8": 6,
+  "jeemain-2020-09-02-s2-che-q9": 6,
+  "jeemain-2020-09-02-s2-che-q10": 6,
+  "jeemain-2020-09-02-s2-che-q11": 7,
+  "jeemain-2020-09-02-s2-che-q12": 7,
+  "jeemain-2020-09-02-s2-che-q13": 7,
+  "jeemain-2020-09-02-s2-che-q14": 8,
+  "jeemain-2020-09-02-s2-che-q15": 8,
+  "jeemain-2020-09-02-s2-che-q16": 8,
+  "jeemain-2020-09-02-s2-che-q17": 8,
+  "jeemain-2020-09-02-s2-che-q18": 9,
+  "jeemain-2020-09-02-s2-che-q19": 9,
+  "jeemain-2020-09-02-s2-che-q20": 9,
+  "jeemain-2020-09-02-s2-che-q21": 10,
+  "jeemain-2020-09-02-s2-che-q22": 10,
+  "jeemain-2020-09-02-s2-che-q23": 11,
+  "jeemain-2020-09-02-s2-che-q24": 11,
+  "jeemain-2020-09-02-s2-che-q25": 11
+ }
+}

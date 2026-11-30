@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-333 flagged: 304 NEEDS_REVIEW, 0 DROPPED, 29 BONUS
+340 flagged: 311 NEEDS_REVIEW, 0 DROPPED, 29 BONUS
 
-## NEEDS_REVIEW (304)
+## NEEDS_REVIEW (311)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -316,6 +316,13 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 9 Jan 2020 Shift 2 | Physics | [22](../transcribed/jeemain/2020/2020-01-09-s2-phy/preview.md) | 10 | Thermodynamics | Career Point's answer is [1819], but it also quotes the NTA answer as 1818. NTA's answer, 1818, is entered. The working ends at 1819 K (600 x 16^0.4 is about 1818.9). (key: NTA answer as quoted by Career Point (Career Point's own answer: 1819)) |
 | 9 Jan 2020 Shift 2 | Physics | [24](../transcribed/jeemain/2020/2020-01-09-s2-phy/preview.md) | 11 | Semiconductor Electronics: Materials, Devices and Simple Circuits | Career Point's answer is [40.00], but it also quotes the NTA answer as 12.00. NTA's answer, 12, is entered. Career Point's working (total current 10^-2 A times 4 V) gives 40 mW. (key: NTA answer as quoted by Career Point (Career Point's own answer: 40.00)) |
 | 9 Jan 2020 Shift 2 | Physics | [25](../transcribed/jeemain/2020/2020-01-09-s2-phy/preview.md) | 12 | Electric Charges and Fields | Career Point's answer is [-48] (its working gives phi_I - phi_II = 0 - 48 = -48), but it also quotes the NTA answer as 48. NTA's answer, 48, is entered. (key: NTA answer as quoted by Career Point (Career Point's own answer: -48)) |
+| 2 Sep 2020 Shift 1 | Physics | [7](../transcribed/jeemain/2020/2020-09-02-s1-phy/preview.md) | 5 | Electromagnetic Waves | Resonance's answer is (2), 5/2 V and 8 V, but its own working gives the minimum amplitude as 2 V, which is not 5/2 V and matches no option. |
+| 2 Sep 2020 Shift 1 | Physics | [11](../transcribed/jeemain/2020/2020-09-02-s1-phy/preview.md) | 7 | Laws of Motion | The question gives the parabola as y = Cx^2, but Resonance's working starts from y = 4cx^2 and reaches option (4). With y = Cx^2 as printed, the same working would give option (1), so the question and its answer disagree. |
+| 2 Sep 2020 Shift 1 | Physics | [20](../transcribed/jeemain/2020/2020-09-02-s1-phy/preview.md) | 11 | Ray Optics and Optical Instruments | NTA's answer is (1), inverted, real and magnified, but Resonance's own answer is (3), inverted, real and unmagnified, and its ray diagram shows an image smaller than the object. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 3)) |
+| 2 Sep 2020 Shift 1 | Physics | [21](../transcribed/jeemain/2020/2020-09-02-s1-phy/preview.md) | 11 | Electrostatic Potential and Capacitance | NTA's answer is 36, but Resonance's own working gives 4 and says so in a note at the end of the solution. (key: NTA answer as quoted by Resonance (Resonance's own answer: 4)) |
+| 2 Sep 2020 Shift 1 | Chemistry | [7](../transcribed/jeemain/2020/2020-09-02-s1-che/preview.md) | 4 | Haloalkanes and Haloarenes | The printed solution is only a scheme showing SN1 with rearrangement to a tertiary carbocation and the alcohol; it does not explain retention of configuration, and the question asks which compound shows retention. The printed answer is option (1). |
+| 2 Sep 2020 Shift 1 | Chemistry | [21](../transcribed/jeemain/2020/2020-09-02-s1-che/preview.md) | 9 | Surface Chemistry | Resonance prints its own answer 48 (from its solution, 3 x 4^2) and adds "NTA answer is given 6". NTA's answer, 6, is used as the key; the solution printed here works out to 48. (key: NTA answer as quoted by Resonance (Resonance's own answer: 48)) |
+| 2 Sep 2020 Shift 2 | Chemistry | [7](../transcribed/jeemain/2020/2020-09-02-s2-che/preview.md) | 5 | Chemical Bonding and Molecular Structure | Resonance prints "Reso Answer 4 Given NTA Answer 2". NTA's answer, option 2, is used. Resonance's own working (dipole-dipole is 1/r^3, option 4) differs from NTA's (1/r^2). (key: NTA answer as quoted by Resonance (Resonance's own answer: option 4)) |
 
 ## BONUS (29)
 

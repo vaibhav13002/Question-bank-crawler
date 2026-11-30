@@ -1,0 +1,35 @@
+{
+ "notes": {
+  "jeemain-2020-09-02-s1-che-q6": "The solution lists the reactions in a different order from the options (its (1) is Pb(NO3)2, its (3) is (NH4)2Cr2O7), but the answer, Pb(NO3)2, is the option (3) of the question.",
+  "jeemain-2020-09-02-s1-che-q7": "The printed solution is only a scheme showing SN1 with rearrangement to a tertiary carbocation and the alcohol; it does not explain retention of configuration, and the question asks which compound shows retention. The printed answer is option (1).",
+  "jeemain-2020-09-02-s1-che-q20": "The solution works out the three acetylation counts from the open-chain structure (4, 5 and 6 moles of acetic anhydride) in an oxidation, direct and hydrogenation scheme; the printed answer is option (3), 4, 6 and 5.",
+  "jeemain-2020-09-02-s1-che-q21": "Resonance prints its own answer 48 (from its solution, 3 x 4^2) and adds \"NTA answer is given 6\". NTA's answer, 6, is used as the key; the solution printed here works out to 48."
+ },
+ "pages": {
+  "jeemain-2020-09-02-s1-che-q1": 3,
+  "jeemain-2020-09-02-s1-che-q2": 3,
+  "jeemain-2020-09-02-s1-che-q3": 3,
+  "jeemain-2020-09-02-s1-che-q4": 4,
+  "jeemain-2020-09-02-s1-che-q5": 4,
+  "jeemain-2020-09-02-s1-che-q6": 4,
+  "jeemain-2020-09-02-s1-che-q7": 4,
+  "jeemain-2020-09-02-s1-che-q8": 5,
+  "jeemain-2020-09-02-s1-che-q9": 5,
+  "jeemain-2020-09-02-s1-che-q10": 5,
+  "jeemain-2020-09-02-s1-che-q11": 6,
+  "jeemain-2020-09-02-s1-che-q12": 6,
+  "jeemain-2020-09-02-s1-che-q13": 6,
+  "jeemain-2020-09-02-s1-che-q14": 7,
+  "jeemain-2020-09-02-s1-che-q15": 7,
+  "jeemain-2020-09-02-s1-che-q16": 7,
+  "jeemain-2020-09-02-s1-che-q17": 7,
+  "jeemain-2020-09-02-s1-che-q18": 7,
+  "jeemain-2020-09-02-s1-che-q19": 8,
+  "jeemain-2020-09-02-s1-che-q20": 8,
+  "jeemain-2020-09-02-s1-che-q21": 9,
+  "jeemain-2020-09-02-s1-che-q22": 10,
+  "jeemain-2020-09-02-s1-che-q23": 10,
+  "jeemain-2020-09-02-s1-che-q24": 10,
+  "jeemain-2020-09-02-s1-che-q25": 11
+ }
+}
