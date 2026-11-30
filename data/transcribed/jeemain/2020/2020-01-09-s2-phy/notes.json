@@ -1,0 +1,36 @@
+{
+ "notes": {
+  "jeemain-2020-01-09-s2-phy-q1": "The PDF gives the answer as [Bonus] (NTA answer key is option 1) and its solution says no option is matching. Option A, NTA's answer, is entered.",
+  "jeemain-2020-01-09-s2-phy-q6": "Career Point's answer is [3] 1.83, but it also quotes the NTA answer key as option (4) 3.67. NTA's answer, option D, is entered. The working gives 1.089, which Career Point calls 'closest to 1.83'.",
+  "jeemain-2020-01-09-s2-phy-q22": "Career Point's answer is [1819], but it also quotes the NTA answer as 1818. NTA's answer, 1818, is entered. The working ends at 1819 K (600 x 16^0.4 is about 1818.9).",
+  "jeemain-2020-01-09-s2-phy-q24": "Career Point's answer is [40.00], but it also quotes the NTA answer as 12.00. NTA's answer, 12, is entered. Career Point's working (total current 10^-2 A times 4 V) gives 40 mW.",
+  "jeemain-2020-01-09-s2-phy-q25": "Career Point's answer is [-48] (its working gives phi_I - phi_II = 0 - 48 = -48), but it also quotes the NTA answer as 48. NTA's answer, 48, is entered."
+ },
+ "pages": {
+  "jeemain-2020-01-09-s2-phy-q1": 1,
+  "jeemain-2020-01-09-s2-phy-q2": 1,
+  "jeemain-2020-01-09-s2-phy-q3": 2,
+  "jeemain-2020-01-09-s2-phy-q4": 2,
+  "jeemain-2020-01-09-s2-phy-q5": 3,
+  "jeemain-2020-01-09-s2-phy-q6": 3,
+  "jeemain-2020-01-09-s2-phy-q7": 4,
+  "jeemain-2020-01-09-s2-phy-q8": 4,
+  "jeemain-2020-01-09-s2-phy-q9": 5,
+  "jeemain-2020-01-09-s2-phy-q10": 5,
+  "jeemain-2020-01-09-s2-phy-q11": 5,
+  "jeemain-2020-01-09-s2-phy-q12": 6,
+  "jeemain-2020-01-09-s2-phy-q13": 6,
+  "jeemain-2020-01-09-s2-phy-q14": 7,
+  "jeemain-2020-01-09-s2-phy-q15": 7,
+  "jeemain-2020-01-09-s2-phy-q16": 8,
+  "jeemain-2020-01-09-s2-phy-q17": 8,
+  "jeemain-2020-01-09-s2-phy-q18": 9,
+  "jeemain-2020-01-09-s2-phy-q19": 9,
+  "jeemain-2020-01-09-s2-phy-q20": 10,
+  "jeemain-2020-01-09-s2-phy-q21": 10,
+  "jeemain-2020-01-09-s2-phy-q22": 10,
+  "jeemain-2020-01-09-s2-phy-q23": 11,
+  "jeemain-2020-01-09-s2-phy-q24": 11,
+  "jeemain-2020-01-09-s2-phy-q25": 12
+ }
+}

@@ -1,0 +1,683 @@
+# 9 Jan 2020 Shift 2 · Physics
+
+25 questions, 5 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-01-09-s2/careerpoint_que_1733310706.pdf`
+
+
+---
+
+## Q1 · Units and Measurement · BONUS · PDF page 1
+
+For the four sets of three measured physical quantities as given below. Which of the following options is correct ?
+
+(i) $A_1 = 24.36,\ B_1 = 0.0724,\ C_1 = 256.2$
+
+(ii) $A_2 = 24.44,\ B_2 = 16.082,\ C_2 = 240.2$
+
+(iii) $A_3 = 25.2,\ B_3 = 19.2812,\ C_3 = 236.183$
+
+(iv) $A_4 = 25,\ B_4 = 236.191,\ C_4 = 19.5$
+
+- **(A)** $A_4 + B_4 + C_4 \lt A_1 + B_1 + C_1 = A_2 + B_2 + C_2 = A_3 + B_3 + C_3$ ✅
+- **(B)** $A_1 + B_1 + C_1 = A_2 + B_2 + C_2 = A_3 + B_3 + C_3 = A_4 + B_4 + C_4$
+- **(C)** $A_1 + B_1 + C_1 \lt A_3 + B_3 + C_3 \lt A_2 + B_2 + C_2 \lt A_4 + B_4 + C_4$
+- **(D)** $A_4 + B_4 + C_4 \lt A_1 + B_1 + C_1 \lt A_3 + B_3 + C_3 \lt A_2 + B_2 + C_2$
+
+**Answer:** A
+
+> ⚠️ The PDF gives the answer as [Bonus] (NTA answer key is option 1) and its solution says no option is matching. Option A, NTA's answer, is entered.
+
+**Solution:**
+
+No option is matching.
+
+
+---
+
+## Q2 · Moving Charges and Magnetism · OK · PDF page 1
+
+An electron gun is placed inside a long solenoid of radius R on its axis. The solenoid has n turns/length and carries a current I. The electron gun shoots an electron along the radius of the solenoid with speed v. If the electron does not hit the surface of the solenoid, maximum possible value of v is (all symbols have their standard meaning)
+
+<img src="images/jeemain-2020-01-09-s2-phy-q2/1.png" alt="a long solenoid of radius R with its axis along y and the magnetic field lines drawn along the axis; a small electron gun sits on the axis; x, y, z axes are marked beside it">
+
+- **(A)** $\frac{e\mu_0 nIR}{4m}$
+- **(B)** $\frac{e\mu_0 nIR}{2m}$ ✅
+- **(C)** $\frac{e\mu_0 nIR}{m}$
+- **(D)** $\frac{2e\mu_0 nIR}{m}$
+
+**Answer:** B
+
+**Solution:**
+
+$\frac{R}{2} = \frac{mV}{qB}$
+
+$\Rightarrow \frac{R}{2} = \frac{mV}{q\mu_0 nI}$
+
+$\Rightarrow V = \frac{e\mu_0 nIR}{2m}$
+
+
+---
+
+## Q3 · Laws of Motion · OK · PDF page 2
+
+A spring mass system (mass m, spring constant k and natural length $\ell$) rests in equilibrium on a horizontal disc. The free end of the spring is fixed at the centre of the disc. If the disc together with spring mass system, rotated about it's axis with an angular velocity $\omega$, $(k \gt m\omega^2)$ the relative change in the length of the spring is best given by the option -
+
+- **(A)** $\frac{m\omega^2}{3k}$
+- **(B)** $\frac{2m\omega^2}{k}$
+- **(C)** $\frac{m\omega^2}{k}$ ✅
+- **(D)** $\sqrt{\frac{2}{3}}\left(\frac{m\omega^2}{k}\right)$
+
+**Answer:** C
+
+**Solution:**
+
+$m\omega^2(\ell + x) = kx$
+
+$\Rightarrow 1 + \frac{\ell}{x} = \frac{k}{m\omega^2}$
+
+$\Rightarrow \frac{\ell}{x} = \frac{k}{m\omega^2} - 1$
+
+As $\frac{k}{m\omega^2} \gg 1$
+
+$\therefore \frac{\ell}{x} = \frac{k}{m\omega^2}$
+
+$\Rightarrow \left[\frac{x}{\ell} = \frac{m\omega^2}{k}\right]$
+
+
+---
+
+## Q4 · Motion in a Plane · OK · PDF page 2
+
+A particle starts from the origin at t = 0 with an initial velocity of 3.0 $\hat{i}$ m/s and moves in the x-y plane with a constant acceleration $(6.0\hat{i} + 4.0\hat{j})\ \text{m/s}^2$. The x-coordinate of the particle at the instant when its y-coordinate is 32 m is D metres. The value of D is -
+
+- **(A)** 50
+- **(B)** 60 ✅
+- **(C)** 40
+- **(D)** 32
+
+**Answer:** B
+
+**Solution:**
+
+$\vec{u} = 3\hat{i}$
+
+$\vec{a} = 6\hat{i} + 4\hat{j}$
+
+$\vec{S} = \vec{u}t + \frac{1}{2}\vec{a}t^2$
+
+$x = 3t + \frac{1}{2} \times 6t^2 = 3t + 3t^2$ .... (1)
+
+$y = \frac{1}{2} \times 4 \times t^2 = 2t^2 = 32$ (Given)
+
+$\therefore t = 4$ sec .... (2)
+
+From (1) & (2) :
+
+$x = 3 \times 4 + 3 \times 4^2 = 12 + 48 = 60$ m
+
+
+---
+
+## Q5 · Semiconductor Electronics: Materials, Devices and Simple Circuits · OK · PDF page 3
+
+The current I in the network is :
+
+<img src="images/jeemain-2020-01-09-s2-phy-q5/1.png" alt="a circuit: a 9 V battery in series with a 5 ohm resistor feeds a bridge network; the bridge has 5 ohm and 10 ohm resistors in the upper-left and upper-right arms, a 5 ohm resistor in the middle, 10 ohm and 20 ohm in the lower arms, with a diode D in each of the upper-left and lower-right arms">
+
+- **(A)** 0.3 A ✅
+- **(B)** 0 A
+- **(C)** 0.6 A
+- **(D)** 0.2 A
+
+**Answer:** A
+
+**Solution:**
+
+Both the diodes are reverse-biased and hence they can be considered as open circuit.
+
+<img src="images/jeemain-2020-01-09-s2-phy-q5/2.png" alt="the equivalent circuit with the diodes removed: the 9 V battery and 5 ohm resistor in series with 10 ohm, 5 ohm and 10 ohm resistors connected one after another">
+
+$i = \frac{9}{30} = 0.3$ A
+
+
+---
+
+## Q6 · Kinetic Theory · NEEDS_REVIEW · PDF page 3
+
+Two gases-argon (atomic radius 0.07 nm, atomic weight 40) and xenon (atomic radius 0.1 nm, atomic weight 140) have the same number density and are at the same temperature. The ratio of their respective mean free times is closest to -
+
+- **(A)** 2.3
+- **(B)** 4.67
+- **(C)** 1.83
+- **(D)** 3.67 ✅
+
+**Answer:** D
+
+> ⚠️ Career Point's answer is [3] 1.83, but it also quotes the NTA answer key as option (4) 3.67. NTA's answer, option D, is entered. The working gives 1.089, which Career Point calls 'closest to 1.83'.
+
+**Solution:**
+
+Mean free time $= \frac{1}{\sqrt{2}\, n\pi V_{avg} d^2}$
+
+Where, $V_{arg} = \sqrt{\frac{8RT}{\pi M}}$
+
+$T \propto \frac{1}{V_{avg} d^2}$
+
+$\propto \sqrt{\frac{M}{d^2}}$
+
+$\frac{\tau_{Ar}}{\tau_{Xe}} = \sqrt{\frac{M_{Ar}}{M_{Xe}}} \cdot \frac{d_{Xe}^2}{d_{Ar}^2}$
+
+$= \sqrt{\frac{40}{140}} \times \left(\frac{0.10}{0.07}\right)^2$
+
+$= 0.534 \times 2.04 = 1.089$
+
+$= 1.089$
+
+Closest to 1.83
+
+
+---
+
+## Q7 · Dual Nature of Radiation and Matter · OK · PDF page 4
+
+An electron of mass m and magnitude of charge $|e|$ initially at rest gets accelerated by a constant electric field E. The rate of change of de-Broglie wavelength of this electron at time t ignoring relativistic effects is -
+
+- **(A)** $\frac{-h}{|e|Et^2}$ ✅
+- **(B)** $-\frac{h}{|e|E\sqrt{t}}$
+- **(C)** $\frac{|e|Et}{h}$
+- **(D)** $-\frac{h}{|e|Et}$
+
+**Answer:** A
+
+**Solution:**
+
+$F = |e|E$
+
+$a = \frac{F}{m} = \frac{|e|E}{m}$
+
+$V = at = \frac{|e|E}{m}t$
+
+$\lambda = \frac{h}{mV} = \frac{h}{|e|Et}$
+
+$\frac{d\lambda}{dt} = \frac{-h}{|e|Et^2}$
+
+
+---
+
+## Q8 · Semiconductor Electronics: Materials, Devices and Simple Circuits · OK · PDF page 4
+
+Two identical capacitors A and B, charged to the same potential 5V are connected in two different circuits as shown below at time t = 0. If the charge on capacitors A and B at time t = CR is $Q_A$ and $Q_B$ respectively, then (Here e is the base of natural logarithm)
+
+<img src="images/jeemain-2020-01-09-s2-phy-q8/1.png" alt="two circuits, each a charged capacitor (A on the left, B on the right, positive plate on the left) in series with a resistor R and a diode; the diode in circuit A points downward and the diode in circuit B points upward">
+
+- **(A)** $Q_A = VC,\ Q_B = \frac{VC}{e}$ ✅
+- **(B)** $Q_A = \frac{CV}{2},\ Q_B = \frac{VC}{e}$
+- **(C)** $Q_A = VC,\ Q_B = CV$
+- **(D)** $Q_A = \frac{VC}{e},\ Q_B = \frac{CV}{2}$
+
+**Answer:** A
+
+**Solution:**
+
+<img src="images/jeemain-2020-01-09-s2-phy-q8/2.png" alt="circuit A and circuit B each drawn with its equivalent: circuit A with its diode replaced by a gap (open circuit), Q = CV; circuit B with its diode replaced by a plain wire through R, Q = CV/e">
+
+
+---
+
+## Q9 · Waves · OK · PDF page 5
+
+A wire of length L and mass per unit length $6.0 \times 10^{-3}\ \text{kg m}^{-1}$ is put under tension of 540 N. Two consecutive frequencies that it resonates at are : 420 Hz and 490 Hz. Then L in meters is -
+
+- **(A)** 2.1 m ✅
+- **(B)** 1.1 m
+- **(C)** 8.1 m
+- **(D)** 5.1 m
+
+**Answer:** A
+
+**Solution:**
+
+$V = \sqrt{\frac{T}{\mu}} = \sqrt{\frac{540}{6 \times 10^{-3}}} = 300$ m/s
+
+$\frac{V}{2L} = 490 - 420$
+
+$\Rightarrow L = \frac{V}{2 \times 70} = \frac{300}{2 \times 70} = 2.1$ m
+
+
+---
+
+## Q10 · Atoms · OK · PDF page 5
+
+The energy required to ionize a hydrogen like ion in its ground state is 9 Rydbergs. What is the wavelength of the radiation emitted when the electron in this ion jumps from the second excited state to the ground state ?
+
+- **(A)** 11.4 nm ✅
+- **(B)** 24.2 nm
+- **(C)** 8.6 nm
+- **(D)** 35.8 nm
+
+**Answer:** A
+
+**Solution:**
+
+$E_n = 13.6\frac{z^2}{n^2}$ eV
+
+For ground state : n = 1
+
+$E_1 = -13.6\,z^2 = -13.6 \times 9$
+
+$Z = 3$
+
+Energy of photon emitted
+
+$= 13.6z^2\left(\frac{1}{1^2} - \frac{1}{3^2}\right)$
+
+$= 13.6 \times 3^2 \times \frac{8}{9}$
+
+$= 108.8$ eV
+
+$\therefore \lambda = \frac{1240}{108.8}$ nm $= 11.39$ nm $\approx 11.4$ nm
+
+
+---
+
+## Q11 · Alternating Current · OK · PDF page 5
+
+In LC circuit the inductance L = 40 mH and capacitance C = 100 $\mu$F. If a voltage V(t) = 10 sin (314 t) is applied to the circuit, the current in the circuit is given as -
+
+- **(A)** 10 cos 314 t
+- **(B)** 0.52 sin 314 t
+- **(C)** 5.2 cos 314 t
+- **(D)** 0.52 cos 314 t ✅
+
+**Answer:** D
+
+**Solution:**
+
+L = 40 mH
+
+C = 100 $\mu$F
+
+w = 314
+
+$X_c = \frac{1}{\omega c} = \frac{1}{314 \times 100 \times 10^{-6}}$
+
+$= \frac{10000}{314} = 31.85\ \Omega$
+
+$X_L = \omega L = 314 \times 40 \times 10^{-3} = 12.56\ \Omega$
+
+$I_0 = \frac{V_0}{X_c - X_L} = \frac{10}{19.29} = 0.52$
+
+$\therefore I = 0.52\sin(314t + \pi/2)$
+
+$= 0.52\cos(314t)$
+
+
+---
+
+## Q12 · Electromagnetic Waves · OK · PDF page 6
+
+A plane electromagnetic wave is propagating along the direction $\frac{\hat{i} + \hat{j}}{\sqrt{2}}$, with its polarization along the direction $\hat{k}$. The correct form of the magnetic field of the wave would be (here $B_0$ is an appropriate constant)
+
+- **(A)** $B_0\hat{k}\cos\left(\omega t - k\frac{\hat{i} + \hat{j}}{\sqrt{2}}\right)$
+- **(B)** $B_0\frac{\hat{i} - \hat{j}}{\sqrt{2}}\cos\left(\omega t + k\frac{\hat{i} + \hat{j}}{\sqrt{2}}\right)$
+- **(C)** $B_0\frac{\hat{i} + \hat{j}}{\sqrt{2}}\cos\left(\omega t - k\frac{\hat{i} + \hat{j}}{\sqrt{2}}\right)$
+- **(D)** $B_0\frac{\hat{i} - \hat{j}}{\sqrt{2}}\cos\left(\omega t - k\frac{\hat{i} + \hat{j}}{\sqrt{2}}\right)$ ✅
+
+**Answer:** D
+
+**Solution:**
+
+Wave propagates in the direction of $\vec{E} \times \vec{B}$.
+
+Given : $\vec{E}$ is along $\hat{k}$ and wave propagates along $\left(\frac{\hat{i} + \hat{j}}{\sqrt{2}}\right)$
+
+Check : $\hat{B} = \frac{\hat{i} - \hat{j}}{\sqrt{2}}$
+
+$\hat{E} \times \hat{B} = \hat{k} \times \left(\frac{\hat{i} - \hat{j}}{\sqrt{2}}\right) = \frac{\hat{i} + \hat{j}}{\sqrt{2}}$
+
+
+---
+
+## Q13 · System of Particles and Rotational Motion · OK · PDF page 6
+
+A uniformly thick wheel with moment of inertia I and radius R is free to rotate about its centre of mass (see fig.). A massless string is wrapped over its rim and two blocks of masses $m_1$ and $m_2$ $(m_1 \gt m_2)$ are attached to the ends of the string. The system is released from rest. The angular speed of the wheel when $m_1$ descents by a distance h is -
+
+<img src="images/jeemain-2020-01-09-s2-phy-q13/1.png" alt="a wheel hanging from a fixed support with a string over its rim; block m1 hangs lower on the left side and block m2 hangs higher on the right side">
+
+- **(A)** $\left[\frac{2(m_1 - m_2)gh}{(m_1 + m_2)R^2 + I}\right]^{\frac{1}{2}}$ ✅
+- **(B)** $\left[\frac{2(m_1 + m_2)gh}{(m_1 + m_2)R^2 + I}\right]^{\frac{1}{2}}$
+- **(C)** $\left[\frac{m_1 + m_2}{(m_1 + m_2)R^2 + I}\right]^{\frac{1}{2}} gh$
+- **(D)** $\left[\frac{(m_1 - m_2)}{(m_1 + m_2)R^2 + I}\right]^{\frac{1}{2}} gh$
+
+**Answer:** A
+
+**Solution:**
+
+<img src="images/jeemain-2020-01-09-s2-phy-q13/2.png" alt="the wheel rotating with angular speed omega, block m1 moving down with speed v and block m2 moving up with speed v">
+
+By conservation of energy :
+
+Loss in energy = Gain in energy
+
+$m_1gh = m_2gh + \frac{1}{2}m_1V^2 + \frac{1}{2}m_2V^2 + \frac{1}{2}I\omega^2$
+
+$(m_1 - m_2)gh = \frac{1}{2}(m_1 + m_2)V^2 + \frac{1}{2}I\omega^2$
+
+$= \frac{1}{2}(m_1 + m_2)R^2\omega^2 + \frac{1}{2}I\omega^2$
+
+$= \frac{1}{2}\left[I + (m_1 + m_2)R^2\right]\omega^2$
+
+$\omega^2 = \frac{2(m_1 - m_2)gh}{I + (m_1 + m_2)R^2}$
+
+$\Rightarrow \omega = \left[\frac{2(m_1 - m_2)gh}{I + (m_1 + m_2)R^2}\right]^{1/2}$
+
+
+---
+
+## Q14 · Moving Charges and Magnetism · OK · PDF page 7
+
+A small circular loop of conducting wire has radius a and carries current I. It is placed in a uniform magnetic field B perpendicular to its plane such that when rotated slightly about its diameter and released, it starts performing simple harmonic motion of time period T. If the mass of the loop is m then -
+
+- **(A)** $T = \sqrt{\frac{2\pi m}{IB}}$ ✅
+- **(B)** $T = \sqrt{\frac{2m}{IB}}$
+- **(C)** $T = \sqrt{\frac{\pi m}{2IB}}$
+- **(D)** $T = \sqrt{\frac{\pi m}{IB}}$
+
+**Answer:** A
+
+**Solution:**
+
+$\mu = I \cdot \pi a^2$
+
+$\tau = \mu B\sin\theta$
+
+$= I \cdot \pi a^2 B\sin\theta$
+
+$\approx (I\pi a^2 B)\theta$
+
+Moment of inertia, $I' = \frac{ma^2}{2}$
+
+$\therefore T = 2\pi\sqrt{\frac{ma^2}{2I\pi a^2 B}}$
+
+$T = \sqrt{\frac{2m\pi}{IB}}$
+
+
+---
+
+## Q15 · System of Particles and Rotational Motion · OK · PDF page 7
+
+A particle of mass m is projected with a speed u from the ground at an angle $\theta = \frac{\pi}{3}$ w.r.t. horizontal (x-axis). When it has reached its maximum height, it collides completely inelastically with another particle of the same mass and velocity $u\hat{i}$. The horizontal distance covered by the combined mass before reaching the ground is -
+
+- **(A)** $\frac{3\sqrt{3}}{8}\frac{u^2}{g}$ ✅
+- **(B)** $2\sqrt{2}\frac{u^2}{g}$
+- **(C)** $\frac{5}{8}\frac{u^2}{g}$
+- **(D)** $\frac{3\sqrt{2}}{4}\frac{u^2}{g}$
+
+**Answer:** A
+
+**Solution:**
+
+$mu + mu\cos\theta = 2mV$
+
+$V = \frac{u + u\cos\theta}{2}$
+
+$= \frac{u + u \times \frac{1}{2}}{2}$
+
+$= \frac{3u}{4}$
+
+$H_{max} = \frac{u^2\sin^2 60^\circ}{2g} = \frac{u^2 \times \frac{3}{4}}{2g} = \frac{3u^2}{8g}$
+
+Time taken $= \sqrt{\frac{2H_{max}}{g}} = \sqrt{\frac{2}{g} \times \frac{3u^2}{8g}} = \frac{\sqrt{3}}{2}\frac{u}{g}$
+
+Horizontal distance traveled $= \frac{3u}{4} \cdot \frac{\sqrt{3}}{2}\frac{u}{g} = \frac{3\sqrt{3}}{8}\frac{u^2}{g}$
+
+
+---
+
+## Q16 · Mechanical Properties of Fluids · OK · PDF page 8
+
+A small spherical droplet of density d is floating exactly half immersed in a liquid of density $\rho$ and surface tension T. The radius of the droplet is (take note that the surface tension applies an upward force on the droplet)
+
+- **(A)** $r = \sqrt{\frac{T}{(d - \rho)g}}$
+- **(B)** $r = \sqrt{\frac{3T}{(2d - \rho)g}}$ ✅
+- **(C)** $r = \sqrt{\frac{T}{(d + \rho)g}}$
+- **(D)** $r = \sqrt{\frac{2T}{3(d + \rho)g}}$
+
+**Answer:** B
+
+**Solution:**
+
+<img src="images/jeemain-2020-01-09-s2-phy-q16/1.png" alt="a spherical droplet of density d floating half immersed in a liquid of density rho">
+
+$T \cdot 2\pi R + \frac{2}{3}\pi R^3\rho g = \frac{4}{3}\pi R^3 dg$
+
+$\Rightarrow T + \frac{R^2\rho g}{3} = \frac{2R^2 dg}{3}$
+
+$\Rightarrow T = \frac{R^2 g}{3}(2d - \rho)$
+
+$\Rightarrow R = \sqrt{\frac{3T}{g(2d - \rho)}}$
+
+
+---
+
+## Q17 · Ray Optics and Optical Instruments · OK · PDF page 8
+
+There is a small source of light at some depth below the surface of water (refractive index = $\frac{4}{3}$) in a tank of large cross sectional surface area. Neglecting any reflection from the bottom and absorption by water, percentage of light that emerges out of surface is (nearly) : [Use the fact that surface area of a spherical cap of height h and radius of curvature r is $2\pi rh$]
+
+- **(A)** 21 %
+- **(B)** 34 %
+- **(C)** 50 %
+- **(D)** 17 % ✅
+
+**Answer:** D
+
+**Solution:**
+
+<img src="images/jeemain-2020-01-09-s2-phy-q17/1.png" alt="a point source below the surface of water; two rays from it making the critical angle C with the vertical meet the surface, bounding a cone of light, with C marked on each">
+
+$\sin C = \frac{3}{4}$
+
+$\cos C = \sqrt{1 - \frac{9}{16}} = \frac{\sqrt{7}}{4}$
+
+Surface area in solid angle $d\Omega = 2\pi R^2(1 - \cos C) = 2\pi R^2\left(1 - \frac{\sqrt{7}}{4}\right)$
+
+Percentage of light $= \frac{2\pi R^2}{4\pi R^2}\left(1 - \frac{\sqrt{7}}{4}\right) \times 100\ \%$
+
+$= \frac{4 - \sqrt{7}}{8} \times 100\ \%$
+
+$= 17\ \%$
+
+
+---
+
+## Q18 · Gravitation · OK · PDF page 9
+
+Planet A has mass M and radius R. Planet B has half the mass and half the radius of planet A. if the escape velocities from the Planets A and B are $v_A$ and $v_B$, respectively, then $\frac{v_A}{v_B} = \frac{n}{4}$. The value of n is -
+
+- **(A)** 2
+- **(B)** 3
+- **(C)** 1
+- **(D)** 4 ✅
+
+**Answer:** D
+
+**Solution:**
+
+$V_0 = \sqrt{\frac{2GM}{R}}$
+
+$V_A = \sqrt{\frac{2GM}{R}}$
+
+$V_B = \sqrt{\frac{2G\frac{M}{2}}{\frac{R}{2}}} = \sqrt{\frac{2GM}{R}}$
+
+$\frac{V_A}{V_B} = 1$
+
+$\Rightarrow \frac{n}{4} = 1$
+
+$\Rightarrow n = 4$
+
+
+---
+
+## Q19 · System of Particles and Rotational Motion · OK · PDF page 9
+
+A rod of length L has non-uniform linear mass density given by $\rho(x) = a + b\left(\frac{x}{L}\right)^2$, where a and b are constants and $0 \le x \le L$. The value of x for the centre of mass of the rod is at -
+
+- **(A)** $\frac{4}{3}\left(\frac{a + b}{2a + 3b}\right)L$
+- **(B)** $\frac{3}{2}\left(\frac{2a + b}{3a + b}\right)L$
+- **(C)** $\frac{3}{2}\left(\frac{a + b}{2a + b}\right)L$
+- **(D)** $\frac{3}{4}\left(\frac{2a + b}{3a + b}\right)L$ ✅
+
+**Answer:** D
+
+**Solution:**
+
+$\rho = a + b\left(\frac{x}{L}\right)^2$
+
+$dm = \rho dx = \left(a + b\frac{x^2}{L^2}\right)dx$
+
+$M = \int dm = \int_0^L\left(a + \frac{bx^2}{L^2}\right)dx$
+
+$X_{com} = \frac{\int x\,dm}{\int dm} = \frac{3\ell}{4}\left(\frac{2a + b}{3a + b}\right)$
+
+
+---
+
+## Q20 · Mechanical Properties of Solids · OK · PDF page 10
+
+Two steel wires having same length are suspended from a ceiling under the same load. If the ratio of their energy stored per unit volume is 1 : 4, the ratio of their diameters is -
+
+- **(A)** 2 : 1
+- **(B)** $\sqrt{2} : 1$ ✅
+- **(C)** $1 : \sqrt{2}$
+- **(D)** 1 : 2
+
+**Answer:** B
+
+**Solution:**
+
+$u = \frac{1}{2} \times \text{stress} \times \text{strain}$
+
+$= \frac{(\text{stress})^2}{2y}$
+
+$= \frac{(F/A)^2}{2y} \propto \frac{1}{A^2}$
+
+$\frac{u_1}{u_2} = \frac{A_2^2}{A_1^2} = \frac{1}{4}$
+
+$\Rightarrow A_1 = 2A_2$
+
+$\Rightarrow d_1^2 = 2d_2^2$
+
+$\Rightarrow \left[\frac{d_1}{d_2} = \sqrt{2} : 1\right]$
+
+
+---
+
+## Q21 · Wave Optics · OK · PDF page 10
+
+In a Young's double slit experiment 15 fringes are observed on a small portion of the screen when light of wavelength 500 nm is used. Ten fringes are observed on the same section of the screen when another light source of wavelength $\lambda$ is used. Then the value of $\lambda$ is (in nm).
+
+
+**Answer:** 750 (± 0)
+
+**Solution:**
+
+$15 \times 500\frac{D}{d} = 10 \times \lambda\frac{D}{d}$
+
+$\lambda = \frac{15 \times 500}{10} = 750$ nm
+
+
+---
+
+## Q22 · Thermodynamics · NEEDS_REVIEW · PDF page 10
+
+Starting at temperature 300 K, one mole of an ideal diatomic gas $(\gamma = 1.4)$ is first compressed adiabatically from volume $V_1$ to $V_2 = \frac{V_1}{16}$. It is then allowed to expand isobarically to volume $2V_2$. If all the processes are the quasi-static then the final temperature of the gas (in $^\circ$K) is (to the nearest integer) ............. .
+
+
+**Answer:** 1818 (± 0)
+
+> ⚠️ Career Point's answer is [1819], but it also quotes the NTA answer as 1818. NTA's answer, 1818, is entered. The working ends at 1819 K (600 x 16^0.4 is about 1818.9).
+
+**Solution:**
+
+$T_1V_1^{\gamma-1} = T_2V_2^{\gamma-1}$
+
+$T_2 = 300\left(\frac{V_1}{V_2}\right)^{\gamma-1}$
+
+$= 300\,(16)^{0.4}$
+
+$T_{final} = \frac{P_2 \times 2V_2}{nR} = 2\left(\frac{P_2V_2}{nR}\right)$
+
+$= 2T_2$
+
+$= 600 \times (16)^{0.4}$
+
+$= 1819$ K
+
+
+---
+
+## Q23 · Current Electricity · OK · PDF page 11
+
+In a meter bridge experiment S is a standard resistance. R is a reistance wire. It is found that balancing length is $\ell = 25$ cm. If R is replaced by a wire of half length and half diameter that of R of same material, then the balancing distance $\ell'$ (in cm) will now be .................. .
+
+<img src="images/jeemain-2020-01-09-s2-phy-q23/1.png" alt="a meter bridge: the resistance wire R in the left gap and the standard resistance S in the right gap, a galvanometer G connected to the jockey, the balancing length marked on the wire, and a battery V below">
+
+
+**Answer:** 40 (± 0)
+
+**Solution:**
+
+$\frac{X}{R} = \frac{75}{25} = 3$
+
+$R = \frac{\rho L}{A} = \frac{4\rho L}{\pi d^2}$
+
+$R' = \frac{4\rho\left(\frac{\ell}{2}\right)}{\pi\left(\frac{d}{2}\right)^2} = 2R$
+
+Then, $\frac{X}{R'} = \frac{100 - \ell}{\ell}$
+
+$\Rightarrow \frac{100 - \ell}{\ell} = \frac{X}{2R} = \frac{3}{2}$
+
+$\Rightarrow [\ell = 40\ \text{cm}]$
+
+
+---
+
+## Q24 · Semiconductor Electronics: Materials, Devices and Simple Circuits · NEEDS_REVIEW · PDF page 11
+
+The circuit shown below is working as a 8V dc regulated voltage source. When 12 V is used as input, the power dissipated (in mW) in each diode is : (considering both zener diodes are identical) ................. .
+
+<img src="images/jeemain-2020-01-09-s2-phy-q24/1.png" alt="a circuit with input Vin = 12 V: a 200 ohm resistor in series, then a 200 ohm resistor going down to the output V0 = 8 V, with two identical zener diodes in series from the output node to the return line">
+
+
+**Answer:** 12 (± 0)
+
+> ⚠️ Career Point's answer is [40.00], but it also quotes the NTA answer as 12.00. NTA's answer, 12, is entered. Career Point's working (total current 10^-2 A times 4 V) gives 40 mW.
+
+**Solution:**
+
+$I = \frac{12 - 8}{200 + 200} = 10^{-2}$ A
+
+$P = 4 \times 10^{-2} = 40$ mW
+
+
+---
+
+## Q25 · Electric Charges and Fields · NEEDS_REVIEW · PDF page 12
+
+An electric field $\vec{E} = 4x\hat{i} - (y^2 + 1)\hat{j}$ N/C passes through the box shown in figure. The flux of the electric field through surfaces ABCD and BCGF are marked as $\phi_I$ and $\phi_{II}$ respectively. The difference between $(\phi_I - \phi_{II})$ is (in $\text{Nm}^2/\text{C}$) .................. .
+
+<img src="images/jeemain-2020-01-09-s2-phy-q25/1.png" alt="a rectangular box in x, y, z axes with corners A(0,0,2), B(3,0,2), C(3,2,2), D(0,2,2), E(0,0,0), F(3,0,0), G(3,2,0), H(0,2,0)">
+
+
+**Answer:** 48 (± 0)
+
+> ⚠️ Career Point's answer is [-48] (its working gives phi\_I - phi\_II = 0 - 48 = -48), but it also quotes the NTA answer as 48. NTA's answer, 48, is entered.
+
+**Solution:**
+
+$\vec{E} = 4x\hat{i} - (y^2 + 1)\hat{j}$
+
+$\phi_1 = \int\vec{E}\cdot d\vec{A} = 0$
+
+$\phi_2 = \int\vec{E}\cdot d\vec{A} = \vec{E}\cdot\vec{A} = 16x = 16 \times 3 = 48$
+
+$\phi_I - \phi_{II} = 0 - 48 = -48\ \frac{\text{N-m}^2}{\text{c}^2}$

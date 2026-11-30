@@ -1,0 +1,140 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9 Jan 2020 Shift 1 · Maths</title>
+<script>window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]'], ['$$', '$$']]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<style>
+body{font:15px/1.55 system-ui,sans-serif;max-width:900px;margin:24px auto;padding:0 16px;color:#1d1d1f;background:#fff}
+.q{border:1px solid #ddd;border-radius:8px;padding:12px 16px;margin:14px 0}
+.q.NEEDS_REVIEW{border-color:#d97706;background:#fffbeb}
+.meta{font-size:13px;color:#555} .opt{margin:4px 0;padding:2px 6px} .opt.ok{background:#dcfce7;border-radius:4px}
+.note{font-size:13px;color:#92400e;margin-top:6px} summary{cursor:pointer;color:#4f46e5;margin-top:8px}
+img{max-width:100%;vertical-align:middle}
+</style></head><body>
+<h1>9 Jan 2020 Shift 1 · Maths</h1>
+<p>25 questions, 1 flagged for review (orange). Correct option in green. Source: data/raw/jeemain/2020/2020-01-09-s1/careerpoint_que_1733310696.pdf</p>
+<section class="q OK">
+<div class="meta"><b>Q1</b> · Probability · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 21</div>
+<p>In a box, there are 20 cards, out of which 10 are labelled as A and the remaining 10 are labelled as B. Cards are drawn at random, one after the other and with replacement, till a second A-card is obtained. The probability that the second A-card appears before the third B-card is</p><div class="opt ok"><b>(A)</b> \(\frac{11}{16}\)</div><div class="opt"><b>(B)</b> \(\frac{15}{16}\)</div><div class="opt"><b>(C)</b> \(\frac{9}{16}\)</div><div class="opt"><b>(D)</b> \(\frac{13}{16}\)</div>
+
+<details open><summary>Solution</summary><p>Possibilities that the second A card appears before the third B card are</p><p>\(= AA + ABA + BAA + ABBA + BBAA + BABA\)</p><p>\(= \left(\frac{1}{2}\right)^2 + \left(\frac{1}{2}\right)^3 + \left(\frac{1}{2}\right)^3 + \left(\frac{1}{2}\right)^4 + \left(\frac{1}{2}\right)^4 + \left(\frac{1}{2}\right)^4\)</p><p>\(= \frac{1}{4} + \frac{1}{8} + \frac{1}{8} + \frac{1}{16} + \frac{1}{16} + \frac{1}{16}\)</p><p>\(= \frac{11}{16}\)</p></details>
+</section><section class="q NEEDS_REVIEW">
+<div class="meta"><b>Q2</b> · Conic Sections · MCQ_SINGLE · answer <b>D</b> · <b>NEEDS_REVIEW</b> · PDF page 21</div>
+<p>A circle touches the y-axis at the point (0, 4) and passes through the point (2, 0). Which of the following lines is not a tangent to this circle?</p><div class="opt"><b>(A)</b> \(3x - 4y - 24 = 0\)</div><div class="opt"><b>(B)</b> \(4x - 3y + 17 = 0\)</div><div class="opt"><b>(C)</b> \(4x + 3y - 8 = 0\)</div><div class="opt ok"><b>(D)</b> \(3x + 4y - 6 = 0\)</div>
+<div class="note">The printed answer is option (4), and the working even says that \(3x + 4y - 6 = 0\) is a tangent (distance from the centre (5, 4) equals the radius 5). Checking all four lines: (1), (2) and (4) are at distance 5 from the centre, but (3) \(4x + 3y - 8 = 0\) is at distance 24/5, so the line that is not a tangent is option (3). The answer key is kept as printed.</div>
+<details open><summary>Solution</summary><p>Let the centre of circle is \((h, 4)\) and \(r = h\)</p><p><img src="images/jeemain-2020-01-09-s1-mat-q2/1.png" alt="circle touching the y-axis at (0, 4) with centre (h, 4) and passing through (2, 0) on the x-axis; dashed lines from the centre to the y-axis and down to the x-axis"></p><p>\(\therefore\) equation of circle \((x - h)^2 + (y - 4)^2 = h^2\)</p><p>it passes through (2, 0)</p><p>\(\therefore (2 - h)^2 + 16 = h^2\)</p><p>\(\Rightarrow h = 5\)</p><p>\(\therefore\) centre (5, 4) and \(r = 5\).</p><p>By option \(3x + 4y - 6 = 0\) is a tangent to the circle (\(\because p = r\))</p><p>\(p = \left|\frac{15 + 16 - 6}{\sqrt{9 + 16}}\right| = 5\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q3</b> · Determinants · MCQ_SINGLE · answer <b>C</b> · <b>OK</b> · PDF page 22</div>
+<p>If for some \(\alpha\) and \(\beta\) in R, the intersection of the following three planes</p><p>\(x + 4y - 2z = 1\)</p><p>\(x + 7y - 5z = \beta\)</p><p>\(x + 5y + \alpha z = 5\)</p><p>is a line in \(R^3\), then \(\alpha + \beta\) is equal to</p><div class="opt"><b>(A)</b> 0</div><div class="opt"><b>(B)</b> -10</div><div class="opt ok"><b>(C)</b> 10</div><div class="opt"><b>(D)</b> 2</div>
+
+<details open><summary>Solution</summary><p>Plane intersect in a line</p><p>\(\therefore \Delta = \begin{vmatrix} 1 & 4 & -2 \\ 1 & 7 & -5 \\ 1 & 5 & \alpha \end{vmatrix} = 0\)</p><p>\(\Rightarrow 1(7\alpha + 25) - 4(\alpha + 5) - 2(5 - 7) = 0\)</p><p>\(\Rightarrow 7\alpha + 25 - 4\alpha - 20 + 4 = 0\)</p><p>\(\Rightarrow 3\alpha + 9 = 0\)</p><p>\(\Rightarrow \alpha = -3\)</p><p>Also \(\Delta_z = 0\)</p><p>\(\Rightarrow \begin{vmatrix} 1 & 4 & 1 \\ 1 & 7 & \beta \\ 1 & 5 & 5 \end{vmatrix} = 0\)</p><p>\(\Rightarrow 1(35 - 5\beta) - 4(5 - \beta) + 1(5 - 7) = 0\)</p><p>\(\Rightarrow 35 - 5\beta - 20 + 4\beta - 2 = 0\)</p><p>\(\Rightarrow \beta = 13\)</p><p>\(\therefore \alpha + \beta = 10\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q4</b> · Application of Derivatives · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 22</div>
+<p>A spherical iron ball of 10 cm radius is coated with a layer of ice of uniform thickness that melts at a rate of \(50\ \text{cm}^3/\text{min}\). When the thickness of ice is 5 cm, then the rate (in cm/min.) at which of the thickness of ice decreases, is</p><div class="opt ok"><b>(A)</b> \(\frac{1}{18\pi}\)</div><div class="opt"><b>(B)</b> \(\frac{1}{54\pi}\)</div><div class="opt"><b>(C)</b> \(\frac{1}{36\pi}\)</div><div class="opt"><b>(D)</b> \(\frac{5}{6\pi}\)</div>
+
+<details open><summary>Solution</summary><p>Let the thickness \(= x\) cm</p><p>Total volume \(V = \frac{4}{3}\pi(10 + x)^3\)</p><p>\(\frac{dV}{dt} = \frac{4}{3}\pi\, 3(10 + x)^2 \frac{dx}{dt}\)</p><p>Given that \(\frac{dV}{dt} = 50\ \text{cm}^3/\text{min}\), \(x = 5\) cm</p><p>\(\Rightarrow 50 = \frac{4}{3}\pi\, 3(10 + 5)^2 \frac{dx}{dt}\)</p><p>\(\Rightarrow \frac{dx}{dt} = \frac{1}{18\pi}\) cm/min.</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q5</b> · Matrices · MCQ_SINGLE · answer <b>B</b> · <b>OK</b> · PDF page 23</div>
+<p>If the matrices \(A = \begin{bmatrix} 1 & 1 & 2 \\ 1 & 3 & 4 \\ 1 & -1 & 3 \end{bmatrix}\), \(B = \operatorname{adj} A\) and \(C = 3A\), then \(\frac{|\operatorname{adj} B|}{|C|}\) is equal to :</p><div class="opt"><b>(A)</b> 16</div><div class="opt ok"><b>(B)</b> 8</div><div class="opt"><b>(C)</b> 2</div><div class="opt"><b>(D)</b> 72</div>
+
+<details open><summary>Solution</summary><p>\(|A| = \begin{vmatrix} 1 & 1 & 2 \\ 1 & 3 & 4 \\ 1 & -1 & 3 \end{vmatrix} = 6\)</p><p>\(|\operatorname{adj} B| = |\operatorname{adj} \operatorname{adj} A| = |A|^{(n-1)^2} = |A|^4 = 36 \times 36\)</p><p>\(|C| = 27|A| = 27 \times 6\)</p><p>\(\frac{|\operatorname{adj} B|}{|C|} = \frac{36 \times 36}{27 \times 6} = 8\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q6</b> · Continuity and Differentiability · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 23</div>
+<p>If \(f(x) = \begin{cases} \dfrac{\sin(a + 2)x + \sin x}{x} & ; \; x \lt 0 \\ b & ; \; x = 0 \\ \dfrac{(x + 3x^2)^{1/3} - x^{1/3}}{x^{4/3}} & ; \; x \gt 0 \end{cases}\) is continuous at \(x = 0\), then \(a + 2b\) is equal to :</p><div class="opt"><b>(A)</b> -2</div><div class="opt"><b>(B)</b> -1</div><div class="opt"><b>(C)</b> 1</div><div class="opt ok"><b>(D)</b> 0</div>
+
+<details open><summary>Solution</summary><p>\(\text{L.H.L.} = \lim_{x \to 0} \frac{\sin(a + 2)x + \sin x}{x}\)</p><p>\(= a + 3\)</p><p>\(\text{R.H.L.} = \lim_{x \to 0} \frac{(x + 3x^2)^{1/3} - x^{1/3}}{x^{4/3}} = \lim_{x \to 0} \frac{(1 + 3x)^{1/3} - 1}{x}\)</p><p>\(= \lim_{x \to 0} \frac{\frac{1}{3}(1 + 3x)^{-2/3} \cdot 3}{1} = 1\)</p><p>\(f(0) = b\)</p><p>\(b = 1\) and \(a = -2\), so \(a + 2b = 0\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q7</b> · Integrals · MCQ_SINGLE · answer <b>C</b> · <b>OK</b> · PDF page 24</div>
+<p>The value of \(\displaystyle\int_0^{2\pi} \frac{x \sin^8 x}{\sin^8 x + \cos^8 x}\,dx\) is equal to</p><div class="opt"><b>(A)</b> \(2\pi^2\)</div><div class="opt"><b>(B)</b> \(4\pi\)</div><div class="opt ok"><b>(C)</b> \(\pi^2\)</div><div class="opt"><b>(D)</b> \(2\pi\)</div>
+
+<details open><summary>Solution</summary><p>\(I = \displaystyle\int_0^{2\pi} \frac{x \sin^8 x}{\sin^8 x + \cos^8 x}\,dx\) \(\qquad\) ....(1)</p><p>\(I = \displaystyle\int_0^{2\pi} \frac{(2\pi - x)\sin^8 x}{\sin^8 x + \cos^8 x}\,dx\) \(\qquad\) ....(2)</p><p>Eq. (1) + (2)</p><p>\(2I = \displaystyle\int_0^{2\pi} \frac{2\pi \sin^8 x}{\sin^8 x + \cos^8 x}\,dx\)</p><p>\(I = 2\pi \displaystyle\int_0^{\pi} \frac{\sin^8 x}{\sin^8 x + \cos^8 x}\,dx\)</p><p>\(I = 4\pi \displaystyle\int_0^{\pi/2} \frac{\sin^8 x}{\sin^8 x + \cos^8 x}\,dx\) \(\qquad\) ...(3)</p><p>\(I = 4\pi \displaystyle\int_0^{\pi/2} \frac{\cos^8 x}{\cos^8 x + \sin^8 x}\,dx\) \(\qquad\) ...(4)</p><p>Eq. (3) + (4)</p><p>\(2I = 4\pi \displaystyle\int_0^{\pi/2} dx = \pi^2\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q8</b> · Integrals · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 24</div>
+<p>The integral \(\displaystyle\int \frac{dx}{(x + 4)^{8/7}(x - 3)^{6/7}}\) is equal to : (where C is a constant of integration)</p><div class="opt"><b>(A)</b> \(-\frac{1}{13}\left(\frac{x - 3}{x + 4}\right)^{-13/7} + C\)</div><div class="opt"><b>(B)</b> \(-\left(\frac{x - 3}{x + 4}\right)^{-1/7} + C\)</div><div class="opt"><b>(C)</b> \(\frac{1}{2}\left(\frac{x - 3}{x + 4}\right)^{3/7} + C\)</div><div class="opt ok"><b>(D)</b> \(\left(\frac{x - 3}{x + 4}\right)^{1/7} + C\)</div>
+
+<details open><summary>Solution</summary><p>\(\displaystyle\int \frac{1}{(x + 4)^{8/7}(x - 3)^{6/7}}\,dx\)</p><p>\(= \displaystyle\int \frac{dx}{(x + 4)^2\left(\frac{x - 3}{x + 4}\right)^{6/7}}\)</p><p>Put \(\frac{x - 3}{x + 4} = t\)</p><p>\(\left\lbrace \frac{(x + 4) - (x - 3)}{(x + 4)^2}\right\rbrace dx = dt\)</p><p>\(= \frac{1}{7}\displaystyle\int \frac{dt}{t^{6/7}}\)</p><p>\(= \frac{1}{7}\left(\frac{t^{1/7}}{1/7}\right) + C\)</p><p>\(= \left(\frac{x - 3}{x + 4}\right)^{1/7} + C\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q9</b> · Continuity and Differentiability · MCQ_SINGLE · answer <b>C</b> · <b>OK</b> · PDF page 25</div>
+<p>Let f be any function continuous on [a, b] and twice differentiable on (a, b). If for all \(x \in (a, b)\), \(f'(x) \gt 0\) and \(f''(x) \lt 0\), then for any \(c \in (a, b)\), \(\frac{f(c) - f(a)}{f(b) - f(c)}\) is greater than :</p><div class="opt"><b>(A)</b> \(\frac{b + a}{b - a}\)</div><div class="opt"><b>(B)</b> 1</div><div class="opt ok"><b>(C)</b> \(\frac{c - a}{b - c}\)</div><div class="opt"><b>(D)</b> \(\frac{b - c}{c - a}\)</div>
+
+<details open><summary>Solution</summary><p>Use LMVT for \(x \in [a, c]\)</p><p>\(\frac{f(c) - f(a)}{c - a} = f'(\alpha),\ \alpha \in (a, c)\)</p><p>also use LMVT for \(x \in [c, b]\)</p><p>\(\frac{f(b) - f(c)}{b - c} = f'(\beta);\ \beta \in (c, b)\)</p><p>given : \(f''(x) \lt 0\)</p><p>\(\Rightarrow f'(x)\) is decreasing \(f'(\alpha) \lt f'(\beta)\)</p><p>\(\frac{f(c) - f(a)}{c - a} \gt \frac{f(b) - f(c)}{b - c}\)</p><p>\(\frac{f(c) - f(a)}{f(b) - f(c)} \gt \frac{c - a}{b - c}\) \(\qquad (\because f(x)\) is increasing)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q10</b> · Complex Numbers and Quadratic Equations · MCQ_SINGLE · answer <b>B</b> · <b>OK</b> · PDF page 25</div>
+<p>The number of real roots of the equation \(e^{4x} + e^{3x} - 4e^{2x} + e^x + 1 = 0\) is</p><div class="opt"><b>(A)</b> 4</div><div class="opt ok"><b>(B)</b> 1</div><div class="opt"><b>(C)</b> 3</div><div class="opt"><b>(D)</b> 2</div>
+
+<details open><summary>Solution</summary><p>Let \(e^x = t \in (0, \infty)\)</p><p>given eq. \(\Rightarrow t^4 + t^3 - 4t^2 + t + 1 = 0\)</p><p>\(t^2 + t - 4 + \frac{1}{t} + \frac{1}{t^2} = 0\)</p><p>\(\left(t^2 + \frac{1}{t^2}\right) + \left(t + \frac{1}{t}\right) - 4 = 0\)</p><p>Let \(t + \frac{1}{t} = z\)</p><p>\((z^2 - 2) + (z) - 4 = 0\)</p><p>\(z^2 + z - 6 = 0\)</p><p>\(z = -3, 2\)</p><p>\(\Rightarrow z = 2 \Rightarrow e^x + e^{-x} = 2\)</p><p>\(x = 0\) is only solution.</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q11</b> · Complex Numbers and Quadratic Equations · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 26</div>
+<p>Let z be a complex number such that \(\left|\frac{z - i}{z + 2i}\right| = 1\) and \(|z| = \frac{5}{2}\). Then the value of \(|z + 3i|\) is :</p><div class="opt"><b>(A)</b> \(\sqrt{10}\)</div><div class="opt"><b>(B)</b> \(2\sqrt{3}\)</div><div class="opt"><b>(C)</b> \(\frac{15}{4}\)</div><div class="opt ok"><b>(D)</b> \(\frac{7}{2}\)</div>
+
+<details open><summary>Solution</summary><p>\(|z - i| = |z + 2i|\) \(\quad\) (let \(z = x + iy\))</p><p>\(\Rightarrow x^2 + (y - 1)^2 = x^2 + (y + 2)^2\)</p><p>\(\Rightarrow y = -\frac{1}{2}\)</p><p>again \(|z| = \frac{5}{2}\)</p><p>\(x^2 + y^2 = \frac{25}{4}\)</p><p>\(\Rightarrow x^2 = 6\)</p><p>\(z = \pm\sqrt{6} - \frac{1}{2}i\)</p><p>\(|z + 3i| = \sqrt{6 + \frac{25}{4}} = \frac{7}{2}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q12</b> · Trigonometric Functions · MCQ_SINGLE · answer <b>B</b> · <b>OK</b> · PDF page 26</div>
+<p>The value of \(\cos^3\left(\frac{\pi}{8}\right) \cdot \cos\left(\frac{3\pi}{8}\right) + \sin^3\left(\frac{\pi}{8}\right) \cdot \sin\left(\frac{3\pi}{8}\right)\) is</p><div class="opt"><b>(A)</b> \(\frac{1}{4}\)</div><div class="opt ok"><b>(B)</b> \(\frac{1}{2\sqrt{2}}\)</div><div class="opt"><b>(C)</b> \(\frac{1}{2}\)</div><div class="opt"><b>(D)</b> \(\frac{1}{\sqrt{2}}\)</div>
+
+<details open><summary>Solution</summary><p>\(\cos^3\left(\frac{\pi}{8}\right) \cdot \sin\left(\frac{\pi}{2} - \frac{3\pi}{8}\right) + \sin^3\left(\frac{\pi}{8}\right) \cdot \cos\left(\frac{\pi}{2} - \frac{3\pi}{8}\right)\)</p><p>\(= \cos^3\frac{\pi}{8} \cdot \sin\frac{\pi}{8} + \sin^3\frac{\pi}{8} \cdot \cos\frac{\pi}{8}\)</p><p>\(= \cos\frac{\pi}{8} \cdot \sin\frac{\pi}{8}\left(\cos^2\frac{\pi}{8} + \sin^2\frac{\pi}{8}\right)\)</p><p>\(= \frac{1}{2}\left(2\cos\frac{\pi}{8} \cdot \sin\frac{\pi}{8}\right)\)</p><p>\(= \frac{1}{2}\sin\frac{\pi}{4}\)</p><p>\(= \frac{1}{2\sqrt{2}}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q13</b> · Conic Sections · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 27</div>
+<p>If \(e_1\) and \(e_2\) are the eccentricities of the ellipse, \(\frac{x^2}{18} + \frac{y^2}{4} = 1\) and the hyperbola, \(\frac{x^2}{9} - \frac{y^2}{4} = 1\) respectively and \((e_1, e_2)\) is a point on the ellipse, \(15x^2 + 3y^2 = k\), then k is equal to</p><div class="opt ok"><b>(A)</b> 16</div><div class="opt"><b>(B)</b> 14</div><div class="opt"><b>(C)</b> 15</div><div class="opt"><b>(D)</b> 17</div>
+
+<details open><summary>Solution</summary><p>\(e_1 = \sqrt{1 - \frac{4}{18}} = \frac{\sqrt{7}}{3}\)</p><p>\(e_2 = \sqrt{1 + \frac{4}{9}} = \frac{\sqrt{13}}{3}\)</p><p>\((e_1, e_2)\) lies on \(15x^2 + 3y^2 = k\)</p><p>\(\therefore 15\left(\frac{7}{9}\right) + 3\left(\frac{13}{9}\right) = k\)</p><p>\(\Rightarrow k = 16\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q14</b> · Integrals · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 27</div>
+<p>If \(f'(x) = \tan^{-1}(\sec x + \tan x)\), \(-\frac{\pi}{2} \lt x \lt \frac{\pi}{2}\), and \(f(0) = 0\), then \(f(1)\) is equal to</p><div class="opt"><b>(A)</b> \(\frac{\pi - 1}{4}\)</div><div class="opt"><b>(B)</b> \(\frac{1}{4}\)</div><div class="opt"><b>(C)</b> \(\frac{\pi + 2}{4}\)</div><div class="opt ok"><b>(D)</b> \(\frac{\pi + 1}{4}\)</div>
+
+<details open><summary>Solution</summary><p>\(f'(x) = \tan^{-1}(\sec x + \tan x);\ x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\)</p><p>\(f'(x) = \tan^{-1}\left(\frac{1 + \sin x}{\cos x}\right) = \tan^{-1}\left\lbrace \frac{1 - \cos\left(\frac{\pi}{2} + x\right)}{\sin\left(\frac{\pi}{2} + x\right)}\right\rbrace \)</p><p>\(f'(x) = \tan^{-1}\left\lbrace \frac{2\sin^2\left(\frac{\pi}{4} + \frac{x}{2}\right)}{2\sin\left(\frac{\pi}{4} + \frac{x}{2}\right)\cos\left(\frac{\pi}{4} + \frac{x}{2}\right)}\right\rbrace \)</p><p>\(f'(x) = \tan^{-1}\left\lbrace \tan\left(\frac{\pi}{4} + \frac{x}{2}\right)\right\rbrace  = \frac{\pi}{4} + \frac{x}{2}\)</p><p>integrating on both side</p><p>\(f(x) = \frac{\pi}{4}x + \frac{x^2}{4} + c\)</p><p>given that \(f(0) = 0\)</p><p>\(\Rightarrow c = 0\)</p><p>So, \(f(x) = \frac{\pi}{4}x + \frac{x^2}{4}\)</p><p>\(f(1) = \frac{\pi}{4} + \frac{1}{4} = \frac{\pi + 1}{4}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q15</b> · Statistics · MCQ_SINGLE · answer <b>C</b> · <b>OK</b> · PDF page 28</div>
+<p>Let the observations \(x_i\ (1 \le i \le 10)\) satisfy the equations, \(\displaystyle\sum_{i=1}^{10}(x_i - 5) = 10\) and \(\displaystyle\sum_{i=1}^{10}(x_i - 5)^2 = 40\). If \(\mu\) and \(\lambda\) are the mean and the variance of the observations, \(x_1 - 3,\ x_2 - 3,\ \ldots,\ x_{10} - 3\), then the ordered pair \((\mu, \lambda)\) is equal to</p><div class="opt"><b>(A)</b> \((3, 6)\)</div><div class="opt"><b>(B)</b> \((6, 3)\)</div><div class="opt ok"><b>(C)</b> \((3, 3)\)</div><div class="opt"><b>(D)</b> \((6, 6)\)</div>
+<div class="note">The working labels the mean as \(\lambda\) and the variance as \(\mu\), the reverse of the question; both equal 3, so the answer is unaffected.</div>
+<details open><summary>Solution</summary><p>Mean of \((x_i - 5) = \frac{\Sigma(x_i - 5)}{10} = 1\)</p><p>Now, mean of \((x_i - 3)\) = mean of \(\{(x_i - 5) + 2\} = 1 + 2\)</p><p>\(\lambda = 3\)</p><p>\(\mu\) = variance of \((x_i - 5) = \frac{\Sigma(x_i - 5)^2}{10} - (\text{mean})^2\)</p><p>\(= \frac{40}{10} - (1)^2 = 3\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q16</b> · Sets · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 28</div>
+<p>Negation of the statement : '\(\sqrt{5}\) is an integer or 5 is irrational' is</p><div class="opt"><b>(A)</b> \(\sqrt{5}\) is not an integer or 5 is not irrational</div><div class="opt"><b>(B)</b> \(\sqrt{5}\) is irrational or 5 is an integer</div><div class="opt"><b>(C)</b> \(\sqrt{5}\) is an integer and 5 is irrational</div><div class="opt ok"><b>(D)</b> \(\sqrt{5}\) is not an integer and 5 is not irrational</div>
+
+<details open><summary>Solution</summary><p>\(\sqrt{5}\) is not an integer and 5 is not irrational</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q17</b> · Permutations and Combinations · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 28</div>
+<p>If the number of five digit numbers with distinct digits and 2 at the 10<sup>th</sup> place is 336 k, then k is equal to</p><div class="opt"><b>(A)</b> 7</div><div class="opt"><b>(B)</b> 4</div><div class="opt"><b>(C)</b> 6</div><div class="opt ok"><b>(D)</b> 8</div>
+
+<details open><summary>Solution</summary><p>Five boxes for the digits, with 2 fixed in the tens place (fourth box):</p><p>\(8 \times 8 \times 7 \times 6 = 2688 = 336k\)</p><p>\(\Rightarrow k = 8\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q18</b> · Integrals · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 29</div>
+<p>If for all real triplets (a, b, c), \(f(x) = a + bx + cx^2\); then \(\displaystyle\int_0^1 f(x)\,dx\) is equal to :</p><div class="opt"><b>(A)</b> \(\frac{1}{2}\left\lbrace f(1) + 3f\left(\frac{1}{2}\right)\right\rbrace \)</div><div class="opt"><b>(B)</b> \(\frac{1}{3}\left\lbrace f(0) + f\left(\frac{1}{2}\right)\right\rbrace \)</div><div class="opt"><b>(C)</b> \(2\left\lbrace 3f(1) + 2f\left(\frac{1}{2}\right)\right\rbrace \)</div><div class="opt ok"><b>(D)</b> \(\frac{1}{6}\left\lbrace f(0) + f(1) + 4f\left(\frac{1}{2}\right)\right\rbrace \)</div>
+
+<details open><summary>Solution</summary><p>\(\displaystyle\int_0^1 (a + bx + cx^2)\,dx = \left(ax + \frac{bx^2}{2} + \frac{cx^3}{3}\right)_0^1 = a + \frac{b}{2} + \frac{c}{3}\)</p><p>\(f(1) = a + b + c\)</p><p>\(f(0) = a\)</p><p>\(f\left(\frac{1}{2}\right) = a + \frac{b}{2} + \frac{c}{4}\)</p><p>Now, \(\frac{1}{6}\left[f(0) + f(1) + 4f\left(\frac{1}{2}\right)\right] = \frac{1}{6}(6a + 3b + 2c) = a + \frac{b}{2} + \frac{c}{3}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q19</b> · Straight Lines · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 29</div>
+<p>Let C be the centroid of the triangle with vertices (3, -1), (1, 3) and (2, 4). Let P be the point of intersection of the lines \(x + 3y - 1 = 0\) and \(3x - y + 1 = 0\). Then the line passing through the points C and P also passes through the point :</p><div class="opt ok"><b>(A)</b> (-9, -6)</div><div class="opt"><b>(B)</b> (9, 7)</div><div class="opt"><b>(C)</b> (-9, -7)</div><div class="opt"><b>(D)</b> (7, 6)</div>
+
+<details open><summary>Solution</summary><p>Centroid \(D\left(\frac{3 + 1 + 2}{3}, \frac{-1 + 3 + 4}{3}\right) \equiv (2, 2)\)</p><p>Point of intersection of lines \(x + 3y - 1 = 0\) and \(3x - y + 1 = 0\) is \(P\left(-\frac{1}{5}, \frac{2}{5}\right)\)</p><p>So, equation of line DP is \(8x - 11y + 6 = 0\)</p><p>Point (-9, -6) satisfy this equation.</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q20</b> · Sequences and Series · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 29</div>
+<p>The product \(2^{\frac{1}{4}} \cdot 4^{\frac{1}{16}} \cdot 8^{\frac{1}{48}} \cdot 16^{\frac{1}{128}} \ldots\) to \(\infty\) is equal to :</p><div class="opt ok"><b>(A)</b> \(2^{1/2}\)</div><div class="opt"><b>(B)</b> 2</div><div class="opt"><b>(C)</b> 1</div><div class="opt"><b>(D)</b> \(2^{1/4}\)</div>
+
+<details open><summary>Solution</summary><p>\(2^{\frac{1}{4}} \cdot 4^{\frac{1}{16}} \cdot 8^{\frac{1}{48}} \cdot 16^{\frac{1}{128}} \ldots\)</p><p>\(= 2^{\frac{1}{4} + \frac{2}{16} + \frac{3}{48} + \cdots\infty}\)</p><p>\(= 2^{\frac{1}{4} + \frac{1}{8} + \frac{1}{16} + \cdots\infty}\)</p><p>\(= 2^{\left(\frac{1/4}{1 - (1/2)}\right)} = 2^{1/2}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q21</b> · Vector Algebra · NUMERIC · answer <b>8 (± 0)</b> · <b>OK</b> · PDF page 29</div>
+<p>The projection of the line segment joining the points (1, -1, 3) and (2, -4, 11) on the line joining the points (-1, 2, 3) and (3, -2, 10) is _____</p>
+
+<details open><summary>Solution</summary><p>Let A (1, -1, 3), B(2, -4, 11), C (-1, 2, 3) & D (3, -2, 10)</p><p>\(\overrightarrow{AB} = \hat{i} - 3\hat{j} + 8\hat{k}\)</p><p>\(\overrightarrow{CD} = 4\hat{i} - 4\hat{j} + 7\hat{k}\)</p><p>Projection of \(\overrightarrow{AB}\) on \(\overrightarrow{CD} = \frac{\overrightarrow{AB} \cdot \overrightarrow{CD}}{|\overrightarrow{CD}|} = \frac{4 + 12 + 56}{\sqrt{16 + 16 + 49}} = \frac{72}{9} = 8\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q22</b> · Differential Equations · NUMERIC · answer <b>3 (± 0)</b> · <b>OK</b> · PDF page 30</div>
+<p>If for \(x \ge 0\), \(y = y(x)\) is the solution of the differential equation, \((x + 1)dy = ((x + 1)^2 + y - 3)\,dx\), \(y(2) = 0\), then \(y(3)\) is equal to _____</p>
+
+<details open><summary>Solution</summary><p>\((1 + x)\frac{dy}{dx} - y = (1 + x)^2 - 3\)</p><p>\(\Rightarrow \frac{dy}{dx} - \frac{y}{1 + x} = (1 + x) - \frac{3}{1 + x}\)</p><p>I.F. \(= e^{-\int \frac{1}{1 + x}dx} = \frac{1}{1 + x}\)</p><p>\(\therefore\) solution is \(y\left(\frac{1}{1 + x}\right) = \displaystyle\int \left((1 + x) - \frac{3}{1 + x}\right)\frac{1}{1 + x}\,dx\)</p><p>\(\frac{y}{1 + x} = x + \frac{3}{1 + x} + c\)</p><p>Put \(x = 2,\ y = 0 \Rightarrow c = -3\)</p><p>\(\Rightarrow \frac{y}{1 + x} = x + \frac{3}{1 + x} - 3\)</p><p>Put \(x = 3 \Rightarrow \frac{y}{4} = 3 + \frac{3}{4} - 3 \Rightarrow y = 3\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q23</b> · Binomial Theorem · NUMERIC · answer <b>615 (± 0)</b> · <b>OK</b> · PDF page 30</div>
+<p>The coefficient of \(x^4\) in the expansion of \((1 + x + x^2)^{10}\) is _____</p>
+
+<details open><summary>Solution</summary><p>General term \(= \frac{10!}{\alpha!\,\beta!\,\gamma!}x^{\beta + 2\gamma}\)</p><p>For coeff. of \(x^4 \Rightarrow \beta + 2\gamma = 4\) \(\qquad (\alpha + \beta + \gamma = n)\)</p><p>\(\gamma = 0, \beta = 4, \alpha = 6 \Rightarrow \frac{10!}{6!\,4!\,0!} = 210\)</p><p>\(\gamma = 1, \beta = 2, \alpha = 7 \Rightarrow \frac{10!}{7!\,2!\,1!} = 360\)</p><p>\(\gamma = 2, \beta = 0, \alpha = 8 \Rightarrow \frac{10!}{8!\,0!\,2!} = 45\)</p><p>Total \(= 615\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q24</b> · Trigonometric Functions · NUMERIC · answer <b>8 (± 0)</b> · <b>OK</b> · PDF page 30</div>
+<p>The number of distinct solutions of the equation, \(\log_{1/2}|\sin x| = 2 - \log_{1/2}|\cos x|\) in the interval \([0, 2\pi]\), is _____</p>
+
+<details open><summary>Solution</summary><p>\(\log_{1/2}|\sin x| + \log_{1/2}|\cos x| = 2\)</p><p>\(\Rightarrow \log_{1/2}|\sin x||\cos x| = 2\)</p><p>\(\Rightarrow |\sin x||\cos x| = \left(\frac{1}{2}\right)^2\)</p><p>\(\Rightarrow |\sin 2x| = \frac{1}{2}\)</p><p><img src="images/jeemain-2020-01-09-s1-mat-q24/1.png" alt="graph of the absolute value of sin 2x on 0 to 2 pi, four arches, cut by the horizontal line y equals 1/2 at 8 points"></p><p>8 solutions</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q25</b> · Vector Algebra · NUMERIC · answer <b>1 (± 0)</b> · <b>OK</b> · PDF page 31</div>
+<p>If the vectors, \(\vec{p} = (a + 1)\hat{i} + a\hat{j} + a\hat{k}\), \(\vec{q} = a\hat{i} + (a + 1)\hat{j} + a\hat{k}\) and \(\vec{r} = a\hat{i} + a\hat{j} + (a + 1)\hat{k}\) (\(a \in R\)) are coplanar and \(3(\vec{p} \cdot \vec{q})^2 - \lambda|\vec{r} \times \vec{q}|^2 = 0\), then the value of \(\lambda\) is _____</p>
+
+<details open><summary>Solution</summary><p>\(\begin{vmatrix} a + 1 & a & a \\ a & a + 1 & a \\ a & a & a + 1 \end{vmatrix} = 0\)</p><p>\(\Rightarrow (a + 1) + a + a = 0\)</p><p>\(\Rightarrow a = -\frac{1}{3}\)</p><p>\(\vec{p} = \frac{2}{3}\hat{i} - \frac{1}{3}\hat{j} - \frac{1}{3}\hat{k}\)</p><p>\(\vec{q} = -\frac{1}{3}\hat{i} + \frac{2}{3}\hat{j} - \frac{1}{3}\hat{k}\)</p><p>\(\vec{r} = -\frac{1}{3}\hat{i} - \frac{1}{3}\hat{j} + \frac{2}{3}\hat{k}\)</p><p>\(\vec{p} \cdot \vec{q} = \frac{1}{9}(-2 - 2 + 1) = -\frac{1}{3}\)</p><p>\(\vec{r} \times \vec{q} = \frac{1}{9}\begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ -1 & -1 & 2 \\ -1 & 2 & -1 \end{vmatrix}\)</p><p>\(= \frac{1}{9}(3\hat{i} + 3\hat{j} + 3\hat{k}) = \frac{\hat{i} + \hat{j} + \hat{k}}{3}\)</p><p>\(|\vec{r} \times \vec{q}|^2 = \frac{1}{3}\)</p><p>\(\Rightarrow 3(\vec{p} \cdot \vec{q})^2 - \lambda|\vec{r} \times \vec{q}|^2 = 0\)</p><p>\(\Rightarrow 3\left(\frac{1}{9}\right) - \lambda\left(\frac{1}{3}\right) = 0\)</p><p>\(\Rightarrow \lambda = 1\)</p></details>
+</section></body></html>

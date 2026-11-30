@@ -1,0 +1,33 @@
+{
+ "notes": {
+  "jeemain-2020-01-09-s1-mat-q2": "The printed answer is option (4), and the working even says that \\(3x + 4y - 6 = 0\\) is a tangent (distance from the centre (5, 4) equals the radius 5). Checking all four lines: (1), (2) and (4) are at distance 5 from the centre, but (3) \\(4x + 3y - 8 = 0\\) is at distance 24/5, so the line that is not a tangent is option (3). The answer key is kept as printed.",
+  "jeemain-2020-01-09-s1-mat-q15": "The working labels the mean as \\(\\lambda\\) and the variance as \\(\\mu\\), the reverse of the question; both equal 3, so the answer is unaffected."
+ },
+ "pages": {
+  "jeemain-2020-01-09-s1-mat-q1": 21,
+  "jeemain-2020-01-09-s1-mat-q2": 21,
+  "jeemain-2020-01-09-s1-mat-q3": 22,
+  "jeemain-2020-01-09-s1-mat-q4": 22,
+  "jeemain-2020-01-09-s1-mat-q5": 23,
+  "jeemain-2020-01-09-s1-mat-q6": 23,
+  "jeemain-2020-01-09-s1-mat-q7": 24,
+  "jeemain-2020-01-09-s1-mat-q8": 24,
+  "jeemain-2020-01-09-s1-mat-q9": 25,
+  "jeemain-2020-01-09-s1-mat-q10": 25,
+  "jeemain-2020-01-09-s1-mat-q11": 26,
+  "jeemain-2020-01-09-s1-mat-q12": 26,
+  "jeemain-2020-01-09-s1-mat-q13": 27,
+  "jeemain-2020-01-09-s1-mat-q14": 27,
+  "jeemain-2020-01-09-s1-mat-q15": 28,
+  "jeemain-2020-01-09-s1-mat-q16": 28,
+  "jeemain-2020-01-09-s1-mat-q17": 28,
+  "jeemain-2020-01-09-s1-mat-q18": 29,
+  "jeemain-2020-01-09-s1-mat-q19": 29,
+  "jeemain-2020-01-09-s1-mat-q20": 29,
+  "jeemain-2020-01-09-s1-mat-q21": 29,
+  "jeemain-2020-01-09-s1-mat-q22": 30,
+  "jeemain-2020-01-09-s1-mat-q23": 30,
+  "jeemain-2020-01-09-s1-mat-q24": 30,
+  "jeemain-2020-01-09-s1-mat-q25": 31
+ }
+}
