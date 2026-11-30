@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2018-04-15-s2-mat-q68": "The printed working treats the series as if the biased coin's tails probability were 1/2 (it sums p, p/4, p/16, ...); this is not valid for general p, but the printed answer p = 1/3 is correct (X wins with probability 2p/(1+p), Y with (1-p)/(1+p)).",
+  "jeemain-2018-04-15-s2-mat-q69": "In the printed working for statement p the radicands appear as (1 - sqrt3)/2 and (1 + sqrt3)/2; they should be (2 - sqrt3)/2 and (2 + sqrt3)/2. The conclusion is unchanged."
+ },
+ "pages": {
+  "jeemain-2018-04-15-s2-mat-q61": 9,
+  "jeemain-2018-04-15-s2-mat-q62": 9,
+  "jeemain-2018-04-15-s2-mat-q63": 9,
+  "jeemain-2018-04-15-s2-mat-q64": 9,
+  "jeemain-2018-04-15-s2-mat-q65": 9,
+  "jeemain-2018-04-15-s2-mat-q66": 9,
+  "jeemain-2018-04-15-s2-mat-q67": 9,
+  "jeemain-2018-04-15-s2-mat-q68": 10,
+  "jeemain-2018-04-15-s2-mat-q69": 10,
+  "jeemain-2018-04-15-s2-mat-q70": 10,
+  "jeemain-2018-04-15-s2-mat-q71": 10,
+  "jeemain-2018-04-15-s2-mat-q72": 10,
+  "jeemain-2018-04-15-s2-mat-q73": 10,
+  "jeemain-2018-04-15-s2-mat-q74": 10,
+  "jeemain-2018-04-15-s2-mat-q75": 10,
+  "jeemain-2018-04-15-s2-mat-q76": 10,
+  "jeemain-2018-04-15-s2-mat-q77": 10,
+  "jeemain-2018-04-15-s2-mat-q78": 10,
+  "jeemain-2018-04-15-s2-mat-q79": 11,
+  "jeemain-2018-04-15-s2-mat-q80": 11,
+  "jeemain-2018-04-15-s2-mat-q81": 11,
+  "jeemain-2018-04-15-s2-mat-q82": 11,
+  "jeemain-2018-04-15-s2-mat-q83": 11,
+  "jeemain-2018-04-15-s2-mat-q84": 11,
+  "jeemain-2018-04-15-s2-mat-q85": 11,
+  "jeemain-2018-04-15-s2-mat-q86": 11,
+  "jeemain-2018-04-15-s2-mat-q87": 11,
+  "jeemain-2018-04-15-s2-mat-q88": 11,
+  "jeemain-2018-04-15-s2-mat-q89": 11,
+  "jeemain-2018-04-15-s2-mat-q90": 11
+ }
+}

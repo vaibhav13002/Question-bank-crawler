@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2018-04-08-phy-q15": "The working in the source misplaces powers of ten (90 pF written as 90 x 10^-9 F, giving 3 x 10^-6 C); it is printed as is. The answer, 1.2 nC, is correct.",
+  "jeemain-2018-04-08-phy-q24": "In the source's working, the symbol lambda_n is used both for the de Broglie wavelength of the electron and for the emitted photon's wavelength (called capital Lambda_n in the question); it is printed as is."
+ },
+ "pages": {
+  "jeemain-2018-04-08-phy-q1": 1,
+  "jeemain-2018-04-08-phy-q2": 2,
+  "jeemain-2018-04-08-phy-q3": 3,
+  "jeemain-2018-04-08-phy-q4": 3,
+  "jeemain-2018-04-08-phy-q5": 4,
+  "jeemain-2018-04-08-phy-q6": 5,
+  "jeemain-2018-04-08-phy-q7": 6,
+  "jeemain-2018-04-08-phy-q8": 6,
+  "jeemain-2018-04-08-phy-q9": 7,
+  "jeemain-2018-04-08-phy-q10": 8,
+  "jeemain-2018-04-08-phy-q11": 9,
+  "jeemain-2018-04-08-phy-q12": 10,
+  "jeemain-2018-04-08-phy-q13": 10,
+  "jeemain-2018-04-08-phy-q14": 11,
+  "jeemain-2018-04-08-phy-q15": 12,
+  "jeemain-2018-04-08-phy-q16": 12,
+  "jeemain-2018-04-08-phy-q17": 13,
+  "jeemain-2018-04-08-phy-q18": 14,
+  "jeemain-2018-04-08-phy-q19": 14,
+  "jeemain-2018-04-08-phy-q20": 15,
+  "jeemain-2018-04-08-phy-q21": 16,
+  "jeemain-2018-04-08-phy-q22": 17,
+  "jeemain-2018-04-08-phy-q23": 17,
+  "jeemain-2018-04-08-phy-q24": 18,
+  "jeemain-2018-04-08-phy-q25": 19,
+  "jeemain-2018-04-08-phy-q26": 20,
+  "jeemain-2018-04-08-phy-q27": 21,
+  "jeemain-2018-04-08-phy-q28": 21,
+  "jeemain-2018-04-08-phy-q29": 22,
+  "jeemain-2018-04-08-phy-q30": 22
+ }
+}

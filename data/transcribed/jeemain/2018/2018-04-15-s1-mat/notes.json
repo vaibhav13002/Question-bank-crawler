@@ -1,0 +1,43 @@
+{
+ "notes": {
+  "jeemain-2018-04-15-s1-mat-q65": "The question as printed ends with '= 10' instead of '= 0'. The solution works with the equation x^2 + (2 - λ)x + (10 - λ) = 0 and reaches option (B); with '= 10' as printed there is no minimum, so the printed '= 10' looks like a misprint.",
+  "jeemain-2018-04-15-s1-mat-q66": "The solution says both R1 and R2 are symmetric, but R1 is not symmetric ((b, c) is in R1 and (c, b) is not). The answer (A) is unaffected.",
+  "jeemain-2018-04-15-s1-mat-q68": "The printed solution takes the midpoint (3, 4) of the chord as the centre, which is wrong (it also ignores the condition that the centre lies on y - 4x + 3 = 0). The centre is the intersection of x + y = 7 and y = 4x - 3, i.e. (2, 5), and the radius is 2 (option D). The key's answer (3) is kept as printed.",
+  "jeemain-2018-04-15-s1-mat-q74": "Doubtful answer. The printed working drops the factor 1/2^8 when taking the coefficient of x^12 (and the last two steps do not follow from each other). With the factor, the coefficient is 5^4 = 625, so (12, 625), which is not among the options. The key's option (D) is kept as printed.",
+  "jeemain-2018-04-15-s1-mat-q76": "In the last step the printed fraction (3/2 × 1/2 × π)/(2 × 2) equals 3π/16, so the factor 2 in front of the integral is dropped; the value 3π/8 is correct.",
+  "jeemain-2018-04-15-s1-mat-q79": "The question as printed ends with '= 10' instead of '= 0'. The solution uses 3x^2 - 10x - 25 = 0 and gets -25 (option B); with '= 10' as printed the value would not match any option, so the printed '= 10' looks like a misprint.",
+  "jeemain-2018-04-15-s1-mat-q84": "The printed working writes the antecedent as (p ∧ ~q) ∨ (p ∧ r) in the sentence and (p ∨ ~q) ∧ (p ∧ r) in the table heading; the question itself has (p ∧ ~q) ∧ (p ∧ r), and the table values are for that. The answer (T, F, T) is correct."
+ },
+ "pages": {
+  "jeemain-2018-04-15-s1-mat-q61": 21,
+  "jeemain-2018-04-15-s1-mat-q62": 21,
+  "jeemain-2018-04-15-s1-mat-q63": 21,
+  "jeemain-2018-04-15-s1-mat-q64": 22,
+  "jeemain-2018-04-15-s1-mat-q65": 22,
+  "jeemain-2018-04-15-s1-mat-q66": 22,
+  "jeemain-2018-04-15-s1-mat-q67": 22,
+  "jeemain-2018-04-15-s1-mat-q68": 22,
+  "jeemain-2018-04-15-s1-mat-q69": 23,
+  "jeemain-2018-04-15-s1-mat-q70": 23,
+  "jeemain-2018-04-15-s1-mat-q71": 23,
+  "jeemain-2018-04-15-s1-mat-q72": 24,
+  "jeemain-2018-04-15-s1-mat-q73": 24,
+  "jeemain-2018-04-15-s1-mat-q74": 24,
+  "jeemain-2018-04-15-s1-mat-q75": 24,
+  "jeemain-2018-04-15-s1-mat-q76": 24,
+  "jeemain-2018-04-15-s1-mat-q77": 25,
+  "jeemain-2018-04-15-s1-mat-q78": 25,
+  "jeemain-2018-04-15-s1-mat-q79": 25,
+  "jeemain-2018-04-15-s1-mat-q80": 26,
+  "jeemain-2018-04-15-s1-mat-q81": 26,
+  "jeemain-2018-04-15-s1-mat-q82": 26,
+  "jeemain-2018-04-15-s1-mat-q83": 26,
+  "jeemain-2018-04-15-s1-mat-q84": 27,
+  "jeemain-2018-04-15-s1-mat-q85": 27,
+  "jeemain-2018-04-15-s1-mat-q86": 27,
+  "jeemain-2018-04-15-s1-mat-q87": 27,
+  "jeemain-2018-04-15-s1-mat-q88": 28,
+  "jeemain-2018-04-15-s1-mat-q89": 28,
+  "jeemain-2018-04-15-s1-mat-q90": 28
+ }
+}
