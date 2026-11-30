@@ -1,0 +1,219 @@
+"""JEE Advanced 2017 Paper 1, Chemistry (Q19 - Q36 as printed), from the official archived paper (Code 1).
+Solutions from Resonance's whole-paper solutions (Code 4), matched to the questions by content.
+Skipped (matrix-match grid, no options): none."""
+from transcribe.kit import Paper, opts, p
+
+paper = Paper("2017-p1-che")
+q, img, at = paper.q, paper.img, paper.at
+
+at(14)
+
+q(19, "Thermodynamics",
+  p(r"An ideal gas is expanded from \((p_1, V_1, T_1)\) to \((p_2, V_2, T_2)\) under different conditions. The correct statement(s) among the following is(are)"),
+  opts(r"The work done on the gas is maximum when it is compressed irreversibly from \((p_2, V_2)\) to \((p_1, V_1)\) against constant pressure \(p_1\)",
+       r"If the expansion is carried out freely, it is simultaneously both isothermal as well as adiabatic",
+       r"The work done by the gas is less when it is expanded reversibly from \(V_1\) to \(V_2\) under adiabatic conditions as compared to that when expanded reversibly from \(V_1\) to \(V_2\) under isothermal conditions",
+       r"The change in internal energy of the gas is (i) zero, if it is expanded reversibly with \(T_1 = T_2\), and (ii) positive, if it is expanded reversibly under adiabatic conditions with \(T_1 \ne T_2\)"),
+  ["A", "B", "C"],
+  p(r"[C] ",
+    img(19, 22, (200, 124, 540, 340), "P-V curves from (P1, V1, T1): the reversible isothermal curve lies above the reversible adiabatic curve up to V2", src="sol"),
+    r"Area under the curve in reversible isothermal expansion is more, so more work is done by the gas.",
+    r"[D] \(T_1 = T_2 \Rightarrow \Delta U = nC_V\Delta T = 0\). In reversible adiabatic expansion \(T_2 \lt T_1\), so \(\Delta T\) is negative and \(\Delta U\) is negative.",
+    r"[B] In free expansion \(P_{ext} = 0\), so \(W = 0\). If carried out isothermally (\(\Delta U = 0\)) then \(q = 0\) (adiabatic), from the first law. If carried out adiabatically (\(q = 0\)) then \(\Delta U = 0\) (isothermal), from the first law.",
+    r"[A] ",
+    img(19, 22, (200, 545, 420, 770), "P-V diagram: irreversible compression from (P2, V2) to (P1, V1) against constant pressure P1, the work done is the shaded rectangle", src="sol"),
+    r"During irreversible compression, maximum work is done on the gas (corresponding to the shaded area)."))
+
+at(15)
+
+q(20, "Solutions",
+  p(r"For a solution formed by mixing liquids <b>L</b> and <b>M</b>, the vapour pressure of <b>L</b> plotted against the mole fraction of <b>M</b> in solution is shown in the following figure. Here \(x_L\) and \(x_M\) represent mole fractions of <b>L</b> and <b>M</b>, respectively, in the solution. The correct statement(s) applicable to this system is(are)",
+    img(20, 15, (430, 310, 840, 680), "graph of the vapour pressure of L against mole fraction of M, running from x_M = 1 at the origin up through a hump to the point Z at x_M = 0")),
+  opts(r"The point <b>Z</b> represents vapour pressure of pure liquid <b>M</b> and Raoult's law is obeyed from \(x_L = 0\) to \(x_L = 1\)",
+       r"The point <b>Z</b> represents vapour pressure of pure liquid <b>L</b> and Raoult's law is obeyed when \(x_L \rightarrow 1\)",
+       r"The point <b>Z</b> represents vapour pressure of pure liquid <b>M</b> and Raoult's law is obeyed when \(x_L \rightarrow 0\)",
+       r"Attractive intermolecular interactions between <b>L</b>-<b>L</b> in pure liquid <b>L</b> and <b>M</b>-<b>M</b> in pure liquid <b>M</b> are stronger than those between <b>L</b>-<b>M</b> when mixed in solution"),
+  ["B", "D"],
+  p(r"For a mixture of two liquids L and M, an ideal solution obeys Raoult's law:",
+    r"\(P_L = (1 - X_M)P_L^\circ = P_L^\circ - X_M P_L^\circ\)",
+    r"The graph between \(P_L\) and \(X_M\) has intercept \(= P_L^\circ\) and negative slope. But the graph represents a positive deviation from Raoult's law, therefore M-L \(\lt\) M-M or L-L.",
+    r"Point Z represents the intercept, which is \(P_L^\circ\), when \(X_M \rightarrow 1\)."))
+
+at(16)
+
+q(21, "The p-Block Elements",
+  p(r"The correct statement(s) about the oxoacids, \(\mathrm{HClO_4}\) and \(\mathrm{HClO}\), is(are)"),
+  opts(r"The central atom in both \(\mathrm{HClO_4}\) and \(\mathrm{HClO}\) is \(sp^3\) hybridized",
+       r"\(\mathrm{HClO_4}\) is more acidic than \(\mathrm{HClO}\) because of the resonance stabilization of its anion",
+       r"\(\mathrm{HClO_4}\) is formed in the reaction between \(\mathrm{Cl_2}\) and \(\mathrm{H_2O}\)",
+       r"The conjugate base of \(\mathrm{HClO_4}\) is weaker base than \(\mathrm{H_2O}\)"),
+  ["A", "B", "D"],
+  p(r"[A] ",
+    img(21, 27, (200, 1205, 560, 1330), "HClO4 and HClO, the chlorine atom sp3 hybridised in both", src="sol"),
+    r"[C] \(\mathrm{Cl_2 + H_2O \rightarrow HCl + HOCl}\), so \(\mathrm{HClO_4}\) is not formed.",
+    r"[D] Acid-1 \(\mathrm{HClO_4}\) \(\gt\) acid-2 \(\mathrm{H_3O^+}\), so base \(\mathrm{ClO_4^-}\) (C.B.-1) \(\lt\) \(\mathrm{H_2O}\) (C.B.-2).",
+    r"[B] ",
+    img(21, 28, (205, 232, 540, 330), "perchlorate ion with sp3 chlorine, stabilised by resonance", src="sol"),
+    r"Resonance stabilization."))
+
+q(22, "Chemical Bonding and Molecular Structure",
+  p(r"The colour of the \(\mathrm{X_2}\) molecules of group 17 elements changes gradually from yellow to violet down the group. This is due to"),
+  opts(r"the physical state of \(\mathrm{X_2}\) at room temperature changes from gas to solid down the group",
+       r"decrease in ionization energy down the group",
+       r"decrease in \(\pi^*\)-\(\sigma^*\) gap down the group",
+       r"decrease in HOMO-LUMO gap down the group"),
+  ["C", "D"],
+  p(r"\(\mathrm{X_2}\) (for example \(\mathrm{F_2}\)): \(\sigma 1s^2, \sigma^* 1s^2, \sigma 2s^2, \sigma^* 2s^2, \sigma 2p_z^2, \pi 2p_x^2 = \pi 2p_y^2, \pi^* 2p_x^2 = \pi^* 2p_y^2, \sigma^* 2p_z^0\)",
+    r"Here \(\pi^* 2p_x^2 = \pi^* 2p_y^2\) is the HOMO and \(\sigma^* 2p_z^0\) is the LUMO. Down the group the \(\pi^*\) to \(\sigma^*\) excitation becomes easy."))
+
+at(17)
+
+q(23, "Coordination Compounds",
+  p(r"Addition of excess aqueous ammonia to a pink coloured aqueous solution of \(\mathrm{MCl_2{\cdot}6H_2O}\) (<b>X</b>) and \(\mathrm{NH_4Cl}\) gives an octahedral complex <b>Y</b> in the presence of air. In aqueous solution, complex <b>Y</b> behaves as 1:3 electrolyte. The reaction of <b>X</b> with excess HCl at room temperature results in the formation of a blue coloured complex <b>Z</b>. The calculated spin only magnetic moment of <b>X</b> and <b>Z</b> is 3.87 B.M., whereas it is zero for complex <b>Y</b>.",
+    r"Among the following options, which statement(s) is(are) correct?"),
+  opts(r"Addition of silver nitrate to <b>Y</b> gives only two equivalents of silver chloride",
+       r"The hybridization of the central metal ion in <b>Y</b> is \(\mathrm{d^2sp^3}\)",
+       r"<b>Z</b> is a tetrahedral complex",
+       r"When <b>X</b> and <b>Z</b> are in equilibrium at \(0^\circ\)C, the colour of the solution is pink"),
+  ["B", "C", "D"],
+  p(img(23, 27, (170, 124, 1090, 415), "X is [Co(H2O)6]Cl2 (pink); with NH3(aq), NH4Cl and air it gives Y, [Co(NH3)6]Cl3, a 1:3 electrolyte with d2sp3 hybridisation, and AgNO3 gives 3 equivalents of AgCl; X with excess HCl at room temperature gives the blue tetrahedral sp3 complex Z, [CoCl4]2-", src="sol"),
+    r"X and Z in equilibrium at \(0^\circ\)C: the equilibrium is shifted towards X, making the colour of the solution pink."))
+
+q(24, "Organic Chemistry: Some Basic Principles and Techniques",
+  p(r"The IUPAC name(s) of the following compound is(are)",
+    img(24, 17, (530, 620, 720, 690), "benzene ring with a CH3 group and a Cl atom at opposite (para) positions")),
+  opts("1-chloro-4-methylbenzene", "4-chlorotoluene", "4-methylchlorobenzene", "1-methyl-4-chlorobenzene"),
+  ["A", "B"],
+  p(r"The compound is 1-chloro-4-methylbenzene (the ring numbered from the carbon bearing Cl as 1, the methyl at 4), also named 4-chlorotoluene."))
+
+at(18)
+
+q(25, "Hydrocarbons",
+  p(r"The correct statement(s) for the following addition reactions is(are)",
+    img(25, 18, (350, 240, 900, 460), "(i) trans-2-butene with Br2/CHCl3 gives M and N; (ii) cis-2-butene with Br2/CHCl3 gives O and P")),
+  opts(r"<b>O</b> and <b>P</b> are identical molecules",
+       r"(<b>M</b> and <b>O</b>) and (<b>N</b> and <b>P</b>) are two pairs of diastereomers",
+       r"(<b>M</b> and <b>O</b>) and (<b>N</b> and <b>P</b>) are two pairs of enantiomers",
+       r"Bromination proceeds through <i>trans</i>-addition in both the reactions"),
+  ["B", "D"],
+  p(img(25, 25, (170, 885, 780, 1180), "trans-addition of Br2 to the alkenes: reaction (i) gives the meso dibromide M and N (identical); reaction (ii) gives the pair of enantiomers O and P", src="sol"),
+    r"[D] Bromination proceeds through trans-addition in both the reactions.",
+    r"[B] M and N are identical, hence (M and O) and (N and P) are two sets of diastereomers."))
+
+at(19)
+
+q(26, "The Solid State",
+  p(r"A crystalline solid of a pure substance has a face-centred cubic structure with a cell edge of 400 pm. If the density of the substance in the crystal is 8 g cm<sup>&minus;3</sup>, then the number of atoms present in 256 g of the crystal is \(N \times 10^{24}\). The value of \(N\) is"),
+  [],
+  {"value": 2, "tolerance": 0},
+  p(r"\(d = \dfrac{Z \times \frac{M_0}{N_A}}{a^3}\)",
+    r"\(8 = \dfrac{4 \times \frac{M_0}{6 \times 10^{23}}}{(4 \times 10^{-10})^3}\)",
+    r"\(M_0 = \dfrac{1}{8 \times 6 \times 1.6}\)",
+    r"Number of moles in 256 g \(= \dfrac{256}{8 \times 6 \times 1.6} = \dfrac{10}{3}\)",
+    r"Number of atoms \(= \dfrac{10}{3} \times 6 \times 10^{23} = 2 \times 10^{24}\)"))
+
+q(27, "Electrochemistry",
+  p(r"The conductance of a 0.0015 M aqueous solution of a weak monobasic acid was determined by using a conductivity cell consisting of platinized Pt electrodes. The distance between the electrodes is 120 cm with an area of cross section of 1 cm<sup>2</sup>. The conductance of this solution was found to be \(5 \times 10^{-7}\) S. The pH of the solution is 4. The value of limiting molar conductivity \((\Lambda_m^o)\) of this weak monobasic acid in aqueous solution is \(Z \times 10^2\) S cm<sup>&minus;1</sup> mol<sup>&minus;1</sup>. The value of \(Z\) is"),
+  [],
+  {"value": 6, "tolerance": 0},
+  p(r"\(C = 0.0015\) M, \(\ell = 120\) cm, \(a = 1\) cm<sup>2</sup>, \(G = 5 \times 10^{-7}\) S",
+    r"\(G = \kappa \times \dfrac{a}{\ell}\)",
+    r"\(5 \times 10^{-7} = \kappa \times \dfrac{1}{120}\)",
+    r"\(\kappa = 6 \times 10^{-5}\) S cm<sup>&minus;1</sup>",
+    r"\(\Lambda_m^c = \dfrac{\kappa \times 1000}{M} = \dfrac{6 \times 10^{-5} \times 1000}{0.0015}\)",
+    r"pH = 4, \([\mathrm{H^+}] = 10^{-4} = c\alpha = 0.0015\,\alpha\), so \(\alpha = \dfrac{10^{-4}}{0.0015}\)",
+    r"\(\alpha = \dfrac{\Lambda_m^c}{\Lambda_m^o} \Rightarrow \dfrac{10^{-4}}{0.0015} = \dfrac{6 \times 10^{-5} \times 1000}{0.0015\,\Lambda_m^o}\)",
+    r"\(\Lambda_m^o = 6 \times 10^2\) S cm<sup>2</sup> mol<sup>&minus;1</sup>"))
+
+at(20)
+
+q(28, "Chemical Bonding and Molecular Structure",
+  p(r"The sum of the number of lone pairs of electrons on each central atom in the following species is",
+    r"\(\mathrm{[TeBr_6]^{2-}}\), \(\mathrm{[BrF_2]^+}\), \(\mathrm{SNF_3}\), and \(\mathrm{[XeF_3]^-}\)",
+    "(Atomic numbers: N = 7, F = 9, S = 16, Br = 35, Te = 52, Xe = 54)"),
+  [],
+  {"value": 6, "tolerance": 0},
+  p(r"Lone pairs on the central atom: \(\mathrm{TeBr_6^{2-}}\): 1; \(\mathrm{BrF_2^+}\): 2; \(\mathrm{SNF_3}\): 0; \(\mathrm{XeF_3^-}\): 3.",
+    r"Total number of lone pairs \(= 6\)",
+    r"\(\mathrm{SNF_3}\): S is bonded to N by a triple bond and to three F atoms (no lone pair on S)."))
+
+q(29, "Chemical Bonding and Molecular Structure",
+  p(r"Among \(\mathrm{H_2}\), \(\mathrm{He_2^+}\), \(\mathrm{Li_2}\), \(\mathrm{Be_2}\), \(\mathrm{B_2}\), \(\mathrm{C_2}\), \(\mathrm{N_2}\), \(\mathrm{O_2^-}\), and \(\mathrm{F_2}\), the number of diamagnetic species is",
+    "(Atomic numbers: H = 1, He = 2, Li = 3, Be = 4, B = 5, C = 6, N = 7, O = 8, F = 9)"),
+  [],
+  {"value": 6, "tolerance": 0},
+  p(r"\(\mathrm{H_2}\): \(\sigma 1s^2\); \(\mathrm{He_2^+}\): \(\sigma 1s^2, \sigma^* 1s^1\); \(\mathrm{Li_2}\): \(\sigma 1s^2, \sigma^* 1s^2, \sigma 2s^2\); \(\mathrm{Be_2}\): \(\ldots \sigma 2s^2, \sigma^* 2s^2\); \(\mathrm{B_2}\): \(\ldots \pi 2p_x^1 = \pi 2p_y^1\); \(\mathrm{C_2}\): \(\ldots \pi 2p_x^2 = \pi 2p_y^2\); \(\mathrm{N_2}\): \(\ldots \pi 2p_x^2 = \pi 2p_y^2, \sigma 2p_z^2\); \(\mathrm{O_2^-}\): \(\ldots \pi^* 2p_x^2 = \pi^* 2p_y^1\); \(\mathrm{F_2}\): \(\ldots \pi^* 2p_x^2 = \pi^* 2p_y^2\)",
+    r"Diamagnetic: \(\mathrm{H_2}\), \(\mathrm{Li_2}\), \(\mathrm{Be_2}\), \(\mathrm{C_2}\), \(\mathrm{N_2}\), \(\mathrm{F_2}\) = 6"),
+  status="BONUS",
+  note="The paper prints: due to a printing inconsistency in this question (and the corresponding question in all other codes), +3 marks are awarded to all candidates. Resonance's answer: 6 (H2, Li2, Be2, C2, N2, F2); entered as the value.")
+
+q(30, "Organic Chemistry: Some Basic Principles and Techniques",
+  p(r"Among the following, the number of aromatic compound(s) is",
+    img(30, 20, (340, 510, 900, 780), "nine structures: cyclooctatetraene, cyclopropenyl anion, cyclopropenyl cation, 1,3-cyclohexadiene, tropylium cation, cyclopentadienyl cation, cyclopentadienyl anion, 1,2-dihydronaphthalene, phenanthrene")),
+  [],
+  {"value": 5, "tolerance": 0},
+  p(r"The aromatic compounds are:",
+    img(30, 29, (170, 1235, 720, 1350), "the five aromatic structures: cyclopropenyl cation, tropylium cation, cyclopentadienyl anion, 1,2-dihydronaphthalene and phenanthrene", src="sol")))
+
+at(22)
+
+TABLE1 = img(31, 22, (125, 270, 1068, 1080), "Table of the wave function: Column 1 orbitals (I) 1s, (II) 2s, (III) 2pz, (IV) 3dz2; Column 2 (i) the 1s wave function, (ii) one radial node, (iii) the 2pz wave function, (iv) xy-plane is a nodal plane; Column 3 (P) graph of the radial wave function with one node, (Q) probability density at nucleus proportional to 1/a0^3, (R) probability density is maximum at nucleus, (S) energy for n=2 to 4 is 27/32 times that for n=2 to 6")
+
+q(31, "Structure of Atom",
+  p(r"Answer Q.31, Q.32 and Q.33 by appropriately matching the information given in the three columns of the following table.",
+    TABLE1,
+    r"For the given orbital in Column 1, the only CORRECT combination for any hydrogen-like species is"),
+  opts("(I) (ii) (S)", "(IV) (iv) (R)", "(II) (ii) (P)", "(III) (iii) (P)"),
+  ["C"],
+  p(r"For the 2s orbital, the number of radial nodes \(= n - \ell - 1 = 1\).",
+    img(31, 34, (240, 180, 470, 400), "radial wave function of the 2s orbital against r/a0, falling from a positive value, crossing zero once, dipping negative and returning to zero", src="sol")))
+
+q(32, "Structure of Atom",
+  p(r"Answer Q.31, Q.32 and Q.33 by appropriately matching the information given in the three columns of the following table.",
+    img(32, 22, (125, 270, 1068, 1080), "Table of the wave function: Column 1 orbitals (I) 1s, (II) 2s, (III) 2pz, (IV) 3dz2; Column 2 (i) the 1s wave function, (ii) one radial node, (iii) the 2pz wave function, (iv) xy-plane is a nodal plane; Column 3 (P) graph of the radial wave function with one node, (Q) probability density at nucleus proportional to 1/a0^3, (R) probability density is maximum at nucleus, (S) energy for n=2 to 4 is 27/32 times that for n=2 to 6"),
+    r"For hydrogen atom, the only CORRECT combination is"),
+  opts("(I) (i) (S)", "(II) (i) (Q)", "(I) (i) (P)", "(I) (iv) (R)"),
+  ["A"],
+  p(r"For the 1s orbital \(\Psi\) should be independent of \(\theta\), and it does not contain any radial node.",
+    r"\(\dfrac{E_4 - E_2}{E_6 - E_2} = \dfrac{\frac{E_1}{16} - \frac{E_1}{4}}{\frac{E_1}{36} - \frac{E_1}{4}} = \dfrac{-\frac{3E_1}{16}}{-\frac{8E_1}{36}} = \dfrac{3 \times 36}{8 \times 16} = \dfrac{27}{32}\)"))
+
+q(33, "Structure of Atom",
+  p(r"Answer Q.31, Q.32 and Q.33 by appropriately matching the information given in the three columns of the following table.",
+    img(33, 22, (125, 270, 1068, 1080), "Table of the wave function: Column 1 orbitals (I) 1s, (II) 2s, (III) 2pz, (IV) 3dz2; Column 2 (i) the 1s wave function, (ii) one radial node, (iii) the 2pz wave function, (iv) xy-plane is a nodal plane; Column 3 (P) graph of the radial wave function with one node, (Q) probability density at nucleus proportional to 1/a0^3, (R) probability density is maximum at nucleus, (S) energy for n=2 to 4 is 27/32 times that for n=2 to 6"),
+    r"For \(\mathrm{He^+}\) ion, the only <b>INCORRECT</b> combination is"),
+  opts("(I) (i) (R)", "(II) (ii) (Q)", "(I) (iii) (R)", "(I) (i) (S)"),
+  ["C"],
+  p(r"An s orbital is non-directional, so its wave function is independent of \(\cos\theta\)."))
+
+at(23)
+
+TABLE2 = "Table: Columns 1, 2 and 3 contain starting materials, reaction conditions, and type of reactions, respectively. Column 1: (I) Toluene, (II) Acetophenone, (III) Benzaldehyde, (IV) Phenol. Column 2: (i) NaOH/Br2, (ii) Br2/hv, (iii) (CH3CO)2O/CH3COOK, (iv) NaOH/CO2. Column 3: (P) Condensation, (Q) Carboxylation, (R) Substitution, (S) Haloform"
+
+q(34, "Aldehydes, Ketones and Carboxylic Acids",
+  p(r"Answer Q.34, Q.35 and Q.36 by appropriately matching the information given in the three columns of the following table.",
+    r"Columns 1, 2 and 3 contain starting materials, reaction conditions, and type of reactions, respectively.",
+    img(34, 23, (125, 340, 1068, 555), TABLE2),
+    r"For the synthesis of benzoic acid, the only CORRECT combination is"),
+  opts("(II) (i) (S)", "(IV) (ii) (P)", "(I) (iv) (Q)", "(III) (iv) (R)"),
+  ["A"],
+  p(r"Haloform reaction of acetophenone yields benzoic acid."))
+
+q(35, "Aldehydes, Ketones and Carboxylic Acids",
+  p(r"Answer Q.34, Q.35 and Q.36 by appropriately matching the information given in the three columns of the following table.",
+    r"Columns 1, 2 and 3 contain starting materials, reaction conditions, and type of reactions, respectively.",
+    img(35, 23, (125, 340, 1068, 555), TABLE2),
+    r"The only CORRECT combination that gives two different carboxylic acids is"),
+  opts("(II) (iv) (R)", "(IV) (iii) (Q)", "(III) (iii) (P)", "(I) (i) (S)"),
+  ["C"],
+  p(r"Perkin condensation of benzaldehyde with \(\mathrm{(CH_3CO)_2O/CH_3COOK}\) yields cis and trans forms of cinnamic acid."))
+
+q(36, "Haloalkanes and Haloarenes",
+  p(r"Answer Q.34, Q.35 and Q.36 by appropriately matching the information given in the three columns of the following table.",
+    r"Columns 1, 2 and 3 contain starting materials, reaction conditions, and type of reactions, respectively.",
+    img(36, 23, (125, 340, 1068, 555), TABLE2),
+    r"The only CORRECT combination in which the reaction proceeds through radical mechanism is"),
+  opts("(III) (ii) (P)", "(IV) (i) (Q)", "(II) (iii) (R)", "(I) (ii) (R)"),
+  ["D"],
+  p(r"Substitution reaction of toluene takes place through radical mechanism."))
+
+paper.save()
