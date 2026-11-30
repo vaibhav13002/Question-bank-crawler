@@ -1,0 +1,26 @@
+{
+ "notes": {
+  "jeeadv-2017-p2-mat-q44": "The paper prints: due to internal review, all candidates are awarded +4 marks. (The printed working gives g'(+-pi/2) = 0, so none of the options is correct.)",
+  "jeeadv-2017-p2-mat-q45": "The paper prints: due to internal review, all candidates are awarded +4 marks. Resonance's working gives tan(alpha/2) = +-sqrt(3) tan(beta/2), i.e. options A and C, and Resonance's answer is those two (in its own option order)."
+ },
+ "pages": {
+  "jeeadv-2017-p2-mat-q37": 24,
+  "jeeadv-2017-p2-mat-q38": 24,
+  "jeeadv-2017-p2-mat-q39": 25,
+  "jeeadv-2017-p2-mat-q40": 25,
+  "jeeadv-2017-p2-mat-q41": 26,
+  "jeeadv-2017-p2-mat-q42": 26,
+  "jeeadv-2017-p2-mat-q43": 26,
+  "jeeadv-2017-p2-mat-q44": 27,
+  "jeeadv-2017-p2-mat-q45": 27,
+  "jeeadv-2017-p2-mat-q46": 28,
+  "jeeadv-2017-p2-mat-q47": 28,
+  "jeeadv-2017-p2-mat-q48": 28,
+  "jeeadv-2017-p2-mat-q49": 29,
+  "jeeadv-2017-p2-mat-q50": 29,
+  "jeeadv-2017-p2-mat-q51": 30,
+  "jeeadv-2017-p2-mat-q52": 30,
+  "jeeadv-2017-p2-mat-q53": 31,
+  "jeeadv-2017-p2-mat-q54": 31
+ }
+}

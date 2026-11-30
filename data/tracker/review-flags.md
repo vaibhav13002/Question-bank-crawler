@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-25 flagged: 17 NEEDS_REVIEW, 0 DROPPED, 8 BONUS
+26 flagged: 18 NEEDS_REVIEW, 0 DROPPED, 8 BONUS
 
-## NEEDS_REVIEW (17)
+## NEEDS_REVIEW (18)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -29,6 +29,7 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | JEE Advanced | 2020 Paper 2 | Physics | [15](../transcribed/jeeadv/2020/2020-p2-phy/preview.md) | 15 | Units and Measurement | Resonance's printed answer is 2.30, but its own working gives 1.3%: dC/C = 6/1200 = 0.5% and 2dV/V = 2 x 0.02/5 = 0.8%, total 1.30%. Check the official answer (1.30 expected). |
 | JEE Advanced | 2020 Paper 2 | Physics | [17](../transcribed/jeeadv/2020/2020-p2-phy/preview.md) | 15 | Electromagnetic Induction | Resonance's answer: 55 or 35. The result depends on the sign of the mutual inductance (the figure does not show the winding sense); check which value is accepted. |
 | JEE Advanced | 2019 Paper 2 | Physics | [14](../transcribed/jeeadv/2019/2019-p2-phy/preview.md) | 9 | Experimental Skills | Resonance's answer: 0.69, and its solution (a reading error of 0.25 cm in each position) gives 0.69. The official key accepts 1.35 to 1.45, shown here as 1.40 with tolerance 0.05. The printed solution therefore does not reach the official answer (the official value takes the error as one full division, 0.5 cm, per reading): replace or drop the solution. |
+| JEE Advanced | 2017 Paper 2 | Chemistry | [29](../transcribed/jeeadv/2017/2017-p2-che/preview.md) | 20 | Haloalkanes and Haloarenes | The official answer key accepts either {A, B, C} or {A, B, C, D}. GradeGo can hold only one set; {A, B, C} is entered. Decide whether to also accept D. |
 
 ## BONUS (8)
 
