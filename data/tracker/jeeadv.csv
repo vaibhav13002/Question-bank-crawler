@@ -98,7 +98,7 @@ unit,year,paper,subject,source,file,status,questions,review,updated,note,key,key
 2009-p1-phy,2009,Paper 1,Physics,official,data/raw/jeeadv/2009/paper1/2009_1.pdf,transcribed,18,0,2026-11-30,,"IIT-JEE 2009 official answers, printed in the archived paper",,
 2009-p1-che,2009,Paper 1,Chemistry,official,data/raw/jeeadv/2009/paper1/2009_1.pdf,transcribed,18,2,2026-11-30,,"IIT-JEE 2009 official answers, printed in the archived paper",,
 2009-p1-mat,2009,Paper 1,Maths,official,data/raw/jeeadv/2009/paper1/2009_1.pdf,transcribed,16,0,2026-11-30,,"IIT-JEE 2009 official answers, printed in the archived paper",,
-2009-p2-phy,2009,Paper 2,Physics,official,data/raw/jeeadv/2009/paper2/2009_2.pdf,pending,,,,,"IIT-JEE 2009 official answers, printed in the archived paper",,
+2009-p2-phy,2009,Paper 2,Physics,official,data/raw/jeeadv/2009/paper2/2009_2.pdf,transcribed,17,0,2026-11-30,,"IIT-JEE 2009 official answers, printed in the archived paper",,
 2009-p2-che,2009,Paper 2,Chemistry,official,data/raw/jeeadv/2009/paper2/2009_2.pdf,pending,,,,,"IIT-JEE 2009 official answers, printed in the archived paper",,
 2009-p2-mat,2009,Paper 2,Maths,official,data/raw/jeeadv/2009/paper2/2009_2.pdf,pending,,,,,"IIT-JEE 2009 official answers, printed in the archived paper",,
 2008-p1-phy,2008,Paper 1,Physics,official,data/raw/jeeadv/2008/paper1/2008_1.pdf,pending,,,,,"IIT-JEE 2008 official answers, printed in the archived paper",,
