@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-217 flagged: 198 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
+226 flagged: 207 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
 
-## NEEDS_REVIEW (198)
+## NEEDS_REVIEW (207)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -210,6 +210,15 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 29 Jul 2022 Shift 1 | Chemistry | [18](../transcribed/jeemain/2022/2022-07-29-s1-che/preview.md) | 11 | Aldehydes, Ketones and Carboxylic Acids | The printed solution does not match the question: it shows DIBAL-H giving the aldehyde but then continues with NH2OH, the oxime and a Beckmann rearrangement, whereas the question's second step is CH3CHO / dil. NaOH (aldol condensation), which gives option B, the printed answer. |
 | 29 Jul 2022 Shift 1 | Chemistry | [22](../transcribed/jeemain/2022/2022-07-29-s1-che/preview.md) | 13 | The Solid State | The source prints "NTA answer 512, Resonance answer 566". NTA's answer 512 is used; the printed solution gives 566. (key: NTA answer as quoted by Resonance (Resonance's own answer: 566)) |
 | 29 Jul 2022 Shift 1 | Chemistry | [30](../transcribed/jeemain/2022/2022-07-29-s1-che/preview.md) | 16 | Coordination Compounds | The answer line prints "(1)" but the solution works out CFSE = −2.0 Δₒ and ends "Ans. (2)". The value 2, which matches the working, is used. |
+| 24 Feb 2021 Shift 1 | Physics | [18](../transcribed/jeemain/2021/2021-02-24-s1-phy/preview.md) | 12 | Gravitation | Resonance prints answer (1) and its working gives 8 : 1, but adds that the JEE (NTA) answer is (2), 2 : 1. NTA's answer is used here; the working supports option (1). (key: NTA answer as quoted by Resonance (Resonance's own answer: option 1)) |
+| 24 Feb 2021 Shift 1 | Physics | [30](../transcribed/jeemain/2021/2021-02-24-s1-phy/preview.md) | 18 | Alternating Current | The paper numbers the numerical-value questions 1-10 again after the single-choice 1-20; this is its printed number 10, entered here as Q30 so that no two questions share a number. Resonance prints answer 2000 and its working gives 2000, but adds that the JEE (NTA) answer is 200. NTA's answer is used here. (key: NTA answer as quoted by Resonance (Resonance's own answer: 2000)) |
+| 24 Feb 2021 Shift 1 | Chemistry | [9](../transcribed/jeemain/2021/2021-02-24-s1-che/preview.md) | 5 | Haloalkanes and Haloarenes | The source's answer is option (2) (the di-Grignard reagent), but its own solution says the 1,3-dihalide undergoes internal Wurtz reaction to form a cyclopropane ring, which is option (4). The answer and the working disagree. |
+| 24 Feb 2021 Shift 1 | Chemistry | [25](../transcribed/jeemain/2021/2021-02-24-s1-che/preview.md) | 10 | Solutions | The printed answer is (34) but the working ends with "so Ans. is 35". The working also uses 9.45 g where the question says 9.15 g. |
+| 24 Feb 2021 Shift 1 | Maths | [19](../transcribed/jeemain/2021/2021-02-24-s1-mat/preview.md) | 10 | Complex Numbers and Quadratic Equations | The source gives the answer as '(4) or BONUS': no positive real p, q satisfy both conditions (the roots of option (4) are imaginary), as the source's own note says. Option D is kept as the printed answer. |
+| 24 Feb 2021 Shift 2 | Chemistry | [10](../transcribed/jeemain/2021/2021-02-24-s2-che/preview.md) | 5 | Structure of Atom | The source gives NTA's answer as option (1) and its own as option (2). Its working finds that (C) is proportional to Z^2/n^3, which does not match statement (C) as printed (Z^3/n^3), so the working supports option (2), but NTA's key (option 1) is used here. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2)) |
+| 24 Feb 2021 Shift 2 | Maths | [23](../transcribed/jeemain/2021/2021-02-24-s2-mat/preview.md) | 12 | Conic Sections | The printed answer is (56), but the printed working gives 4r^2 = 225/4 = 56.25, so 56.25 is entered here. Check against the NTA key. |
+| 24 Feb 2021 Shift 2 | Maths | [25](../transcribed/jeemain/2021/2021-02-24-s2-mat/preview.md) | 13 | Conic Sections | The source prints the answer as '(1225) or BONUS'. The normal meets the x-axis at M(-1/4, 0), on the negative side, so 'positive x-axis' in the question is doubtful. 1225 is entered; decide whether this should be a bonus. |
+| 24 Feb 2021 Shift 2 | Maths | [26](../transcribed/jeemain/2021/2021-02-24-s2-mat/preview.md) | 14 | Permutations and Combinations | The source prints the answer as '(12) or BONUS', but its own working ends with k_max = 10. 12 is entered as printed; decide the answer or whether this should be a bonus. |
 
 ## BONUS (19)
 

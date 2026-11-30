@@ -1,0 +1,165 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>24 Feb 2021 Shift 1 · Maths</title>
+<script>window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]'], ['$$', '$$']]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<style>
+body{font:15px/1.55 system-ui,sans-serif;max-width:900px;margin:24px auto;padding:0 16px;color:#1d1d1f;background:#fff}
+.q{border:1px solid #ddd;border-radius:8px;padding:12px 16px;margin:14px 0}
+.q.NEEDS_REVIEW{border-color:#d97706;background:#fffbeb}
+.meta{font-size:13px;color:#555} .opt{margin:4px 0;padding:2px 6px} .opt.ok{background:#dcfce7;border-radius:4px}
+.note{font-size:13px;color:#92400e;margin-top:6px} summary{cursor:pointer;color:#4f46e5;margin-top:8px}
+img{max-width:100%;vertical-align:middle}
+</style></head><body>
+<h1>24 Feb 2021 Shift 1 · Maths</h1>
+<p>30 questions, 1 flagged for review (orange). Correct option in green. Source: data/raw/jeemain/2021/2021-02-24-s1/resonance_Mathematics.pdf</p>
+<section class="q OK">
+<div class="meta"><b>Q1</b> · Three Dimensional Geometry · MCQ_SINGLE · answer <b>B</b> · <b>OK</b> · PDF page 2</div>
+<p>The distance of the point \((1, 1, 9)\) from the point of intersection of the line \(\frac{x - 3}{1} = \frac{y - 4}{2} = \frac{z - 5}{2}\) and the plane \(x + y + z = 17\) is :</p><div class="opt"><b>(A)</b> 38</div><div class="opt ok"><b>(B)</b> \(\sqrt{38}\)</div><div class="opt"><b>(C)</b> \(2\sqrt{19}\)</div><div class="opt"><b>(D)</b> \(19\sqrt{2}\)</div>
+
+<details open><summary>Solution</summary><p>Let point on the line be \((\lambda + 3,\ 2\lambda + 4,\ 2\lambda + 5)\) which lies on plane \(x + y + z = 17 \Rightarrow 5\lambda + 12 = 17 \Rightarrow \lambda = 1\)</p><p>so, point of intersection of given line and plane is \((4, 6, 7)\)</p><p>now distance between \((4, 6, 7)\) and \((1, 1, 9)\) \(= \sqrt{9 + 25 + 4} = \sqrt{38}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q2</b> · Integrals · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 2</div>
+<p>If \(\int \frac{\cos x - \sin x}{\sqrt{8 - \sin 2x}}\,dx = a\sin^{-1}\left(\frac{\sin x + \cos x}{b}\right) + C\), where \(C\) is a constant of integration, then the ordered pair \((a, b)\) is equal to :</p><div class="opt ok"><b>(A)</b> \((1, 3)\)</div><div class="opt"><b>(B)</b> \((3, 1)\)</div><div class="opt"><b>(C)</b> \((-1, 3)\)</div><div class="opt"><b>(D)</b> \((1, -3)\)</div>
+
+<details open><summary>Solution</summary><p>\(\sin 2x = (\sin x + \cos x)^2 - 1\)</p><p>let \(\sin x + \cos x = t\)</p><p>\(\int \frac{dt}{\sqrt{9 - t^2}} = \sin^{-1}\frac{t}{3} + C = \sin^{-1}\left(\frac{\sin x + \cos x}{3}\right) + C \Rightarrow a = 1,\ b = 3\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q3</b> · Conic Sections · MCQ_SINGLE · answer <b>B</b> · <b>OK</b> · PDF page 2</div>
+<p>The Locus of the mid point of the line segment joining the focus of the parabola \(y^2 = 4ax\) to a moving point of the parabola, is another parabola whose directrix is :</p><div class="opt"><b>(A)</b> \(x = \frac{a}{2}\)</div><div class="opt ok"><b>(B)</b> \(x = 0\)</div><div class="opt"><b>(C)</b> \(x = -\frac{a}{2}\)</div><div class="opt"><b>(D)</b> \(x = a\)</div>
+
+<details open><summary>Solution</summary><p><img src="images/jeemain-2021-02-24-s1-mat-q3/1.png" alt="parabola y squared equals 4ax opening to the right with vertex at the origin, focus S(a, 0) on the x-axis, and a point A(at squared, 2at) on the upper branch joined to the focus by a segment whose mid point is marked"></p><p>\((h, k) = \left(\frac{a + at^2}{2},\ at\right)\)</p><p>\(\Rightarrow 2h = a(1 + t^2),\ k = at\)</p><p>\(\Rightarrow 2h = a\left(1 + \frac{k^2}{a^2}\right)\)</p><p>locus of \(P(h, k)\) is \(y^2 = 2a\left(x - \frac{a}{2}\right)\)</p><p>Directrix \(\Rightarrow x = -\frac{a}{2} + \frac{a}{2} = 0\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q4</b> · Relations and Functions · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 3</div>
+<p>Let \(f : \mathbf{R} \to \mathbf{R}\) be defined as \(f(x) = 2x - 1\) and \(g : \mathbf{R} - \{1\} \to \mathbf{R}\) be defined as \(g(x) = \frac{x - \frac{1}{2}}{x - 1}\) then the composition function \(f(g(x))\) is :</p><div class="opt"><b>(A)</b> both one-one and onto</div><div class="opt"><b>(B)</b> neither one-one nor onto</div><div class="opt"><b>(C)</b> onto but not one- one</div><div class="opt ok"><b>(D)</b> one one but not onto</div>
+
+<details open><summary>Solution</summary><p>\(fog(x) = 2g(x) - 1 = \frac{2\left(x - \frac{1}{2}\right)}{x - 1} - 1 = \frac{x}{x - 1}\)</p><p>\(y = fog(x) = \frac{x}{x - 1}\ (\mathbf{R} - \{1\} \to \mathbf{R})\)</p><p>\(\frac{dy}{dx} = \frac{(x - 1)(1) - x(1)}{(x - 1)^2} = \frac{-1}{(x - 1)^2} \lt 0\)</p><p>Graph of fog (x)</p><p><img src="images/jeemain-2021-02-24-s1-mat-q4/1.png" alt="graph of y = x/(x-1): a hyperbola with vertical asymptote x = 1 and horizontal asymptote y = 1; one branch lies below y = 1 for x greater than 1 and the other lies in the lower left passing through the origin (0, 0)"></p><p>Range \(= \mathbf{R} - \{1\}\)</p><p>one-one but not onto</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q5</b> · Application of Integrals · MCQ_SINGLE · answer <b>B</b> · <b>OK</b> · PDF page 4</div>
+<p>The area (in sq. units) of the part of the circle \(x^2 + y^2 = 36\), which is outside the parabola \(y^2 = 9x\), is :</p><div class="opt"><b>(A)</b> \(12\pi + 3\sqrt{3}\)</div><div class="opt ok"><b>(B)</b> \(24\pi - 3\sqrt{3}\)</div><div class="opt"><b>(C)</b> \(12\pi - 3\sqrt{3}\)</div><div class="opt"><b>(D)</b> \(24\pi + 3\sqrt{3}\)</div>
+
+<details open><summary>Solution</summary><p><img src="images/jeemain-2021-02-24-s1-mat-q5/1.png" alt="circle x squared plus y squared equals 36 centred at the origin and the parabola y squared equals 9x opening to the right, meeting at the point (3, 3 root 3); the part of the circle outside the parabola is shaded, with y1 the circle and y2 the parabola"></p><p>\(x^2 + 9x - 36 = 0\)</p><p>\((x + 12)(x - 3) = 0\)</p><p>required area</p><p>\(= \frac{\pi(6)^2}{2} + 2\int_0^3 (y_1 - y_2)\,dx\)</p><p>\(= 18\pi + 2\int_0^3 \left(\sqrt{36 - x^2} - \sqrt{9x}\right)dx\)</p><p>\(= 18\pi + 2\left[\frac{x}{2}\sqrt{36 - x^2} + \frac{36}{2}\sin^{-1}\frac{x}{6}\right]_0^3 - 6\left[\frac{x^{3/2}}{\frac{3}{2}}\right]_0^3\)</p><p>\(= 18\pi + 2\left[\frac{3}{2} \times 3\sqrt{3} + 18\frac{\pi}{6}\right] - 4 \cdot 3\sqrt{3} = 24\pi - 3\sqrt{3}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q6</b> · Straight Lines · MCQ_SINGLE · answer <b>C</b> · <b>OK</b> · PDF page 4</div>
+<p>A man is walking on a straight line. The arithmetic mean of the reciprocals of intercepts of this line on the coordinate axes is \(\frac{1}{4}\). Three stones A, B and C are placed at the points \((1, 1),\ (2, 2)\) and \((4, 4)\) respectively. Then which of these stones is / are on the path of the man?</p><div class="opt"><b>(A)</b> A only</div><div class="opt"><b>(B)</b> All the three</div><div class="opt ok"><b>(C)</b> B only</div><div class="opt"><b>(D)</b> C only</div>
+
+<details open><summary>Solution</summary><p>x intercept \(= -\frac{c}{m}\), y intercept \(= c\)</p><p>A.M. \(\frac{\frac{-m}{c} + \frac{1}{c}}{2} = \frac{1}{4}\)</p><p>\(2(1 - m) = c\)</p><p>\(\Rightarrow y = mx + 2(1 - m)\)</p><p>\(y - 2 = m(x - 2)\) always Passes through \((2, 2)\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q7</b> · Binomial Theorem · MCQ_SINGLE · answer <b>B</b> · <b>OK</b> · PDF page 5</div>
+<p>The value of \(-{}^{15}C_1 + 2 \cdot {}^{15}C_2 - 3 \cdot {}^{15}C_3 + \ldots\ldots - 15 \cdot {}^{15}C_{15} + {}^{14}C_1 + {}^{14}C_3 + {}^{14}C_5 + \ldots\ldots + {}^{14}C_{11}\) is :</p><div class="opt"><b>(A)</b> \(2^{13} - 13\)</div><div class="opt ok"><b>(B)</b> \(2^{13} - 14\)</div><div class="opt"><b>(C)</b> \(2^{16} - 1\)</div><div class="opt"><b>(D)</b> \(2^{14}\)</div>
+
+<details open><summary>Solution</summary><p>\(\sum_{r=1}^{15} (-1)^r r \,{}^{15}C_r + ({}^{14}C_1 + {}^{14}C_3 \ldots\ldots + {}^{14}C_{13}) - {}^{14}C_{13}\)</p><p>\(= 15\sum_{r=1}^{15} (-1)^r\ {}^{14}C_{r-1} + (2^{13} - 14)\)</p><p>\(= 15\left[-{}^{14}C_0 + {}^{14}C_1 - {}^{14}C_2 \ldots\ldots\ldots - {}^{14}C_{14}\right] + (2^{13} - 14)\)</p><p>\(= 15(0) + 2^{13} - 14 = 2^{13} - 14\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q8</b> · Application of Derivatives · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 5</div>
+<p>If the tangent to the curve \(y = x^3\) at the point \(P(t, t^3)\) meets the curve again at \(Q\), then the ordinate of the point which divides \(PQ\) internally in the ratio \(1 : 2\) is :</p><div class="opt ok"><b>(A)</b> \(-2t^3\)</div><div class="opt"><b>(B)</b> \(2t^3\)</div><div class="opt"><b>(C)</b> \(-t^3\)</div><div class="opt"><b>(D)</b> 0</div>
+
+<details open><summary>Solution</summary><p>Let point \(Q\) be \((t_1, t_1^3)\)</p><p>slope \(= \frac{t_1^3 - t^3}{t_1 - t} = 3t^2\)</p><p>\(t_1^2 + t^2 + tt_1 = 3t^2\)</p><p>\(2t^2 - tt_1 - t_1^2 = 0 \Rightarrow (2t + t_1)(t - t_1) = 0\) \((t \ne t_1)\)</p><p>\(\Rightarrow t_1 = -2t\)</p><p>\(\Rightarrow\) point \(Q\ (t_1, t_1^3) = (-2t, -8t^3)\)</p><p>now the point which divides \(PQ\) internally in the ratio \(1 : 2\) is \((0, -2t^3)\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q9</b> · Limits and Derivatives · MCQ_SINGLE · answer <b>B</b> · <b>OK</b> · PDF page 5</div>
+<p>\(\lim_{x \to 0} \frac{\int_0^{x^2} \sin(\sqrt{t})\,dt}{x^3}\) is equal to :</p><div class="opt"><b>(A)</b> 0</div><div class="opt ok"><b>(B)</b> \(\frac{2}{3}\)</div><div class="opt"><b>(C)</b> \(\frac{1}{15}\)</div><div class="opt"><b>(D)</b> \(\frac{3}{2}\)</div>
+
+<details open><summary>Solution</summary><p>\(\lim_{x \to 0} \frac{\int_0^{x^2} \sin\sqrt{t}\,dt}{x^3}\)   Use Leibnitz theorem</p><p>\(\lim_{x \to 0} \frac{\sin|x| \cdot 2x}{3x^2}\)</p><p>R.H.L. \(= \lim_{x \to 0^+} \frac{2\sin x}{3x} = \frac{2}{3}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q10</b> · Three Dimensional Geometry · MCQ_SINGLE · answer <b>C</b> · <b>OK</b> · PDF page 6</div>
+<p>The equation of the plane passing through the point \((1, 2, -3)\) and perpendicular to the planes \(3x + y - 2z = 5\) and \(2x - 5y - z = 7\), is :</p><div class="opt"><b>(A)</b> \(3x - 10y - 2z + 11 = 0\)</div><div class="opt"><b>(B)</b> \(6x - 5y - 2z - 2 = 0\)</div><div class="opt ok"><b>(C)</b> \(11x + y + 17z + 38 = 0\)</div><div class="opt"><b>(D)</b> \(6x - 5y + 2z + 10 = 0\)</div>
+
+<details open><summary>Solution</summary><p>\(\begin{vmatrix} x - 1 & y - 2 & z + 3 \\ 3 & 1 & -2 \\ 2 & -5 & -1 \end{vmatrix} = 0\)</p><p>\((x - 1)(-11) - (y - 2)(1) + (z + 3)(-17) = 0\)</p><p>\(11x + y + 17z + 38 = 0\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q11</b> · Determinants · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 6</div>
+<p>The system of liner equations</p><p>\(3x - 2y - kz = 10\)</p><p>\(2x - 4y - 2z = 6\)</p><p>\(x + 2y - z = 5m\)</p><p>is inconsistent if :</p><div class="opt"><b>(A)</b> \(k \ne 3,\ m \ne \frac{4}{5}\)</div><div class="opt"><b>(B)</b> \(k = 3,\ m = \frac{4}{5}\)</div><div class="opt"><b>(C)</b> \(k \ne 3,\ m \in \mathbf{R}\)</div><div class="opt ok"><b>(D)</b> \(k = 3,\ m \ne \frac{4}{5}\)</div>
+
+<details open><summary>Solution</summary><p>If system of linear equation is inconsistent then \(D = 0\) and all \(D_1, D_2, D_3\) simultaneously not equal to 0</p><p>\(D = \begin{vmatrix} 3 & -2 & -k \\ 2 & -4 & -2 \\ 1 & 2 & -1 \end{vmatrix} = 0\)</p><p>\(3(4 + 4) + 2(-2 + 2) - k(4 + 4) = 0\)</p><p>\(k = 3\)</p><p>\(D_1 = \begin{vmatrix} 10 & -2 & -3 \\ 6 & -4 & -2 \\ 5m & 2 & -1 \end{vmatrix}\)</p><p>\(10(4 + 4) + 2(-6 + 10m) - 3(12 + 20m) = 8(4 - 5m)\)</p><p>\(D_2 = \begin{vmatrix} 3 & 10 & -3 \\ 2 & 6 & -2 \\ 1 & 5m & -1 \end{vmatrix} = 3(-6 + 10m) - 10(-2 + 2) - 3(10m - 6) = 0\)</p><p>\(D_3 = \begin{vmatrix} 3 & -2 & 10 \\ 2 & -4 & 6 \\ 1 & 2 & 5m \end{vmatrix} = 3(-20m - 12) + 2(10m - 6) + 10(4 + 4) \Rightarrow 8(4 - 5m)\)</p><p>for inconsistent</p><p>\(8(5m - 4) \ne 0\)</p><p>\(m \ne \frac{4}{5}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q12</b> · Probability · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 7</div>
+<p>An ordinary dice is rolled for a certain number of times. If the probability of getting an odd number 2 times is equal to the probability of getting an even number 3 times, then the probability of getting an odd number for odd number of times is :</p><div class="opt ok"><b>(A)</b> \(\frac{1}{2}\)</div><div class="opt"><b>(B)</b> \(\frac{1}{32}\)</div><div class="opt"><b>(C)</b> \(\frac{3}{16}\)</div><div class="opt"><b>(D)</b> \(\frac{5}{16}\)</div>
+
+<details open><summary>Solution</summary><p>\({}^nC_2\left(\frac{1}{2}\right)^n = {}^nC_3\left(\frac{1}{2}\right)^n \Rightarrow n = 5\)</p><p>\({}^5C_1\left(\frac{1}{2}\right)^5 + {}^5C_3\left(\frac{1}{2}\right)^5 + {}^5C_5\left(\frac{1}{2}\right)^5 = \left(\frac{1}{2}\right)^5(5 + 10 + 1) = \frac{1}{2}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q13</b> · Trigonometric Functions · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 7</div>
+<p>Two vertical poles are 150 m apart and the height of one is three times that of the other. If from the middle point of the line joining their feet, an observer finds the angles of elevation of their tops to be complementary, then the height of the shorter pole (in meters) is :</p><div class="opt"><b>(A)</b> 30</div><div class="opt"><b>(B)</b> \(20\sqrt{3}\)</div><div class="opt"><b>(C)</b> 25</div><div class="opt ok"><b>(D)</b> \(25\sqrt{3}\)</div>
+
+<details open><summary>Solution</summary><p><img src="images/jeemain-2021-02-24-s1-mat-q13/1.png" alt="two vertical poles AB of height 3x and CD of height x standing on a horizontal line AC, with the observer at the mid point P of AC so that AP = PC = 75; the angle of elevation of B at P is pi/2 minus theta and of D at P is theta"></p><p>\(\tan\theta = \frac{x}{75}\)</p><p>\(\tan\left(\frac{\pi}{2} - \theta\right) = \frac{3x}{75}\)</p><p>\(\therefore\ 1 = \frac{x}{75} \times \frac{3x}{75} \Rightarrow x^2 = 75 \times 25 \Rightarrow x = 25\sqrt{3}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q14</b> · Application of Derivatives · MCQ_SINGLE · answer <b>B</b> · <b>OK</b> · PDF page 8</div>
+<p>The function \(f(x) = \frac{4x^3 - 3x^2}{6} - 2\sin x + (2x - 1)\cos x\) :</p><div class="opt"><b>(A)</b> increases in \(\left(-\infty, \frac{1}{2}\right]\)</div><div class="opt ok"><b>(B)</b> increases in \(\left[\frac{1}{2}, \infty\right)\)</div><div class="opt"><b>(C)</b> decreases in \(\left[\frac{1}{2}, \infty\right)\)</div><div class="opt"><b>(D)</b> decreases in \(\left(-\infty, \frac{1}{2}\right]\)</div>
+
+<details open><summary>Solution</summary><p>\(f'(x) = 2x^2 - x - 2\cos x - (2x - 1)\sin x + 2\cos x\)</p><p>\(= (2x - 1)(x - \sin x) \gt 0 \Rightarrow x \gt \frac{1}{2}\) increasing</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q15</b> · Sets · MCQ_SINGLE · answer <b>B</b> · <b>OK</b> · PDF page 8</div>
+<p>The statement among the following that is a tautology is :</p><div class="opt"><b>(A)</b> \(B \to [A \wedge (A \to B)]\)</div><div class="opt ok"><b>(B)</b> \([A \wedge (A \to B)] \to B\)</div><div class="opt"><b>(C)</b> \(A \vee (A \wedge B)\)</div><div class="opt"><b>(D)</b> \(A \wedge (A \vee B)\)</div>
+
+<details open><summary>Solution</summary><p><table><tr><th>\(a\)</th><th>\(b\)</th><th>\(a \to b\)</th><th>\(a \wedge (a \to b)\)</th><th>\(b \to [a \wedge (a \to b)]\)</th><th>\([a \wedge (a \to b)] \to b\)</th></tr><tr><td>T</td><td>T</td><td>T</td><td>T</td><td>T</td><td>T</td></tr><tr><td>T</td><td>F</td><td>F</td><td>F</td><td>T</td><td>T</td></tr><tr><td>F</td><td>T</td><td>T</td><td>F</td><td>F</td><td>T</td></tr><tr><td>F</td><td>F</td><td>T</td><td>F</td><td>T</td><td>T</td></tr></table></p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q16</b> · Continuity and Differentiability · MCQ_SINGLE · answer <b>B</b> · <b>OK</b> · PDF page 8</div>
+<p>If \(f : \mathbf{R} \to \mathbf{R}\) is a function defined by \(f(x) = [x - 1]\cos\left(\frac{2x - 1}{2}\right)\pi\), where \([\,\cdot\,]\) denotes the greatest integer function, then \(f\) is :</p><div class="opt"><b>(A)</b> continuous only at \(x = 1\)</div><div class="opt ok"><b>(B)</b> continuous for every real \(x\)</div><div class="opt"><b>(C)</b> discontinuous at all integral values of \(x\) except at \(x = 1\)</div><div class="opt"><b>(D)</b> discontinuous only at \(x = 1\)</div>
+
+<details open><summary>Solution</summary><p>\(f(x) = [x - 1]\sin(x\pi)\)</p><p>\(\lim_{x \to 1} f(x) = 0 = f(1)\)</p><p>\(\therefore f(x)\) is continuous at every integer.</p><p>Hence \(f(x)\) is continuous for every real value of \(x\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q17</b> · Permutations and Combinations · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 9</div>
+<p>A scientific committee is to be formed from 6 Indians and 8 foreigners, which includes at least 2 Indians and double the number of foreigners as Indians. Then the number of ways, the committee can be formed, is :</p><div class="opt ok"><b>(A)</b> 1625</div><div class="opt"><b>(B)</b> 1050</div><div class="opt"><b>(C)</b> 560</div><div class="opt"><b>(D)</b> 575</div>
+
+<details open><summary>Solution</summary><p><table><tr><th>Indian</th><th>foreigners</th><th></th></tr><tr><td>2</td><td>4</td><td>\(= {}^6C_2 \times {}^8C_4 = 15 \times 70\)</td></tr><tr><td>3</td><td>6</td><td>\(= {}^6C_3 \times {}^8C_6 = 20 \times 28\)</td></tr><tr><td>4</td><td>8</td><td>\(= {}^6C_4 \times {}^8C_8 = 15\)</td></tr></table></p><p>\(1050 + 560 + 15 = 1625\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q18</b> · Differential Equations · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 9</div>
+<p>The population \(P = P(t)\) at time 't' of a certain species follows the differential equation \(\frac{dp}{dt} = 0.5P - 450\). If \(P(0) = 850\), then the time at which the population becomes zero is :</p><div class="opt"><b>(A)</b> \(\log_e 9\)</div><div class="opt"><b>(B)</b> \(\frac{1}{2}\log_e 18\)</div><div class="opt"><b>(C)</b> \(\log_e 18\)</div><div class="opt ok"><b>(D)</b> \(2\log_e 18\)</div>
+
+<details open><summary>Solution</summary><p>\(2\,\frac{dp(t)}{900 - p(t)} = -dt\)</p><p>\(-2\ln(900 - p(t)) = -t + c\)</p><p>when \(t = 0,\ p(0) = 850\)</p><p>\(-2\ln(50) = c\ \ \therefore\ \ 2\ln\left(\frac{50}{900 - p(t)}\right) = t\)</p><p>\(900 - p(t) = 50\,e^{t/2}\)</p><p>\(p(t) = 900 - 50\,e^{t/2}\)</p><p>let \(p(t_1) = 0\)</p><p>\(0 = 900 - 50\,e^{\frac{t_1}{2}}\ \ \therefore\ \ t_1 = 2\ln 18\)</p></details>
+</section><section class="q NEEDS_REVIEW">
+<div class="meta"><b>Q19</b> · Complex Numbers and Quadratic Equations · MCQ_SINGLE · answer <b>D</b> · <b>NEEDS_REVIEW</b> · PDF page 10</div>
+<p>Let \(p\) and \(q\) be two positive numbers such that \(p + q = 2\) and \(p^4 + q^4 = 272\). Then \(p\) and \(q\) are roots of the equation:</p><div class="opt"><b>(A)</b> \(x^2 - 2x + 136 = 0\)</div><div class="opt"><b>(B)</b> \(x^2 - 2x + 8 = 0\)</div><div class="opt"><b>(C)</b> \(x^2 - 2x + 2 = 0\)</div><div class="opt ok"><b>(D)</b> \(x^2 - 2x + 16 = 0\)</div>
+<div class="note">The source gives the answer as &#x27;(4) or BONUS&#x27;: no positive real p, q satisfy both conditions (the roots of option (4) are imaginary), as the source&#x27;s own note says. Option D is kept as the printed answer.</div>
+<details open><summary>Solution</summary><p>\((p^2 + q^2)^2 - 2p^2q^2 = 272\)</p><p>\((4 - 2pq)^2 - 2p^2q^2 = 272\)</p><p>\(16 + 2p^2q^2 - 16pq = 272 \Rightarrow p^2q^2 - 8pq - 128 = 0\)</p><p>\(pq = 16,\ -8\)</p><p>so equation is \(x^2 - 2x + 16 = 0\) or \(x^2 - 2x - 8 = 0\)</p><p><strong>Note :</strong> ambiguity as \(p\) and \(q\) are real positive roots according to problems, but in the answer roots are imaginary.</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q20</b> · Trigonometric Functions · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 10</div>
+<p>If \(e^{(\cos^2 x + \cos^4 x + \cos^6 x + \ldots\infty)\log_e 2}\) satisfies the equation \(t^2 - 9t + 8 = 0\), then the value of \(\frac{2\sin x}{\sin x + \sqrt{3}\cos x}\ \left(0 \lt x \lt \frac{\pi}{2}\right)\) is :</p><div class="opt"><b>(A)</b> \(\frac{3}{2}\)</div><div class="opt"><b>(B)</b> \(\sqrt{3}\)</div><div class="opt"><b>(C)</b> \(2\sqrt{3}\)</div><div class="opt ok"><b>(D)</b> \(\frac{1}{2}\)</div>
+
+<details open><summary>Solution</summary><p>\(e^{(\cos^2 x + \cos^4 x + \ldots)\log_e 2} = p\)  and  \(x^2 - 9x + 8 = 0\)</p><p>\(\Rightarrow 2^{\cos^2 x + \cos^4 x + \ldots} = p\)  and  \((x - 1)(x - 8) = 0\)</p><p>\(\Rightarrow 2^{\frac{\cos^2 x}{\sin^2 x}} = p\)  and  \(x = 8\) or \(x = 1\)</p><p>\(\Rightarrow 2^{\frac{\cos^2 x}{\sin^2 x}} = 8 = 2^3 \Rightarrow \cot x = \pm\sqrt{3}\)</p><p>\(\left[0 \lt x \lt \frac{\pi}{2}\right]\) hence \(\cot x = \sqrt{3}\)</p><p>\(x = \frac{\pi}{6}\)</p><p>\(\therefore\ \frac{2\sin x}{\sin x + \sqrt{3}\cos x} = \frac{2 \cdot \frac{1}{2}}{\frac{1}{2} + \frac{3}{2}} = \frac{1}{2}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q21</b> · Sets · NUMERIC · answer <b>5 (± 0)</b> · <b>OK</b> · PDF page 10</div>
+<p>Let \(A = \{n \in \mathbf{N} : n \text{ is a 3-digit number}\}\)</p><p>\(B = \{9k + 2 : k \in \mathbf{N}\}\)</p><p>\(C = \{9k + \ell : k \in \mathbf{N}\}\) for some \(\ell\ (0 \lt \ell \lt 9)\)</p><p>If the sum of all the elements of the set \(A \cap (B \cup C)\) is \(274 \times 400\), then \(\ell\) is equal to ......</p>
+
+<details open><summary>Solution</summary><p>\(A = \{100, 101, \ldots\ldots, 999\}\)</p><p>\(B = \{101, 110, \ldots\ldots, 992\}\)</p><p>\(C = \{99 + \ell, 108 + \ell, \ldots\ldots, (990 + \ell)\}\)</p><p>when \(B \ne C\)</p><p>\((B \cup C) = \{101, 110, \ldots\ldots 992, (99 + \ell), (108 + \ell), \ldots\ldots (990 + \ell)\}\)</p><p>\(A \cap (B \cup C) = (B \cup C) = \{101, 110, \ldots\ldots 992, (99 + \ell), (108 + \ell), \ldots\ldots (990 + \ell)\}\)</p><p>sum of all elements of \(A \cap (B \cup C) = 274 \times 400\)</p><p>\(\Rightarrow \frac{100}{2} \times [202 + 99 \times 9] + \frac{100}{2}[198 + 99 \times 9] + 100\ell = 274 \times 400\)</p><p>\(50 \times 400 + 100 \times 99 \times 9 + 100\ell = 274 \times 400\)</p><p>\(100 \times 99 \times 9 + 100\ell = 400\,(224)\)</p><p>\(100\ell = 100[224 \times 4 - 99 \times 9]\)</p><p>\(\ell = 896 - 891\)</p><p>\(\ell = 5\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q22</b> · Probability · NUMERIC · answer <b>6 (± 0)</b> · <b>OK</b> · PDF page 11</div>
+<p>Let \(B_i\ (i = 1, 2, 3)\) be three independent events in a sample space. The probability that only \(B_1\) occur is \(\alpha\), only \(B_2\) occur is \(\beta\) and only \(B_3\) occur is \(\gamma\). Let \(p\) be the probability that none of the events \(B_i\) occurs and these 4 probability satisfy the equations \((\alpha - 2\beta)p = \alpha\beta\) and \((\beta - 3\gamma)p = 2\beta\gamma\) (All the probabilities are assumed to lie in the interval \((0, 1)\)). Then \(\frac{P(B_1)}{P(B_3)}\) is equal to .........</p>
+
+<details open><summary>Solution</summary><p>Let \(P(B_1) = P_1,\ P(B_2) = P_2,\ P(B_3) = P_3\)</p><p>Given that \(P(B_1 \text{ only}) = P(B_1 \cap B_2' \cap B_3')\)</p><p>\(\alpha = P_1(1 - P_2)(1 - P_3)\) ...........(1)</p><p>\(P(B_2 \text{ only}) = \beta = P_2(1 - P_1)(1 - P_3)\) ...........(2)</p><p>\(P(B_3 \text{ only}) = \gamma = P_3(1 - P_1)(1 - P_2)\) ...........(3)</p><p>\((1 - P_1)(1 - P_2)(1 - P_3) = P\) ...........(4)</p><p>\((\alpha - 2\beta)P = \alpha\beta\) ...........(5)</p><p>\((\beta - 3\gamma)P = 2\beta\gamma\) ...........(6)</p><p>put the value of \(\alpha\) and \(\beta\) in equation (5)</p><p>\([P_1(1 - P_2)(1 - P_3) - 2P_2(1 - P_1)(1 - P_3)](1 - P_1)(1 - P_2)(1 - P_3) = P_1P_2(1 - P_1)(1 - P_2)(1 - P_3)^2\)</p><p>\(P_1 - P_1P_2 - 2P_2 + 2P_1P_2 = P_1P_2\)</p><p>\(\frac{P_1}{P_2} = 2\) ...................(7)</p><p>Put the value of \(\beta\) and \(\gamma\) in equation (6)</p><p>\([P_2(1 - P_1)(1 - P_3) - 3P_3(1 - P_1)(1 - P_2)](1 - P_1)(1 - P_2)(1 - P_3) = 2P_2P_3(1 - P_1)^2(1 - P_2)(1 - P_3)\)</p><p>\(P_2 - P_2P_3 - 3P_3 + 3P_2P_3 = 2P_2P_3\)</p><p>\(\frac{P_2}{P_3} = 3\) ...................(8)</p><p>from equation (7) and (8)</p><p>\(\frac{P_1}{P_3} = 6\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q23</b> · Inverse Trigonometric Functions · NUMERIC · answer <b>1 (± 0)</b> · <b>OK</b> · PDF page 12</div>
+<p>\(\lim_{n \to \infty} \tan\left\{\sum_{r=1}^{n} \tan^{-1}\left(\frac{1}{1 + r + r^2}\right)\right\}\) is equal to ......</p>
+
+<details open><summary>Solution</summary><p>\(\sum_{r=1}^{n} \tan^{-1}\left(\frac{1}{1 + r + r^2}\right) = \sum_{r=1}^{n} (\tan^{-1}(r + 1) - \tan^{-1}r)\)</p><p>\(= \tan^{-1}(n + 1) - \tan^{-1}1\)</p><p>so \(\tan\left(\sum_{r=1}^{n} \tan^{-1}\left(\frac{1}{1 + r + r^2}\right)\right) = \frac{n}{1 + (n + 1)}\)</p><p>\(\lim_{n \to \infty} \tan\left[\sum_{r=1}^{n} \tan^{-1}\left(\frac{1}{1 + r + r^2}\right)\right] = \frac{1}{1}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q24</b> · Vector Algebra · NUMERIC · answer <b>75 (± 0)</b> · <b>OK</b> · PDF page 12</div>
+<p>Let three vectors \(\vec{a}, \vec{b}\) and \(\vec{c}\) be such that \(\vec{c}\) is coplanar with \(\vec{a}\) and \(\vec{b},\ \vec{a} \cdot \vec{c} = 7\) and \(\vec{b}\) is perpendicular to \(\vec{c}\), where \(\vec{a} = -\hat{i} + \hat{j} + \hat{k}\) and \(\vec{b} = 2\hat{i} + \hat{k}\) then the value of \(2|\vec{a} + \vec{b} + \vec{c}|^2\) is ........</p>
+
+<details open><summary>Solution</summary><p>\(\vec{c} = \lambda\vec{a} + \mu\vec{b}\)</p><p>\(\vec{c} = (2\mu - \lambda)\hat{i} + \lambda\hat{j} + (\mu + \lambda)\hat{k}\)</p><p>\(\vec{a} \cdot \vec{c} = 7\)</p><p>\(-(2\mu - \lambda) + \lambda + (\mu + \lambda) = 7\)</p><p>\(3\lambda - \mu = 7\) ................(1)</p><p>\(\vec{b} \cdot \vec{c} = 0\)</p><p>\(2(2\mu - \lambda) + (\mu + \lambda) = 0\)</p><p>\(5\mu - \lambda = 0\) .................(2)</p><p>after solving equation (1) and (2)</p><p>we get \(\lambda = \frac{5}{2}\) and \(\mu = \frac{1}{2}\)</p><p>hence \(\vec{c} = \left(-\frac{3}{2}\right)\hat{i} + \frac{5}{2}\hat{j} + 3\hat{k}\)</p><p>\(\vec{a} + \vec{b} + \vec{c} = -\frac{1}{2}\hat{i} + \frac{7}{2}\hat{j} + 5\hat{k}\)</p><p>\(2(\vec{a} + \vec{b} + \vec{c})^2 = 2\left(\frac{-\hat{i}}{2} + \frac{7}{2}\hat{j} + 5\hat{k}\right)^2\)</p><p>\(2\left(\frac{1}{4} + \frac{49}{4} + 25\right) = 75\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q25</b> · Matrices · NUMERIC · answer <b>17 (± 0)</b> · <b>OK</b> · PDF page 13</div>
+<p>Let \(P = \begin{bmatrix} 3 & -1 & -2 \\ 2 & 0 & \alpha \\ 3 & -5 & 0 \end{bmatrix}\), where \(\alpha \in \mathbf{R}\). Suppose \(Q = [q_{ij}]\) is a matrix satisfying \(PQ = kI_3\) for some non-zero \(k \in \mathbf{R}\). If \(q_{23} = -\frac{k}{8}\) and \(|Q| = \frac{k^2}{2}\), then \(\alpha^2 + k^2\) is equal to ........</p>
+
+<details open><summary>Solution</summary><p>As \(PQ = kI \Rightarrow Q = kP^{-1}I\)</p><p>Now \(Q = \frac{k}{|P|}(\text{adj}\,P)I\)</p><p>\(|P| = 20 + 12\alpha\)</p><p>\(Q = \frac{k}{(20 + 12\alpha)}\begin{bmatrix} - & - & - \\ - & - & (-3\alpha - 4) \\ - & - & - \end{bmatrix}\begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{bmatrix}\)</p><p>\(\because q_{23} = -\frac{k}{8} \Rightarrow \frac{K}{(20 + 12\alpha)}(-3\alpha - 4) = -\frac{K}{8}\)</p><p>\(\Rightarrow 2(3\alpha + 4) = 5 + 3\alpha \Rightarrow 3\alpha = -3\)</p><p>\(\Rightarrow \alpha = -1\)</p><p>\(|Q| = \frac{K^3|I|}{|P|} \Rightarrow \frac{K^2}{2} = \frac{K^3}{20 + 12\alpha}\)</p><p>\((20 + 12\alpha) = 2k\)</p><p>\(8 = 2k\)</p><p>\(K = 4\)</p><p>\(\alpha = -1,\ k = 4\) then \(\alpha^2 + k^2 = 17\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q26</b> · Permutations and Combinations · NUMERIC · answer <b>540 (± 0)</b> · <b>OK</b> · PDF page 13</div>
+<p>Let \(M\) be any \(3 \times 3\) matrix with entries from the set \(\{0, 1, 2\}\). The maximum number of such matrices, for which the sum of diagonal elements of \(M^TM\) is seven, is ..........</p>
+
+<details open><summary>Solution</summary><p>Let \(M = \begin{bmatrix} a & b & c \\ d & e & f \\ g & h & i \end{bmatrix}\)</p><p>\(M^TM = \begin{bmatrix} a & d & g \\ b & e & h \\ c & f & i \end{bmatrix}\begin{bmatrix} a & b & c \\ d & e & f \\ g & h & i \end{bmatrix}\)</p><p>\(M^TM = \begin{bmatrix} a^2 + d^2 + g^2 & - & - \\ - & b^2 + e^2 + h^2 & - \\ - & - & c^2 + f^2 + i^2 \end{bmatrix}\)</p><p>\(a^2 + b^2 + c^2 + d^2 + e^2 + f^2 + g^2 + h^2 + i^2 = 7\)</p><p><strong>Case - I</strong></p><p>5 time 0</p><p>3 times 1</p><p>1 time 2</p><p>\(= \frac{9!}{5!\,3!\,1!} = 504\)</p><p><strong>Case - II</strong></p><p>2 times 0</p><p>7 times 1</p><p>0 times 2</p><p>\(\frac{9!}{2!\,7!\,0!} = 36\)</p><p>Total = 504 + 36 = 540</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q27</b> · Application of Derivatives · NUMERIC · answer <b>9 (± 0)</b> · <b>OK</b> · PDF page 14</div>
+<p>The minimum value of \(\alpha\) for which the equation \(\frac{4}{\sin x} + \frac{1}{1 - \sin x} = \alpha\) has at least one. solution in \(\left(0, \frac{\pi}{2}\right)\) is ..........</p>
+
+<details open><summary>Solution</summary><p>Let \(f(x) = \frac{4}{\sin x} + \frac{1}{1 - \sin x}\)</p><p>\(f'(x) = -4\operatorname{cosec}x\cot x + \frac{\cos x}{(1 - \sin x)^2} = 0\)</p><p>\(\frac{4\cos x}{\sin^2 x} = \frac{\cos x}{(1 - \sin x)^2}\)  \((\cos x \ne 0)\)</p><p>\(\Rightarrow 2(1 - \sin x) = \pm\sin x\)</p><p>\(\Rightarrow \sin x = \frac{2}{3}\) or \(\sin x = 2\)</p><p>so \(\alpha = \frac{4}{2/3} + \frac{1}{1 - \frac{2}{3}} = 6 + 3 = 9\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q28</b> · Integrals · NUMERIC · answer <b>3 (± 0)</b> · <b>OK</b> · PDF page 14</div>
+<p>If \(\int_{-a}^{a} (|x| + |x - 2|)\,dx = 22\), \((a \gt 2)\) and \([x]\) denotes the greatest integer \(\le x\), then \(\int_{-a}^{a} (x + [x])\,dx\) is equal to ..........................</p>
+
+<details open><summary>Solution</summary><p>\(2\int_0^a x\,dx + \int_{-a}^{2} -(x - 2)\,dx + \int_2^a (x - 2)\,dx = 22\)</p><p>\(a^2 - \left(\frac{x^2}{2}\right)_{-a}^{2} + (2x)_{-a}^{2} + \left(\frac{x^2}{2}\right)_2^a - (2x)_2^a = 22\)</p><p>\(a^2 - 2 + \frac{a^2}{2} + 4 + 2a + \frac{a^2}{2} - 2 - 2a + 4 = 22\)</p><p>\(2a^2 = 18 \Rightarrow a = 3\)</p><p>\(\int_3^{-3} [x]\,dx = -\int_{-3}^{3} [x]\,dx\)</p><p>\(= -\left(\int_{-3}^{-2} -3\,dx + \int_{-2}^{-1} -2\,dx + \int_{-1}^{0} -1\,dx + \int_0^1 0\,dx + \int_1^2 1\,dx + \int_2^3 2\,dx\right) = -(-3 - 2 - 1 + 1 + 2) = 3\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q29</b> · Conic Sections · NUMERIC · answer <b>3 (± 0)</b> · <b>OK</b> · PDF page 15</div>
+<p>If one of the diameters of the circle \(x^2 + y^2 - 2x - 6y + 6 = 0\) is a chord of another circle 'C', whose center is at \((2, 1)\), then its radius is .........</p>
+
+<details open><summary>Solution</summary><p><img src="images/jeemain-2021-02-24-s1-mat-q29/1.png" alt="two intersecting circles: the circle S with centre (1, 3) and radius 2, and the circle C with centre (2, 1) and radius r; a diameter AB of S, drawn as a vertical line through (1, 3), is a chord of C, and r is the segment from (2, 1) to the end A"></p><p>radius of \(S = \sqrt{1 + 9 - 6} = 2\)</p><p>\(r^2 = 4 + 5 = 9 \Rightarrow r = 3\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q30</b> · Complex Numbers and Quadratic Equations · NUMERIC · answer <b>10 (± 0)</b> · <b>OK</b> · PDF page 15</div>
+<p>If the least and the largest real values of \(\alpha\), for which the equation \(z + \alpha|z - 1| + 2i = 0\) (\(z \in \mathbf{C}\) and \(i = \sqrt{-1}\)) has a solution, are \(p\) and \(q\) respectively ; then \(4(p^2 + q^2)\) is equal to .........</p>
+
+<details open><summary>Solution</summary><p>\(z + \alpha|z - 1| + 2i = 0\)</p><p>put \(z = x + iy\)</p><p>\(x + iy + \alpha|x + iy - 1| + 2i = 0\)</p><p>\(x + \alpha\sqrt{(x - 1)^2 + y^2} + i(y + 2) = 0 + i0\)</p><p>\(y + 2 = 0\) and \(x + \alpha\sqrt{(x - 1)^2 + y^2} = 0\)</p><p>\(y = -2\) and \(\alpha^2 = \frac{x^2}{x^2 - 2x + 5}\)</p><p>\(\alpha^2x^2 - 2x\alpha^2 + 5\alpha^2 = x^2\)</p><p>\((1 - \alpha^2)x^2 + 2x\alpha^2 - 5\alpha^2 = 0\) ..............(1)</p><p>\(D \ge 0\) and \(\alpha^2 = t\)</p><p>\(4t^2 + 20t(1 - t) \ge 0\)</p><p>\(16t^2 - 20t \le 0\)</p><p>\(4t(4t - 5) \le 0\)</p><p>\(t \in \left[0, \frac{5}{4}\right]\)</p><p>\(\alpha \in \left(\frac{-\sqrt{5}}{2}, \frac{\sqrt{5}}{2}\right)\)</p><p>\(p = \frac{-\sqrt{5}}{2}\) and \(q = \frac{\sqrt{5}}{2}\)</p><p>\(4(p^2 + q^2) = 4\left(\frac{5}{4} + \frac{5}{4}\right) = 10\)</p></details>
+</section></body></html>
