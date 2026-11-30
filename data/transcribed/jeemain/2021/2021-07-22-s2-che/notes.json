@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2021-07-22-s2-che-q23": "The printed working has an arithmetic slip (the log term should be about 5.4, giving about 2.81), but both round to the printed answer 3.",
+  "jeemain-2021-07-22-s2-che-q24": "The solution's first line prints the enthalpy as 2.48 kJ per mole (the factor 10^2 is dropped); the working that follows uses 2.48 x 10^2."
+ },
+ "pages": {
+  "jeemain-2021-07-22-s2-che-q1": 2,
+  "jeemain-2021-07-22-s2-che-q2": 2,
+  "jeemain-2021-07-22-s2-che-q3": 3,
+  "jeemain-2021-07-22-s2-che-q4": 3,
+  "jeemain-2021-07-22-s2-che-q5": 3,
+  "jeemain-2021-07-22-s2-che-q6": 3,
+  "jeemain-2021-07-22-s2-che-q7": 4,
+  "jeemain-2021-07-22-s2-che-q8": 4,
+  "jeemain-2021-07-22-s2-che-q9": 5,
+  "jeemain-2021-07-22-s2-che-q10": 5,
+  "jeemain-2021-07-22-s2-che-q11": 5,
+  "jeemain-2021-07-22-s2-che-q12": 5,
+  "jeemain-2021-07-22-s2-che-q13": 5,
+  "jeemain-2021-07-22-s2-che-q14": 6,
+  "jeemain-2021-07-22-s2-che-q15": 6,
+  "jeemain-2021-07-22-s2-che-q16": 6,
+  "jeemain-2021-07-22-s2-che-q17": 7,
+  "jeemain-2021-07-22-s2-che-q18": 7,
+  "jeemain-2021-07-22-s2-che-q19": 8,
+  "jeemain-2021-07-22-s2-che-q20": 8,
+  "jeemain-2021-07-22-s2-che-q21": 8,
+  "jeemain-2021-07-22-s2-che-q22": 8,
+  "jeemain-2021-07-22-s2-che-q23": 9,
+  "jeemain-2021-07-22-s2-che-q24": 9,
+  "jeemain-2021-07-22-s2-che-q25": 9,
+  "jeemain-2021-07-22-s2-che-q26": 10,
+  "jeemain-2021-07-22-s2-che-q27": 10,
+  "jeemain-2021-07-22-s2-che-q28": 10,
+  "jeemain-2021-07-22-s2-che-q29": 11,
+  "jeemain-2021-07-22-s2-che-q30": 11
+ }
+}

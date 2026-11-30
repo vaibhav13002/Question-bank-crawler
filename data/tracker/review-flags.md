@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-259 flagged: 239 NEEDS_REVIEW, 0 DROPPED, 20 BONUS
+265 flagged: 245 NEEDS_REVIEW, 0 DROPPED, 20 BONUS
 
-## NEEDS_REVIEW (239)
+## NEEDS_REVIEW (245)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -251,6 +251,12 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 18 Mar 2021 Shift 2 | Chemistry | [23](../transcribed/jeemain/2021/2021-03-18-s2-che/preview.md) | 8 | The p-Block Elements | The source prints "NTA answer is (1), Reso answer is (19)". NTA's key (1) is kept; the solution given works out 19. (key: NTA answer as quoted by Resonance (Resonance's own answer: 19)) |
 | 18 Mar 2021 Shift 2 | Chemistry | [27](../transcribed/jeemain/2021/2021-03-18-s2-che/preview.md) | 9 | Solutions | The question gives a boiling point of 100.25°C (elevation 0.25 K), but the solution works with an elevation of 0.52 K, which does not match the data as printed. The key (100) follows the solution. |
 | 20 Jul 2021 Shift 1 | Chemistry | [21](../transcribed/jeemain/2021/2021-07-20-s1-che/preview.md) | 8 | Coordination Compounds | The source notes: "Answer given by NTA (2) but Reso answer should be (1.73). Since nearest integer not mentioned in the question." NTA's answer, 2, is used. The source restarts the numbering in Section B at 1; this is Section B question 1, numbered 21 here so that it does not share a number with a Section A question. (key: NTA answer as quoted by Resonance (Resonance's own answer: 1.73)) |
+| 22 Jul 2021 Shift 2 | Physics | [7](../transcribed/jeemain/2021/2021-07-22-s2-phy/preview.md) | 4 | Kinetic Theory | The question as printed does not say which quantity is averaged (the source's wording appears to have dropped it, presumably the average kinetic energy per atom); the answer (2) 3/2 k_B T is consistent with that reading. |
+| 22 Jul 2021 Shift 2 | Physics | [10](../transcribed/jeemain/2021/2021-07-22-s2-phy/preview.md) | 5 | Current Electricity | The question gives only the resistivity of copper, but the solution uses 2.6 x 10^-8 ohm m for aluminium, which is not stated in the question (data missing); the answer (1) follows with that value. |
+| 22 Jul 2021 Shift 2 | Physics | [26](../transcribed/jeemain/2021/2021-07-22-s2-phy/preview.md) | 13 | Electric Charges and Fields | The printed answer is '4 ε₀', which is not a number in nC, and the working applies the divergence to E instead of D. With the flux density D given, div D = rho = 2 C/m^3, so Q = 2 x 2e-9 C = 4 nC; the answer is recorded as 4. |
+| 25 Jul 2021 Shift 1 | Physics | [25](../transcribed/jeemain/2021/2021-07-25-s1-phy/preview.md) | 10 | Electromagnetic Induction | The PDF numbers the numerical-value section 1 to 10 again, repeating the numbers of the single-choice section; it is numbered 21 to 30 here. The question as printed (R = 10 k\(\Omega\), t = 1 ms) gives a current of about 0, but the working uses R = 10 \(\Omega\) and takes Rt/L = 1, and gives 74 (with the units of A, not mA). The question and its working do not agree; the key 74 is kept. |
+| 25 Jul 2021 Shift 1 | Chemistry | [5](../transcribed/jeemain/2021/2021-07-25-s1-che/preview.md) | 3 | Chemical Kinetics | The source key is option 1, with no discussion of graph (a). A horizontal rate-time line (a) is also a zero-order graph, so option 4 (a and b zero order, c and e first order) appears to fit the graphs better. Please check against NTA's final key. |
+| 25 Jul 2021 Shift 1 | Chemistry | [14](../transcribed/jeemain/2021/2021-07-25-s1-che/preview.md) | 6 | Aldehydes, Ketones and Carboxylic Acids | The source gives answer option 1 with no solution. Option 1 is a chlorohydrin, which does not follow from a Grignard addition to methyl vinyl ketone; the usual product is the tertiary allylic alcohol of option 3 (3-methylpent-1-en-3-ol). Please check against NTA's final key. |
 
 ## BONUS (20)
 
