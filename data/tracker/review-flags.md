@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-30 flagged: 21 NEEDS_REVIEW, 0 DROPPED, 9 BONUS
+33 flagged: 24 NEEDS_REVIEW, 0 DROPPED, 9 BONUS
 
-## NEEDS_REVIEW (21)
+## NEEDS_REVIEW (24)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -33,6 +33,9 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | JEE Advanced | 2017 Paper 2 | Chemistry | [29](../transcribed/jeeadv/2017/2017-p2-che/preview.md) | 20 | Haloalkanes and Haloarenes | The official answer key accepts either {A, B, C} or {A, B, C, D}. GradeGo can hold only one set; {A, B, C} is entered. Decide whether to also accept D. |
 | JEE Advanced | 2016 Paper 1 | Chemistry | [28](../transcribed/jeeadv/2016/2016-p1-che/preview.md) | 17 | Practical Chemistry | The official answer is printed as '(A) OR (A) and (C)', so both (A) alone and (A) and (C) were accepted; (A) and (C) is stored; a student answering (A) alone would be marked wrong, so decide which to keep. |
 | JEE Advanced | 2016 Paper 2 | Physics | [7](../transcribed/jeeadv/2016/2016-p2-phy/preview.md) | 5 | System of Particles and Rotational Motion | The printed answer reads "(A) OR (A) and (C)": the official key accepted either (A) alone or (A) and (C). Both A and C are listed as correct; a student answering (A) alone would be marked wrong, so decide which to keep. |
+| JEE Advanced | 2015 Paper 1 | Physics | [12](../transcribed/jeeadv/2015/2015-p1-phy/preview.md) | 7 | System of Particles and Rotational Motion | The official answer printed under the question is '(C) OR (D) OR (C) and (D)', so options C and D are both accepted. Resonance's answer: D. Students answering (C) alone or (D) alone would be marked wrong, so decide which to keep. |
+| JEE Advanced | 2014 Paper 1 | Chemistry | [26](../transcribed/jeeadv/2014/2014-p1-che/preview.md) | 14 | Electrochemistry | The official answer is printed as '(A) and (C) or only (A)'; the fuller set (A) and (C) is stored. |
+| JEE Advanced | 2014 Paper 1 | Chemistry | [29](../transcribed/jeeadv/2014/2014-p1-che/preview.md) | 15 | Redox Reactions | The official answer is printed as '(A), (B) and (D) OR (A) and (D)', the second set accepted because of a minor error in option (B) of the Hindi version; the fuller set (A), (B) and (D) is stored. |
 
 ## BONUS (9)
 
