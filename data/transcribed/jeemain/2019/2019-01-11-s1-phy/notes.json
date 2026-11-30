@@ -1,0 +1,42 @@
+{
+ "notes": {
+  "jeemain-2019-01-11-s1-phy-q2": "The source marks the answer as Bonus; its solution gets 1/3, which matches none of the options. Recorded as BONUS with all four options accepted.",
+  "jeemain-2019-01-11-s1-phy-q6": "Career Point's own working gives q = +18 microcoulomb (option 2) and its answer line says [2], but it states NTA's answer is option (3). NTA's answer (option 3) is recorded.",
+  "jeemain-2019-01-11-s1-phy-q11": "The answer key says option 2 (89.25 and 85.75 kHz), but the printed solution works out the sideband frequencies as 91 kHz and 84 kHz, which match no option. The solution also uses 572 x 10^3 for f2 where 528 x 10^3 is meant. Typed as printed.",
+  "jeemain-2019-01-11-s1-phy-q17": "The printed working has misplaced terms (it should read Qq/a + q^2/a + Qq/(sqrt2 a) = 0 for this triangle), but it ends at the printed answer, which is correct. Typed as printed.",
+  "jeemain-2019-01-11-s1-phy-q21": "The source marks the answer as Bonus; the working's graph (a concave rise from a non-zero start, then exponential decay) matches none of the four printed graphs. Recorded as BONUS with all four options accepted.",
+  "jeemain-2019-01-11-s1-phy-q24": "The source marks the answer as Bonus; its solution gets x = 2 cm, which matches none of the options. Recorded as BONUS with all four options accepted."
+ },
+ "pages": {
+  "jeemain-2019-01-11-s1-phy-q1": 1,
+  "jeemain-2019-01-11-s1-phy-q2": 1,
+  "jeemain-2019-01-11-s1-phy-q3": 2,
+  "jeemain-2019-01-11-s1-phy-q4": 2,
+  "jeemain-2019-01-11-s1-phy-q5": 2,
+  "jeemain-2019-01-11-s1-phy-q6": 3,
+  "jeemain-2019-01-11-s1-phy-q7": 3,
+  "jeemain-2019-01-11-s1-phy-q8": 3,
+  "jeemain-2019-01-11-s1-phy-q9": 4,
+  "jeemain-2019-01-11-s1-phy-q10": 4,
+  "jeemain-2019-01-11-s1-phy-q11": 5,
+  "jeemain-2019-01-11-s1-phy-q12": 5,
+  "jeemain-2019-01-11-s1-phy-q13": 5,
+  "jeemain-2019-01-11-s1-phy-q14": 6,
+  "jeemain-2019-01-11-s1-phy-q15": 6,
+  "jeemain-2019-01-11-s1-phy-q16": 7,
+  "jeemain-2019-01-11-s1-phy-q17": 7,
+  "jeemain-2019-01-11-s1-phy-q18": 8,
+  "jeemain-2019-01-11-s1-phy-q19": 8,
+  "jeemain-2019-01-11-s1-phy-q20": 8,
+  "jeemain-2019-01-11-s1-phy-q21": 9,
+  "jeemain-2019-01-11-s1-phy-q22": 10,
+  "jeemain-2019-01-11-s1-phy-q23": 11,
+  "jeemain-2019-01-11-s1-phy-q24": 11,
+  "jeemain-2019-01-11-s1-phy-q25": 12,
+  "jeemain-2019-01-11-s1-phy-q26": 12,
+  "jeemain-2019-01-11-s1-phy-q27": 13,
+  "jeemain-2019-01-11-s1-phy-q28": 13,
+  "jeemain-2019-01-11-s1-phy-q29": 14,
+  "jeemain-2019-01-11-s1-phy-q30": 15
+ }
+}

@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-395 flagged: 360 NEEDS_REVIEW, 1 DROPPED, 34 BONUS
+404 flagged: 364 NEEDS_REVIEW, 1 DROPPED, 39 BONUS
 
-## NEEDS_REVIEW (360)
+## NEEDS_REVIEW (364)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -372,6 +372,10 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 10 Jan 2019 Shift 2 | Physics | [29](../transcribed/jeemain/2019/2019-01-10-s2-phy/preview.md) | 15 | System of Particles and Rotational Motion | The printed answer is option 1 (\(\frac{17}{15}MR^2\)), but the printed working gives \(\frac{137}{15}MR^2\), which is option 2. The working is also what the figure supports (centres of the spheres at distance 2R from the axis, since the rod has length 2R and the spheres have radius R). |
 | 10 Jan 2019 Shift 2 | Chemistry | [18](../transcribed/jeemain/2019/2019-01-10-s2-che/preview.md) | 22 | Alcohols, Phenols and Ethers | The question figure shows an O2N group on the ring, but none of the options (or the solution) contains a nitro group; the figure appears to be a source error. The answer (option 1) is the one printed. |
 | 10 Jan 2019 Shift 2 | Maths | [23](../transcribed/jeemain/2019/2019-01-10-s2-mat/preview.md) | 38 | Continuity and Differentiability | The question as printed takes the maximum of \|x\| and -sqrt(1 - x^2). Since \|x\| is never below -sqrt(1 - x^2), that maximum is \|x\|, which is not differentiable only at 0 (one element). The solution instead graphs y = -\|x\| with y = -sqrt(1 - x^2) and finds three points (0 and the two points where the line meets the arc), giving the printed answer [2]. The question text and its solution disagree. |
+| 11 Jan 2019 Shift 1 | Physics | [6](../transcribed/jeemain/2019/2019-01-11-s1-phy/preview.md) | 3 | Electrostatic Potential and Capacitance | Career Point's own working gives q = +18 microcoulomb (option 2) and its answer line says [2], but it states NTA's answer is option (3). NTA's answer (option 3) is recorded. (key: NTA answer as quoted by Career Point (Career Point's own answer: option 2)) |
+| 11 Jan 2019 Shift 1 | Physics | [11](../transcribed/jeemain/2019/2019-01-11-s1-phy/preview.md) | 5 | Electromagnetic Waves | The answer key says option 2 (89.25 and 85.75 kHz), but the printed solution works out the sideband frequencies as 91 kHz and 84 kHz, which match no option. The solution also uses 572 x 10^3 for f2 where 528 x 10^3 is meant. Typed as printed. |
+| 11 Jan 2019 Shift 2 | Maths | [26](../transcribed/jeemain/2019/2019-01-11-s2-mat/preview.md) | 35 | Probability | The printed answer is [2] (\(3\sqrt{2}\)), but the printed solution works out \(\frac{12}{\sqrt{3}} = 4\sqrt{3}\), which is option 4. The solution is correct (mean 12, S.D. \(\sqrt{3}\)), so the printed answer key looks wrong. Kept as printed. |
+| 11 Jan 2019 Shift 2 | Maths | [27](../transcribed/jeemain/2019/2019-01-11-s2-mat/preview.md) | 36 | Trigonometric Functions | The printed answer is [1] (19, 7, 25), but the printed solution ends with \(\alpha : \beta : \gamma = 7 : 19 : 25\), which is option 2 (7, 19, 25). The working checks out, so the printed answer key looks wrong. Kept as printed. |
 
 ## DROPPED (1)
 
@@ -381,7 +385,7 @@ Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
 |---|---|---|---|---|---|
 | 10 Jan 2019 Shift 1 | Chemistry | [13](../transcribed/jeemain/2019/2019-01-10-s1-che/preview.md) | 20 | Amines | The source marks this question as dropped (no answer key). Its solution works to option (4), the ring-expanded alcohol, which is stored as the answer. |
 
-## BONUS (34)
+## BONUS (39)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -421,3 +425,8 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 9 Jan 2019 Shift 2 | Physics | [5](../transcribed/jeemain/2019/2019-01-09-s2-phy/preview.md) | 3 | Electrostatic Potential and Capacitance | The source marks the answer as Bonus; its solution gets k_eq = k1k2/(k1+k2) + k3k4/(k3+k4), which matches none of the options. Recorded as BONUS with all four options accepted. |
 | 10 Jan 2019 Shift 1 | Maths | [24](../transcribed/jeemain/2019/2019-01-10-s1-mat/preview.md) | 39 | Complex Numbers and Quadratic Equations | The source marks the answer as Bonus; its solution gets \|z\| = √(17/2), which matches none of the options. Recorded as BONUS with all four options accepted. |
 | 10 Jan 2019 Shift 2 | Physics | [22](../transcribed/jeemain/2019/2019-01-10-s2-phy/preview.md) | 11 | Mechanical Properties of Fluids | The source gives the answer as Bonus: its working gives a bottle radius of 2.5 cm (the unit is missing in the printed question and is added here) and omega = 8 rad/s, which is not among the options. |
+| 11 Jan 2019 Shift 1 | Physics | [2](../transcribed/jeemain/2019/2019-01-11-s1-phy/preview.md) | 1 | Oscillations | The source marks the answer as Bonus; its solution gets 1/3, which matches none of the options. Recorded as BONUS with all four options accepted. |
+| 11 Jan 2019 Shift 1 | Physics | [21](../transcribed/jeemain/2019/2019-01-11-s1-phy/preview.md) | 9 | Electromagnetic Induction | The source marks the answer as Bonus; the working's graph (a concave rise from a non-zero start, then exponential decay) matches none of the four printed graphs. Recorded as BONUS with all four options accepted. |
+| 11 Jan 2019 Shift 1 | Physics | [24](../transcribed/jeemain/2019/2019-01-11-s1-phy/preview.md) | 11 | Work, Energy and Power | The source marks the answer as Bonus; its solution gets x = 2 cm, which matches none of the options. Recorded as BONUS with all four options accepted. |
+| 11 Jan 2019 Shift 2 | Physics | [1](../transcribed/jeemain/2019/2019-01-11-s2-phy/preview.md) | 1 | Moving Charges and Magnetism | The source gives the answer as Bonus: the entry point is not given in the question, and with the assumed entry point (0, d) the acceleration works out to qvB/m (-(sqrt3/2) i - (1/2) j), which is not among the options. The option 1 stored as the answer is a placeholder only. |
+| 11 Jan 2019 Shift 2 | Maths | [14](../transcribed/jeemain/2019/2019-01-11-s2-mat/preview.md) | 30 | Relations and Functions | The source marks the answer as Bonus; its solution finds f not injective with range [0, ∞), which is not the stated codomain (0, ∞), so none of the options is fully right as printed. Recorded as BONUS with all four options accepted. |

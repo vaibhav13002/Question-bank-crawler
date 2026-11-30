@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2019-01-11-s2-mat-q14": "The source marks the answer as Bonus; its solution finds f not injective with range [0, ∞), which is not the stated codomain (0, ∞), so none of the options is fully right as printed. Recorded as BONUS with all four options accepted.",
+  "jeemain-2019-01-11-s2-mat-q26": "The printed answer is [2] (\\(3\\sqrt{2}\\)), but the printed solution works out \\(\\frac{12}{\\sqrt{3}} = 4\\sqrt{3}\\), which is option 4. The solution is correct (mean 12, S.D. \\(\\sqrt{3}\\)), so the printed answer key looks wrong. Kept as printed.",
+  "jeemain-2019-01-11-s2-mat-q27": "The printed answer is [1] (19, 7, 25), but the printed solution ends with \\(\\alpha : \\beta : \\gamma = 7 : 19 : 25\\), which is option 2 (7, 19, 25). The working checks out, so the printed answer key looks wrong. Kept as printed."
+ },
+ "pages": {
+  "jeemain-2019-01-11-s2-mat-q1": 24,
+  "jeemain-2019-01-11-s2-mat-q2": 25,
+  "jeemain-2019-01-11-s2-mat-q3": 25,
+  "jeemain-2019-01-11-s2-mat-q4": 25,
+  "jeemain-2019-01-11-s2-mat-q5": 26,
+  "jeemain-2019-01-11-s2-mat-q6": 26,
+  "jeemain-2019-01-11-s2-mat-q7": 26,
+  "jeemain-2019-01-11-s2-mat-q8": 27,
+  "jeemain-2019-01-11-s2-mat-q9": 27,
+  "jeemain-2019-01-11-s2-mat-q10": 28,
+  "jeemain-2019-01-11-s2-mat-q11": 28,
+  "jeemain-2019-01-11-s2-mat-q12": 29,
+  "jeemain-2019-01-11-s2-mat-q13": 29,
+  "jeemain-2019-01-11-s2-mat-q14": 30,
+  "jeemain-2019-01-11-s2-mat-q15": 31,
+  "jeemain-2019-01-11-s2-mat-q16": 31,
+  "jeemain-2019-01-11-s2-mat-q17": 31,
+  "jeemain-2019-01-11-s2-mat-q18": 32,
+  "jeemain-2019-01-11-s2-mat-q19": 33,
+  "jeemain-2019-01-11-s2-mat-q20": 33,
+  "jeemain-2019-01-11-s2-mat-q21": 33,
+  "jeemain-2019-01-11-s2-mat-q22": 34,
+  "jeemain-2019-01-11-s2-mat-q23": 34,
+  "jeemain-2019-01-11-s2-mat-q24": 35,
+  "jeemain-2019-01-11-s2-mat-q25": 35,
+  "jeemain-2019-01-11-s2-mat-q26": 35,
+  "jeemain-2019-01-11-s2-mat-q27": 36,
+  "jeemain-2019-01-11-s2-mat-q28": 36,
+  "jeemain-2019-01-11-s2-mat-q29": 37,
+  "jeemain-2019-01-11-s2-mat-q30": 37
+ }
+}
