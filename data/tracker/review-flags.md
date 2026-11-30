@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-286 flagged: 264 NEEDS_REVIEW, 0 DROPPED, 22 BONUS
+294 flagged: 272 NEEDS_REVIEW, 0 DROPPED, 22 BONUS
 
-## NEEDS_REVIEW (264)
+## NEEDS_REVIEW (272)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -276,6 +276,14 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 31 Aug 2021 Shift 1 | Physics | [28](../transcribed/jeemain/2021/2021-08-31-s1-phy/preview.md) | 15 | Electrostatic Potential and Capacitance | The PDF numbers the numerical-value questions 1 to 10 again after the single-choice questions 1 to 20; they are numbered 21 to 30 here. The printed answer is 10, but the printed working gives 100 µC. |
 | 31 Aug 2021 Shift 1 | Chemistry | [18](../transcribed/jeemain/2021/2021-08-31-s1-che/preview.md) | 7 | Alcohols, Phenols and Ethers | The structure printed in the question shows an O (not OH) on a carbon that also carries CH3, CH2CH3 and CH3, which does not match the starting alcohol used in the solution (3,3-dimethylbutan-2-ol, drawn with CH3, H and OH). The question figure is kept as printed; the key (option 3) follows the solution. |
 | 31 Aug 2021 Shift 1 | Chemistry | [25](../transcribed/jeemain/2021/2021-08-31-s1-che/preview.md) | 10 | Amines | Printed as Section B question 5. The printed answer is 5, but the solution names only four reagents (Sn-HCl, Fe-HCl, H2/Pd, H2/Raney Ni); Zn-HCl (IV) would make five, which is what the key counts. |
+| 31 Aug 2021 Shift 2 | Chemistry | [9](../transcribed/jeemain/2021/2021-08-31-s2-che/preview.md) | 5 | Haloalkanes and Haloarenes | The source's answer is option 4, an enol-type ring with OH on a double-bond carbon, and its solution draws the same product. Dehydrohalogenation of 1-chloro-2-methylcyclopentane with alcoholic NaOH would give an alkene such as 1-methylcyclopentene (option 3), so the figure or the key looks wrong in the source. |
+| 31 Aug 2021 Shift 2 | Chemistry | [14](../transcribed/jeemain/2021/2021-08-31-s2-che/preview.md) | 7 | Redox Reactions | Resonance prints "Ans. (2) (Bonus)" and notes that NTA's answer is (2) while Resonance's own answer is Bonus, because MnO4- does not disproportionate (and it is in option 2). (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 31 Aug 2021 Shift 2 | Chemistry | [21](../transcribed/jeemain/2021/2021-08-31-s2-che/preview.md) | 10 | Some Basic Concepts of Chemistry | The question asks for the value in units of 10^-1 M, but the source's working gives 12.9 M, which is 129 x 10^-1 M, and its answer 13 is in M. The source's answer 13 is kept. |
+| 1 Sep 2021 Shift 2 | Physics | [14](../transcribed/jeemain/2021/2021-09-01-s2-phy/preview.md) | 9 | Units and Measurement | The working takes the error of the first resistor as 0.8 (also in its figure), but the question gives 0.4 for both; with 0.4 the combined error would be 0.2, not 0.3. The answer key is (4) \((2\pm 0.3)\ \Omega\). |
+| 1 Sep 2021 Shift 2 | Physics | [16](../transcribed/jeemain/2021/2021-09-01-s2-phy/preview.md) | 10 | Electromagnetic Induction | The printed answer is '1' without brackets, which could be read as option (1) 1 cm/s; the working gives 1 m/s, which is option (4), so (4) is used. The working also uses 200 mA although the question says 2 mA. |
+| 1 Sep 2021 Shift 2 | Physics | [28](../transcribed/jeemain/2021/2021-09-01-s2-phy/preview.md) | 16 | Wave Optics | The PDF numbers the numerical-value questions 1 to 10 again after the single-choice questions 1 to 20; they are numbered 21 to 30 here. The question asks for the ratio of minimum to maximum intensity as x : 4, which with the intensity ratio of 4 : 1 gives x = 1; the working instead takes I<sub>max</sub>/I<sub>min</sub> = 4 = x/4 and answers x = 16, which is the answer key. |
+| 1 Sep 2021 Shift 2 | Chemistry | [27](../transcribed/jeemain/2021/2021-09-01-s2-che/preview.md) | 9 | Thermodynamics | The source's working uses values that are not in the question (-158.73, -58.1) and ends at 141.4 kJ, which does not match its printed answer 5. With the question's data, ΔG = -57.8 + 298 × 176/1000 = -5.35 kJ/mol, magnitude 5, so the printed answer is kept. |
+| 1 Sep 2021 Shift 2 | Chemistry | [30](../transcribed/jeemain/2021/2021-09-01-s2-che/preview.md) | 10 | Structure of Atom | The source's working uses data that differ from the question (power 120 J/s instead of 50 W, wavelength 920 nm instead of 795 nm, h = 6.62) and gives 5.5589 × 10^20, which does not match its printed answer 2. With the question's data, n = 50 × 795 × 10^-9 / (6.63 × 10^-34 × 3 × 10^8) ≈ 2.0 × 10^20, so the printed answer 2 is kept. |
 
 ## BONUS (22)
 
