@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-269 flagged: 249 NEEDS_REVIEW, 0 DROPPED, 20 BONUS
+277 flagged: 256 NEEDS_REVIEW, 0 DROPPED, 21 BONUS
 
-## NEEDS_REVIEW (249)
+## NEEDS_REVIEW (256)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -261,8 +261,15 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 25 Jul 2021 Shift 2 | Chemistry | [1](../transcribed/jeemain/2021/2021-07-25-s2-che/preview.md) | 2 | Surface Chemistry | Option 1 as printed reads "(d) - (iii)", the same as pumice stone (b), although the source's table gives cloud as an aerosol of liquid in gas, (ii). The source key is option 1, and its table gives cheese (iv), pumice stone (iii), hair cream (i), cloud (ii). Please check against NTA's final key. |
 | 25 Jul 2021 Shift 2 | Maths | [18](../transcribed/jeemain/2021/2021-07-25-s2-mat/preview.md) | 11 | Sets | The source's answer key says (4), but its own working ends with 'The match will be played and weather is not good or ground is wet', which is option (1). The answer is given here as printed in the key (D); NTA's final key for this question should be checked. |
 | 27 Jul 2021 Shift 1 | Physics | [3](../transcribed/jeemain/2021/2021-07-27-s1-phy/preview.md) | 3 | Electric Charges and Fields | Options (2) and (4) are printed identically. The answer key gives (2); since (4) is the same expression, both are accepted. |
+| 27 Jul 2021 Shift 2 | Chemistry | [9](../transcribed/jeemain/2021/2021-07-27-s2-che/preview.md) | 4 | The p-Block Elements | The printed answer is option (2), "1, 1 and 3", but the solution table gives chlorous acid 1, chloric acid 2 and perchloric acid 3 Cl=O bonds, which is option (4), "1, 2 and 3". The printed answer (2) is used; it contradicts the working. |
+| 27 Jul 2021 Shift 2 | Chemistry | [23](../transcribed/jeemain/2021/2021-07-27-s2-che/preview.md) | 10 | Coordination Compounds | The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 3). The source prints "NTA answer (6), but Reso answer is (4)" and its working gives 4 (counting en as one site each). NTA's answer, 6, is used; Resonance's own key is 4. (key: NTA answer as quoted by Resonance (Resonance's own answer: 4)) |
+| 27 Jul 2021 Shift 2 | Chemistry | [25](../transcribed/jeemain/2021/2021-07-27-s2-che/preview.md) | 10 | Chemical Kinetics | The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 5). The source prints "NTA answer (300), but Reso answer is (752)"; its working gives 752.3. NTA's answer, 300, is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: 752)) |
+| 27 Jul 2021 Shift 2 | Chemistry | [27](../transcribed/jeemain/2021/2021-07-27-s2-che/preview.md) | 11 | Some Basic Concepts of Chemistry | The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 7). The source prints "NTA answer (875), but Reso answer is (750)"; its working gives 750. NTA's answer, 875, is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: 750)) |
+| 26 Aug 2021 Shift 1 | Chemistry | [9](../transcribed/jeemain/2021/2021-08-26-s1-che/preview.md) | 4 | The Solid State | The source prints "Ans. (2)" and "NTA ans. is (2), But Reso ans. Is (1)"; its working supports option 1. NTA's answer, option 2, is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 1)) |
+| 26 Aug 2021 Shift 1 | Chemistry | [21](../transcribed/jeemain/2021/2021-08-26-s1-che/preview.md) | 9 | The d- and f-Block Elements | The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 1). The source's answer is 7, but its own working gives the configuration of Gd2+ as [Xe] 4f^8, which would be 8 electrons. |
+| 26 Aug 2021 Shift 1 | Chemistry | [27](../transcribed/jeemain/2021/2021-08-26-s1-che/preview.md) | 11 | The d- and f-Block Elements | The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 7). The source prints "Ans. (5)" and "NTA ans. is 5, but Reso ans. is 2.5"; its working gives 2.5 (x 10^-1). NTA's answer, 5, is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: 2.5)) |
 
-## BONUS (20)
+## BONUS (21)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -288,3 +295,4 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 27 Jun 2022 Shift 2 | Physics | [22](../transcribed/jeemain/2022/2022-06-27-s2-phy/preview.md) | 14 | System of Particles and Rotational Motion | Resonance's answer is Bonus because the moment of inertia of the wheel is not given. With I = mr^2 the working gives v = sqrt(2gh/3), i.e. x = 8/3, which is entered (2.6667) only because an answer is required. |
 | 29 Jun 2022 Shift 2 | Maths | [11](../transcribed/jeemain/2022/2022-06-29-s2-mat/preview.md) | 6 | Conic Sections | Both NTA and Resonance give Bonus. No solution is printed. (The circle has radius 1, so \(BC = 2\) and \(AC = \sqrt{2}\), giving area 1, which is not among the options.) |
 | 17 Mar 2021 Shift 2 | Physics | [17](../transcribed/jeemain/2021/2021-03-17-s2-phy/preview.md) | 9 | Oscillations | The PDF gives the answer as "Bonus": the working gives b = 1.16 × 10⁻² kg s⁻¹, which is not among the options. |
+| 26 Aug 2021 Shift 1 | Maths | [6](../transcribed/jeemain/2021/2021-08-26-s1-mat/preview.md) | 4 | Sequences and Series | The PDF gives the answer as "Bonus": the working gives S = 1 - 2^101 / (2^(2^101) - 1), which is not among the options. |
