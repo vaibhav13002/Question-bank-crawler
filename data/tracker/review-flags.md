@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-37 flagged: 27 NEEDS_REVIEW, 0 DROPPED, 10 BONUS
+38 flagged: 28 NEEDS_REVIEW, 0 DROPPED, 10 BONUS
 
-## NEEDS_REVIEW (27)
+## NEEDS_REVIEW (28)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -39,6 +39,7 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | JEE Advanced | 2014 Paper 1 | Chemistry | [29](../transcribed/jeeadv/2014/2014-p1-che/preview.md) | 15 | Redox Reactions | The official answer is printed as '(A), (B) and (D) OR (A) and (D)', the second set accepted because of a minor error in option (B) of the Hindi version; the fuller set (A), (B) and (D) is stored. |
 | JEE Advanced | 2014 Paper 2 | Maths | [57](../transcribed/jeeadv/2014/2014-p2-mat/preview.md) | 36 | Complex Numbers and Quadratic Equations | The printed paper's List I is cut off in items P and Q (it reads 'such that z_k . z_j' and 'z_1 . z = z_k has no solution z' with the right-hand part missing). The missing '= 1' in P was supplied from the standard version of the question; check against the official paper. |
 | JEE Advanced | 2013 Paper 2 | Physics | [3](../transcribed/jeeadv/2013/2013-p2-phy/preview.md) | 3 | Thermal Properties of Matter | The official answer is printed as "ABCD or BCD" (the fuller set ABCD is stored). Statement (A) says the rate of heat absorption varies linearly with T in 0-100 K, which the graph (C is not proportional to T) does not support; the official key accepts both sets, so check which should stand. Resonance's answer: ABCD. |
+| JEE Advanced | 2012 Paper 2 | Physics | [15](../transcribed/jeeadv/2012/2012-p2-phy/preview.md) | 10 | Alternating Current | The official answer printed is 'C or AC'; the fuller set A and C is stored. Check which is accepted. |
 
 ## BONUS (10)
 

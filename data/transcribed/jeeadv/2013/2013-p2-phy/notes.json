@@ -1,0 +1,28 @@
+{
+ "notes": {
+  "jeeadv-2013-p2-phy-q3": "The official answer is printed as \"ABCD or BCD\" (the fuller set ABCD is stored). Statement (A) says the rate of heat absorption varies linearly with T in 0-100 K, which the graph (C is not proportional to T) does not support; the official key accepts both sets, so check which should stand. Resonance's answer: ABCD.",
+  "jeeadv-2013-p2-phy-q11": "Resonance's working for (A) is printed as Li-7 -> He-4 + H-3 with the Li-6 mass; the transcript keeps its numbers."
+ },
+ "pages": {
+  "jeeadv-2013-p2-phy-q1": 1,
+  "jeeadv-2013-p2-phy-q2": 2,
+  "jeeadv-2013-p2-phy-q3": 3,
+  "jeeadv-2013-p2-phy-q4": 3,
+  "jeeadv-2013-p2-phy-q5": 4,
+  "jeeadv-2013-p2-phy-q6": 5,
+  "jeeadv-2013-p2-phy-q7": 6,
+  "jeeadv-2013-p2-phy-q8": 7,
+  "jeeadv-2013-p2-phy-q9": 8,
+  "jeeadv-2013-p2-phy-q10": 8,
+  "jeeadv-2013-p2-phy-q11": 9,
+  "jeeadv-2013-p2-phy-q12": 9,
+  "jeeadv-2013-p2-phy-q13": 10,
+  "jeeadv-2013-p2-phy-q14": 10,
+  "jeeadv-2013-p2-phy-q15": 11,
+  "jeeadv-2013-p2-phy-q16": 11,
+  "jeeadv-2013-p2-phy-q17": 12,
+  "jeeadv-2013-p2-phy-q18": 13,
+  "jeeadv-2013-p2-phy-q19": 14,
+  "jeeadv-2013-p2-phy-q20": 15
+ }
+}
