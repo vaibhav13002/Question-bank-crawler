@@ -1,0 +1,26 @@
+{
+ "notes": {
+  "jeeadv-2017-p2-phy-q14": "The official answer is printed as \"{(C)} or {(C) and (D)}\", so both C alone and C with D were accepted. C and D are given here as the fuller set; check how it should be marked.",
+  "jeeadv-2017-p2-phy-q17": "Official answer: \"Due to internal review, all candidates are awarded +3 marks.\" (Resonance also lists it as Bonus.)"
+ },
+ "pages": {
+  "jeeadv-2017-p2-phy-q1": 1,
+  "jeeadv-2017-p2-phy-q2": 2,
+  "jeeadv-2017-p2-phy-q3": 3,
+  "jeeadv-2017-p2-phy-q4": 3,
+  "jeeadv-2017-p2-phy-q5": 4,
+  "jeeadv-2017-p2-phy-q6": 5,
+  "jeeadv-2017-p2-phy-q7": 5,
+  "jeeadv-2017-p2-phy-q8": 7,
+  "jeeadv-2017-p2-phy-q9": 8,
+  "jeeadv-2017-p2-phy-q10": 8,
+  "jeeadv-2017-p2-phy-q11": 9,
+  "jeeadv-2017-p2-phy-q12": 10,
+  "jeeadv-2017-p2-phy-q13": 10,
+  "jeeadv-2017-p2-phy-q14": 11,
+  "jeeadv-2017-p2-phy-q15": 13,
+  "jeeadv-2017-p2-phy-q16": 13,
+  "jeeadv-2017-p2-phy-q17": 14,
+  "jeeadv-2017-p2-phy-q18": 14
+ }
+}
