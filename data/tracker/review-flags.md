@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-47 flagged: 33 NEEDS_REVIEW, 2 DROPPED, 12 BONUS
+50 flagged: 35 NEEDS_REVIEW, 2 DROPPED, 13 BONUS
 
-## NEEDS_REVIEW (33)
+## NEEDS_REVIEW (35)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -45,6 +45,8 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | JEE Advanced | 2011 Paper 1 | Maths | [57](../transcribed/jeeadv/2011/2011-p1-mat/preview.md) | 26 | Continuity and Differentiability | The printed answer gives two alternatives, BC and BCD; the fuller set BCD is stored. Decide which is to be accepted. |
 | JEE Advanced | 2011 Paper 1 | Maths | [64](../transcribed/jeeadv/2011/2011-p1-mat/preview.md) | 29 | Sequences and Series | The printed answer reads '3, 9, 3 & 9 both': both 3 and 9 are accepted (a_2 = 3 for common difference 0, 9 for common difference 6). 3 is stored; accept 9 as well. |
 | JEE Advanced | 2011 Paper 2 | Physics | [32](../transcribed/jeeadv/2011/2011-p2-phy/preview.md) | 14 | System of Particles and Rotational Motion | The printed answer is 'A OR AC' (two alternative option sets); the fuller set A, C is stored. Check which the official key accepts. |
+| JEE Advanced | 2010 Paper 1 | Chemistry | [21](../transcribed/jeeadv/2010/2010-p1-che/preview.md) | 7 | Aldehydes, Ketones and Carboxylic Acids | The printed question line is partly cut off in the source PDF; the wording is reconstructed from the visible fragments (In the ... intramolecular aldol condensation produ...). Check against the original paper. |
+| JEE Advanced | 2010 Paper 1 | Chemistry | [24](../transcribed/jeeadv/2010/2010-p1-che/preview.md) | 8 | Chemical Bonding and Molecular Structure | The official answer is printed as 'either 0 or 8'. Stored 8 (square pyramidal BrF5 has 8 F-Br-F angles of 90 degrees); the alternative 0 is also accepted by the official key. |
 
 ## DROPPED (2)
 
@@ -55,7 +57,7 @@ Dropped by JEE (marks to all). Nothing to fix; confirm against the official fina
 | JEE Advanced | 2012 Paper 2 | Chemistry | [23](../transcribed/jeeadv/2012/2012-p2-che/preview.md) | 13 | The p-Block Elements | Official answer: zero marks to all. |
 | JEE Advanced | 2012 Paper 2 | Maths | [60](../transcribed/jeeadv/2012/2012-p2-mat/preview.md) | 31 | Trigonometric Functions | The paper's key says "Zero Marks to all" for this question. |
 
-## BONUS (12)
+## BONUS (13)
 
 Bonus question (marks to all). Nothing to fix; confirm against the official final key.
 
@@ -73,3 +75,4 @@ Bonus question (marks to all). Nothing to fix; confirm against the official fina
 | JEE Advanced | 2015 Paper 2 | Maths | [48](../transcribed/jeeadv/2015/2015-p2-mat/preview.md) | 23 | Vector Algebra | The official answer sheet gives 9 but adds: 'However, considering the level of the question, +4 marks will be awarded to ALL the candidates.' Resonance also marks it Bonus and says the question seems wrong. |
 | JEE Advanced | 2011 Paper 1 | Maths | [55](../transcribed/jeeadv/2011/2011-p1-mat/preview.md) | 25 | Matrices | Official answer: marks to all (a 3x3 skew-symmetric matrix is always singular, so the data is inconsistent). |
 | JEE Advanced | 2011 Paper 1 | Maths | [66](../transcribed/jeeadv/2011/2011-p1-mat/preview.md) | 30 | Integrals | Official answer: marks to all (the condition at x = 1 is inconsistent with f(1) = 2). Differentiating gives f(x) = x^2 + x, so f(2) = 6. |
+| JEE Advanced | 2011 Paper 2 | Maths | [53](../transcribed/jeeadv/2011/2011-p2-mat/preview.md) | 23 | Complex Numbers and Quadratic Equations | Official answer: marks to all (with \(\omega = e^{i\pi/3}\) the usual identity for a cube root of unity does not apply). For \(\omega = e^{2i\pi/3}\) the value would be 3; 3 is stored as the answer. |
