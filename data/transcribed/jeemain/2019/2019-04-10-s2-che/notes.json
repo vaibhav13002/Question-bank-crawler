@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2019-04-10-s2-che-q10": "The solution's closing line lists O2 < N2 < H2 as I, II, III, but its own values (400/32 = 12.5 is larger than 300/28 = 10.7) give N2 < O2 < H2, which is the printed answer, option 4.",
+  "jeemain-2019-04-10-s2-che-q11": "The key is option 2 (ruby has Cr3+ in corundum, not beryl, so (2) is the incorrect statement), but the printed solution says option 4 is incorrect, which contradicts the key.",
+  "jeemain-2019-04-10-s2-che-q17": "In the printed working the Lyman term is written as 1/2 - 1/infinity; it should be 1/1 - 1/infinity (n = 1) to give the ratio 9/1, so it is typed as 1/1.",
+  "jeemain-2019-04-10-s2-che-q26": "The printed working for the t2g/eg filling of the two complexes is garbled; the electron counts are written to match the CFSE values and the key."
+ },
+ "pages": {
+  "jeemain-2019-04-10-s2-che-q1": 13,
+  "jeemain-2019-04-10-s2-che-q2": 13,
+  "jeemain-2019-04-10-s2-che-q3": 14,
+  "jeemain-2019-04-10-s2-che-q4": 14,
+  "jeemain-2019-04-10-s2-che-q5": 14,
+  "jeemain-2019-04-10-s2-che-q6": 15,
+  "jeemain-2019-04-10-s2-che-q7": 15,
+  "jeemain-2019-04-10-s2-che-q8": 15,
+  "jeemain-2019-04-10-s2-che-q9": 15,
+  "jeemain-2019-04-10-s2-che-q10": 15,
+  "jeemain-2019-04-10-s2-che-q11": 16,
+  "jeemain-2019-04-10-s2-che-q12": 16,
+  "jeemain-2019-04-10-s2-che-q13": 16,
+  "jeemain-2019-04-10-s2-che-q14": 17,
+  "jeemain-2019-04-10-s2-che-q15": 17,
+  "jeemain-2019-04-10-s2-che-q16": 18,
+  "jeemain-2019-04-10-s2-che-q17": 18,
+  "jeemain-2019-04-10-s2-che-q18": 18,
+  "jeemain-2019-04-10-s2-che-q19": 18,
+  "jeemain-2019-04-10-s2-che-q20": 19,
+  "jeemain-2019-04-10-s2-che-q21": 19,
+  "jeemain-2019-04-10-s2-che-q22": 19,
+  "jeemain-2019-04-10-s2-che-q23": 19,
+  "jeemain-2019-04-10-s2-che-q24": 20,
+  "jeemain-2019-04-10-s2-che-q25": 20,
+  "jeemain-2019-04-10-s2-che-q26": 20,
+  "jeemain-2019-04-10-s2-che-q27": 21,
+  "jeemain-2019-04-10-s2-che-q28": 21,
+  "jeemain-2019-04-10-s2-che-q29": 21,
+  "jeemain-2019-04-10-s2-che-q30": 21
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2019-04-10-s1-phy-q1": "The working gives a collision rate of about 0.2 x 10^10 per second, closest to option (2), but the printed answer is option (1), 10^12 per second, which the solution says is NTA's answer. NTA's answer is recorded here.",
+  "jeemain-2019-04-10-s1-phy-q3": "The source marks this question as dropped by NTA (the data give a negative galvanometer resistance). It has no valid answer; option A is a placeholder."
+ },
+ "pages": {
+  "jeemain-2019-04-10-s1-phy-q1": 1,
+  "jeemain-2019-04-10-s1-phy-q2": 1,
+  "jeemain-2019-04-10-s1-phy-q3": 2,
+  "jeemain-2019-04-10-s1-phy-q4": 2,
+  "jeemain-2019-04-10-s1-phy-q5": 3,
+  "jeemain-2019-04-10-s1-phy-q6": 3,
+  "jeemain-2019-04-10-s1-phy-q7": 4,
+  "jeemain-2019-04-10-s1-phy-q8": 4,
+  "jeemain-2019-04-10-s1-phy-q9": 5,
+  "jeemain-2019-04-10-s1-phy-q10": 5,
+  "jeemain-2019-04-10-s1-phy-q11": 6,
+  "jeemain-2019-04-10-s1-phy-q12": 6,
+  "jeemain-2019-04-10-s1-phy-q13": 6,
+  "jeemain-2019-04-10-s1-phy-q14": 7,
+  "jeemain-2019-04-10-s1-phy-q15": 7,
+  "jeemain-2019-04-10-s1-phy-q16": 7,
+  "jeemain-2019-04-10-s1-phy-q17": 8,
+  "jeemain-2019-04-10-s1-phy-q18": 8,
+  "jeemain-2019-04-10-s1-phy-q19": 8,
+  "jeemain-2019-04-10-s1-phy-q20": 9,
+  "jeemain-2019-04-10-s1-phy-q21": 9,
+  "jeemain-2019-04-10-s1-phy-q22": 10,
+  "jeemain-2019-04-10-s1-phy-q23": 10,
+  "jeemain-2019-04-10-s1-phy-q24": 11,
+  "jeemain-2019-04-10-s1-phy-q25": 11,
+  "jeemain-2019-04-10-s1-phy-q26": 12,
+  "jeemain-2019-04-10-s1-phy-q27": 12,
+  "jeemain-2019-04-10-s1-phy-q28": 12,
+  "jeemain-2019-04-10-s1-phy-q29": 13,
+  "jeemain-2019-04-10-s1-phy-q30": 13
+ }
+}

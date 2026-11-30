@@ -1,0 +1,42 @@
+{
+ "notes": {
+  "jeemain-2019-04-10-s1-che-q2": "Options (1) and (4) print the same text.",
+  "jeemain-2019-04-10-s1-che-q3": "The printed solution shows hydrolysis with H3O+ in the scheme, while the answer option is hydrazine (the usual reagent for this step); the answer is kept as printed.",
+  "jeemain-2019-04-10-s1-che-q8": "The printed solution is only an opening bracket, so no solution is given. The unit printed for a is k Pa dm^6 mol^-1 in the source; it is typed here as mol^-1.",
+  "jeemain-2019-04-10-s1-che-q12": "The printed answer is option 1, but the printed solution and its graph (falls first, then rises) match option 2.",
+  "jeemain-2019-04-10-s1-che-q20": "The printed answer is option 1, but the printed solution ends with the product of option 2 (OH on the ring and I on the side chain).",
+  "jeemain-2019-04-10-s1-che-q29": "The printed solution labels the three rings (I), (II), (III) in the order toluene, chlorobenzene, acetophenone, which differs from the labels in the question."
+ },
+ "pages": {
+  "jeemain-2019-04-10-s1-che-q1": 14,
+  "jeemain-2019-04-10-s1-che-q2": 14,
+  "jeemain-2019-04-10-s1-che-q3": 14,
+  "jeemain-2019-04-10-s1-che-q4": 15,
+  "jeemain-2019-04-10-s1-che-q5": 15,
+  "jeemain-2019-04-10-s1-che-q6": 15,
+  "jeemain-2019-04-10-s1-che-q7": 15,
+  "jeemain-2019-04-10-s1-che-q8": 16,
+  "jeemain-2019-04-10-s1-che-q9": 16,
+  "jeemain-2019-04-10-s1-che-q10": 17,
+  "jeemain-2019-04-10-s1-che-q11": 17,
+  "jeemain-2019-04-10-s1-che-q12": 17,
+  "jeemain-2019-04-10-s1-che-q13": 18,
+  "jeemain-2019-04-10-s1-che-q14": 19,
+  "jeemain-2019-04-10-s1-che-q15": 19,
+  "jeemain-2019-04-10-s1-che-q16": 19,
+  "jeemain-2019-04-10-s1-che-q17": 19,
+  "jeemain-2019-04-10-s1-che-q18": 20,
+  "jeemain-2019-04-10-s1-che-q19": 20,
+  "jeemain-2019-04-10-s1-che-q20": 21,
+  "jeemain-2019-04-10-s1-che-q21": 21,
+  "jeemain-2019-04-10-s1-che-q22": 22,
+  "jeemain-2019-04-10-s1-che-q23": 22,
+  "jeemain-2019-04-10-s1-che-q24": 22,
+  "jeemain-2019-04-10-s1-che-q25": 23,
+  "jeemain-2019-04-10-s1-che-q26": 23,
+  "jeemain-2019-04-10-s1-che-q27": 23,
+  "jeemain-2019-04-10-s1-che-q28": 23,
+  "jeemain-2019-04-10-s1-che-q29": 24,
+  "jeemain-2019-04-10-s1-che-q30": 24
+ }
+}

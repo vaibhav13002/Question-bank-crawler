@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-427 flagged: 378 NEEDS_REVIEW, 2 DROPPED, 47 BONUS
+435 flagged: 384 NEEDS_REVIEW, 3 DROPPED, 48 BONUS
 
-## NEEDS_REVIEW (378)
+## NEEDS_REVIEW (384)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -390,8 +390,14 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 9 Apr 2019 Shift 2 | Chemistry | [9](../transcribed/jeemain/2019/2019-04-09-s2-che/preview.md) | 14 | Haloalkanes and Haloarenes | The printed answer is option 4, quoted as NTA's official answer, but the working gives C > D > B > A, which is option 1: (A) < (B) < (D) < (C). The solution also says 'rate of SN2' in its last line. (key: NTA answer as quoted by Career Point (Career Point's own working, C > D > B > A, i.e. (A) < (B) < (D) < (C), matches option 1)) |
 | 9 Apr 2019 Shift 2 | Chemistry | [24](../transcribed/jeemain/2019/2019-04-09-s2-che/preview.md) | 18 | States of Matter | The question as printed ends 'at T.' and the four gases follow with no question sentence (the source is memory based). The working (Z = 1 + Pb/RT, Z proportional to b, Xe has the largest b) suggests it asked which gas has the highest compressibility factor, but that is not printed. |
 | 9 Apr 2019 Shift 2 | Maths | [18](../transcribed/jeemain/2019/2019-04-09-s2-mat/preview.md) | 28 | Complex Numbers and Quadratic Equations | The question as printed has the constant term -(m^2 + 1)^2, which gives product of roots -1 and \|a^3 - b^3\| = 10 sqrt(13), not among the options. The solution instead works with a constant term (m + 1)^2 (product of roots 1 at m = 0) and reaches 8 sqrt(5), option 4. The question (a sign or the form of the constant term) looks misprinted in the source; the printed question is kept. |
+| 10 Apr 2019 Shift 1 | Physics | [1](../transcribed/jeemain/2019/2019-04-10-s1-phy/preview.md) | 1 | Kinetic Theory | The working gives a collision rate of about 0.2 x 10^10 per second, closest to option (2), but the printed answer is option (1), 10^12 per second, which the solution says is NTA's answer. NTA's answer is recorded here. (key: NTA answer as quoted by Career Point (Career Point's own working: about 0.2 x 10^10 per second)) |
+| 10 Apr 2019 Shift 1 | Chemistry | [12](../transcribed/jeemain/2019/2019-04-10-s1-che/preview.md) | 17 | Chemical Kinetics | The printed answer is option 1, but the printed solution and its graph (falls first, then rises) match option 2. |
+| 10 Apr 2019 Shift 1 | Chemistry | [20](../transcribed/jeemain/2019/2019-04-10-s1-che/preview.md) | 21 | Alcohols, Phenols and Ethers | The printed answer is option 1, but the printed solution ends with the product of option 2 (OH on the ring and I on the side chain). |
+| 10 Apr 2019 Shift 2 | Physics | [2](../transcribed/jeemain/2019/2019-04-10-s2-phy/preview.md) | 1 | Electrostatic Potential and Capacitance | The question gives the mass as 4 micro-gram (4e-9 kg), for which the source's own working gives about 6e4 m/s (not an option). The source's answer, option 3 (2.0e3 m/s), holds only if the mass is 4e-6 kg, as its last line says. Answer kept as printed. |
+| 10 Apr 2019 Shift 2 | Chemistry | [11](../transcribed/jeemain/2019/2019-04-10-s2-che/preview.md) | 16 | Coordination Compounds | The key is option 2 (ruby has Cr3+ in corundum, not beryl, so (2) is the incorrect statement), but the printed solution says option 4 is incorrect, which contradicts the key. |
+| 10 Apr 2019 Shift 2 | Maths | [7](../transcribed/jeemain/2019/2019-04-10-s2-mat/preview.md) | 25 | Continuity and Differentiability | With a = -1 and b = -alpha (as in the printed solution), option D gives a alpha^2 + b alpha - a = 1 - 2 alpha^2, not 1, and no option holds exactly (option C gives 1). The printed answer is D; the options may be misprinted in the source. |
 
-## DROPPED (2)
+## DROPPED (3)
 
 Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -399,8 +405,9 @@ Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
 |---|---|---|---|---|---|
 | 10 Jan 2019 Shift 1 | Chemistry | [13](../transcribed/jeemain/2019/2019-01-10-s1-che/preview.md) | 20 | Amines | The source marks this question as dropped (no answer key). Its solution works to option (4), the ring-expanded alcohol, which is stored as the answer. |
 | 12 Jan 2019 Shift 1 | Chemistry | [10](../transcribed/jeemain/2019/2019-01-12-s1-che/preview.md) | 23 | Some Basic Concepts of Chemistry | The source marks this question as dropped ([DROP], no answer key). Its solution works to 4 g, which is not among the options, so no answer is stored. |
+| 10 Apr 2019 Shift 1 | Physics | [3](../transcribed/jeemain/2019/2019-04-10-s1-phy/preview.md) | 2 | Moving Charges and Magnetism | The source marks this question as dropped by NTA (the data give a negative galvanometer resistance). It has no valid answer; option A is a placeholder. |
 
-## BONUS (47)
+## BONUS (48)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -453,3 +460,4 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 9 Apr 2019 Shift 1 | Physics | [7](../transcribed/jeemain/2019/2019-04-09-s1-phy/preview.md) | 3 | System of Particles and Rotational Motion | The source marks the answer as Bonus. Its solution gets 20 : 15 : 14, which matches none of the options (NTA gave 10 : 15 : 7). Recorded as BONUS with all four options accepted. |
 | 9 Apr 2019 Shift 1 | Physics | [14](../transcribed/jeemain/2019/2019-04-09-s1-phy/preview.md) | 6 | Units and Measurement | The source marks the answer as Bonus. Its solution gets 0.31 as the relative error in density, not the error in density itself, so no option is right. Recorded as BONUS with all four options accepted. |
 | 9 Apr 2019 Shift 1 | Physics | [15](../transcribed/jeemain/2019/2019-04-09-s1-phy/preview.md) | 6 | Wave Optics | The source marks the answer as Bonus. Its solution gets t = nλ/(μ−1), which matches none of the options (NTA gave nDλ/(a(μ−1))). Recorded as BONUS with all four options accepted. |
+| 10 Apr 2019 Shift 2 | Physics | [24](../transcribed/jeemain/2019/2019-04-10-s2-phy/preview.md) | 10 | Mechanical Properties of Solids | The source marks the answer as Bonus; its solution gets 8e6 N/m^2, which matches none of the options. Recorded as BONUS with all four options accepted. |
