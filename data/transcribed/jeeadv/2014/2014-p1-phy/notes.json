@@ -1,0 +1,27 @@
+{
+ "notes": {
+  "jeeadv-2014-p1-phy-q18": "The official answer is printed as '2 OR 8'. Value 8 stored (in the rocket frame both balls move uniformly, relative speed 0.5 m/s over 4 m, so t = 8 s); check how the alternative should be handled."
+ },
+ "pages": {
+  "jeeadv-2014-p1-phy-q1": 1,
+  "jeeadv-2014-p1-phy-q2": 2,
+  "jeeadv-2014-p1-phy-q3": 2,
+  "jeeadv-2014-p1-phy-q4": 3,
+  "jeeadv-2014-p1-phy-q5": 3,
+  "jeeadv-2014-p1-phy-q6": 4,
+  "jeeadv-2014-p1-phy-q7": 4,
+  "jeeadv-2014-p1-phy-q8": 5,
+  "jeeadv-2014-p1-phy-q9": 5,
+  "jeeadv-2014-p1-phy-q10": 6,
+  "jeeadv-2014-p1-phy-q11": 7,
+  "jeeadv-2014-p1-phy-q12": 7,
+  "jeeadv-2014-p1-phy-q13": 8,
+  "jeeadv-2014-p1-phy-q14": 8,
+  "jeeadv-2014-p1-phy-q15": 8,
+  "jeeadv-2014-p1-phy-q16": 8,
+  "jeeadv-2014-p1-phy-q17": 9,
+  "jeeadv-2014-p1-phy-q18": 9,
+  "jeeadv-2014-p1-phy-q19": 10,
+  "jeeadv-2014-p1-phy-q20": 10
+ }
+}
