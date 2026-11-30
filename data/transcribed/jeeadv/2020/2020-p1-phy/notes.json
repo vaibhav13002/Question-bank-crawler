@@ -1,0 +1,30 @@
+{
+ "notes": {
+  "jeeadv-2020-p1-phy-q2": "Option (A) is cut off in the source (\"rotate in the direction opposite to the\"); completed as \"direction of magnet's motion\" to match option (B).",
+  "jeeadv-2020-p1-phy-q9": "The printed working breaks off after the first step and uses symbols (gamma, delta) not defined in the question.",
+  "jeeadv-2020-p1-phy-q10": "Option (C) prints the second time with unit \"µm\"; read as µs.",
+  "jeeadv-2020-p1-phy-q14": "The page prints \"Ans. 5.29\" but Resonance's answer key and the printed working both give 3.74 mm (sqrt(14)). 3.74 is used. The working as printed is also loose (the 'alternative' is cut off), so check the value.",
+  "jeeadv-2020-p1-phy-q15": "The printed working is garbled in places (it uses λ for the frequency constant and contains a stray 'l is negative' step); only the answer 3.14 is checked.",
+  "jeeadv-2020-p1-phy-q18": "The printed working ends with 6.2, a slip; the integrals give 32/5 = 6.4, which matches the answer key."
+ },
+ "pages": {
+  "jeeadv-2020-p1-phy-q1": 3,
+  "jeeadv-2020-p1-phy-q2": 4,
+  "jeeadv-2020-p1-phy-q3": 4,
+  "jeeadv-2020-p1-phy-q4": 5,
+  "jeeadv-2020-p1-phy-q5": 5,
+  "jeeadv-2020-p1-phy-q6": 6,
+  "jeeadv-2020-p1-phy-q7": 7,
+  "jeeadv-2020-p1-phy-q8": 8,
+  "jeeadv-2020-p1-phy-q9": 8,
+  "jeeadv-2020-p1-phy-q10": 9,
+  "jeeadv-2020-p1-phy-q11": 10,
+  "jeeadv-2020-p1-phy-q12": 11,
+  "jeeadv-2020-p1-phy-q13": 11,
+  "jeeadv-2020-p1-phy-q14": 13,
+  "jeeadv-2020-p1-phy-q15": 14,
+  "jeeadv-2020-p1-phy-q16": 14,
+  "jeeadv-2020-p1-phy-q17": 14,
+  "jeeadv-2020-p1-phy-q18": 16
+ }
+}
