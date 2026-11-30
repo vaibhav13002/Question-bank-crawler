@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2020-01-08-s1-che-q26": "The printed key is option D (1 x 10^-9 M^3), but the printed working gives K_sp = 4 x 10^-9 M^3, which is option C.",
+  "jeemain-2020-01-08-s1-che-q36": "Vedantu's printed solutions for Q36, Q37, Q45, Q46 and Q49 are out of order; the working that matches this question was used.",
+  "jeemain-2020-01-08-s1-che-q37": "Vedantu's printed solutions for Q36, Q37, Q45, Q46 and Q49 are out of order; the working that matches this question was used.",
+  "jeemain-2020-01-08-s1-che-q45": "Vedantu's printed solutions for Q36, Q37, Q45, Q46 and Q49 are out of order; the working that matches this question was used.",
+  "jeemain-2020-01-08-s1-che-q46": "The printed answer key gives 1.52 for Q46 and 48.00 for Q49, but the printed working for this question (Vedantu's solution 49) gives 48 J, which matches the figure. 48 is used here. Vedantu's printed solutions for Q36, Q37, Q45, Q46 and Q49 are out of order; the working that matches this question was used.",
+  "jeemain-2020-01-08-s1-che-q47": "The printed key gives 26.80 and the printed working gives 26.92. The accepted answer is set to cover both (26.86, tolerance 0.06).",
+  "jeemain-2020-01-08-s1-che-q48": "The printed key gives 4.95 and the printed working gives 4.97. The accepted answer is set to cover both (4.96, tolerance 0.02).",
+  "jeemain-2020-01-08-s1-che-q49": "The printed answer key gives 48.00 for Q49 (and 1.52 for Q46), which fits neither question. The printed working for this question (Vedantu's solution 46) gives -0.93 V, used here. Vedantu's printed solutions for Q36, Q37, Q45, Q46 and Q49 are out of order; the working that matches this question was used."
+ },
+ "pages": {
+  "jeemain-2020-01-08-s1-che-q26": 8,
+  "jeemain-2020-01-08-s1-che-q27": 9,
+  "jeemain-2020-01-08-s1-che-q28": 9,
+  "jeemain-2020-01-08-s1-che-q29": 9,
+  "jeemain-2020-01-08-s1-che-q30": 9,
+  "jeemain-2020-01-08-s1-che-q31": 10,
+  "jeemain-2020-01-08-s1-che-q32": 10,
+  "jeemain-2020-01-08-s1-che-q33": 10,
+  "jeemain-2020-01-08-s1-che-q34": 10,
+  "jeemain-2020-01-08-s1-che-q35": 11,
+  "jeemain-2020-01-08-s1-che-q36": 11,
+  "jeemain-2020-01-08-s1-che-q37": 11,
+  "jeemain-2020-01-08-s1-che-q38": 11,
+  "jeemain-2020-01-08-s1-che-q39": 11,
+  "jeemain-2020-01-08-s1-che-q40": 12,
+  "jeemain-2020-01-08-s1-che-q41": 12,
+  "jeemain-2020-01-08-s1-che-q42": 12,
+  "jeemain-2020-01-08-s1-che-q43": 12,
+  "jeemain-2020-01-08-s1-che-q44": 13,
+  "jeemain-2020-01-08-s1-che-q45": 13,
+  "jeemain-2020-01-08-s1-che-q46": 13,
+  "jeemain-2020-01-08-s1-che-q47": 13,
+  "jeemain-2020-01-08-s1-che-q48": 13,
+  "jeemain-2020-01-08-s1-che-q49": 14,
+  "jeemain-2020-01-08-s1-che-q50": 14
+ }
+}
