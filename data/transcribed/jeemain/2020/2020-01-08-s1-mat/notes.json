@@ -1,0 +1,34 @@
+{
+ "notes": {
+  "jeemain-2020-01-08-s1-mat-q7": "The source marks the answer as Bonus; its solution gets \\(\\sin^{-1}y = \\frac{3\\pi}{4}\\), which is not possible, so no option is correct. Recorded as BONUS with all four options accepted.",
+  "jeemain-2020-01-08-s1-mat-q16": "The printed answer is option (2), but the source's own closing note says a different constant of integration is needed on each of the two intervals, so that no option is correct. Answer kept as printed; the question may deserve BONUS.",
+  "jeemain-2020-01-08-s1-mat-q19": "The printed answer is option (4), \\(\\frac{1}{e}\\), but the source's own working gives \\(e^{-2}\\), which is option (1) \\(\\frac{1}{e^2}\\) (and the limit is indeed \\(e^{-2}\\)). Printed answer and working kept as they are."
+ },
+ "pages": {
+  "jeemain-2020-01-08-s1-mat-q1": 20,
+  "jeemain-2020-01-08-s1-mat-q2": 21,
+  "jeemain-2020-01-08-s1-mat-q3": 21,
+  "jeemain-2020-01-08-s1-mat-q4": 22,
+  "jeemain-2020-01-08-s1-mat-q5": 23,
+  "jeemain-2020-01-08-s1-mat-q6": 24,
+  "jeemain-2020-01-08-s1-mat-q7": 24,
+  "jeemain-2020-01-08-s1-mat-q8": 25,
+  "jeemain-2020-01-08-s1-mat-q9": 25,
+  "jeemain-2020-01-08-s1-mat-q10": 26,
+  "jeemain-2020-01-08-s1-mat-q11": 27,
+  "jeemain-2020-01-08-s1-mat-q12": 28,
+  "jeemain-2020-01-08-s1-mat-q13": 29,
+  "jeemain-2020-01-08-s1-mat-q14": 29,
+  "jeemain-2020-01-08-s1-mat-q15": 30,
+  "jeemain-2020-01-08-s1-mat-q16": 31,
+  "jeemain-2020-01-08-s1-mat-q17": 32,
+  "jeemain-2020-01-08-s1-mat-q18": 33,
+  "jeemain-2020-01-08-s1-mat-q19": 33,
+  "jeemain-2020-01-08-s1-mat-q20": 34,
+  "jeemain-2020-01-08-s1-mat-q21": 34,
+  "jeemain-2020-01-08-s1-mat-q22": 35,
+  "jeemain-2020-01-08-s1-mat-q23": 35,
+  "jeemain-2020-01-08-s1-mat-q24": 35,
+  "jeemain-2020-01-08-s1-mat-q25": 36
+ }
+}

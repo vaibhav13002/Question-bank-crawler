@@ -1,0 +1,33 @@
+{
+ "notes": {
+  "jeemain-2020-01-08-s2-phy-q11": "The printed answer is option (1), but the printed solution ends with \\(\\lambda_0/\\sqrt{1 + e^2E_0^2t^2/(2m^2v_0^2)}\\), which is the form of option (2). Options (1), (2) and (4) print E without the subscript 0.",
+  "jeemain-2020-01-08-s2-phy-q13": "Career Point prints [4] (4.40 %) as its answer, matching its own working, and quotes NTA's answer key as (1) 5.40 %. NTA's key is used here. The stop watch resolution is printed as '1 resolution' (unit missing)."
+ },
+ "pages": {
+  "jeemain-2020-01-08-s2-phy-q1": 1,
+  "jeemain-2020-01-08-s2-phy-q2": 1,
+  "jeemain-2020-01-08-s2-phy-q3": 1,
+  "jeemain-2020-01-08-s2-phy-q4": 3,
+  "jeemain-2020-01-08-s2-phy-q5": 3,
+  "jeemain-2020-01-08-s2-phy-q6": 4,
+  "jeemain-2020-01-08-s2-phy-q7": 5,
+  "jeemain-2020-01-08-s2-phy-q8": 5,
+  "jeemain-2020-01-08-s2-phy-q9": 5,
+  "jeemain-2020-01-08-s2-phy-q10": 6,
+  "jeemain-2020-01-08-s2-phy-q11": 6,
+  "jeemain-2020-01-08-s2-phy-q12": 7,
+  "jeemain-2020-01-08-s2-phy-q13": 8,
+  "jeemain-2020-01-08-s2-phy-q14": 8,
+  "jeemain-2020-01-08-s2-phy-q15": 9,
+  "jeemain-2020-01-08-s2-phy-q16": 10,
+  "jeemain-2020-01-08-s2-phy-q17": 10,
+  "jeemain-2020-01-08-s2-phy-q18": 11,
+  "jeemain-2020-01-08-s2-phy-q19": 11,
+  "jeemain-2020-01-08-s2-phy-q20": 12,
+  "jeemain-2020-01-08-s2-phy-q21": 12,
+  "jeemain-2020-01-08-s2-phy-q22": 13,
+  "jeemain-2020-01-08-s2-phy-q23": 13,
+  "jeemain-2020-01-08-s2-phy-q24": 14,
+  "jeemain-2020-01-08-s2-phy-q25": 14
+ }
+}

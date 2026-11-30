@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-302 flagged: 278 NEEDS_REVIEW, 0 DROPPED, 24 BONUS
+313 flagged: 287 NEEDS_REVIEW, 0 DROPPED, 26 BONUS
 
-## NEEDS_REVIEW (278)
+## NEEDS_REVIEW (287)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -290,8 +290,17 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 7 Jan 2020 Shift 2 | Physics | [3](../transcribed/jeemain/2020/2020-01-07-s2-phy/preview.md) | 2 | Electromagnetic Induction | With the data as printed (L = 10 mH, R = 5 ohm, t = 40 s) the exponent is -20000 and the ratio is 1, as the source's own working says, yet the source picks 1.06 (the hint e^2 = 7.389 suggests the intended data differ). Answer B is kept as printed. |
 | 7 Jan 2020 Shift 2 | Maths | [3](../transcribed/jeemain/2020/2020-01-07-s2-mat/preview.md) | 22 | Application of Derivatives | The printed answer is [4], but the printed working shows minima at x = -1 and maxima at x = 1, which makes option (4) true and option (3) the one that is not true. The answer key and the working disagree; check against the NTA key. |
 | 7 Jan 2020 Shift 2 | Maths | [24](../transcribed/jeemain/2020/2020-01-07-s2-mat/preview.md) | 30 | Determinants | The printed answer key is empty (Ans. []). The value 13 is taken from the printed working (lambda = 1, mu = 14); confirm against the NTA key. |
+| 8 Jan 2020 Shift 1 | Physics | [9](../transcribed/jeemain/2020/2020-01-08-s1-phy/preview.md) | 5 | Units and Measurement | The source's answer key says "Answer not match" and prints no option: its working gives V0 = h^0 c^5 G^-1 A^-1, which is none of the four options (the working above is dimensionally consistent, and P = 0 is the only solution). Option C is only a placeholder; the correct key needs checking against the official NTA answer. |
+| 8 Jan 2020 Shift 1 | Physics | [24](../transcribed/jeemain/2020/2020-01-08-s1-phy/preview.md) | 10 | Motion in a Plane | The source's answer key reads "580, Answer not match" (its own working gives 580, consistent with the printed answer). The working prints v_y = -2 i at t = 1, a typo for -24 j, corrected here. The official NTA key should be checked. |
+| 8 Jan 2020 Shift 1 | Physics | [25](../transcribed/jeemain/2020/2020-01-08-s1-phy/preview.md) | 11 | Work, Energy and Power | The source's answer key reads "1, Answer not match"; its own working gives 1, consistent with the printed answer. The official NTA key should be checked. |
+| 8 Jan 2020 Shift 1 | Chemistry | [7](../transcribed/jeemain/2020/2020-01-08-s1-che/preview.md) | 13 | Hydrocarbons | The structures in options 1 to 4 are drawn small and are hard to tell apart; check the figures against the PDF. |
+| 8 Jan 2020 Shift 1 | Chemistry | [20](../transcribed/jeemain/2020/2020-01-08-s1-che/preview.md) | 18 | Haloalkanes and Haloarenes | The structures are small and faint in the PDF, so the figure descriptions are approximate; the printed key (D > B > C > A) should be checked against the PDF. |
+| 8 Jan 2020 Shift 1 | Maths | [16](../transcribed/jeemain/2020/2020-01-08-s1-mat/preview.md) | 31 | Inverse Trigonometric Functions | The printed answer is option (2), but the source's own closing note says a different constant of integration is needed on each of the two intervals, so that no option is correct. Answer kept as printed; the question may deserve BONUS. |
+| 8 Jan 2020 Shift 1 | Maths | [19](../transcribed/jeemain/2020/2020-01-08-s1-mat/preview.md) | 33 | Limits and Derivatives | The printed answer is option (4), \(\frac{1}{e}\), but the source's own working gives \(e^{-2}\), which is option (1) \(\frac{1}{e^2}\) (and the limit is indeed \(e^{-2}\)). Printed answer and working kept as they are. |
+| 8 Jan 2020 Shift 2 | Physics | [11](../transcribed/jeemain/2020/2020-01-08-s2-phy/preview.md) | 6 | Dual Nature of Radiation and Matter | The printed answer is option (1), but the printed solution ends with \(\lambda_0/\sqrt{1 + e^2E_0^2t^2/(2m^2v_0^2)}\), which is the form of option (2). Options (1), (2) and (4) print E without the subscript 0. |
+| 8 Jan 2020 Shift 2 | Physics | [13](../transcribed/jeemain/2020/2020-01-08-s2-phy/preview.md) | 8 | Experimental Skills | Career Point prints [4] (4.40 %) as its answer, matching its own working, and quotes NTA's answer key as (1) 5.40 %. NTA's key is used here. The stop watch resolution is printed as '1 resolution' (unit missing). (key: NTA answer as quoted by Career Point (Career Point's own answer: option 4)) |
 
-## BONUS (24)
+## BONUS (26)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -321,3 +330,5 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 27 Aug 2021 Shift 2 | Maths | [22](../transcribed/jeemain/2021/2021-08-27-s2-mat/preview.md) | 12 | Conic Sections | The source prints the answer as BONUS (the conditions cannot hold together, as its working shows). The numeric answer 0 is a placeholder only. |
 | 7 Jan 2020 Shift 1 | Maths | [20](../transcribed/jeemain/2020/2020-01-07-s1-mat/preview.md) | 31 | Vector Algebra | The source marks the answer as Bonus; its solution gets a = 4i + 2j + 4k, which satisfies none of the options. Recorded as BONUS with all four options accepted. |
 | 7 Jan 2020 Shift 2 | Physics | [20](../transcribed/jeemain/2020/2020-01-07-s2-phy/preview.md) | 9 | Kinetic Theory | The PDF gives the answer as [BONUS] (NTA answer is [1]). The working gives tau2/tau1 = 2^((gamma+1)/2), which is not among the options (option 1 is its reciprocal form). Option A, NTA's answer, is entered. |
+| 8 Jan 2020 Shift 1 | Maths | [7](../transcribed/jeemain/2020/2020-01-08-s1-mat/preview.md) | 24 | Differential Equations | The source marks the answer as Bonus; its solution gets \(\sin^{-1}y = \frac{3\pi}{4}\), which is not possible, so no option is correct. Recorded as BONUS with all four options accepted. |
+| 8 Jan 2020 Shift 2 | Maths | [13](../transcribed/jeemain/2020/2020-01-08-s2-mat/preview.md) | 29 | Continuity and Differentiability | The source marks the answer as Bonus. Recorded as BONUS with all four options accepted. |

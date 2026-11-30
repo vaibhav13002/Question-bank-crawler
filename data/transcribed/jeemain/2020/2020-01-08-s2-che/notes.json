@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2020-01-08-s2-che-q3": "The printed solution writes the slope as -Ea/(2.303 RT); the slope of log k against 1/T is -Ea/(2.303 R). The answer is unaffected.",
+  "jeemain-2020-01-08-s2-che-q4": "Option (3) is printed incomplete (the beginning of the sentence is missing). Kept as printed; the answer (2) is not affected.",
+  "jeemain-2020-01-08-s2-che-q6": "The printed solution is partly garbled (the structure of the alcohol and of the minor product); answer (4) is the more substituted alkene, as printed.",
+  "jeemain-2020-01-08-s2-che-q13": "The printed solution for (b) is partly garbled ('3d^8 45 degrees', 'Weak field ligand' with orbital boxes); typed as the intended weak-field octahedral Ni(II) working. Option labels (D) corrected from the misprinted '(4)'.",
+  "jeemain-2020-01-08-s2-che-q14": "The question text prints 'B (3-oxo-hexanedicarboxylic acid)'; the solution's product is HOOC-CH2-CO-CH2-CH2-COOH (3-oxohexanedioic acid). Kept as printed.",
+  "jeemain-2020-01-08-s2-che-q15": "The printed solution lists the neutron count of the third isotope as 1 and writes '0 = 1 + 2 = 3'; typed as 0, 1, 2 (sum 3), which matches the answer.",
+  "jeemain-2020-01-08-s2-che-q21": "The printed solution is partly wrong or cut off: for the square pyramid it lists 180 degrees = 8 (the total of 10 needs 180 degrees = 2), and for the trigonal bipyramid it prints '12 degrees = 3' and 'total = 1'. The final answer 20 is unaffected. Question text prints 'Niand Fe'; typed as 'Ni and Fe'."
+ },
+ "pages": {
+  "jeemain-2020-01-08-s2-che-q1": 15,
+  "jeemain-2020-01-08-s2-che-q2": 15,
+  "jeemain-2020-01-08-s2-che-q3": 15,
+  "jeemain-2020-01-08-s2-che-q4": 16,
+  "jeemain-2020-01-08-s2-che-q5": 16,
+  "jeemain-2020-01-08-s2-che-q6": 16,
+  "jeemain-2020-01-08-s2-che-q7": 17,
+  "jeemain-2020-01-08-s2-che-q8": 17,
+  "jeemain-2020-01-08-s2-che-q9": 17,
+  "jeemain-2020-01-08-s2-che-q10": 18,
+  "jeemain-2020-01-08-s2-che-q11": 18,
+  "jeemain-2020-01-08-s2-che-q12": 18,
+  "jeemain-2020-01-08-s2-che-q13": 18,
+  "jeemain-2020-01-08-s2-che-q14": 19,
+  "jeemain-2020-01-08-s2-che-q15": 19,
+  "jeemain-2020-01-08-s2-che-q16": 19,
+  "jeemain-2020-01-08-s2-che-q17": 19,
+  "jeemain-2020-01-08-s2-che-q18": 20,
+  "jeemain-2020-01-08-s2-che-q19": 20,
+  "jeemain-2020-01-08-s2-che-q20": 20,
+  "jeemain-2020-01-08-s2-che-q21": 21,
+  "jeemain-2020-01-08-s2-che-q22": 21,
+  "jeemain-2020-01-08-s2-che-q23": 21,
+  "jeemain-2020-01-08-s2-che-q24": 21,
+  "jeemain-2020-01-08-s2-che-q25": 22
+ }
+}
