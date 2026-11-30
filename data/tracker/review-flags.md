@@ -4,7 +4,7 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-34 flagged: 25 NEEDS_REVIEW, 0 DROPPED, 9 BONUS
+35 flagged: 25 NEEDS_REVIEW, 0 DROPPED, 10 BONUS
 
 ## NEEDS_REVIEW (25)
 
@@ -38,7 +38,7 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | JEE Advanced | 2014 Paper 1 | Chemistry | [26](../transcribed/jeeadv/2014/2014-p1-che/preview.md) | 14 | Electrochemistry | The official answer is printed as '(A) and (C) or only (A)'; the fuller set (A) and (C) is stored. |
 | JEE Advanced | 2014 Paper 1 | Chemistry | [29](../transcribed/jeeadv/2014/2014-p1-che/preview.md) | 15 | Redox Reactions | The official answer is printed as '(A), (B) and (D) OR (A) and (D)', the second set accepted because of a minor error in option (B) of the Hindi version; the fuller set (A), (B) and (D) is stored. |
 
-## BONUS (9)
+## BONUS (10)
 
 Bonus question (marks to all). Nothing to fix; confirm against the official final key.
 
@@ -53,3 +53,4 @@ Bonus question (marks to all). Nothing to fix; confirm against the official fina
 | JEE Advanced | 2017 Paper 2 | Physics | [17](../transcribed/jeeadv/2017/2017-p2-phy/preview.md) | 14 | System of Particles and Rotational Motion | Official answer: "Due to internal review, all candidates are awarded +3 marks." (Resonance also lists it as Bonus.) |
 | JEE Advanced | 2017 Paper 2 | Maths | [44](../transcribed/jeeadv/2017/2017-p2-mat/preview.md) | 27 | Integrals | The paper prints: due to internal review, all candidates are awarded +4 marks. (The printed working gives g'(+-pi/2) = 0, so none of the options is correct.) |
 | JEE Advanced | 2017 Paper 2 | Maths | [45](../transcribed/jeeadv/2017/2017-p2-mat/preview.md) | 27 | Trigonometric Functions | The paper prints: due to internal review, all candidates are awarded +4 marks. Resonance's working gives tan(alpha/2) = +-sqrt(3) tan(beta/2), i.e. options A and C, and Resonance's answer is those two (in its own option order). |
+| JEE Advanced | 2015 Paper 2 | Maths | [48](../transcribed/jeeadv/2015/2015-p2-mat/preview.md) | 23 | Vector Algebra | The official answer sheet gives 9 but adds: 'However, considering the level of the question, +4 marks will be awarded to ALL the candidates.' Resonance also marks it Bonus and says the question seems wrong. |
