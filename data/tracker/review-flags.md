@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-364 flagged: 335 NEEDS_REVIEW, 0 DROPPED, 29 BONUS
+372 flagged: 342 NEEDS_REVIEW, 0 DROPPED, 30 BONUS
 
-## NEEDS_REVIEW (335)
+## NEEDS_REVIEW (342)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -347,8 +347,15 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 5 Sep 2020 Shift 2 | Chemistry | [15](../transcribed/jeemain/2020/2020-09-05-s2-che/preview.md) | 9 | Organic Chemistry: Some Basic Principles and Techniques | The source gives option 1 but adds "{Answer should be 1 and 3 both}" next to its answer. |
 | 5 Sep 2020 Shift 2 | Chemistry | [21](../transcribed/jeemain/2020/2020-09-05-s2-che/preview.md) | 11 | Redox Reactions | The source prints 100 as its answer and adds "{NTA answer is 50}". Its working has an arithmetic slip: 0.288/144 x 3 x 1000 = 6, not 2 x 6 = 12, which would give 50 mL. (key: NTA answer as quoted by Resonance (Resonance's own answer: 100)) |
 | 5 Sep 2020 Shift 2 | Maths | [25](../transcribed/jeemain/2020/2020-09-05-s2-mat/preview.md) | 14 | Binomial Theorem | The printed answer 49 looks wrong: the coefficient of x^4 in (1 + x + x^2 + x^3)^6 is 120 (= C(9,4) - 6 from (1 - x^4)^6 (1 - x)^(-6)). The printed solution is a copy of the working for Q19 and does not solve this question. |
+| 6 Sep 2020 Shift 1 | Physics | [7](../transcribed/jeemain/2020/2020-09-06-s1-phy/preview.md) | 6 | Ray Optics and Optical Instruments | The solution itself says the final image is real, but the printed answer is option (4), '2.6 m from the mirror, virtual'. The distance (2.6 m) is agreed; the nature (real or virtual) is in doubt. |
+| 6 Sep 2020 Shift 1 | Physics | [12](../transcribed/jeemain/2020/2020-09-06-s1-phy/preview.md) | 9 | Semiconductor Electronics: Materials, Devices and Simple Circuits | The output graph drawn in the solution (a pulse from 0 to 10 and another from 15 to 20) does not match option (4) as drawn, which is the printed answer. The input waveforms are small and hard to read, so the answer could not be checked. |
+| 6 Sep 2020 Shift 1 | Chemistry | [7](../transcribed/jeemain/2020/2020-09-06-s1-che/preview.md) | 5 | Chemical Kinetics | The printed answer is option (1), d > b > a > c, which agrees with the slopes in the graph (D steepest, then B, A, C). The printed solution, however, concludes the order A < B < C < D, which would be d > c > b > a and matches no option. |
+| 6 Sep 2020 Shift 1 | Maths | [12](../transcribed/jeemain/2020/2020-09-06-s1-mat/preview.md) | 7 | Complex Numbers and Quadratic Equations | Options (2) and (3) are printed with the same right-hand side, \(x + \frac{1}{2}\), although the printed solution gives \(y^2 \le 2x + 1 = 2\left(x + \frac{1}{2}\right)\) and marks (3). A factor 2 appears to be missing from option (3) in the source. Kept as printed. |
+| 6 Sep 2020 Shift 1 | Maths | [13](../transcribed/jeemain/2020/2020-09-06-s1-mat/preview.md) | 7 | Differential Equations | The printed answer is option (2), but option (2) is printed with \(\sqrt{1 + x^2} + 1\) in both the numerator and the denominator of the logarithm, whereas the printed solution ends with \(\frac{\sqrt{1 + x^2} + 1}{\sqrt{1 + x^2} - 1}\). The options as printed contain a source error; kept as printed. |
+| 6 Sep 2020 Shift 1 | Maths | [24](../transcribed/jeemain/2020/2020-09-06-s1-mat/preview.md) | 12 | Sets | The printed answer is 28, but the printed solution gives m = 7 and n = 4, so m - n = 3 (28 is the value of mn). Answer kept as printed. |
+| 6 Sep 2020 Shift 2 | Physics | [13](../transcribed/jeemain/2020/2020-09-06-s2-phy/preview.md) | 9 | Laws of Motion | The printed force is F = k(v_y i + v_x j), which is not k v as the working says (it is k times the velocity reflected about the line y = x). The working's conclusion that a is parallel to v does not follow, but the key's answer (2) is kept. |
 
-## BONUS (29)
+## BONUS (30)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -383,3 +390,4 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 8 Jan 2020 Shift 2 | Maths | [13](../transcribed/jeemain/2020/2020-01-08-s2-mat/preview.md) | 29 | Continuity and Differentiability | The source marks the answer as Bonus. Recorded as BONUS with all four options accepted. |
 | 9 Jan 2020 Shift 2 | Physics | [1](../transcribed/jeemain/2020/2020-01-09-s2-phy/preview.md) | 1 | Units and Measurement | The PDF gives the answer as [Bonus] (NTA answer key is option 1) and its solution says no option is matching. Option A, NTA's answer, is entered. |
 | 9 Jan 2020 Shift 2 | Maths | [14](../transcribed/jeemain/2020/2020-01-09-s2-mat/preview.md) | 29 | Application of Derivatives | The source marks the answer as Bonus; its working gets 3/8, which is not among the options (option 4 is -3/8). Recorded as BONUS with all four options accepted. |
+| 6 Sep 2020 Shift 1 | Maths | [4](../transcribed/jeemain/2020/2020-09-06-s1-mat/preview.md) | 4 | Limits and Derivatives | The source marks the answer as Bonus; its own working gives a limit of 0, which matches none of the options. Recorded as BONUS with all four options accepted. |

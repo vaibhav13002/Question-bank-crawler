@@ -1,0 +1,35 @@
+{
+ "notes": {
+  "jeemain-2020-09-06-s1-mat-q4": "The source marks the answer as Bonus; its own working gives a limit of 0, which matches none of the options. Recorded as BONUS with all four options accepted.",
+  "jeemain-2020-09-06-s1-mat-q12": "Options (2) and (3) are printed with the same right-hand side, \\(x + \\frac{1}{2}\\), although the printed solution gives \\(y^2 \\le 2x + 1 = 2\\left(x + \\frac{1}{2}\\right)\\) and marks (3). A factor 2 appears to be missing from option (3) in the source. Kept as printed.",
+  "jeemain-2020-09-06-s1-mat-q13": "The printed answer is option (2), but option (2) is printed with \\(\\sqrt{1 + x^2} + 1\\) in both the numerator and the denominator of the logarithm, whereas the printed solution ends with \\(\\frac{\\sqrt{1 + x^2} + 1}{\\sqrt{1 + x^2} - 1}\\). The options as printed contain a source error; kept as printed.",
+  "jeemain-2020-09-06-s1-mat-q24": "The printed answer is 28, but the printed solution gives m = 7 and n = 4, so m - n = 3 (28 is the value of mn). Answer kept as printed."
+ },
+ "pages": {
+  "jeemain-2020-09-06-s1-mat-q1": 3,
+  "jeemain-2020-09-06-s1-mat-q2": 3,
+  "jeemain-2020-09-06-s1-mat-q3": 4,
+  "jeemain-2020-09-06-s1-mat-q4": 4,
+  "jeemain-2020-09-06-s1-mat-q5": 4,
+  "jeemain-2020-09-06-s1-mat-q6": 4,
+  "jeemain-2020-09-06-s1-mat-q7": 5,
+  "jeemain-2020-09-06-s1-mat-q8": 5,
+  "jeemain-2020-09-06-s1-mat-q9": 6,
+  "jeemain-2020-09-06-s1-mat-q10": 6,
+  "jeemain-2020-09-06-s1-mat-q11": 6,
+  "jeemain-2020-09-06-s1-mat-q12": 7,
+  "jeemain-2020-09-06-s1-mat-q13": 7,
+  "jeemain-2020-09-06-s1-mat-q14": 8,
+  "jeemain-2020-09-06-s1-mat-q15": 8,
+  "jeemain-2020-09-06-s1-mat-q16": 8,
+  "jeemain-2020-09-06-s1-mat-q17": 8,
+  "jeemain-2020-09-06-s1-mat-q18": 8,
+  "jeemain-2020-09-06-s1-mat-q19": 9,
+  "jeemain-2020-09-06-s1-mat-q20": 10,
+  "jeemain-2020-09-06-s1-mat-q21": 10,
+  "jeemain-2020-09-06-s1-mat-q22": 11,
+  "jeemain-2020-09-06-s1-mat-q23": 11,
+  "jeemain-2020-09-06-s1-mat-q24": 12,
+  "jeemain-2020-09-06-s1-mat-q25": 12
+ }
+}

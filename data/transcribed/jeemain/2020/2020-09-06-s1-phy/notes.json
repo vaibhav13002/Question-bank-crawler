@@ -1,0 +1,37 @@
+{
+ "notes": {
+  "jeemain-2020-09-06-s1-phy-q7": "The solution itself says the final image is real, but the printed answer is option (4), '2.6 m from the mirror, virtual'. The distance (2.6 m) is agreed; the nature (real or virtual) is in doubt.",
+  "jeemain-2020-09-06-s1-phy-q10": "The solution's exponent in the discharge equation is printed as e^{t/RC} (positive); it should be e^{-t/RC}. The answer is not affected.",
+  "jeemain-2020-09-06-s1-phy-q12": "The output graph drawn in the solution (a pulse from 0 to 10 and another from 15 to 20) does not match option (4) as drawn, which is the printed answer. The input waveforms are small and hard to read, so the answer could not be checked.",
+  "jeemain-2020-09-06-s1-phy-q20": "The solution prints the magnitude as 5 x 10^3 T; the correct value, and the one in option (1), is 5 x 10^-3 T. The answer is not affected.",
+  "jeemain-2020-09-06-s1-phy-q22": "The question is printed with words missing ('a final speed which is half of their initial velocities of the two bodies (in degree) is'); it asks for the angle between the initial velocities. Kept as printed.",
+  "jeemain-2020-09-06-s1-phy-q23": "The question is printed with words missing ('The density of a solid metal sphere is diameter'); it is the density found from the measured mass and diameter. Kept as printed."
+ },
+ "pages": {
+  "jeemain-2020-09-06-s1-phy-q1": 3,
+  "jeemain-2020-09-06-s1-phy-q2": 4,
+  "jeemain-2020-09-06-s1-phy-q3": 4,
+  "jeemain-2020-09-06-s1-phy-q4": 5,
+  "jeemain-2020-09-06-s1-phy-q5": 6,
+  "jeemain-2020-09-06-s1-phy-q6": 6,
+  "jeemain-2020-09-06-s1-phy-q7": 6,
+  "jeemain-2020-09-06-s1-phy-q8": 7,
+  "jeemain-2020-09-06-s1-phy-q9": 8,
+  "jeemain-2020-09-06-s1-phy-q10": 8,
+  "jeemain-2020-09-06-s1-phy-q11": 9,
+  "jeemain-2020-09-06-s1-phy-q12": 9,
+  "jeemain-2020-09-06-s1-phy-q13": 10,
+  "jeemain-2020-09-06-s1-phy-q14": 10,
+  "jeemain-2020-09-06-s1-phy-q15": 11,
+  "jeemain-2020-09-06-s1-phy-q16": 11,
+  "jeemain-2020-09-06-s1-phy-q17": 12,
+  "jeemain-2020-09-06-s1-phy-q18": 12,
+  "jeemain-2020-09-06-s1-phy-q19": 13,
+  "jeemain-2020-09-06-s1-phy-q20": 13,
+  "jeemain-2020-09-06-s1-phy-q21": 14,
+  "jeemain-2020-09-06-s1-phy-q22": 14,
+  "jeemain-2020-09-06-s1-phy-q23": 15,
+  "jeemain-2020-09-06-s1-phy-q24": 16,
+  "jeemain-2020-09-06-s1-phy-q25": 16
+ }
+}

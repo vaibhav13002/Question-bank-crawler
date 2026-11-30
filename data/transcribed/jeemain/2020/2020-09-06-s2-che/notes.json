@@ -1,0 +1,37 @@
+{
+ "notes": {
+  "jeemain-2020-09-06-s2-che-q6": "The source prints \"elecrrodes\" in option (1), a typo for electrodes; kept as printed.",
+  "jeemain-2020-09-06-s2-che-q8": "The solution's items (i) to (iv) are not in the order of the question's items (I) to (IV) (it describes plaster of Paris second and NaCl third, and gives Mg(OH)2 rather than CaCO3 as the antacid), but they agree with the key, option 2. Option (3) of the question is printed as \"(II)-(D)\" for both (I) and (II) in the source and is kept as printed.",
+  "jeemain-2020-09-06-s2-che-q10": "The source prints \"us\" for \"is\" in the question; kept as printed.",
+  "jeemain-2020-09-06-s2-che-q18": "The source prints the formula of lactose as C11H22O11 in option (4) and C12H22O11 in the solution; the correct formula is C12H22O11. The key is option 1, which is the false statement (the linkage is beta, not alpha).",
+  "jeemain-2020-09-06-s2-che-q19": "The source's solution prints the reagents garbled (\"Ca+HCl\" for CO + HCl, \"SmCl2\" for SnCl2, and the Rosenmund step drawn from benzene instead of benzoyl chloride); the key is option 4.",
+  "jeemain-2020-09-06-s2-che-q22": "The source gives R = 8314 J/mol/K (a typo for 8.314) and uses log in the solution where the data are for ln; the answer 100 kJ/mol is unaffected."
+ },
+ "pages": {
+  "jeemain-2020-09-06-s2-che-q1": 3,
+  "jeemain-2020-09-06-s2-che-q2": 3,
+  "jeemain-2020-09-06-s2-che-q3": 4,
+  "jeemain-2020-09-06-s2-che-q4": 4,
+  "jeemain-2020-09-06-s2-che-q5": 4,
+  "jeemain-2020-09-06-s2-che-q6": 4,
+  "jeemain-2020-09-06-s2-che-q7": 4,
+  "jeemain-2020-09-06-s2-che-q8": 5,
+  "jeemain-2020-09-06-s2-che-q9": 5,
+  "jeemain-2020-09-06-s2-che-q10": 6,
+  "jeemain-2020-09-06-s2-che-q11": 6,
+  "jeemain-2020-09-06-s2-che-q12": 7,
+  "jeemain-2020-09-06-s2-che-q13": 7,
+  "jeemain-2020-09-06-s2-che-q14": 8,
+  "jeemain-2020-09-06-s2-che-q15": 8,
+  "jeemain-2020-09-06-s2-che-q16": 8,
+  "jeemain-2020-09-06-s2-che-q17": 8,
+  "jeemain-2020-09-06-s2-che-q18": 9,
+  "jeemain-2020-09-06-s2-che-q19": 9,
+  "jeemain-2020-09-06-s2-che-q20": 10,
+  "jeemain-2020-09-06-s2-che-q21": 10,
+  "jeemain-2020-09-06-s2-che-q22": 11,
+  "jeemain-2020-09-06-s2-che-q23": 11,
+  "jeemain-2020-09-06-s2-che-q24": 11,
+  "jeemain-2020-09-06-s2-che-q25": 12
+ }
+}

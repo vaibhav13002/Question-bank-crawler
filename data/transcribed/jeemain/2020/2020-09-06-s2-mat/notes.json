@@ -1,0 +1,34 @@
+{
+ "notes": {
+  "jeemain-2020-09-06-s2-mat-q1": "The question prints \\(\\theta = \\frac{\\theta}{5}\\); the solution uses \\(\\theta = \\frac{\\pi}{5}\\) (it evaluates \\(\\cos\\frac{3\\pi}{5}\\)). Kept as printed.",
+  "jeemain-2020-09-06-s2-mat-q3": "The question says intercepts \"3 respectively\" (the y-intercept 1 is missing); the solution uses x-intercept 3 and y-intercept 1. In the solution the first line is printed as \\(\\frac{x}{y} + \\frac{y}{1} = 1\\) and the last step as \\(y_1 + 1 = \\frac{28}{5}\\); read as \\(\\frac{x}{3}\\) and \\(y_1 = \\frac{28}{5}\\).",
+  "jeemain-2020-09-06-s2-mat-q12": "The printed solution is only the graph."
+ },
+ "pages": {
+  "jeemain-2020-09-06-s2-mat-q1": 3,
+  "jeemain-2020-09-06-s2-mat-q2": 3,
+  "jeemain-2020-09-06-s2-mat-q3": 4,
+  "jeemain-2020-09-06-s2-mat-q4": 4,
+  "jeemain-2020-09-06-s2-mat-q5": 5,
+  "jeemain-2020-09-06-s2-mat-q6": 5,
+  "jeemain-2020-09-06-s2-mat-q7": 5,
+  "jeemain-2020-09-06-s2-mat-q8": 6,
+  "jeemain-2020-09-06-s2-mat-q9": 6,
+  "jeemain-2020-09-06-s2-mat-q10": 6,
+  "jeemain-2020-09-06-s2-mat-q11": 6,
+  "jeemain-2020-09-06-s2-mat-q12": 7,
+  "jeemain-2020-09-06-s2-mat-q13": 7,
+  "jeemain-2020-09-06-s2-mat-q14": 7,
+  "jeemain-2020-09-06-s2-mat-q15": 8,
+  "jeemain-2020-09-06-s2-mat-q16": 8,
+  "jeemain-2020-09-06-s2-mat-q17": 9,
+  "jeemain-2020-09-06-s2-mat-q18": 9,
+  "jeemain-2020-09-06-s2-mat-q19": 9,
+  "jeemain-2020-09-06-s2-mat-q20": 9,
+  "jeemain-2020-09-06-s2-mat-q21": 11,
+  "jeemain-2020-09-06-s2-mat-q22": 11,
+  "jeemain-2020-09-06-s2-mat-q23": 11,
+  "jeemain-2020-09-06-s2-mat-q24": 12,
+  "jeemain-2020-09-06-s2-mat-q25": 12
+ }
+}

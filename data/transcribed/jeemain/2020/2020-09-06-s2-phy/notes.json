@@ -1,0 +1,35 @@
+{
+ "notes": {
+  "jeemain-2020-09-06-s2-phy-q6": "The working says the maximum displacement is y0 = mg/k, but its last step (y0 x (2 omega)^2 = 2g) needs y0 = 2mg/k; the answer is not affected.",
+  "jeemain-2020-09-06-s2-phy-q11": "The last line of the working has a stray factor 2 (F = 2Qq/(4 pi epsilon0 r^2)); the correct force outside is Qq/(4 pi epsilon0 r^2), which is option (4).",
+  "jeemain-2020-09-06-s2-phy-q13": "The printed force is F = k(v_y i + v_x j), which is not k v as the working says (it is k times the velocity reflected about the line y = x). The working's conclusion that a is parallel to v does not follow, but the key's answer (2) is kept.",
+  "jeemain-2020-09-06-s2-phy-q14": "The question prints the radius as r but the options and working use R; read as R."
+ },
+ "pages": {
+  "jeemain-2020-09-06-s2-phy-q1": 3,
+  "jeemain-2020-09-06-s2-phy-q2": 3,
+  "jeemain-2020-09-06-s2-phy-q3": 4,
+  "jeemain-2020-09-06-s2-phy-q4": 5,
+  "jeemain-2020-09-06-s2-phy-q5": 6,
+  "jeemain-2020-09-06-s2-phy-q6": 6,
+  "jeemain-2020-09-06-s2-phy-q7": 7,
+  "jeemain-2020-09-06-s2-phy-q8": 7,
+  "jeemain-2020-09-06-s2-phy-q9": 8,
+  "jeemain-2020-09-06-s2-phy-q10": 8,
+  "jeemain-2020-09-06-s2-phy-q11": 9,
+  "jeemain-2020-09-06-s2-phy-q12": 9,
+  "jeemain-2020-09-06-s2-phy-q13": 9,
+  "jeemain-2020-09-06-s2-phy-q14": 10,
+  "jeemain-2020-09-06-s2-phy-q15": 10,
+  "jeemain-2020-09-06-s2-phy-q16": 11,
+  "jeemain-2020-09-06-s2-phy-q17": 11,
+  "jeemain-2020-09-06-s2-phy-q18": 12,
+  "jeemain-2020-09-06-s2-phy-q19": 12,
+  "jeemain-2020-09-06-s2-phy-q20": 12,
+  "jeemain-2020-09-06-s2-phy-q21": 13,
+  "jeemain-2020-09-06-s2-phy-q22": 13,
+  "jeemain-2020-09-06-s2-phy-q23": 15,
+  "jeemain-2020-09-06-s2-phy-q24": 15,
+  "jeemain-2020-09-06-s2-phy-q25": 15
+ }
+}

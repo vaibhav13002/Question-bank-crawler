@@ -1,0 +1,140 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6 Sep 2020 Shift 2 · Maths</title>
+<script>window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]'], ['$$', '$$']]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<style>
+body{font:15px/1.55 system-ui,sans-serif;max-width:900px;margin:24px auto;padding:0 16px;color:#1d1d1f;background:#fff}
+.q{border:1px solid #ddd;border-radius:8px;padding:12px 16px;margin:14px 0}
+.q.NEEDS_REVIEW{border-color:#d97706;background:#fffbeb}
+.meta{font-size:13px;color:#555} .opt{margin:4px 0;padding:2px 6px} .opt.ok{background:#dcfce7;border-radius:4px}
+.note{font-size:13px;color:#92400e;margin-top:6px} summary{cursor:pointer;color:#4f46e5;margin-top:8px}
+img{max-width:100%;vertical-align:middle}
+</style></head><body>
+<h1>6 Sep 2020 Shift 2 · Maths</h1>
+<p>25 questions, 0 flagged for review (orange). Correct option in green. Source: data/raw/jeemain/2020/2020-09-06-s2/resonance_Mathematics.pdf</p>
+<section class="q OK">
+<div class="meta"><b>Q1</b> · Matrices · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 3</div>
+<p>Let \(\theta = \frac{\theta}{5}\) and \(A = \begin{bmatrix}\cos\theta & \sin\theta \\ -\sin\theta & \cos\theta\end{bmatrix}\). If \(B = A + A^4\), then det (B) :</p><div class="opt"><b>(A)</b> is zero</div><div class="opt"><b>(B)</b> is one</div><div class="opt"><b>(C)</b> lies in \((2, 3)\)</div><div class="opt ok"><b>(D)</b> lies in \((1, 2)\)</div>
+<div class="note">The question prints \(\theta = \frac{\theta}{5}\); the solution uses \(\theta = \frac{\pi}{5}\) (it evaluates \(\cos\frac{3\pi}{5}\)). Kept as printed.</div>
+<details open><summary>Solution</summary><p>\(A^2 = \begin{bmatrix}\cos\theta & \sin\theta \\ -\sin\theta & \cos\theta\end{bmatrix}\begin{bmatrix}\cos\theta & \sin\theta \\ -\sin\theta & \cos\theta\end{bmatrix}\)</p><p>\(A^2 = \begin{bmatrix}\cos 2\theta & \sin 2\theta \\ -\sin 2\theta & \cos 2\theta\end{bmatrix}\)</p><p>\(\Rightarrow A^4 = \begin{bmatrix}\cos 4\theta & \sin 4\theta \\ -\sin 4\theta & \cos 4\theta\end{bmatrix}\)</p><p>\(B = \begin{bmatrix}\cos 4\theta & \sin 4\theta \\ -\sin 4\theta & \cos 4\theta\end{bmatrix} + \begin{bmatrix}\cos\theta & \sin\theta \\ -\sin\theta & \cos\theta\end{bmatrix}\)</p><p>\(= \begin{bmatrix}\cos 4\theta + \cos\theta & \sin 4\theta + \sin\theta \\ -(\sin 4\theta + \sin\theta) & \cos 4\theta + \cos\theta\end{bmatrix}\)</p><p>\(B = (\cos 4\theta + \cos\theta)^2 + (\sin 4\theta + \sin\theta)^2\)</p><p>\(= 2 + 2(\cos 4\theta\cdot\cos\theta + \sin 4\theta\cdot\sin\theta)\)</p><p>\(= 2 + 2\cos(4\theta - \theta)\)</p><p>\(= 2 + 2\cos 3\theta\)</p><p>\(|B| = 2 + 2\cos\frac{3\pi}{5}\)</p><p>\(= 2 - \left(\frac{\sqrt{5} - 1}{2}\right) = \frac{5 - \sqrt{5}}{2} \in (1, 2)\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q2</b> · Application of Integrals · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 3</div>
+<p>The area (in sq. units) of the region enclosed by the curves \(y = x^2 - 1\) and \(y = 1 - x^2\) is equal to :</p><div class="opt ok"><b>(A)</b> \(\frac{8}{3}\)</div><div class="opt"><b>(B)</b> \(\frac{7}{2}\)</div><div class="opt"><b>(C)</b> \(\frac{4}{3}\)</div><div class="opt"><b>(D)</b> \(\frac{16}{3}\)</div>
+
+<details open><summary>Solution</summary><p><img src="images/jeemain-2020-09-06-s2-mat-q2/1.png" alt="Graph of the parabolas y = x^2 - 1 and y = 1 - x^2 crossing at (-1, 0) and (1, 0), with the lens-shaped region between them, from y = -1 to y = 1, shaded"></p><p>Given curves are \(y = x^2 - 1\) and \(y = 1 - x^2\) so intersection points are \((\pm 1, 0)\)</p><p>bounded area \(= 4\int_0^1 (1 - x^2)\,dx = 4\left[x - \frac{x^3}{3}\right]_0^1 = 4\left(1 - \frac{1}{3}\right) = \frac{8}{3}\) sq. units</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q3</b> · Straight Lines · MCQ_SINGLE · answer <b>B</b> · <b>OK</b> · PDF page 4</div>
+<p>Let L denote the line in the xy-plane with x and y intercepts as 3 respectively. Then the image of the point \((-1, -4)\) in the line is:</p><div class="opt"><b>(A)</b> \(\left(\frac{8}{5}, \frac{29}{5}\right)\)</div><div class="opt ok"><b>(B)</b> \(\left(\frac{11}{5}, \frac{28}{5}\right)\)</div><div class="opt"><b>(C)</b> \(\left(\frac{29}{5}, \frac{8}{5}\right)\)</div><div class="opt"><b>(D)</b> \(\left(\frac{29}{5}, \frac{11}{5}\right)\)</div>
+<div class="note">The question says intercepts &quot;3 respectively&quot; (the y-intercept 1 is missing); the solution uses x-intercept 3 and y-intercept 1. In the solution the first line is printed as \(\frac{x}{y} + \frac{y}{1} = 1\) and the last step as \(y_1 + 1 = \frac{28}{5}\); read as \(\frac{x}{3}\) and \(y_1 = \frac{28}{5}\).</div>
+<details open><summary>Solution</summary><p>Equation of line is</p><p>\(\frac{x}{3} + \frac{y}{1} = 1 \Rightarrow x + 3y - 3 = 0\)</p><p>If image is \((x_1, y_1)\) then</p><p>\(\frac{x_1 + 1}{1} = \frac{y_1 + 4}{3} = -2\,\frac{-1 - 12 - 3}{10}\)</p><p>\(x_1 + 1 = \frac{y_1 + 4}{3} = \frac{16}{5}\)</p><p>\(\Rightarrow x_1 = \frac{11}{5},\ y_1 + 1 = \frac{28}{5}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q4</b> · Complex Numbers and Quadratic Equations · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 4</div>
+<p>If \(\alpha\) and \(\beta\) are the roots of the equation \(2x(2x + 1) = 1\), then \(\beta\) is equal to :</p><div class="opt"><b>(A)</b> \(2\alpha(\alpha - 1)\)</div><div class="opt"><b>(B)</b> \(2\alpha(\alpha + 1)\)</div><div class="opt"><b>(C)</b> \(2\alpha^2\)</div><div class="opt ok"><b>(D)</b> \(-2\alpha(\alpha + 1)\)</div>
+
+<details open><summary>Solution</summary><p>Given equation is \(2x(2x + 1) = 1 \Rightarrow 4x^2 + 2x - 1 = 0\) ...........(1)</p><p>roots of equation (1) are \(\alpha\) and \(\beta\)</p><p>\(\therefore \alpha + \beta = -\frac{1}{2} \Rightarrow \beta = -\frac{1}{2} - \alpha\) ...........(2)</p><p>and</p><p>\(4\alpha^2 + 2\alpha - 1 = 0 \Rightarrow \alpha^2 = \frac{1}{4} - \frac{\alpha}{2}\) ...........(3)</p><p>now</p><p>\(-2\alpha(\alpha + 1) = -2\alpha^2 - 2\alpha\)</p><p>\(= -2\left(\frac{1}{4} - \frac{\alpha}{2}\right) - 2\alpha = -\frac{1}{2} - \alpha = \beta\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q5</b> · Relations and Functions · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 5</div>
+<p>For a suitably chosen real constant a, let a function, \(f: \mathbf{R} - \{-a\} \rightarrow \mathbf{R}\) be defined by \(f(x) = \frac{a - x}{a + x}\). Further suppose that for any real number \(x \ne -a\) and \(f(x) \ne -a\), \((f \circ f)(x) = x\). Then \(f\left(-\frac{1}{2}\right)\) is equal to :</p><div class="opt ok"><b>(A)</b> 3</div><div class="opt"><b>(B)</b> -3</div><div class="opt"><b>(C)</b> \(\frac{1}{3}\)</div><div class="opt"><b>(D)</b> \(-\frac{1}{3}\)</div>
+
+<details open><summary>Solution</summary><p>\(f \circ f(x) = \frac{a - f(x)}{a + f(x)} = x\)</p><p>\(\Rightarrow \frac{a - ax}{1 + x} = f(x)\)</p><p>\(\Rightarrow \frac{a(1 - x)}{1 + x} = \frac{a - x}{a + x}\)</p><p>\(\Rightarrow a = 1\)</p><p>so \(f(x) = \frac{1 - x}{1 + x}\)</p><p>\(f\left(-\frac{1}{2}\right) = 3\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q6</b> · Application of Derivatives · MCQ_SINGLE · answer <b>C</b> · <b>OK</b> · PDF page 5</div>
+<p>If the tangent to the curve, \(y = f(x) = x\log_e x\), \((x > 0)\) at a point \((c, f(c))\) is parallel to the line-segment joining the points \((1, 0)\) and \((e, e)\), then c is equal to:</p><div class="opt"><b>(A)</b> \(\frac{e - 1}{e}\)</div><div class="opt"><b>(B)</b> \(\frac{1}{e - 1}\)</div><div class="opt ok"><b>(C)</b> \(e^{\left(\frac{1}{e - 1}\right)}\)</div><div class="opt"><b>(D)</b> \(e^{\left(\frac{1}{1 - e}\right)}\)</div>
+
+<details open><summary>Solution</summary><p>\(f'(c) = 1 + \ell n c = \frac{e}{e - 1}\)</p><p>\(\ell n c = \frac{1}{e - 1}\)</p><p>\(c = e^{\frac{1}{e - 1}}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q7</b> · Binomial Theorem · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 5</div>
+<p>If the constant term in the binomial expansion of \(\left(\sqrt{x} - \frac{k}{x^2}\right)^{10}\) is 405, then \(|k|\) equals:</p><div class="opt ok"><b>(A)</b> 3</div><div class="opt"><b>(B)</b> 2</div><div class="opt"><b>(C)</b> 1</div><div class="opt"><b>(D)</b> 9</div>
+
+<details open><summary>Solution</summary><p>\(T_{r+1} = {}^{10}C_r\left(\frac{-K}{x^2}\right)^r(\sqrt{x})^{10-r}\)</p><p>\(= {}^{10}C_r\,(-K)^r\,x^{5 - \frac{5r}{2}}\)</p><p>for constant term \(\Rightarrow 5 - \frac{5r}{2} = 0 \Rightarrow r = 2\)</p><p>\(\Rightarrow T_3 = {}^{10}C_2\,K^2 = 405\)</p><p>\(\Rightarrow \frac{10(9)}{2}K^2 = 405 \Rightarrow K^2 = 9 \Rightarrow |K| = 3\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q8</b> · Probability · MCQ_SINGLE · answer <b>C</b> · <b>OK</b> · PDF page 6</div>
+<p>The probabilities of three events A, B and C are given P(A) = 0.6, P(B) = 0.4 and P(C) = 0.5. If \(P(A \cup B) = 0.8\), \(P(A \cap C) = 0.3\), \(P(A \cap B \cap C) = 0.2\), \(P(B \cap C) = \beta\) and \(P(A \cup B \cup C) = \alpha\), where \(0.85 \le \alpha \le 0.95\), then \(\beta\) lies in the interval:</p><div class="opt"><b>(A)</b> [0.36, 0.40]</div><div class="opt"><b>(B)</b> [0.35, 0.36]</div><div class="opt ok"><b>(C)</b> [0.25, 0.35]</div><div class="opt"><b>(D)</b> [0.20, 0.25]</div>
+
+<details open><summary>Solution</summary><p>\(P(A \cup B \cup C) = P(A) + P(B) + P(C) - P(A \cap B) - P(B \cap C) - P(C \cap A) + P(A \cap B \cap C)\)</p><p>\(\Rightarrow \alpha = 1.4 - P(A \cap B) - \beta \Rightarrow \alpha + \beta = 1.4 - P(A \cap B)\) ............(1)</p><p>again</p><p>\(P(A \cup B) = P(A) + P(B) - P(A \cap B) \Rightarrow P(A \cap B) = 0.2\) .............. (2)</p><p>by (1) and (2) \(\alpha = 1.2 - \beta\)</p><p>now \(0.85 \le \alpha \le 0.95\)</p><p>\(\Rightarrow 0.85 \le 1.2 - \beta \le 0.95 \Rightarrow \beta \in [0.25, 0.35]\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q9</b> · Integrals · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 6</div>
+<p>The integral \(\int_1^2 e^x\cdot x^x(2 + \log_e x)\,dx\) equals:</p><div class="opt"><b>(A)</b> \(e(2e - 1)\)</div><div class="opt"><b>(B)</b> \(e(4e + 1)\)</div><div class="opt"><b>(C)</b> \(4e^2 - 1\)</div><div class="opt ok"><b>(D)</b> \(e(4e - 1)\)</div>
+
+<details open><summary>Solution</summary><p>Let \(y = (ex)^x\)</p><p>\(\ell n y = x[1 + \ell n x]\)</p><p>\(\frac{1}{y}\frac{dy}{dx} = (2 + \ell n x)\)</p><p>\(\Rightarrow dy = (ex)^x(2 + \ell n x)\,dx\)</p><p>\(\int_1^2 e^x\cdot x^x(2 + \log_e x)\,dx = \left(y\right)_1^2 = \left((ex)^x\right)_1^2 = 4e^2 - e\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q10</b> · Sequences and Series · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 6</div>
+<p>The common difference of the A.P. \(b_1, b_2, \ldots, b_m\) is 2 more than common difference of A.P. \(a_1, a_2, \ldots, a_n\). If \(a_{40} = -159\), \(a_{100} = -399\) and \(b_{100} = a_{70}\), then \(b_1\) is equal to :</p><div class="opt"><b>(A)</b> 127</div><div class="opt"><b>(B)</b> 81</div><div class="opt"><b>(C)</b> -127</div><div class="opt ok"><b>(D)</b> -81</div>
+
+<details open><summary>Solution</summary><p>Let \(a_1, a_1 + d, a_1 + 2d\) ...... first A.P.</p><p>\(a_{40} = a_1 + 39d = -159\) ..........(1)</p><p>\(a_{100} = a_1 + 99d = -399\) ..........(2)</p><p>from equation (1) and (2)</p><p>\(d = -4,\ a_1 = -3\)</p><p>now</p><p>\(b_{100} = a_{70}\)</p><p>\(\Rightarrow b_1 + 99D = a_1 + 69d\)</p><p>\(b_1 + 99 \times -2 = -3 + 69 \times -4\) (According to question \(D = d + 2\))</p><p>\(\Rightarrow b_1 = -81\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q11</b> · Conic Sections · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 6</div>
+<p>If the normal at an end of latus rectum of an ellipse passes through an extremity of the minor axis, the eccentricity e of the ellipse satisfies:</p><div class="opt"><b>(A)</b> \(e^4 + 2e^2 - 1 = 0\)</div><div class="opt"><b>(B)</b> \(e^2 + e - 1 = 0\)</div><div class="opt"><b>(C)</b> \(e^2 + 2e - 1 = 0\)</div><div class="opt ok"><b>(D)</b> \(e^4 + e^2 - 1 = 0\)</div>
+
+<details open><summary>Solution</summary><p>Equation of normal at \(\left(ae, \frac{b^2}{a}\right)\)</p><p>\(\frac{a^2x}{ae} - \frac{b^2y}{b^2/a} = a^2 - b^2\)</p><p>It passes through \((0, -b)\)</p><p>\(ab = a^2e^2\)</p><p>\(a^2b^2 = a^4e^4\) \((b^2 = a^2(1 - e^2))\)</p><p>\(1 - e^2 = e^4\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q12</b> · Continuity and Differentiability · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 7</div>
+<p>Let \(f: \mathbf{R} \rightarrow \mathbf{R}\) be a function defined by \(f(x) = \max\{x, x^2\}\). Let S denote the set of all points in \(\mathbf{R}\), where f is not differentiable. Then:</p><div class="opt"><b>(A)</b> \(\phi\) (an empty set)</div><div class="opt"><b>(B)</b> \(\{1\}\)</div><div class="opt"><b>(C)</b> \(\{0\}\)</div><div class="opt ok"><b>(D)</b> \(\{0, 1\}\)</div>
+<div class="note">The printed solution is only the graph.</div>
+<details open><summary>Solution</summary><p><img src="images/jeemain-2020-09-06-s2-mat-q12/1.png" alt="Graphs of y = x^2 (parabola) and y = x (straight line) meeting at the origin (0, 0) and at (1, 1); the upper of the two curves is drawn dotted"></p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q13</b> · Application of Derivatives · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 7</div>
+<p>The set of all real values \(\lambda\) for which the function \(f(x) = (1 - \cos^2 x)\cdot(\lambda + \sin x)\), \(x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), has exactly one maxima and exactly one minima, is :</p><div class="opt"><b>(A)</b> \(\left(-\frac{1}{2}, \frac{1}{2}\right) - \{0\}\)</div><div class="opt"><b>(B)</b> \(\left(-\frac{3}{2}, \frac{3}{2}\right)\)</div><div class="opt"><b>(C)</b> \(\left(-\frac{1}{2}, \frac{1}{2}\right)\)</div><div class="opt ok"><b>(D)</b> \(\left(-\frac{3}{2}, \frac{3}{2}\right) - \{0\}\)</div>
+
+<details open><summary>Solution</summary><p>\(f(x) = \sin^2 x\,(\lambda + \sin x)\)</p><p>\(f'(x) = \sin x\cos x\,(2\lambda + 3\sin x)\)</p><p>\(\sin x = 0\) (one point)</p><p>\(\sin x = -\frac{2\lambda}{3} \in (-1, 1) - \{0\}\) ............(i)</p><p>\(\lambda \in \left(-\frac{3}{2}, \frac{3}{2}\right) - \{0\}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q14</b> · Principle of Mathematical Induction · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 7</div>
+<p>Consider the statement: \"For an integer n, if \(n^3 - 1\) is even, then n is odd\". The contrapositive statement of this statement is:</p><div class="opt ok"><b>(A)</b> For an integer n, if n is even, then \(n^3 - 1\) is odd.</div><div class="opt"><b>(B)</b> For an integer n, if n is even, then \(n^3 - 1\) is even.</div><div class="opt"><b>(C)</b> For an integer n, if \(n^3 - 1\) is not even, then n is not odd.</div><div class="opt"><b>(D)</b> For an integer n, if n is odd, then \(n^3 - 1\) is even.</div>
+
+<details open><summary>Solution</summary><p>P : \(n^3 - 1\) is even, q : n is odd</p><p>contrapositive of \(p \rightarrow q = \sim q \rightarrow \sim p\)</p><p>\(\Rightarrow\) \" If n is not odd then \(n^3 - 1\) is not even\"</p><p>\(\Rightarrow\) For an integer n, if n is even, then \(n^3 - 1\) is odd.</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q15</b> · Conic Sections · MCQ_SINGLE · answer <b>C</b> · <b>OK</b> · PDF page 8</div>
+<p>The centre of the circle passing through the point \((0, 1)\) and touching the parabola \(y = x^2\) at the point \((2, 4)\) is:</p><div class="opt"><b>(A)</b> \(\left(\frac{3}{10}, \frac{16}{5}\right)\)</div><div class="opt"><b>(B)</b> \(\left(\frac{-53}{10}, \frac{16}{5}\right)\)</div><div class="opt ok"><b>(C)</b> \(\left(\frac{-16}{5}, \frac{53}{10}\right)\)</div><div class="opt"><b>(D)</b> \(\left(\frac{6}{5}, \frac{53}{10}\right)\)</div>
+
+<details open><summary>Solution</summary><p>\(y = x^2\), \((2, 4)\)</p><p>tangent at (2,4) is</p><p>\(\frac{1}{2}(y + 4) = 2x\)</p><p>\(y + 4 = 4x \Rightarrow 4x - y - 4 = 0\)</p><p>Equation of circle \((x - 2)^2 + (y - 4)^2 + \lambda(4x - y - 4) = 0\)</p><p>it passes through \((0, 1)\)</p><p>\(\therefore 4 + 9 + \lambda(0 - 1 - 4) = 0\)</p><p>\(13 = 5\lambda \Rightarrow \lambda = \frac{13}{5}\)</p><p>\(\therefore\) circle is \(x^2 - 4x + 4 + y^2 - 8y + 16 + \frac{13}{5}(4x - y - 4) = 0\)</p><p>\(\Rightarrow x^2 + y^2 + \left(\frac{52}{5} - 4\right)x - \left(8 + \frac{13}{5}\right)y + 20 - \frac{52}{5} = 0\)</p><p>\(\Rightarrow x^2 + y^2 + \frac{32}{5}x - \frac{53}{5}y + \frac{48}{5} = 0\)</p><p>\(\because\) centre is \(\left(-\frac{16}{5}, \frac{53}{10}\right)\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q16</b> · Differential Equations · MCQ_SINGLE · answer <b>C</b> · <b>OK</b> · PDF page 8</div>
+<p>If \(y = \left(\frac{2}{\pi}x - 1\right)\mathrm{cosec}\,x\) is the solution of the differential equation, \(\frac{dy}{dx} + p(x)y = \frac{2}{\pi}\mathrm{cosec}\,x\), \(0 \lt x \lt \frac{\pi}{2}\), then the function p(x) is equal to:</p><div class="opt"><b>(A)</b> \(\tan x\)</div><div class="opt"><b>(B)</b> \(\mathrm{cosec}\,x\)</div><div class="opt ok"><b>(C)</b> \(\cot x\)</div><div class="opt"><b>(D)</b> \(\sec x\)</div>
+
+<details open><summary>Solution</summary><p>\(y = \left(\frac{2}{\pi}x - 1\right)\mathrm{cosec}\,x\)</p><p>\(\Rightarrow \frac{dy}{dx} = \frac{2}{\pi}\mathrm{cosec}\,x - \left(\frac{2x}{\pi} - 1\right)\mathrm{cosec}\,x\cot x\)</p><p>\(\Rightarrow \frac{dy}{dx} + \left(\frac{2x}{\pi} - 1\right)\mathrm{cosec}\,x\cot x = \frac{2}{\pi}\mathrm{cosec}\,x\)</p><p>\(\Rightarrow \frac{dy}{dx} + y\cot x = \frac{2}{\pi}\mathrm{cosec}\,x\)</p><p>\(\Rightarrow P(x) = \cot x\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q17</b> · Complex Numbers and Quadratic Equations · MCQ_SINGLE · answer <b>B</b> · <b>OK</b> · PDF page 9</div>
+<p>Let \(z = x + iy\) be a non-zero complex number such that \(z^2 = i|z|^2\), where \(i = \sqrt{-1}\), then z lies on the:</p><div class="opt"><b>(A)</b> real axis</div><div class="opt ok"><b>(B)</b> line, \(y = x\)</div><div class="opt"><b>(C)</b> line, \(y = -x\)</div><div class="opt"><b>(D)</b> imaginary axis</div>
+
+<details open><summary>Solution</summary><p>\((x + iy)^2 = i\left(x^2 + y^2\right)\)</p><p>\(\Rightarrow x^2 - y^2 + 2ixy = i(x^2 + y^2)\)</p><p>compare real and imaginary parts</p><p>\(\Rightarrow x = y\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q18</b> · Three Dimensional Geometry · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 9</div>
+<p>A plane P meets the coordinate axes at A, B and C respectively. The centroid of \(\triangle ABC\) is given to be \((1, 1, 2)\). Then the equation of the line through this centroid and perpendicular to the plane P is:</p><div class="opt"><b>(A)</b> \(\frac{x - 1}{2} = \frac{y - 1}{1} = \frac{z - 2}{1}\)</div><div class="opt"><b>(B)</b> \(\frac{x - 1}{1} = \frac{y - 1}{2} = \frac{z - 2}{2}\)</div><div class="opt"><b>(C)</b> \(\frac{x - 1}{1} = \frac{y - 1}{1} = \frac{z - 2}{2}\)</div><div class="opt ok"><b>(D)</b> \(\frac{x - 1}{2} = \frac{y - 1}{2} = \frac{z - 2}{1}\)</div>
+
+<details open><summary>Solution</summary><p>Let \(A(\alpha, 0, 0)\), \(B(0, \beta, 0)\), \(C(0, 0, \gamma)\) then \(G\left(\frac{\alpha}{3}, \frac{\beta}{3}, \frac{\gamma}{3}\right) \equiv (1, 1, 2)\)</p><p><img src="images/jeemain-2020-09-06-s2-mat-q18/1.png" alt="Sketch of triangle ABC with vertices A(alpha, 0, 0), B(0, beta, 0) and C(0, 0, gamma) on the three coordinate axes, and its centroid G(1, 1, 2)"></p><p>\(\alpha = 3,\ \beta = 3,\ \gamma = 6\)</p><p>\(\therefore\) equation of plane is \(\frac{x}{\alpha} + \frac{y}{\beta} + \frac{z}{\gamma} = 1\)</p><p>\(\Rightarrow \frac{x}{3} + \frac{y}{3} + \frac{z}{6} = 1\)</p><p>\(\Rightarrow 2x + 2y + z = 6\)</p><p>\(\therefore\) required line \(\frac{x - 1}{2} = \frac{y - 1}{2} = \frac{z - 2}{1}\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q19</b> · Trigonometric Functions · MCQ_SINGLE · answer <b>C</b> · <b>OK</b> · PDF page 9</div>
+<p>The angle of elevation of the summit of a mountain from a point on the ground is \(45^\circ\). After climbing up one km towards the summit at an inclination of \(30^\circ\) from the ground, the angle of elevation of the summit is found to be \(60^\circ\). Then the height (in km) of the summit from the ground is:</p><div class="opt"><b>(A)</b> \(\frac{\sqrt{3} + 1}{\sqrt{3} - 1}\)</div><div class="opt"><b>(B)</b> \(\frac{1}{\sqrt{3} + 1}\)</div><div class="opt ok"><b>(C)</b> \(\frac{1}{\sqrt{3} - 1}\)</div><div class="opt"><b>(D)</b> \(\frac{\sqrt{3} - 1}{\sqrt{3} + 1}\)</div>
+
+<details open><summary>Solution</summary><p><img src="images/jeemain-2020-09-06-s2-mat-q19/1.png" alt="Right triangle with C and A on the ground and the summit B above A at height h; D is one km from C along a 30 degree slope, F and E are the feet of perpendiculars from D to the ground and to AB, with DF = z, CF = y, FA = x; angle BCA = 45 degrees and angle BDE = 60 degrees"></p><p>In \(\triangle CDF\)</p><p>\(\sin 30^\circ = \frac{z}{1}\) [CD = 1 km (given)]</p><p>\(z = \frac{1}{2}\) .............(1)</p><p>\(\cos 30^\circ = \frac{y}{1} \Rightarrow y = \frac{\sqrt{3}}{2}\)</p><p>now in \(\triangle ABC\)</p><p>\(\tan 45^\circ = \frac{h}{x + y}\)</p><p>\(\Rightarrow h = x + y\)</p><p>\(\Rightarrow x = h - \frac{\sqrt{3}}{2}\) .............(2)</p><p>now</p><p>In \(\triangle BDE\),</p><p>\(\tan 60^\circ = \frac{h - z}{x}\)</p><p>\(\sqrt{3}x = h - \frac{1}{2} \Rightarrow \sqrt{3}\left(h - \frac{\sqrt{3}}{2}\right) = h - \frac{1}{2} \Rightarrow (\sqrt{3} - 1)h = 1\)</p><p>\(h = \frac{1}{\sqrt{3} - 1}\) km</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q20</b> · Application of Derivatives · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 9</div>
+<p>For all twice differentiable functions \(f: \mathbf{R} \rightarrow \mathbf{R}\), with \(f(0) = f(1) = f'(0) = 0\),</p><div class="opt ok"><b>(A)</b> \(f''(x) = 0\), for some \(x \in (0, 1)\)</div><div class="opt"><b>(B)</b> \(f''(x) = 0\), at every \(x \in (0, 1)\)</div><div class="opt"><b>(C)</b> \(f''(0) = 0\)</div><div class="opt"><b>(D)</b> \(f''(x) \ne 0\), at every \(x \in (0, 1)\)</div>
+
+<details open><summary>Solution</summary><p>Applying Rolle's theorem in [0,1] for function f(x)</p><p>\(f'(c) = 0,\ c \in (0, 1)\)</p><p>again applying Rolle's theorem in [0,c] for function f'(x)s</p><p>\(f''(c_1) = 0,\ c_1 \in (0, c)\)</p><p>option (1) is correct</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q21</b> · Permutations and Combinations · NUMERIC · answer <b>120 (± 0)</b> · <b>OK</b> · PDF page 11</div>
+<p>The number of words (with or without meaning) that can be formed from all the letters of the word \"LETTER\" in which vowels never come together is.......</p>
+
+<details open><summary>Solution</summary><p>Consonants are L, T, T, R</p><p>Vowels are E,E,</p><p>Total number of words (with or without meaning) from letters of word 'LETTER' \(= \frac{6!}{2!2!} = 180\)</p><p>Total number of words (with or without meaning) from letters of word 'LETTER' if vowels are together \(= \frac{5!}{2!} = 60\)</p><p>\(\therefore\) Required \(= 180 - 60 = 120\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q22</b> · Statistics · NUMERIC · answer <b>6 (± 0)</b> · <b>OK</b> · PDF page 11</div>
+<p>Consider the data on x taking the values \(0, 2, 4, 8, \ldots, 2^n\) with frequencies \({}^nC_0, {}^nC_1, {}^nC_2, \ldots, {}^nC_n\) respectively. If the mean of this data is \(\frac{728}{2^n}\), then n is equal to.......</p>
+
+<details open><summary>Solution</summary><p>\(\begin{array}{|c|c|c|c|c|} \hline x_i\ \text{(observation)} & 0 & 2 & 2^2 & \ldots & 2^n \\ \hline f_i\ \text{(frequency)} & {}^nC_0 & {}^nC_1 & {}^nC_2 & \ldots & {}^nC_n \\ \hline \end{array}\)</p><p>\(\bar{x} = \frac{\Sigma f_i x_i}{\Sigma f_i}\)</p><p>\(\frac{0 \times {}^nC_0 + 2 \times {}^nC_1 + 2^2 \times {}^nC_2 \cdots 2^n \times {}^nC_n}{{}^nC_0 + {}^nC_1 + {}^nC_2 \cdots + {}^nC_n} = \frac{3^n - 1}{2^n} = \frac{728}{2^n}\)</p><p>\(\Rightarrow 3^n = 3^6\)</p><p>\(\Rightarrow n = 6\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q23</b> · Relations and Functions · NUMERIC · answer <b>5 (± 0)</b> · <b>OK</b> · PDF page 11</div>
+<p>Suppose that a function \(f: \mathbf{R} \rightarrow \mathbf{R}\) satisfies \(f(x + y) = f(x)f(y)\) for all \(x, y \in \mathbf{R}\) and \(f(1) = 3\). If \(\sum_{i=1}^{n} f(i) = 363\), then n is equal to.......</p>
+
+<details open><summary>Solution</summary><p>\(f(x) = a^x\)</p><p>\(\Rightarrow f(1) = a = 3\)</p><p>so \(f(x) = 3^x\)</p><p>\(\sum_{i=1}^{n} f(i) = 363\)</p><p>\(\Rightarrow 3 + 3^2 + \ldots + 3^n = 363\)</p><p>\(\frac{3(3^n - 1)}{2} = 363\)</p><p>\(3^n = 243 \Rightarrow n = 5\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q24</b> · Vector Algebra · NUMERIC · answer <b>1 (± 0)</b> · <b>OK</b> · PDF page 12</div>
+<p>If \(\vec{x}\) and \(\vec{y}\) be two non-zero vectors such that \(|\vec{x} + \vec{y}| = |\vec{x}|\) and \(2\vec{x} + \lambda\vec{y}\) is perpendicular to \(\vec{y}\), then the value of \(\lambda\) is.......</p>
+
+<details open><summary>Solution</summary><p>\(|\vec{x} + \vec{y}|^2 = |\vec{x}|^2\)</p><p>\(\Rightarrow |\vec{y}|^2 + 2\vec{x}\cdot\vec{y} = 0\) ...........(1)</p><p>and \((2\vec{x} + \lambda\vec{y})\cdot\vec{y} = 0\)</p><p>\(\Rightarrow \lambda|\vec{y}|^2 + 2\vec{x}\cdot\vec{y} = 0\) ..............(2)</p><p>by (1) and (2) \(\lambda = 1\)</p></details>
+</section><section class="q OK">
+<div class="meta"><b>Q25</b> · Determinants · NUMERIC · answer <b>3 (± 0)</b> · <b>OK</b> · PDF page 12</div>
+<p>The sum of distinct values of \(\lambda\) for which the system of equations:</p><p>\((\lambda - 1)x + (3\lambda + 1)y + 2\lambda z = 0\)</p><p>\((\lambda - 1)x + (4\lambda - 2)y + (\lambda + 3)z = 0\)</p><p>\(2x + (3\lambda + 1)y + 3(\lambda - 1)z = 0\),</p><p>Has non-zero solutions, is..........</p>
+
+<details open><summary>Solution</summary><p>\(\begin{vmatrix}\lambda - 1 & 3\lambda + 1 & 2\lambda \\ \lambda - 1 & 4\lambda - 2 & \lambda + 3 \\ 2 & 3\lambda + 1 & 3(\lambda - 1)\end{vmatrix} = 0\)</p><p>\(R_2 \rightarrow R_2 - R_1\)</p><p>\(R_3 \rightarrow R_3 - R_1\)</p><p>\(\begin{vmatrix}\lambda - 1 & 3\lambda + 1 & 2\lambda \\ 0 & \lambda - 3 & -\lambda + 3 \\ 3 - \lambda & 0 & \lambda - 3\end{vmatrix} = 0\)</p><p>\(C_1 \rightarrow C_1 + C_3\)</p><p>\(\begin{vmatrix}3\lambda - 1 & 3\lambda + 1 & 2\lambda \\ 3 - \lambda & \lambda - 3 & 3 - \lambda \\ 0 & 0 & \lambda - 3\end{vmatrix} = 0\)</p><p>\(\Rightarrow (\lambda - 3)^2\,[6\lambda] = 0 \Rightarrow \lambda = 0, 3\)</p><p>sum of values of \(\lambda = 3\)</p></details>
+</section></body></html>
