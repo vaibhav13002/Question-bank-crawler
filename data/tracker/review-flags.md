@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-42 flagged: 30 NEEDS_REVIEW, 2 DROPPED, 10 BONUS
+46 flagged: 32 NEEDS_REVIEW, 2 DROPPED, 12 BONUS
 
-## NEEDS_REVIEW (30)
+## NEEDS_REVIEW (32)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -42,6 +42,8 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | JEE Advanced | 2012 Paper 2 | Physics | [15](../transcribed/jeeadv/2012/2012-p2-phy/preview.md) | 10 | Alternating Current | The official answer printed is 'C or AC'; the fuller set A and C is stored. Check which is accepted. |
 | JEE Advanced | 2012 Paper 2 | Chemistry | [35](../transcribed/jeeadv/2012/2012-p2-che/preview.md) | 19 | Thermodynamics | The printed official answer is 'ACD or AD'; the fuller set ACD is stored. Check which one to keep. |
 | JEE Advanced | 2011 Paper 1 | Physics | [32](../transcribed/jeeadv/2011/2011-p1-phy/preview.md) | 13 | Moving Charges and Magnetism | The paper prints three alternative answers: BC, BD, BCD. The fuller set BCD is stored. Check which the official key accepts (C and D contradict each other, so a single set cannot be right for both). |
+| JEE Advanced | 2011 Paper 1 | Maths | [57](../transcribed/jeeadv/2011/2011-p1-mat/preview.md) | 26 | Continuity and Differentiability | The printed answer gives two alternatives, BC and BCD; the fuller set BCD is stored. Decide which is to be accepted. |
+| JEE Advanced | 2011 Paper 1 | Maths | [64](../transcribed/jeeadv/2011/2011-p1-mat/preview.md) | 29 | Sequences and Series | The printed answer reads '3, 9, 3 & 9 both': both 3 and 9 are accepted (a_2 = 3 for common difference 0, 9 for common difference 6). 3 is stored; accept 9 as well. |
 
 ## DROPPED (2)
 
@@ -52,7 +54,7 @@ Dropped by JEE (marks to all). Nothing to fix; confirm against the official fina
 | JEE Advanced | 2012 Paper 2 | Chemistry | [23](../transcribed/jeeadv/2012/2012-p2-che/preview.md) | 13 | The p-Block Elements | Official answer: zero marks to all. |
 | JEE Advanced | 2012 Paper 2 | Maths | [60](../transcribed/jeeadv/2012/2012-p2-mat/preview.md) | 31 | Trigonometric Functions | The paper's key says "Zero Marks to all" for this question. |
 
-## BONUS (10)
+## BONUS (12)
 
 Bonus question (marks to all). Nothing to fix; confirm against the official final key.
 
@@ -68,3 +70,5 @@ Bonus question (marks to all). Nothing to fix; confirm against the official fina
 | JEE Advanced | 2017 Paper 2 | Maths | [44](../transcribed/jeeadv/2017/2017-p2-mat/preview.md) | 27 | Integrals | The paper prints: due to internal review, all candidates are awarded +4 marks. (The printed working gives g'(+-pi/2) = 0, so none of the options is correct.) |
 | JEE Advanced | 2017 Paper 2 | Maths | [45](../transcribed/jeeadv/2017/2017-p2-mat/preview.md) | 27 | Trigonometric Functions | The paper prints: due to internal review, all candidates are awarded +4 marks. Resonance's working gives tan(alpha/2) = +-sqrt(3) tan(beta/2), i.e. options A and C, and Resonance's answer is those two (in its own option order). |
 | JEE Advanced | 2015 Paper 2 | Maths | [48](../transcribed/jeeadv/2015/2015-p2-mat/preview.md) | 23 | Vector Algebra | The official answer sheet gives 9 but adds: 'However, considering the level of the question, +4 marks will be awarded to ALL the candidates.' Resonance also marks it Bonus and says the question seems wrong. |
+| JEE Advanced | 2011 Paper 1 | Maths | [55](../transcribed/jeeadv/2011/2011-p1-mat/preview.md) | 25 | Matrices | Official answer: marks to all (a 3x3 skew-symmetric matrix is always singular, so the data is inconsistent). |
+| JEE Advanced | 2011 Paper 1 | Maths | [66](../transcribed/jeeadv/2011/2011-p1-mat/preview.md) | 30 | Integrals | Official answer: marks to all (the condition at x = 1 is inconsistent with f(1) = 2). Differentiating gives f(x) = x^2 + x, so f(2) = 6. |
