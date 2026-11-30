@@ -110,3 +110,26 @@ python -m transcribe.release 2025 --imported
 Commit after each release. The `jee-main-<year>.jsonl` files are the record of what is in GradeGo:
 on a new server, run the importer on each of them (it skips questions it already has). Questions
 marked NEEDS_REVIEW are imported switched off until someone fixes them in GradeGo.
+
+## JEE Advanced (2007–2025)
+
+The same procedure, with its own tracker `data/tracker/jeeadv.csv` (114 units: Paper 1 and 2 of each year, three
+subjects each, made by `python -m transcribe.tracker --exam jeeadv init`). Units are named `2025-p1-phy`;
+transcripts go to `data/transcribed/jeeadv/<year>/<unit>.py`; question ids look like `jeeadv-2025-p1-phy-q12`.
+Add `--exam jeeadv` before the tracker command (`tracker --exam jeeadv status`, `next`, `review`) and to release
+(`release --exam jeeadv 2025` -> `data/final/pyq-data/jee-advanced-2025.jsonl`).
+
+Sources (columns of the tracker row):
+- `file`: what is typed from. 2007–2017: the official archived paper, which prints the official answer under each
+  question. 2018–2025: Resonance's per-subject solutions (questions, answers, working). 2022 Physics and
+  Chemistry: the official paper (Resonance's solution files for them were lost in the download).
+- `key` / `key_file`: the answer source. Official final keys for 2019 and 2023–2025 (the official one wins over
+  Resonance's printed answer); Resonance's answers for 2018 and 2020–2022.
+- `sol_file`: Resonance's whole-paper solutions for 2013, 2015 and 2017 (another question-paper code, so solutions
+  are matched to questions by content). 2007–2012, 2014 and 2016 have no worked solutions.
+- `python -m transcribe.pages <unit> key` (or `sol`) renders those files; `img(..., src="key")` crops from them.
+
+Extra rules: "one or more correct" questions are `multi=True`; integer and numerical answers are NUMERIC
+(range a–b as for JEE Main); list-match with four options, assertion–reason and paragraph questions are
+MCQ_SINGLE. The old matrix-match grid (rows A–D against p–t, no options) does not fit GradeGo and is skipped,
+listed in the transcript's docstring.

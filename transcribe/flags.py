@@ -15,17 +15,17 @@ OUT = tracker.ROOT / "data" / "tracker" / "review-flags.md"
 ORDER = ["NEEDS_REVIEW", "DROPPED", "BONUS"]
 MEANING = {
     "NEEDS_REVIEW": "Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.",
-    "DROPPED": "Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.",
-    "BONUS": "Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.",
+    "DROPPED": "Dropped by JEE (marks to all). Nothing to fix; confirm against the official final key.",
+    "BONUS": "Bonus question (marks to all). Nothing to fix; confirm against the official final key.",
 }
 
 
 def collect() -> list[dict]:
     flags = []
-    for row in tracker.read():
+    for row in tracker.read("jeemain") + tracker.read("jeeadv"):
         if row["status"] not in ("transcribed", "reviewed"):
             continue
-        out = tracker.TRANSCRIBED / row["year"] / row["unit"]
+        out = tracker.folder(row)
         jsonl, notes_file = out / "questions.jsonl", out / "notes.json"
         if not jsonl.exists():
             continue
@@ -36,17 +36,18 @@ def collect() -> list[dict]:
                 continue
             eid = q["external_id"]
             flags.append({
-                "status": q["status"], "unit": row["unit"], "paper": row["paper"], "subject": row["subject"],
+                "status": q["status"], "unit": row["unit"], "exam": q["exam"],
+                "paper": f"{row['year']} {row['paper']}" if q["exam"] == "JEE Advanced" else row["paper"], "subject": row["subject"],
                 "no": q["question_no"], "page": notes["pages"].get(eid), "chapter": q["chapter"],
                 "note": notes["notes"].get(eid, ""), "key": q["answer_key_source"],
-                "preview": f"../transcribed/jeemain/{row['year']}/{row['unit']}/preview.md",
+                "preview": f"../transcribed/{tracker.exam_of(row['unit'])}/{row['year']}/{row['unit']}/preview.md",
             })
     return flags
 
 
 def main() -> None:
     flags = collect()
-    lines = ["# JEE Main: flagged questions left for review", "",
+    lines = ["# JEE Main and JEE Advanced: flagged questions left for review", "",
              "Questions marked during transcription that still need a person's decision or confirmation.",
              "Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript",
              "is fixed (status back to OK) or the unit is released.", "",
@@ -56,12 +57,12 @@ def main() -> None:
         if not group:
             continue
         lines += [f"## {s} ({len(group)})", "", MEANING[s], "",
-                  "| Paper | Subject | Q | PDF page | Chapter | Note |", "|---|---|---|---|---|---|"]
+                  "| Exam | Paper | Subject | Q | PDF page | Chapter | Note |", "|---|---|---|---|---|---|---|"]
         for f in group:
             note = f["note"].replace("|", "\\|").replace("\n", " ")
             if f["key"] and "NTA answer" in f["key"]:
                 note += f" (key: {f['key']})"
-            lines.append(f"| {f['paper']} | {f['subject']} | [{f['no']}]({f['preview']}) | {f['page'] or ''} "
+            lines.append(f"| {f['exam']} | {f['paper']} | {f['subject']} | [{f['no']}]({f['preview']}) | {f['page'] or ''} "
                          f"| {f['chapter']} | {note} |")
         lines.append("")
     OUT.write_text("\n".join(lines))

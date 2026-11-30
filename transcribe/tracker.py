@@ -1,6 +1,7 @@
-"""The list of JEE Main papers to transcribe, one row per paper and subject, with where each stands.
+"""The list of papers to transcribe, one row per paper and subject, with where each stands.
 
-data/tracker/jeemain.csv is the record of what is done and what is pending. A row's status moves
+data/tracker/jeemain.csv (JEE Main, units like 2025-01-22-s1-phy) and data/tracker/jeeadv.csv
+(JEE Advanced, units like 2025-p1-phy) are the record of what is done and what is pending. A row's status moves
     pending -> transcribed -> reviewed -> released -> imported      (or skipped)
 transcribed: written and checked by `transcribe.kit`, waiting for a person to review the preview.
 reviewed:    a person compared the preview with the PDF and approved it.
@@ -13,12 +14,14 @@ Usage:
     python -m transcribe.tracker next [N]             # the next N pending rows
     python -m transcribe.tracker review               # rows waiting for review, with their previews
     python -m transcribe.tracker set UNIT [UNIT ...] STATUS [--note "..."]
+Add --exam jeeadv (before the command) for JEE Advanced; `set` finds the exam from the unit name.
 """
 
 import argparse
 import csv
 import fcntl
 import json
+import re
 from collections import Counter
 from datetime import date
 from pathlib import Path
@@ -29,24 +32,45 @@ TRANSCRIBED = ROOT / "data" / "transcribed" / "jeemain"
 MANIFESTS = ROOT / "data" / "manifests"
 STATUSES = ["pending", "transcribed", "reviewed", "released", "imported", "skipped"]
 FIELDS = ["unit", "year", "paper", "subject", "source", "file", "status", "questions", "review", "updated", "note"]
+# JEE Advanced rows also say where the answers and the worked solutions come from when that is not `file`:
+# key = the answer_key_source text, key_file = the official key / answer-printed paper, sol_file = solutions.
+EXAMS = {
+    "jeemain": {"name": "JEE Main", "release": "jee-main", "fields": FIELDS},
+    "jeeadv": {"name": "JEE Advanced", "release": "jee-advanced", "fields": FIELDS + ["key", "key_file", "sol_file"]},
+}
+
+
+def exam_of(unit: str) -> str:
+    return "jeeadv" if re.match(r"^\d{4}-p\d-", unit) else "jeemain"
+
+
+def tracker_file(exam: str) -> Path:
+    return ROOT / "data" / "tracker" / f"{exam}.csv"
+
+
+def folder(row: dict) -> Path:
+    """A unit's transcript folder: data/transcribed/<exam>/<year>/<unit> (the .py is next to it)."""
+    return ROOT / "data" / "transcribed" / exam_of(row["unit"]) / row["year"] / row["unit"]
 SUBJECTS = {"Physics": "phy", "Chemistry": "che", "Maths": "mat"}
 # Resonance has one PDF per subject with questions, answers and solutions; Career Point has the
 # whole paper (all subjects) with answers and solutions. Resonance first where it exists.
 SOURCES = ["resonance", "careerpoint"]
 
 
-def read() -> list[dict]:
-    if not TRACKER.exists():
+def read(exam: str = "jeemain") -> list[dict]:
+    path = tracker_file(exam)
+    if not path.exists():
         return []
-    with TRACKER.open(newline="") as f:
+    with path.open(newline="") as f:
         return list(csv.DictReader(f))
 
 
-def write(rows: list[dict]) -> None:
+def write(rows: list[dict], exam: str = "jeemain") -> None:
     rows.sort(key=order)
-    TRACKER.parent.mkdir(parents=True, exist_ok=True)
-    with TRACKER.open("w", newline="") as f:
-        w = csv.DictWriter(f, FIELDS)
+    path = tracker_file(exam)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", newline="") as f:
+        w = csv.DictWriter(f, EXAMS[exam]["fields"])
         w.writeheader()
         w.writerows(rows)
 
@@ -57,10 +81,11 @@ def order(row: dict):
 
 
 def get(unit: str) -> dict:
-    for row in read():
+    exam = exam_of(unit)
+    for row in read(exam):
         if row["unit"] == unit:
             return row
-    raise SystemExit(f"No unit {unit!r} in {TRACKER.relative_to(ROOT)}")
+    raise SystemExit(f"No unit {unit!r} in {tracker_file(exam).relative_to(ROOT)}")
 
 
 def update(unit: str, **fields) -> None:
@@ -69,11 +94,12 @@ def update(unit: str, **fields) -> None:
     lock.parent.mkdir(parents=True, exist_ok=True)
     with lock.open("w") as held:
         fcntl.flock(held, fcntl.LOCK_EX)
-        rows = read()
+        exam = exam_of(unit)
+        rows = read(exam)
         for row in rows:
             if row["unit"] == unit:
                 row.update({k: str(v) for k, v in fields.items()}, updated=date.today().isoformat())
-                write(rows)
+                write(rows, exam)
                 return
     raise SystemExit(f"No unit {unit!r}")
 
@@ -116,8 +142,78 @@ def init() -> None:
     print(f"{added} rows added; {len(rows)} in {TRACKER.relative_to(ROOT)}")
 
 
-def status(year: int | None) -> None:
-    rows = [r for r in read() if year is None or int(r["year"]) == year]
+ADV = ROOT / "data" / "raw" / "jeeadv"
+OFFICIAL_KEY = {   # official final keys outside the papers (2023-2025: the paper with the final answers marked)
+    2019: "iit_KEY-2019-Final-13.06.2019-P{n}.pdf",
+    2023: "iit_Paper{n}_Final_Answer_Keys.pdf",
+    2024: "iit_Paper{n}_English_2024_With_Final_Keys.pdf",
+    2025: "iit_p{n}_solutions_final.pdf",
+}
+
+
+def init_jeeadv() -> None:
+    """JEE Advanced 2007-2025, Paper 1 and 2, one row per subject.
+
+    2007-2017: the official archived paper, which prints the official answer after each question;
+    Resonance's whole-paper solutions (2013, 2015, 2017) supply worked solutions. 2018-2025: Resonance's
+    per-subject solutions (questions, answers, working), answers from the official final key where one
+    exists (2019, 2023-2025), else Resonance's. 2022 Physics and Chemistry: Resonance's solution files
+    were lost in the download (same name as the answer key but for capitals), so the official paper
+    and Resonance's answer key are used."""
+    rows = read("jeeadv")
+    have = {r["unit"] for r in rows}
+    res = [json.loads(line) for line in (MANIFESTS / "jeeadv_resonance.jsonl").read_text().splitlines()]
+    official = {(e["year"], e["paper"]): e["local_path"]
+                for e in map(json.loads, (MANIFESTS / "jeeadv.jsonl").read_text().splitlines())
+                if e["kind"] == "question_paper" and e.get("language") in ("en", "unknown", None)}
+
+    def res_file(year, n, kind, subject=None):
+        for e in res:
+            if e["year"] == year and e["paper"] == n and e["kind"] == kind and \
+                    (subject is None or {"Mathematics": "Maths"}.get(e.get("subject"), e.get("subject")) == subject):
+                return e["local_path"]
+        return ""
+
+    added = 0
+    for year in range(2025, 2006, -1):
+        for n in (1, 2):
+            paper = official[(year, n)]
+            for subject, slug in SUBJECTS.items():
+                unit = f"{year}-p{n}-{slug}"
+                if unit in have:
+                    continue
+                row = {"unit": unit, "year": str(year), "paper": f"Paper {n}", "subject": subject, "status": "pending",
+                       "questions": "", "review": "", "updated": "", "note": "", "key_file": "", "sol_file": ""}
+                lost = year == 2022 and subject != "Maths"
+                if year <= 2017 or lost:
+                    exam = "IIT-JEE" if year <= 2012 else "JEE (Advanced)"
+                    row.update(source="official", file=paper)
+                    if lost:
+                        row.update(key="Resonance (provisional, not the official final key)",
+                                   key_file=res_file(year, n, "answer_key", subject),
+                                   note="Resonance's solutions for this subject were lost in the download; no worked solutions")
+                    else:
+                        row.update(key=f"{exam} {year} official answers, printed in the archived paper",
+                                   sol_file=res_file(year, n, "solutions"))
+                else:
+                    row.update(source="resonance", file=res_file(year, n, "solutions", subject))
+                    if year in OFFICIAL_KEY:
+                        row.update(key=f"JEE (Advanced) {year} final answer key",
+                                   key_file=f"data/raw/jeeadv/{year}/" + OFFICIAL_KEY[year].format(n=n))
+                    else:
+                        row.update(key="Resonance (provisional, not the official final key)",
+                                   key_file=res_file(year, n, "answer_key", subject) or res_file(year, n, "answer_key"))
+                for f in ("file", "key_file", "sol_file"):
+                    if row[f] and not (ROOT / row[f]).exists():
+                        raise SystemExit(f"{unit}: {row[f]} is missing")
+                rows.append(row)
+                added += 1
+    write(rows, "jeeadv")
+    print(f"{added} rows added; {len(rows)} in {tracker_file('jeeadv').relative_to(ROOT)}")
+
+
+def status(year: int | None, exam: str = "jeemain") -> None:
+    rows = [r for r in read(exam) if year is None or int(r["year"]) == year]
     by_year: dict[str, Counter] = {}
     for r in rows:
         by_year.setdefault(r["year"], Counter())[r["status"]] += 1
@@ -131,18 +227,18 @@ def status(year: int | None) -> None:
     print(f"\n{q} questions transcribed so far.")
 
 
-def show_next(n: int) -> None:
-    pending = [r for r in read() if r["status"] == "pending"][:n]
+def show_next(n: int, exam: str = "jeemain") -> None:
+    pending = [r for r in read(exam) if r["status"] == "pending"][:n]
     for r in pending:
         print(f"{r['unit']:28} {r['subject']:10} {r['source']:12} {r['file']}")
     if not pending:
         print("Nothing pending.")
 
 
-def review() -> None:
-    waiting = [r for r in read() if r["status"] == "transcribed"]
+def review(exam: str = "jeemain") -> None:
+    waiting = [r for r in read(exam) if r["status"] == "transcribed"]
     for r in waiting:
-        d = TRANSCRIBED / r["year"] / r["unit"]
+        d = folder(r)
         flag = f"{r['review']} to check" if r["review"] not in ("", "0") else "no flags"
         print(f"{r['unit']:28} {r['questions']:>3} questions, {flag:14} {(d / 'preview.md').relative_to(ROOT)}")
     if not waiting:
@@ -151,6 +247,7 @@ def review() -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--exam", choices=list(EXAMS), default="jeemain")
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("init")
     s = sub.add_parser("status")
@@ -163,13 +260,13 @@ def main() -> None:
     st.add_argument("--note")
     a = ap.parse_args()
     if a.cmd == "init":
-        init()
+        init_jeeadv() if a.exam == "jeeadv" else init()
     elif a.cmd == "status":
-        status(a.year)
+        status(a.year, a.exam)
     elif a.cmd == "next":
-        show_next(a.n)
+        show_next(a.n, a.exam)
     elif a.cmd == "review":
-        review()
+        review(a.exam)
     else:
         *units, new = a.args
         if new not in STATUSES or not units:

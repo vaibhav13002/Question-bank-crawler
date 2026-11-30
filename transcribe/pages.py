@@ -6,6 +6,7 @@ is enough to find where a subject starts in a Career Point paper (it has all thr
 
 Usage:
     python -m transcribe.pages 2025-01-22-s1-phy
+    python -m transcribe.pages 2025-p1-phy key      # JEE Advanced: the row's key_file (or sol: sol_file)
 """
 
 import sys
@@ -34,9 +35,10 @@ def page_image(pdf: Path, n: int) -> Path:
 
 def main() -> None:
     row = get(sys.argv[1])
-    pdf = ROOT / row["file"]
+    which = sys.argv[2] if len(sys.argv) > 2 else "file"
+    pdf = ROOT / row["file" if which == "file" else f"{which}_file"]
     doc = pypdfium2.PdfDocument(pdf)
-    print(f"{row['unit']}: {row['subject']} from {row['source']}, {len(doc)} pages")
+    print(f"{row['unit']}: {row['subject']} from {pdf.relative_to(ROOT)}, {len(doc)} pages")
     for n in range(1, len(doc) + 1):
         text = " ".join(doc[n - 1].get_textpage().get_text_range().split())
         print(f"  {page_image(pdf, n).relative_to(ROOT)}  {text[:110]}")

@@ -1,0 +1,25 @@
+{
+ "notes": {
+  "jeeadv-2025-p1-phy-q9": "Official answer: 21 to 25 (stored as 23 with tolerance 2). Resonance's answer: 22.98 (its working ends at 22.97).",
+  "jeeadv-2025-p1-phy-q11": "The official final key accepts either 0.5 or 0.75; 0.75 is stored (Resonance's answer: 0.75). Decide how to handle the second accepted value, 0.5.",
+  "jeeadv-2025-p1-phy-q12": "The official final key accepts either 75 to 79 or 94 to 95; the first range is stored as 77 with tolerance 2 (Resonance's answer: 75.6). The second range, 94 to 95, cannot be stored."
+ },
+ "pages": {
+  "jeeadv-2025-p1-phy-q1": 2,
+  "jeeadv-2025-p1-phy-q2": 3,
+  "jeeadv-2025-p1-phy-q3": 4,
+  "jeeadv-2025-p1-phy-q4": 4,
+  "jeeadv-2025-p1-phy-q5": 6,
+  "jeeadv-2025-p1-phy-q6": 6,
+  "jeeadv-2025-p1-phy-q7": 8,
+  "jeeadv-2025-p1-phy-q8": 9,
+  "jeeadv-2025-p1-phy-q9": 9,
+  "jeeadv-2025-p1-phy-q10": 10,
+  "jeeadv-2025-p1-phy-q11": 10,
+  "jeeadv-2025-p1-phy-q12": 11,
+  "jeeadv-2025-p1-phy-q13": 11,
+  "jeeadv-2025-p1-phy-q14": 11,
+  "jeeadv-2025-p1-phy-q15": 13,
+  "jeeadv-2025-p1-phy-q16": 14
+ }
+}

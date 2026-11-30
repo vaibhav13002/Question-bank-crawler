@@ -1,4 +1,4 @@
-"""Building blocks for transcript files: data/transcribed/jeemain/<year>/<unit>.py.
+"""Building blocks for transcript files: data/transcribed/<exam>/<year>/<unit>.py (jeemain or jeeadv).
 
 A transcript file is the questions of one paper and subject, typed from the PDF's page images with
 these helpers, and ends with `paper.save()`. Running it writes, next to it in <unit>/:
@@ -56,7 +56,7 @@ def opts(*bodies: str) -> list[dict]:
 
 
 def source_url(file: str) -> str:
-    for manifest in (ROOT / "data" / "manifests").glob("jeemain_*.jsonl"):
+    for manifest in (ROOT / "data" / "manifests").glob("jee*.jsonl"):
         for line in manifest.read_text().splitlines():
             e = json.loads(line)
             if e["local_path"] == file:
@@ -68,8 +68,9 @@ class Paper:
     def __init__(self, unit: str):
         self.row = tracker.get(unit)
         self.unit = unit
+        self.exam = tracker.exam_of(unit)
         self.pdf = ROOT / self.row["file"]
-        self.out = tracker.TRANSCRIBED / self.row["year"] / unit
+        self.out = tracker.folder(self.row)
         self.chapters = {c["name"] for c in TAXONOMY[self.row["subject"]]}
         self.rows: list[dict] = []
         self.notes: dict[str, str] = {}
@@ -83,16 +84,19 @@ class Paper:
         self.page = page
 
     def eid(self, no: int) -> str:
-        return f"jeemain-{self.unit}-q{no}"
+        return f"{self.exam}-{self.unit}-q{no}"
 
-    def img(self, no: int, page: int, box: tuple[int, int, int, int], alt: str, level: int = WATERMARK_LEVEL) -> str:
+    def img(self, no: int, page: int, box: tuple[int, int, int, int], alt: str, level: int = WATERMARK_LEVEL,
+            src: str = "file") -> str:
         """Crops box (left, top, right, bottom, in transcribe.pages pixels) from a page as question no's next figure.
 
         Pixels paler than `level` are whitened to remove the watermark; raise it for a figure whose thin
-        or pale strokes (a minus sign, a dashed line) would otherwise disappear."""
+        or pale strokes (a minus sign, a dashed line) would otherwise disappear. `src` is the PDF the page
+        is from: "file" (the unit's source), "key" or "sol" (the tracker row's key_file / sol_file)."""
         n = self.figures[no] = self.figures.get(no, 0) + 1
         rel = f"images/{self.eid(no)}/{n}.png"
-        im = Image.open(page_image(self.pdf, page)).crop(box).convert("L")
+        pdf = self.pdf if src == "file" else ROOT / self.row[f"{src}_file"]
+        im = Image.open(page_image(pdf, page)).crop(box).convert("L")
         im = im.point(lambda v: 255 if v > level else v)
         (self.out / rel).parent.mkdir(parents=True, exist_ok=True)
         im.save(self.out / rel, optimize=True)
@@ -110,11 +114,11 @@ class Paper:
         html = question + "".join(o["body"] for o in options) + (solution or "")
         images = sorted({part.split('"', 1)[0] for part in html.split('src="')[1:]})
         self.rows.append({
-            "external_id": self.eid(no), "exam": "JEE Main", "exam_year": int(self.row["year"]),
+            "external_id": self.eid(no), "exam": tracker.EXAMS[self.exam]["name"], "exam_year": int(self.row["year"]),
             "paper": self.row["paper"] or None, "question_no": no, "language": "en",
             "subject": self.row["subject"], "chapter": chapter, "topic": None, "type": qtype, "difficulty": None,
             "question": question, "options": options, "answer": answer, "solution": solution, "images": images,
-            "source_url": self.url, "answer_key_source": key or KEY_SOURCE[self.row["source"]], "status": status,
+            "source_url": self.url, "answer_key_source": key or self.row.get("key") or KEY_SOURCE[self.row["source"]], "status": status,
         })
         self.pages[self.eid(no)] = self.page
         if note:
@@ -132,7 +136,8 @@ class Paper:
             for i in issues:
                 print("  ", i)
             sys.exit(1)
-        title = f"{self.row['paper'] or self.row['year']} · {self.row['subject']}"
+        paper = f"JEE Advanced {self.row['year']} {self.row['paper']}" if self.exam == "jeeadv" else self.row["paper"]
+        title = f"{paper or self.row['year']} · {self.row['subject']}"
         preview.write(self.out, title, self.row["file"], self.rows, self.notes, self.pages)
         review = sum(r["status"] != "OK" for r in self.rows)
         tracker.update(self.unit, status="transcribed", questions=len(self.rows), review=review)
