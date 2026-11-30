@@ -1,0 +1,36 @@
+{
+ "notes": {
+  "jeemain-2020-09-03-s1-mat-q7": "In the solution the printed B is the interval [-3, 5], while the question says B = {-3, 5}; the answer is unaffected.",
+  "jeemain-2020-09-03-s1-mat-q9": "The printed figure labels the y-intercept as (0, 4/9), but the question and working use 4/3.",
+  "jeemain-2020-09-03-s1-mat-q11": "The printed working has [2 x 2 + 24d] on the right-hand side, a typo for [2 x 3 + 24d] (first term 3); the printed answer d = 1/6 is correct with 3. The solution is given with 3.",
+  "jeemain-2020-09-03-s1-mat-q15": "In the printed RHL working the denominator is written as lambda - x + 1; since [x] = 0 for x slightly above 0 it should be lambda - x + 0. The result 1/|lambda| is unchanged. The solution is given with 0.",
+  "jeemain-2020-09-03-s1-mat-q25": "The printed working writes the base of the second power as (1+i)/(i-1) instead of the question's (1+i)/(1-i); it is kept as printed and the answer is unaffected."
+ },
+ "pages": {
+  "jeemain-2020-09-03-s1-mat-q1": 23,
+  "jeemain-2020-09-03-s1-mat-q2": 23,
+  "jeemain-2020-09-03-s1-mat-q3": 23,
+  "jeemain-2020-09-03-s1-mat-q4": 24,
+  "jeemain-2020-09-03-s1-mat-q5": 24,
+  "jeemain-2020-09-03-s1-mat-q6": 25,
+  "jeemain-2020-09-03-s1-mat-q7": 25,
+  "jeemain-2020-09-03-s1-mat-q8": 26,
+  "jeemain-2020-09-03-s1-mat-q9": 26,
+  "jeemain-2020-09-03-s1-mat-q10": 27,
+  "jeemain-2020-09-03-s1-mat-q11": 27,
+  "jeemain-2020-09-03-s1-mat-q12": 28,
+  "jeemain-2020-09-03-s1-mat-q13": 28,
+  "jeemain-2020-09-03-s1-mat-q14": 28,
+  "jeemain-2020-09-03-s1-mat-q15": 29,
+  "jeemain-2020-09-03-s1-mat-q16": 29,
+  "jeemain-2020-09-03-s1-mat-q17": 30,
+  "jeemain-2020-09-03-s1-mat-q18": 30,
+  "jeemain-2020-09-03-s1-mat-q19": 31,
+  "jeemain-2020-09-03-s1-mat-q20": 31,
+  "jeemain-2020-09-03-s1-mat-q21": 32,
+  "jeemain-2020-09-03-s1-mat-q22": 32,
+  "jeemain-2020-09-03-s1-mat-q23": 33,
+  "jeemain-2020-09-03-s1-mat-q24": 33,
+  "jeemain-2020-09-03-s1-mat-q25": 33
+ }
+}

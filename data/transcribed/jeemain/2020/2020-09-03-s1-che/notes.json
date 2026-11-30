@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2020-09-03-s1-che-q6": "Resonance's key is option (1), and its solution supports that (ionic mobilities decrease with temperature, so statement 1 is false); it adds that the NTA answer given is option (4). Option (4) is used as NTA's answer.",
+  "jeemain-2020-09-03-s1-che-q9": "The source prints the question number 9 and its answer on page 4; the solution (structure of Novestrol) is at the top of the next page.",
+  "jeemain-2020-09-03-s1-che-q13": "The lettering in the printed solution differs from the question: it takes benzonitrile/LiAlH4 as (a), aniline/NaNO2 as (b), benzyl cyanide/SnCl2 as (c) and adds benzonitrile/H2/Ni as (d). The answer, option (4), is the same.",
+  "jeemain-2020-09-03-s1-che-q15": "The solution's table numbers the species (1) NO+, (2) NO2+, (3) NO-, (4) NO, which is not the order of the question's options; the answer given, option (3), is NO-, the species with bond order 2.",
+  "jeemain-2020-09-03-s1-che-q21": "The printed counts on the solution's structures add up to the answer: 4 + 1 + 2 + 1 = 8.",
+  "jeemain-2020-09-03-s1-che-q22": "Resonance's answer is 142 (its solution gives pH = 1.42, i.e. 142 x 10^-2); it adds that the NTA answer given is 58. NTA's 58 is used as the answer.",
+  "jeemain-2020-09-03-s1-che-q25": "The solution prints the edge length as 4.05 x 10^-3 in the density calculation; it is 405 pm = 4.05 x 10^-8 cm (the formula is used in g and cm), so the exponent is a typo that does not change the answer."
+ },
+ "pages": {
+  "jeemain-2020-09-03-s1-che-q1": 3,
+  "jeemain-2020-09-03-s1-che-q2": 3,
+  "jeemain-2020-09-03-s1-che-q3": 3,
+  "jeemain-2020-09-03-s1-che-q4": 3,
+  "jeemain-2020-09-03-s1-che-q5": 4,
+  "jeemain-2020-09-03-s1-che-q6": 4,
+  "jeemain-2020-09-03-s1-che-q7": 4,
+  "jeemain-2020-09-03-s1-che-q8": 4,
+  "jeemain-2020-09-03-s1-che-q9": 4,
+  "jeemain-2020-09-03-s1-che-q10": 5,
+  "jeemain-2020-09-03-s1-che-q11": 5,
+  "jeemain-2020-09-03-s1-che-q12": 5,
+  "jeemain-2020-09-03-s1-che-q13": 6,
+  "jeemain-2020-09-03-s1-che-q14": 7,
+  "jeemain-2020-09-03-s1-che-q15": 7,
+  "jeemain-2020-09-03-s1-che-q16": 7,
+  "jeemain-2020-09-03-s1-che-q17": 8,
+  "jeemain-2020-09-03-s1-che-q18": 8,
+  "jeemain-2020-09-03-s1-che-q19": 8,
+  "jeemain-2020-09-03-s1-che-q20": 8,
+  "jeemain-2020-09-03-s1-che-q21": 9,
+  "jeemain-2020-09-03-s1-che-q22": 9,
+  "jeemain-2020-09-03-s1-che-q23": 10,
+  "jeemain-2020-09-03-s1-che-q24": 10,
+  "jeemain-2020-09-03-s1-che-q25": 11
+ }
+}

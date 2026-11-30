@@ -1,0 +1,34 @@
+{
+ "notes": {
+  "jeemain-2020-09-03-s1-phy-q1": "Options (1) and (4) are printed identically (no minus sign in either), but the solution gives the field along \\(-\\hat{k}\\) and the key is (4), so the minus sign has probably been lost from option (4). Kept as printed. The options also print the unit as kV/m while the working gives 9 V/m.",
+  "jeemain-2020-09-03-s1-phy-q7": "The printed solution stops after the least count; the readings are not given.",
+  "jeemain-2020-09-03-s1-phy-q22": "The solution ends with \"9 rev/sec\"; the question asks for rpm and the answer 9 is in rpm."
+ },
+ "pages": {
+  "jeemain-2020-09-03-s1-phy-q1": 3,
+  "jeemain-2020-09-03-s1-phy-q2": 3,
+  "jeemain-2020-09-03-s1-phy-q3": 4,
+  "jeemain-2020-09-03-s1-phy-q4": 4,
+  "jeemain-2020-09-03-s1-phy-q5": 5,
+  "jeemain-2020-09-03-s1-phy-q6": 6,
+  "jeemain-2020-09-03-s1-phy-q7": 6,
+  "jeemain-2020-09-03-s1-phy-q8": 6,
+  "jeemain-2020-09-03-s1-phy-q9": 6,
+  "jeemain-2020-09-03-s1-phy-q10": 7,
+  "jeemain-2020-09-03-s1-phy-q11": 8,
+  "jeemain-2020-09-03-s1-phy-q12": 8,
+  "jeemain-2020-09-03-s1-phy-q13": 8,
+  "jeemain-2020-09-03-s1-phy-q14": 9,
+  "jeemain-2020-09-03-s1-phy-q15": 10,
+  "jeemain-2020-09-03-s1-phy-q16": 10,
+  "jeemain-2020-09-03-s1-phy-q17": 10,
+  "jeemain-2020-09-03-s1-phy-q18": 11,
+  "jeemain-2020-09-03-s1-phy-q19": 12,
+  "jeemain-2020-09-03-s1-phy-q20": 12,
+  "jeemain-2020-09-03-s1-phy-q21": 13,
+  "jeemain-2020-09-03-s1-phy-q22": 13,
+  "jeemain-2020-09-03-s1-phy-q23": 14,
+  "jeemain-2020-09-03-s1-phy-q24": 14,
+  "jeemain-2020-09-03-s1-phy-q25": 15
+ }
+}

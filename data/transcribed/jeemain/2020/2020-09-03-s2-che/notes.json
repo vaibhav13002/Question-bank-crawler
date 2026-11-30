@@ -1,0 +1,36 @@
+{
+ "notes": {
+  "jeemain-2020-09-03-s2-che-q8": "Resonance's answer is option (3), but it notes that NTA's answer is (4); NTA's answer is used here. Resonance's solution supports option (3) (Z = 8 is the first noble gas) and says Z = 13 does not have a half-filled configuration, so it contradicts the NTA answer. The solution's own numbering (1)-(4) also does not match the order of the options.",
+  "jeemain-2020-09-03-s2-che-q12": "The answer key is option (2), (a) and (b) true, but the solution says B is more soluble than A, which would make statement (c) true as well. The solution does not address statement (a).",
+  "jeemain-2020-09-03-s2-che-q21": "The question prints F = 960000 C, but the solution uses F = 96000 C (960 C / 96000 = 0.01 F), which is what gives the answer 60. The working also prints 600/96000 where 960/96000 is meant (0.173 g is correct).",
+  "jeemain-2020-09-03-s2-che-q22": "The solution's drawing ends the chain with -NH-CH2-COOH and hangs the (CH2)4-NH2 side chain below it, a drawing slip; the count of 5 is unaffected.",
+  "jeemain-2020-09-03-s2-che-q25": "The question prints 0.023 x 10^22 molecules, but the solution uses 6.022 x 10^22 molecules (0.1 mole), which gives molar mass 100 g and the answer 25. With 0.023 x 10^22 the answer would not be 25."
+ },
+ "pages": {
+  "jeemain-2020-09-03-s2-che-q1": 3,
+  "jeemain-2020-09-03-s2-che-q2": 3,
+  "jeemain-2020-09-03-s2-che-q3": 3,
+  "jeemain-2020-09-03-s2-che-q4": 5,
+  "jeemain-2020-09-03-s2-che-q5": 5,
+  "jeemain-2020-09-03-s2-che-q6": 5,
+  "jeemain-2020-09-03-s2-che-q7": 6,
+  "jeemain-2020-09-03-s2-che-q8": 6,
+  "jeemain-2020-09-03-s2-che-q9": 7,
+  "jeemain-2020-09-03-s2-che-q10": 7,
+  "jeemain-2020-09-03-s2-che-q11": 7,
+  "jeemain-2020-09-03-s2-che-q12": 8,
+  "jeemain-2020-09-03-s2-che-q13": 8,
+  "jeemain-2020-09-03-s2-che-q14": 9,
+  "jeemain-2020-09-03-s2-che-q15": 9,
+  "jeemain-2020-09-03-s2-che-q16": 9,
+  "jeemain-2020-09-03-s2-che-q17": 10,
+  "jeemain-2020-09-03-s2-che-q18": 11,
+  "jeemain-2020-09-03-s2-che-q19": 11,
+  "jeemain-2020-09-03-s2-che-q20": 12,
+  "jeemain-2020-09-03-s2-che-q21": 13,
+  "jeemain-2020-09-03-s2-che-q22": 13,
+  "jeemain-2020-09-03-s2-che-q23": 13,
+  "jeemain-2020-09-03-s2-che-q24": 14,
+  "jeemain-2020-09-03-s2-che-q25": 14
+ }
+}

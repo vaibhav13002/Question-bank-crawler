@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-340 flagged: 311 NEEDS_REVIEW, 0 DROPPED, 29 BONUS
+348 flagged: 319 NEEDS_REVIEW, 0 DROPPED, 29 BONUS
 
-## NEEDS_REVIEW (311)
+## NEEDS_REVIEW (319)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -323,6 +323,14 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 2 Sep 2020 Shift 1 | Chemistry | [7](../transcribed/jeemain/2020/2020-09-02-s1-che/preview.md) | 4 | Haloalkanes and Haloarenes | The printed solution is only a scheme showing SN1 with rearrangement to a tertiary carbocation and the alcohol; it does not explain retention of configuration, and the question asks which compound shows retention. The printed answer is option (1). |
 | 2 Sep 2020 Shift 1 | Chemistry | [21](../transcribed/jeemain/2020/2020-09-02-s1-che/preview.md) | 9 | Surface Chemistry | Resonance prints its own answer 48 (from its solution, 3 x 4^2) and adds "NTA answer is given 6". NTA's answer, 6, is used as the key; the solution printed here works out to 48. (key: NTA answer as quoted by Resonance (Resonance's own answer: 48)) |
 | 2 Sep 2020 Shift 2 | Chemistry | [7](../transcribed/jeemain/2020/2020-09-02-s2-che/preview.md) | 5 | Chemical Bonding and Molecular Structure | Resonance prints "Reso Answer 4 Given NTA Answer 2". NTA's answer, option 2, is used. Resonance's own working (dipole-dipole is 1/r^3, option 4) differs from NTA's (1/r^2). (key: NTA answer as quoted by Resonance (Resonance's own answer: option 4)) |
+| 3 Sep 2020 Shift 1 | Physics | [1](../transcribed/jeemain/2020/2020-09-03-s1-phy/preview.md) | 3 | Electromagnetic Waves | Options (1) and (4) are printed identically (no minus sign in either), but the solution gives the field along \(-\hat{k}\) and the key is (4), so the minus sign has probably been lost from option (4). Kept as printed. The options also print the unit as kV/m while the working gives 9 V/m. |
+| 3 Sep 2020 Shift 1 | Chemistry | [6](../transcribed/jeemain/2020/2020-09-03-s1-che/preview.md) | 4 | Electrochemistry | Resonance's key is option (1), and its solution supports that (ionic mobilities decrease with temperature, so statement 1 is false); it adds that the NTA answer given is option (4). Option (4) is used as NTA's answer. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 1)) |
+| 3 Sep 2020 Shift 1 | Chemistry | [22](../transcribed/jeemain/2020/2020-09-03-s1-che/preview.md) | 9 | Electrochemistry | Resonance's answer is 142 (its solution gives pH = 1.42, i.e. 142 x 10^-2); it adds that the NTA answer given is 58. NTA's 58 is used as the answer. (key: NTA answer as quoted by Resonance (Resonance's own answer: 142)) |
+| 3 Sep 2020 Shift 2 | Physics | [16](../transcribed/jeemain/2020/2020-09-03-s2-phy/preview.md) | 9 | Dual Nature of Radiation and Matter | The printed question ends 'The ratio of the number density of photons of the visible light of the given wavelengths is:' with the comparison missing. It is completed here as 'to that of the X-rays', following the solution (n2/n1 = 1/500); the wording is a reconstruction. |
+| 3 Sep 2020 Shift 2 | Chemistry | [8](../transcribed/jeemain/2020/2020-09-03-s2-che/preview.md) | 6 | Structure of Atom | Resonance's answer is option (3), but it notes that NTA's answer is (4); NTA's answer is used here. Resonance's solution supports option (3) (Z = 8 is the first noble gas) and says Z = 13 does not have a half-filled configuration, so it contradicts the NTA answer. The solution's own numbering (1)-(4) also does not match the order of the options. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 3)) |
+| 3 Sep 2020 Shift 2 | Chemistry | [12](../transcribed/jeemain/2020/2020-09-03-s2-che/preview.md) | 8 | Chemical Bonding and Molecular Structure | The answer key is option (2), (a) and (b) true, but the solution says B is more soluble than A, which would make statement (c) true as well. The solution does not address statement (a). |
+| 3 Sep 2020 Shift 2 | Chemistry | [21](../transcribed/jeemain/2020/2020-09-03-s2-che/preview.md) | 13 | Electrochemistry | The question prints F = 960000 C, but the solution uses F = 96000 C (960 C / 96000 = 0.01 F), which is what gives the answer 60. The working also prints 600/96000 where 960/96000 is meant (0.173 g is correct). |
+| 3 Sep 2020 Shift 2 | Chemistry | [25](../transcribed/jeemain/2020/2020-09-03-s2-che/preview.md) | 14 | Some Basic Concepts of Chemistry | The question prints 0.023 x 10^22 molecules, but the solution uses 6.022 x 10^22 molecules (0.1 mole), which gives molar mass 100 g and the answer 25. With 0.023 x 10^22 the answer would not be 25. |
 
 ## BONUS (29)
 
