@@ -1,0 +1,41 @@
+{
+ "notes": {
+  "jeemain-2021-08-27-s1-che-q19": "Options (1) and (2) are printed identically in the source (both CH3-CH(CH3)-CH2-CH2OH), so the key (1) cannot be told apart from option (2); one of them is probably a misprint.",
+  "jeemain-2021-08-27-s1-che-q21": "Section B of the paper restarts its numbering at 1; its questions are numbered 21-30 here, so this is printed as Section B question 1.",
+  "jeemain-2021-08-27-s1-che-q25": "The working ends with 10x = 315.5072, but ten times 315.5072 is 3155.072; the key (3155) is right and the printed last line has lost a digit.",
+  "jeemain-2021-08-27-s1-che-q26": "The key is 4 but the solution ends by counting 14 f electrons in 4f and 4 in 5f, a total of 18. The key was kept; the question and solution disagree on whether inner 4f electrons are counted.",
+  "jeemain-2021-08-27-s1-che-q28": "The question gives Mn = 53 but the solution uses a molar mass of 158 for KMnO4, which needs Mn = 55 (39 + 55 + 64). With Mn = 53 the answer would be 312. The key (316) was kept."
+ },
+ "pages": {
+  "jeemain-2021-08-27-s1-che-q1": 2,
+  "jeemain-2021-08-27-s1-che-q2": 2,
+  "jeemain-2021-08-27-s1-che-q3": 3,
+  "jeemain-2021-08-27-s1-che-q4": 3,
+  "jeemain-2021-08-27-s1-che-q5": 3,
+  "jeemain-2021-08-27-s1-che-q6": 4,
+  "jeemain-2021-08-27-s1-che-q7": 4,
+  "jeemain-2021-08-27-s1-che-q8": 4,
+  "jeemain-2021-08-27-s1-che-q9": 4,
+  "jeemain-2021-08-27-s1-che-q10": 5,
+  "jeemain-2021-08-27-s1-che-q11": 5,
+  "jeemain-2021-08-27-s1-che-q12": 6,
+  "jeemain-2021-08-27-s1-che-q13": 6,
+  "jeemain-2021-08-27-s1-che-q14": 6,
+  "jeemain-2021-08-27-s1-che-q15": 6,
+  "jeemain-2021-08-27-s1-che-q16": 7,
+  "jeemain-2021-08-27-s1-che-q17": 7,
+  "jeemain-2021-08-27-s1-che-q18": 8,
+  "jeemain-2021-08-27-s1-che-q19": 8,
+  "jeemain-2021-08-27-s1-che-q20": 8,
+  "jeemain-2021-08-27-s1-che-q21": 9,
+  "jeemain-2021-08-27-s1-che-q22": 9,
+  "jeemain-2021-08-27-s1-che-q23": 9,
+  "jeemain-2021-08-27-s1-che-q24": 10,
+  "jeemain-2021-08-27-s1-che-q25": 10,
+  "jeemain-2021-08-27-s1-che-q26": 10,
+  "jeemain-2021-08-27-s1-che-q27": 11,
+  "jeemain-2021-08-27-s1-che-q28": 11,
+  "jeemain-2021-08-27-s1-che-q29": 11,
+  "jeemain-2021-08-27-s1-che-q30": 12
+ }
+}

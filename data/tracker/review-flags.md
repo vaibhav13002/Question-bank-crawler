@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-277 flagged: 256 NEEDS_REVIEW, 0 DROPPED, 21 BONUS
+282 flagged: 261 NEEDS_REVIEW, 0 DROPPED, 21 BONUS
 
-## NEEDS_REVIEW (256)
+## NEEDS_REVIEW (261)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -268,6 +268,11 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 26 Aug 2021 Shift 1 | Chemistry | [9](../transcribed/jeemain/2021/2021-08-26-s1-che/preview.md) | 4 | The Solid State | The source prints "Ans. (2)" and "NTA ans. is (2), But Reso ans. Is (1)"; its working supports option 1. NTA's answer, option 2, is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 1)) |
 | 26 Aug 2021 Shift 1 | Chemistry | [21](../transcribed/jeemain/2021/2021-08-26-s1-che/preview.md) | 9 | The d- and f-Block Elements | The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 1). The source's answer is 7, but its own working gives the configuration of Gd2+ as [Xe] 4f^8, which would be 8 electrons. |
 | 26 Aug 2021 Shift 1 | Chemistry | [27](../transcribed/jeemain/2021/2021-08-26-s1-che/preview.md) | 11 | The d- and f-Block Elements | The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 7). The source prints "Ans. (5)" and "NTA ans. is 5, but Reso ans. is 2.5"; its working gives 2.5 (x 10^-1). NTA's answer, 5, is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: 2.5)) |
+| 26 Aug 2021 Shift 2 | Physics | [4](../transcribed/jeemain/2021/2021-08-26-s2-phy/preview.md) | 5 | Alternating Current | NTA's answer is (3), but Resonance's own answer is Bonus: its working gives I = sqrt(10) A (about 3.16 A), which matches none of the options. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 26 Aug 2021 Shift 2 | Chemistry | [24](../transcribed/jeemain/2021/2021-08-26-s2-che/preview.md) | 11 | Chemical Kinetics | The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 4). The source prints "Ans. (50)" and, in its solution, "NTA ans. is 50, but Reso ans. is 2 x 10^-2"; its working gives K_f/K_b = 2 x 10^-2, not 50. NTA's answer, 50, is used. The source also writes the last term of the rate law with "Cr-" instead of Cl-. (key: NTA answer as quoted by Resonance (Resonance's own answer: 2 x 10^-2)) |
+| 27 Aug 2021 Shift 1 | Chemistry | [19](../transcribed/jeemain/2021/2021-08-27-s1-che/preview.md) | 8 | Amines | Options (1) and (2) are printed identically in the source (both CH3-CH(CH3)-CH2-CH2OH), so the key (1) cannot be told apart from option (2); one of them is probably a misprint. |
+| 27 Aug 2021 Shift 1 | Chemistry | [26](../transcribed/jeemain/2021/2021-08-27-s1-che/preview.md) | 10 | Structure of Atom | The key is 4 but the solution ends by counting 14 f electrons in 4f and 4 in 5f, a total of 18. The key was kept; the question and solution disagree on whether inner 4f electrons are counted. |
+| 27 Aug 2021 Shift 1 | Chemistry | [28](../transcribed/jeemain/2021/2021-08-27-s1-che/preview.md) | 11 | Redox Reactions | The question gives Mn = 53 but the solution uses a molar mass of 158 for KMnO4, which needs Mn = 55 (39 + 55 + 64). With Mn = 53 the answer would be 312. The key (316) was kept. |
 
 ## BONUS (21)
 

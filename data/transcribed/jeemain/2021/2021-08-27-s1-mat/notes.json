@@ -1,0 +1,41 @@
+{
+ "notes": {
+  "jeemain-2021-08-27-s1-mat-q61": "The printed working has sign slips in its last lines (it shows \\(-\\ln(1-x)\\)); the correct sum is \\(\\frac{x(1+x)}{1-x} + \\ln(1-x)\\), which is option (1), as the answer key says.",
+  "jeemain-2021-08-27-s1-mat-q63": "The printed working says \"option (3)\" but the printed answer key and the working's own result \\(2x^2 + 3y - 9 = 0\\) give option (4).",
+  "jeemain-2021-08-27-s1-mat-q74": "The printed working labels the second point of intersection as A(-2, 8); it is B(-2, -8). The answer is unaffected.",
+  "jeemain-2021-08-27-s1-mat-q76": "The printed working is garbled in the middle step; the line \\(\\lim 2(x^2 + bx + c)^2/(x - \\beta)^2\\) is the intended one.",
+  "jeemain-2021-08-27-s1-mat-q80": "The printed working has typos (\"4.\\(\\sqrt{3}\\)\" for 40\\(\\sqrt{3}\\), and a last line reading \\(\\frac{10}{2 + 2\\sqrt{3}}\\)); the value is \\(\\frac{10}{3 + 2\\sqrt{3}}\\), option (4), as the key says."
+ },
+ "pages": {
+  "jeemain-2021-08-27-s1-mat-q61": 7,
+  "jeemain-2021-08-27-s1-mat-q62": 8,
+  "jeemain-2021-08-27-s1-mat-q63": 8,
+  "jeemain-2021-08-27-s1-mat-q64": 8,
+  "jeemain-2021-08-27-s1-mat-q65": 8,
+  "jeemain-2021-08-27-s1-mat-q66": 8,
+  "jeemain-2021-08-27-s1-mat-q67": 8,
+  "jeemain-2021-08-27-s1-mat-q68": 8,
+  "jeemain-2021-08-27-s1-mat-q69": 8,
+  "jeemain-2021-08-27-s1-mat-q70": 8,
+  "jeemain-2021-08-27-s1-mat-q71": 8,
+  "jeemain-2021-08-27-s1-mat-q72": 8,
+  "jeemain-2021-08-27-s1-mat-q73": 8,
+  "jeemain-2021-08-27-s1-mat-q74": 8,
+  "jeemain-2021-08-27-s1-mat-q75": 9,
+  "jeemain-2021-08-27-s1-mat-q76": 9,
+  "jeemain-2021-08-27-s1-mat-q77": 9,
+  "jeemain-2021-08-27-s1-mat-q78": 9,
+  "jeemain-2021-08-27-s1-mat-q79": 9,
+  "jeemain-2021-08-27-s1-mat-q80": 9,
+  "jeemain-2021-08-27-s1-mat-q81": 9,
+  "jeemain-2021-08-27-s1-mat-q82": 9,
+  "jeemain-2021-08-27-s1-mat-q83": 9,
+  "jeemain-2021-08-27-s1-mat-q84": 9,
+  "jeemain-2021-08-27-s1-mat-q85": 9,
+  "jeemain-2021-08-27-s1-mat-q86": 9,
+  "jeemain-2021-08-27-s1-mat-q87": 10,
+  "jeemain-2021-08-27-s1-mat-q88": 10,
+  "jeemain-2021-08-27-s1-mat-q89": 10,
+  "jeemain-2021-08-27-s1-mat-q90": 10
+ }
+}
