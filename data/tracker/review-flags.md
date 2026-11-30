@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-246 flagged: 227 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
+253 flagged: 233 NEEDS_REVIEW, 0 DROPPED, 20 BONUS
 
-## NEEDS_REVIEW (227)
+## NEEDS_REVIEW (233)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -239,8 +239,14 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 16 Mar 2021 Shift 2 | Physics | [11](../transcribed/jeemain/2021/2021-03-16-s2-phy/preview.md) | 7 | Mechanical Properties of Fluids | The answer line is blank in the PDF. The working shows laminar flow (Re = 2290) becoming turbulent (Re = 6111), which best fits option (3), so (3) is entered here; the source does not say which option it intended. |
 | 16 Mar 2021 Shift 2 | Physics | [15](../transcribed/jeemain/2021/2021-03-16-s2-phy/preview.md) | 9 | Motion in a Plane | The answer line is blank in the PDF and the working says none of the options matches. |
 | 16 Mar 2021 Shift 2 | Physics | [29](../transcribed/jeemain/2021/2021-03-16-s2-phy/preview.md) | 17 | Thermodynamics | The PDF restarts the numerical-value section at 1; it is numbered 21-30 here (printed number 9). The printed answer is 113, but the working gives the sink temperature as &minus;113 &deg;C, so the correct answer is probably &minus;113. |
+| 17 Mar 2021 Shift 1 | Physics | [3](../transcribed/jeemain/2021/2021-03-17-s1-phy/preview.md) | 3 | Current Electricity | Resonance's answer is option (2), but its own working gives n = 625 x 10^25, which is option (1). Option (4) is printed without a coefficient ("x 10^23"). |
+| 17 Mar 2021 Shift 1 | Physics | [8](../transcribed/jeemain/2021/2021-03-17-s1-phy/preview.md) | 5 | Kinetic Theory | Resonance's answer is option (2) 1.03, but its own working gives 1.067, which matches none of the options exactly. |
+| 17 Mar 2021 Shift 1 | Chemistry | [26](../transcribed/jeemain/2021/2021-03-17-s1-che/preview.md) | 9 | Thermodynamics | The question gives the enthalpy of formation of CaO as -625 kJ/mol, but the solution uses -635 kJ/mol to get 230 (with -625 the result would be 200). The answer 230 is the printed key; the question data and solution disagree. |
+| 17 Mar 2021 Shift 2 | Physics | [12](../transcribed/jeemain/2021/2021-03-17-s2-phy/preview.md) | 6 | Alternating Current | The two lists are badly jumbled in the PDF: the text naming the circuits runs into the List II entries, the circuit in (b) is not printed, and (c)'s entry is labelled (i) again with "legs". The lists here are reconstructed in the standard form of this question; the printed answer (2) agrees with it. |
+| 17 Mar 2021 Shift 2 | Physics | [15](../transcribed/jeemain/2021/2021-03-17-s2-phy/preview.md) | 8 | Dual Nature of Radiation and Matter | The printed answer is (3), with a sum of squares \(v_1^2 + v_2^2\) on the left, but the working gives the difference \(V_2^2 - V_1^2\) (and none of the options is this difference); the sign in option (3) looks misprinted. |
+| 17 Mar 2021 Shift 2 | Maths | [21](../transcribed/jeemain/2021/2021-03-17-s2-mat/preview.md) | 14 | Binomial Theorem | The PDF prints the numerical answer as 3, which is the position of the term (\(T_3\)) and not its value. With \(n = 6\) and \(a = \frac{1}{2}\) (from the given ratio 12:8:3), the term independent of \(x\) is \({}^6C_2a^2 = \frac{15}{4}\). The printed key is kept; the answer needs checking against the NTA key. |
 
-## BONUS (19)
+## BONUS (20)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -265,3 +271,4 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 27 Jun 2022 Shift 2 | Physics | [11](../transcribed/jeemain/2022/2022-06-27-s2-phy/preview.md) | 7 | Electric Charges and Fields | The PDF prints no options and gives the answer as 'Bonus' with the remark 'Flux should be zero'. The numeric answer 0 is entered only because an answer is required; the question is a bonus. |
 | 27 Jun 2022 Shift 2 | Physics | [22](../transcribed/jeemain/2022/2022-06-27-s2-phy/preview.md) | 14 | System of Particles and Rotational Motion | Resonance's answer is Bonus because the moment of inertia of the wheel is not given. With I = mr^2 the working gives v = sqrt(2gh/3), i.e. x = 8/3, which is entered (2.6667) only because an answer is required. |
 | 29 Jun 2022 Shift 2 | Maths | [11](../transcribed/jeemain/2022/2022-06-29-s2-mat/preview.md) | 6 | Conic Sections | Both NTA and Resonance give Bonus. No solution is printed. (The circle has radius 1, so \(BC = 2\) and \(AC = \sqrt{2}\), giving area 1, which is not among the options.) |
+| 17 Mar 2021 Shift 2 | Physics | [17](../transcribed/jeemain/2021/2021-03-17-s2-phy/preview.md) | 9 | Oscillations | The PDF gives the answer as "Bonus": the working gives b = 1.16 × 10⁻² kg s⁻¹, which is not among the options. |
