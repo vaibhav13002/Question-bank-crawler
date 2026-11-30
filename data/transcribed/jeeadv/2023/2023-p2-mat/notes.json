@@ -1,0 +1,27 @@
+{
+ "notes": {
+  "jeeadv-2023-p2-mat-q14": "The official key accepts 1007.99 to 1008.01.",
+  "jeeadv-2023-p2-mat-q15": "The official key accepts 0.24 to 0.26.",
+  "jeeadv-2023-p2-mat-q16": "The official key accepts 23.99 to 24.01.",
+  "jeeadv-2023-p2-mat-q17": "The official key accepts 0.49 to 0.51."
+ },
+ "pages": {
+  "jeeadv-2023-p2-mat-q1": 3,
+  "jeeadv-2023-p2-mat-q2": 4,
+  "jeeadv-2023-p2-mat-q3": 4,
+  "jeeadv-2023-p2-mat-q4": 5,
+  "jeeadv-2023-p2-mat-q5": 7,
+  "jeeadv-2023-p2-mat-q6": 8,
+  "jeeadv-2023-p2-mat-q7": 8,
+  "jeeadv-2023-p2-mat-q8": 9,
+  "jeeadv-2023-p2-mat-q9": 10,
+  "jeeadv-2023-p2-mat-q10": 10,
+  "jeeadv-2023-p2-mat-q11": 11,
+  "jeeadv-2023-p2-mat-q12": 12,
+  "jeeadv-2023-p2-mat-q13": 12,
+  "jeeadv-2023-p2-mat-q14": 14,
+  "jeeadv-2023-p2-mat-q15": 14,
+  "jeeadv-2023-p2-mat-q16": 15,
+  "jeeadv-2023-p2-mat-q17": 15
+ }
+}

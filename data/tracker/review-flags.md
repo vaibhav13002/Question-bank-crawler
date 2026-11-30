@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-13 flagged: 9 NEEDS_REVIEW, 0 DROPPED, 4 BONUS
+15 flagged: 11 NEEDS_REVIEW, 0 DROPPED, 4 BONUS
 
-## NEEDS_REVIEW (9)
+## NEEDS_REVIEW (11)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -21,6 +21,8 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | JEE Advanced | 2024 Paper 2 | Chemistry | [14](../transcribed/jeeadv/2024/2024-p2-che/preview.md) | 10 | Aldehydes, Ketones and Carboxylic Acids | The official final key accepts 2 OR 4. Resonance's answer 2 (S = acetone and T = butanone, one oxygen each) is entered; decide whether 4 should also be accepted. |
 | JEE Advanced | 2024 Paper 2 | Chemistry | [17](../transcribed/jeeadv/2024/2024-p2-che/preview.md) | 12 | Coordination Compounds | The official final key accepts 2 OR 3. Resonance's answer 3 (K2Zn3[Fe(CN)6]2) is entered; decide whether 2 should also be accepted. |
 | JEE Advanced | 2023 Paper 1 | Physics | [9](../transcribed/jeeadv/2023/2023-p1-phy/preview.md) | 10 | Ray Optics and Optical Instruments | The official final key accepts three values (80, 150 or 220). GradeGo's numeric type holds one value, so 150 (Resonance's first case) is stored. Decide how to handle the alternatives: keep 150, or mark the question bonus-like / drop it. |
+| JEE Advanced | 2022 Paper 1 | Physics | [11](../transcribed/jeeadv/2022/2022-p1-phy/preview.md) | 15 | Mechanical Properties of Fluids | Resonance's key reads "B or BC" (two alternatives). Working it out gives only B: p2 = 600(150/300)^2 = 150 Pa (A false), density at the upper end 0.1 kg/m^3 (D false), v1 = 40 and v2 = 20 m/s (B true), and the energy balance (gamma/(gamma-1))p/rho + v^2/2 + gh = constant gives h = 360 m, not 590 m (C false). Check against the official key. |
+| JEE Advanced | 2022 Paper 2 | Chemistry | [11](../transcribed/jeeadv/2022/2022-p2-che/preview.md) | 23 | The p-Block Elements | Resonance's key gives two alternatives for this question: 'ABC or BC'. ABC is typed; check against the official final key. |
 
 ## BONUS (4)
 
