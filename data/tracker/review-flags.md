@@ -4,7 +4,7 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-40 flagged: 29 NEEDS_REVIEW, 0 DROPPED, 11 BONUS
+41 flagged: 29 NEEDS_REVIEW, 1 DROPPED, 11 BONUS
 
 ## NEEDS_REVIEW (29)
 
@@ -41,6 +41,14 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | JEE Advanced | 2013 Paper 2 | Physics | [3](../transcribed/jeeadv/2013/2013-p2-phy/preview.md) | 3 | Thermal Properties of Matter | The official answer is printed as "ABCD or BCD" (the fuller set ABCD is stored). Statement (A) says the rate of heat absorption varies linearly with T in 0-100 K, which the graph (C is not proportional to T) does not support; the official key accepts both sets, so check which should stand. Resonance's answer: ABCD. |
 | JEE Advanced | 2012 Paper 2 | Physics | [15](../transcribed/jeeadv/2012/2012-p2-phy/preview.md) | 10 | Alternating Current | The official answer printed is 'C or AC'; the fuller set A and C is stored. Check which is accepted. |
 | JEE Advanced | 2012 Paper 2 | Chemistry | [35](../transcribed/jeeadv/2012/2012-p2-che/preview.md) | 19 | Thermodynamics | The printed official answer is 'ACD or AD'; the fuller set ACD is stored. Check which one to keep. |
+
+## DROPPED (1)
+
+Dropped by JEE (marks to all). Nothing to fix; confirm against the official final key.
+
+| Exam | Paper | Subject | Q | PDF page | Chapter | Note |
+|---|---|---|---|---|---|---|
+| JEE Advanced | 2012 Paper 2 | Maths | [60](../transcribed/jeeadv/2012/2012-p2-mat/preview.md) | 31 | Trigonometric Functions | The paper's key says "Zero Marks to all" for this question. |
 
 ## BONUS (11)
 
