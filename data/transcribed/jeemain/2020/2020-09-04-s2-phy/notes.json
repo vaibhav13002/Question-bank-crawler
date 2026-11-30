@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2020-09-04-s2-phy-q4": "Resonance prints 'Correction answer is (1) but IIT gives (3)'. The key here is option (3), as given by the exam body, but the solution works out \\(\\frac{1}{6}CV_0^2\\), which is option (1).",
+  "jeemain-2020-09-04-s2-phy-q10": "The key (2) pairs isobaric with \\(\\Delta W = 0\\) and isochoric with the general case, which is the wrong way round physically (isochoric has \\(\\Delta W = 0\\)); the solution also says 'In Isochoric \\(\\Delta W \\neq 0\\)'. Kept as printed. Option (4) prints 'IV \\(\\to\\) Cs', read as 'IV \\(\\to\\) C'.",
+  "jeemain-2020-09-04-s2-phy-q12": "The printed working has the speed squared as \\((L^1T^{-2})^2\\) and an intermediate step \\(\\frac{M^1L^{-2}T^{-2}}{L^3}\\), which do not follow; written here with the correct \\((L^1T^{-1})^2\\) and the intermediate step left out. The result and the key are unaffected.",
+  "jeemain-2020-09-04-s2-phy-q14": "The printed working ends with 'N = 0.25 A/m'; with \\(C = 60\\) from the first case, \\(M = 60 \\times 0.3 / 24 = 0.75\\) A/m, which is option (2). Corrected to 0.75.",
+  "jeemain-2020-09-04-s2-phy-q15": "The key is (2), but the solution works out the current in the 4 ohm branch as 1 A, which is option (4). The options 2 to 4 are printed with the unit 'A/m' (copied from the previous question); written here as A. Kept as printed otherwise.",
+  "jeemain-2020-09-04-s2-phy-q22": "Resonance prints 'Ans. 476.19' and 'Note: NTA Answer is 5'. The key here is NTA's 5; the solution works out 476.19.",
+  "jeemain-2020-09-04-s2-phy-q25": "The working finds \\(n \\lt 100\\) (strict) but then counts 100 minima on each side to reach 200; with a strict inequality the count would be 99 + 99 = 198 (n = 100 gives \\(\\theta = 90^\\circ\\)). The key 200 is kept as printed."
+ },
+ "pages": {
+  "jeemain-2020-09-04-s2-phy-q1": 3,
+  "jeemain-2020-09-04-s2-phy-q2": 3,
+  "jeemain-2020-09-04-s2-phy-q3": 3,
+  "jeemain-2020-09-04-s2-phy-q4": 4,
+  "jeemain-2020-09-04-s2-phy-q5": 5,
+  "jeemain-2020-09-04-s2-phy-q6": 5,
+  "jeemain-2020-09-04-s2-phy-q7": 5,
+  "jeemain-2020-09-04-s2-phy-q8": 6,
+  "jeemain-2020-09-04-s2-phy-q9": 6,
+  "jeemain-2020-09-04-s2-phy-q10": 7,
+  "jeemain-2020-09-04-s2-phy-q11": 7,
+  "jeemain-2020-09-04-s2-phy-q12": 7,
+  "jeemain-2020-09-04-s2-phy-q13": 8,
+  "jeemain-2020-09-04-s2-phy-q14": 8,
+  "jeemain-2020-09-04-s2-phy-q15": 8,
+  "jeemain-2020-09-04-s2-phy-q16": 9,
+  "jeemain-2020-09-04-s2-phy-q17": 10,
+  "jeemain-2020-09-04-s2-phy-q18": 10,
+  "jeemain-2020-09-04-s2-phy-q19": 11,
+  "jeemain-2020-09-04-s2-phy-q20": 11,
+  "jeemain-2020-09-04-s2-phy-q21": 11,
+  "jeemain-2020-09-04-s2-phy-q22": 12,
+  "jeemain-2020-09-04-s2-phy-q23": 12,
+  "jeemain-2020-09-04-s2-phy-q24": 13,
+  "jeemain-2020-09-04-s2-phy-q25": 13
+ }
+}

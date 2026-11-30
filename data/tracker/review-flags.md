@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-348 flagged: 319 NEEDS_REVIEW, 0 DROPPED, 29 BONUS
+358 flagged: 329 NEEDS_REVIEW, 0 DROPPED, 29 BONUS
 
-## NEEDS_REVIEW (319)
+## NEEDS_REVIEW (329)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -331,6 +331,16 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 3 Sep 2020 Shift 2 | Chemistry | [12](../transcribed/jeemain/2020/2020-09-03-s2-che/preview.md) | 8 | Chemical Bonding and Molecular Structure | The answer key is option (2), (a) and (b) true, but the solution says B is more soluble than A, which would make statement (c) true as well. The solution does not address statement (a). |
 | 3 Sep 2020 Shift 2 | Chemistry | [21](../transcribed/jeemain/2020/2020-09-03-s2-che/preview.md) | 13 | Electrochemistry | The question prints F = 960000 C, but the solution uses F = 96000 C (960 C / 96000 = 0.01 F), which is what gives the answer 60. The working also prints 600/96000 where 960/96000 is meant (0.173 g is correct). |
 | 3 Sep 2020 Shift 2 | Chemistry | [25](../transcribed/jeemain/2020/2020-09-03-s2-che/preview.md) | 14 | Some Basic Concepts of Chemistry | The question prints 0.023 x 10^22 molecules, but the solution uses 6.022 x 10^22 molecules (0.1 mole), which gives molar mass 100 g and the answer 25. With 0.023 x 10^22 the answer would not be 25. |
+| 4 Sep 2020 Shift 1 | Physics | [22](../transcribed/jeemain/2020/2020-09-04-s1-phy/preview.md) | 14 | Ray Optics and Optical Instruments | The source prints 'NTA answer is 5 and Reso answer is 6.25'. The working gives 6.25 cm, and adds that the question does not say the answer should be an integer, so 6.25 is the better answer. (key: NTA answer as quoted by Resonance (Resonance's own answer: 6.25)) |
+| 4 Sep 2020 Shift 1 | Physics | [24](../transcribed/jeemain/2020/2020-09-04-s1-phy/preview.md) | 16 | Kinetic Theory | The source prints 'NTA answer is 266 and Reso answer is 266.67 ≈ 267'. The working gives 266.67 and adds that the question does not say the answer should be an integer, so 266.67 is the better answer. (key: NTA answer as quoted by Resonance (Resonance's own answer: 266.67 ≈ 267)) |
+| 4 Sep 2020 Shift 1 | Physics | [25](../transcribed/jeemain/2020/2020-09-04-s1-phy/preview.md) | 16 | Atoms | The source prints 'NTA answer is 10553 and Reso answer is 10553.14'. The working gives 10553.14 and adds that the question does not say the answer should be an integer, so 10553.14 is the better answer. The working uses 304 Å where the question says 305 Å. (key: NTA answer as quoted by Resonance (Resonance's own answer: 10553.14)) |
+| 4 Sep 2020 Shift 2 | Physics | [4](../transcribed/jeemain/2020/2020-09-04-s2-phy/preview.md) | 4 | Electrostatic Potential and Capacitance | Resonance prints 'Correction answer is (1) but IIT gives (3)'. The key here is option (3), as given by the exam body, but the solution works out \(\frac{1}{6}CV_0^2\), which is option (1). (key: NTA answer as quoted by Resonance (Resonance's own answer: option 1)) |
+| 4 Sep 2020 Shift 2 | Physics | [10](../transcribed/jeemain/2020/2020-09-04-s2-phy/preview.md) | 7 | Thermodynamics | The key (2) pairs isobaric with \(\Delta W = 0\) and isochoric with the general case, which is the wrong way round physically (isochoric has \(\Delta W = 0\)); the solution also says 'In Isochoric \(\Delta W \neq 0\)'. Kept as printed. Option (4) prints 'IV \(\to\) Cs', read as 'IV \(\to\) C'. |
+| 4 Sep 2020 Shift 2 | Physics | [15](../transcribed/jeemain/2020/2020-09-04-s2-phy/preview.md) | 8 | Current Electricity | The key is (2), but the solution works out the current in the 4 ohm branch as 1 A, which is option (4). The options 2 to 4 are printed with the unit 'A/m' (copied from the previous question); written here as A. Kept as printed otherwise. |
+| 4 Sep 2020 Shift 2 | Physics | [22](../transcribed/jeemain/2020/2020-09-04-s2-phy/preview.md) | 12 | Ray Optics and Optical Instruments | Resonance prints 'Ans. 476.19' and 'Note: NTA Answer is 5'. The key here is NTA's 5; the solution works out 476.19. (key: NTA answer as quoted by Resonance (Resonance's own answer: 476.19)) |
+| 4 Sep 2020 Shift 2 | Physics | [25](../transcribed/jeemain/2020/2020-09-04-s2-phy/preview.md) | 13 | Wave Optics | The working finds \(n \lt 100\) (strict) but then counts 100 minima on each side to reach 200; with a strict inequality the count would be 99 + 99 = 198 (n = 100 gives \(\theta = 90^\circ\)). The key 200 is kept as printed. |
+| 4 Sep 2020 Shift 2 | Chemistry | [13](../transcribed/jeemain/2020/2020-09-04-s2-che/preview.md) | 7 | Electrochemistry | Resonance prints "(4) {NTA answer given is (1)}" and its solution concludes that only gold is deposited (option 4). The NTA key option 1 (silver and gold in proportion to their atomic weights) is used as the answer here; the solution supports option 4, so the key is disputed. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 4)) |
+| 4 Sep 2020 Shift 2 | Maths | [20](../transcribed/jeemain/2020/2020-09-04-s2-mat/preview.md) | 12 | Determinants | The question as printed stops after the three equations: the condition (the system has infinitely many solutions, which the working uses as D = 0 and D_3 = 0) is missing from the question text. |
 
 ## BONUS (29)
 
