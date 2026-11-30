@@ -1,0 +1,25 @@
+{
+ "notes": {
+  "jeeadv-2011-p2-mat-q53": "Official answer: marks to all (with \\(\\omega = e^{i\\pi/3}\\) the usual identity for a cube root of unity does not apply). For \\(\\omega = e^{2i\\pi/3}\\) the value would be 3; 3 is stored as the answer."
+ },
+ "pages": {
+  "jeeadv-2011-p2-mat-q41": 19,
+  "jeeadv-2011-p2-mat-q42": 19,
+  "jeeadv-2011-p2-mat-q43": 19,
+  "jeeadv-2011-p2-mat-q44": 19,
+  "jeeadv-2011-p2-mat-q45": 20,
+  "jeeadv-2011-p2-mat-q46": 20,
+  "jeeadv-2011-p2-mat-q47": 20,
+  "jeeadv-2011-p2-mat-q48": 20,
+  "jeeadv-2011-p2-mat-q49": 21,
+  "jeeadv-2011-p2-mat-q50": 21,
+  "jeeadv-2011-p2-mat-q51": 22,
+  "jeeadv-2011-p2-mat-q52": 22,
+  "jeeadv-2011-p2-mat-q53": 23,
+  "jeeadv-2011-p2-mat-q54": 23,
+  "jeeadv-2011-p2-mat-q55": 23,
+  "jeeadv-2011-p2-mat-q56": 24,
+  "jeeadv-2011-p2-mat-q57": 24,
+  "jeeadv-2011-p2-mat-q58": 24
+ }
+}
