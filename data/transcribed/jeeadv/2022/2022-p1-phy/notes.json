@@ -1,0 +1,25 @@
+{
+ "notes": {
+  "jeeadv-2022-p1-phy-q11": "Resonance's key reads \"B or BC\" (two alternatives). Working it out gives only B: p2 = 600(150/300)^2 = 150 Pa (A false), density at the upper end 0.1 kg/m^3 (D false), v1 = 40 and v2 = 20 m/s (B true), and the energy balance (gamma/(gamma-1))p/rho + v^2/2 + gh = constant gives h = 360 m, not 590 m (C false). Check against the official key."
+ },
+ "pages": {
+  "jeeadv-2022-p1-phy-q1": 10,
+  "jeeadv-2022-p1-phy-q2": 10,
+  "jeeadv-2022-p1-phy-q3": 10,
+  "jeeadv-2022-p1-phy-q4": 10,
+  "jeeadv-2022-p1-phy-q5": 11,
+  "jeeadv-2022-p1-phy-q6": 11,
+  "jeeadv-2022-p1-phy-q7": 11,
+  "jeeadv-2022-p1-phy-q8": 11,
+  "jeeadv-2022-p1-phy-q9": 13,
+  "jeeadv-2022-p1-phy-q10": 14,
+  "jeeadv-2022-p1-phy-q11": 15,
+  "jeeadv-2022-p1-phy-q12": 15,
+  "jeeadv-2022-p1-phy-q13": 16,
+  "jeeadv-2022-p1-phy-q14": 16,
+  "jeeadv-2022-p1-phy-q15": 17,
+  "jeeadv-2022-p1-phy-q16": 18,
+  "jeeadv-2022-p1-phy-q17": 19,
+  "jeeadv-2022-p1-phy-q18": 20
+ }
+}
