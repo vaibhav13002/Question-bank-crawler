@@ -1,0 +1,41 @@
+{
+ "notes": {
+  "jeemain-2019-01-09-s2-che-q6": "The question prints 4.45 g, but the solution (and the options) work with 445 g (445/890 = 0.5 mol). The mass is probably a misprint for 445 g; kept as printed.",
+  "jeemain-2019-01-09-s2-che-q18": "In the printed solution the structures are listed in the wrong order: (2) is shown as pyridine and (3) as the cation, but in the question (2) is the cation and (3) is pyridine. The answer (2) is consistent with the question; the solution text is transcribed as printed.",
+  "jeemain-2019-01-09-s2-che-q21": "Career Point prints answer 1 and says NTA's answer 3 is incorrect. NTA's answer (option 3) is used here.",
+  "jeemain-2019-01-09-s2-che-q24": "Career Point prints answer 3 (Cu), arguing that Zn is not a transition element, but says NTA gave option 1 (Zn). NTA's answer (option 1) is used here.",
+  "jeemain-2019-01-09-s2-che-q29": "The printed option (1) is drawn unclearly (a ring with O and NH and a CH(CH3) group), while the solution's product is 3-methylisoindolin-1-one (a five-membered lactam). The printed answer 1 is kept; the figure is unclear and should be checked against the source."
+ },
+ "pages": {
+  "jeemain-2019-01-09-s2-che-q1": 16,
+  "jeemain-2019-01-09-s2-che-q2": 16,
+  "jeemain-2019-01-09-s2-che-q3": 16,
+  "jeemain-2019-01-09-s2-che-q4": 17,
+  "jeemain-2019-01-09-s2-che-q5": 17,
+  "jeemain-2019-01-09-s2-che-q6": 17,
+  "jeemain-2019-01-09-s2-che-q7": 17,
+  "jeemain-2019-01-09-s2-che-q8": 18,
+  "jeemain-2019-01-09-s2-che-q9": 18,
+  "jeemain-2019-01-09-s2-che-q10": 18,
+  "jeemain-2019-01-09-s2-che-q11": 19,
+  "jeemain-2019-01-09-s2-che-q12": 19,
+  "jeemain-2019-01-09-s2-che-q13": 19,
+  "jeemain-2019-01-09-s2-che-q14": 20,
+  "jeemain-2019-01-09-s2-che-q15": 20,
+  "jeemain-2019-01-09-s2-che-q16": 20,
+  "jeemain-2019-01-09-s2-che-q17": 21,
+  "jeemain-2019-01-09-s2-che-q18": 21,
+  "jeemain-2019-01-09-s2-che-q19": 21,
+  "jeemain-2019-01-09-s2-che-q20": 22,
+  "jeemain-2019-01-09-s2-che-q21": 22,
+  "jeemain-2019-01-09-s2-che-q22": 22,
+  "jeemain-2019-01-09-s2-che-q23": 23,
+  "jeemain-2019-01-09-s2-che-q24": 23,
+  "jeemain-2019-01-09-s2-che-q25": 23,
+  "jeemain-2019-01-09-s2-che-q26": 24,
+  "jeemain-2019-01-09-s2-che-q27": 24,
+  "jeemain-2019-01-09-s2-che-q28": 25,
+  "jeemain-2019-01-09-s2-che-q29": 25,
+  "jeemain-2019-01-09-s2-che-q30": 25
+ }
+}

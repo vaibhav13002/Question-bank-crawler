@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-372 flagged: 342 NEEDS_REVIEW, 0 DROPPED, 30 BONUS
+381 flagged: 349 NEEDS_REVIEW, 0 DROPPED, 32 BONUS
 
-## NEEDS_REVIEW (342)
+## NEEDS_REVIEW (349)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -354,8 +354,15 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 6 Sep 2020 Shift 1 | Maths | [13](../transcribed/jeemain/2020/2020-09-06-s1-mat/preview.md) | 7 | Differential Equations | The printed answer is option (2), but option (2) is printed with \(\sqrt{1 + x^2} + 1\) in both the numerator and the denominator of the logarithm, whereas the printed solution ends with \(\frac{\sqrt{1 + x^2} + 1}{\sqrt{1 + x^2} - 1}\). The options as printed contain a source error; kept as printed. |
 | 6 Sep 2020 Shift 1 | Maths | [24](../transcribed/jeemain/2020/2020-09-06-s1-mat/preview.md) | 12 | Sets | The printed answer is 28, but the printed solution gives m = 7 and n = 4, so m - n = 3 (28 is the value of mn). Answer kept as printed. |
 | 6 Sep 2020 Shift 2 | Physics | [13](../transcribed/jeemain/2020/2020-09-06-s2-phy/preview.md) | 9 | Laws of Motion | The printed force is F = k(v_y i + v_x j), which is not k v as the working says (it is k times the velocity reflected about the line y = x). The working's conclusion that a is parallel to v does not follow, but the key's answer (2) is kept. |
+| 9 Jan 2019 Shift 1 | Chemistry | [11](../transcribed/jeemain/2019/2019-01-09-s1-che/preview.md) | 21 | States of Matter | Career Point says the correct answer is option (3), x = (4 - R)/(2R), and that NTA's answer, option (2), is wrong. NTA's answer is recorded here. (key: NTA answer as quoted by Career Point (Career Point's own answer: option 3)) |
+| 9 Jan 2019 Shift 1 | Chemistry | [12](../transcribed/jeemain/2019/2019-01-09-s1-che/preview.md) | 21 | Structure of Atom | Career Point says the correct answer is option (2), linear with slope R_H, and that NTA's answer, option (1), is wrong. NTA's answer is recorded here. (key: NTA answer as quoted by Career Point (Career Point's own answer: option 2)) |
+| 9 Jan 2019 Shift 2 | Physics | [2](../transcribed/jeemain/2019/2019-01-09-s2-phy/preview.md) | 1 | Dual Nature of Radiation and Matter | The printed answer is option (4), 7.72 eV, but the printed working ends at 7.55 eV, which is not among the options. Answer kept as printed. |
+| 9 Jan 2019 Shift 2 | Chemistry | [6](../transcribed/jeemain/2019/2019-01-09-s2-che/preview.md) | 17 | Some Basic Concepts of Chemistry | The question prints 4.45 g, but the solution (and the options) work with 445 g (445/890 = 0.5 mol). The mass is probably a misprint for 445 g; kept as printed. |
+| 9 Jan 2019 Shift 2 | Chemistry | [21](../transcribed/jeemain/2019/2019-01-09-s2-che/preview.md) | 22 | Hydrocarbons | Career Point prints answer 1 and says NTA's answer 3 is incorrect. NTA's answer (option 3) is used here. (key: NTA answer as quoted by Career Point (Career Point's own answer: option 1)) |
+| 9 Jan 2019 Shift 2 | Chemistry | [24](../transcribed/jeemain/2019/2019-01-09-s2-che/preview.md) | 23 | The d- and f-Block Elements | Career Point prints answer 3 (Cu), arguing that Zn is not a transition element, but says NTA gave option 1 (Zn). NTA's answer (option 1) is used here. (key: NTA answer as quoted by Career Point (Career Point's own answer: option 3)) |
+| 9 Jan 2019 Shift 2 | Chemistry | [29](../transcribed/jeemain/2019/2019-01-09-s2-che/preview.md) | 25 | Haloalkanes and Haloarenes | The printed option (1) is drawn unclearly (a ring with O and NH and a CH(CH3) group), while the solution's product is 3-methylisoindolin-1-one (a five-membered lactam). The printed answer 1 is kept; the figure is unclear and should be checked against the source. |
 
-## BONUS (30)
+## BONUS (32)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -391,3 +398,5 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 9 Jan 2020 Shift 2 | Physics | [1](../transcribed/jeemain/2020/2020-01-09-s2-phy/preview.md) | 1 | Units and Measurement | The PDF gives the answer as [Bonus] (NTA answer key is option 1) and its solution says no option is matching. Option A, NTA's answer, is entered. |
 | 9 Jan 2020 Shift 2 | Maths | [14](../transcribed/jeemain/2020/2020-01-09-s2-mat/preview.md) | 29 | Application of Derivatives | The source marks the answer as Bonus; its working gets 3/8, which is not among the options (option 4 is -3/8). Recorded as BONUS with all four options accepted. |
 | 6 Sep 2020 Shift 1 | Maths | [4](../transcribed/jeemain/2020/2020-09-06-s1-mat/preview.md) | 4 | Limits and Derivatives | The source marks the answer as Bonus; its own working gives a limit of 0, which matches none of the options. Recorded as BONUS with all four options accepted. |
+| 9 Jan 2019 Shift 1 | Physics | [22](../transcribed/jeemain/2019/2019-01-09-s1-phy/preview.md) | 12 | Electromagnetic Induction | The source marks the answer as Bonus; its solution gets 0.14 mC, which matches none of the options. Recorded as BONUS with all four options accepted. The question prints the end time as "t = 0 ms"; the solution uses 10 ms, so it is typed as 10 ms. |
+| 9 Jan 2019 Shift 2 | Physics | [5](../transcribed/jeemain/2019/2019-01-09-s2-phy/preview.md) | 3 | Electrostatic Potential and Capacitance | The source marks the answer as Bonus; its solution gets k_eq = k1k2/(k1+k2) + k3k4/(k3+k4), which matches none of the options. Recorded as BONUS with all four options accepted. |

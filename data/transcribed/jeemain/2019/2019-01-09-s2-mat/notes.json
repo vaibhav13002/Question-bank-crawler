@@ -1,0 +1,41 @@
+{
+ "notes": {
+  "jeemain-2019-01-09-s2-mat-q12": "The printed working writes sin 2x cos x as 2 sin 2x . cos 2x in the second line (it should be cos x); the answer is unaffected.",
+  "jeemain-2019-01-09-s2-mat-q16": "The printed working writes the number of divisors as '= a'; it is 9.",
+  "jeemain-2019-01-09-s2-mat-q23": "The printed working ends 'ans α = 3' where it means that there are 3 such values (α = 3, 4, 5), which is option (4).",
+  "jeemain-2019-01-09-s2-mat-q24": "Chapter 'Mathematical Reasoning' is not in the taxonomy; filed under Sets.",
+  "jeemain-2019-01-09-s2-mat-q30": "The printed working leaves out the factor 1/2 in the last lines (D = 125/2 at t = 1/2, so the area is half of it); the printed value 31 1/4 is the correct area."
+ },
+ "pages": {
+  "jeemain-2019-01-09-s2-mat-q1": 26,
+  "jeemain-2019-01-09-s2-mat-q2": 26,
+  "jeemain-2019-01-09-s2-mat-q3": 27,
+  "jeemain-2019-01-09-s2-mat-q4": 27,
+  "jeemain-2019-01-09-s2-mat-q5": 28,
+  "jeemain-2019-01-09-s2-mat-q6": 28,
+  "jeemain-2019-01-09-s2-mat-q7": 29,
+  "jeemain-2019-01-09-s2-mat-q8": 29,
+  "jeemain-2019-01-09-s2-mat-q9": 30,
+  "jeemain-2019-01-09-s2-mat-q10": 30,
+  "jeemain-2019-01-09-s2-mat-q11": 31,
+  "jeemain-2019-01-09-s2-mat-q12": 32,
+  "jeemain-2019-01-09-s2-mat-q13": 32,
+  "jeemain-2019-01-09-s2-mat-q14": 32,
+  "jeemain-2019-01-09-s2-mat-q15": 33,
+  "jeemain-2019-01-09-s2-mat-q16": 33,
+  "jeemain-2019-01-09-s2-mat-q17": 34,
+  "jeemain-2019-01-09-s2-mat-q18": 34,
+  "jeemain-2019-01-09-s2-mat-q19": 35,
+  "jeemain-2019-01-09-s2-mat-q20": 35,
+  "jeemain-2019-01-09-s2-mat-q21": 36,
+  "jeemain-2019-01-09-s2-mat-q22": 36,
+  "jeemain-2019-01-09-s2-mat-q23": 37,
+  "jeemain-2019-01-09-s2-mat-q24": 37,
+  "jeemain-2019-01-09-s2-mat-q25": 38,
+  "jeemain-2019-01-09-s2-mat-q26": 38,
+  "jeemain-2019-01-09-s2-mat-q27": 39,
+  "jeemain-2019-01-09-s2-mat-q28": 39,
+  "jeemain-2019-01-09-s2-mat-q29": 40,
+  "jeemain-2019-01-09-s2-mat-q30": 40
+ }
+}
