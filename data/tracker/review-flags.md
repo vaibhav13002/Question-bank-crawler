@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-226 flagged: 207 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
+233 flagged: 214 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
 
-## NEEDS_REVIEW (207)
+## NEEDS_REVIEW (214)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -219,6 +219,13 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 24 Feb 2021 Shift 2 | Maths | [23](../transcribed/jeemain/2021/2021-02-24-s2-mat/preview.md) | 12 | Conic Sections | The printed answer is (56), but the printed working gives 4r^2 = 225/4 = 56.25, so 56.25 is entered here. Check against the NTA key. |
 | 24 Feb 2021 Shift 2 | Maths | [25](../transcribed/jeemain/2021/2021-02-24-s2-mat/preview.md) | 13 | Conic Sections | The source prints the answer as '(1225) or BONUS'. The normal meets the x-axis at M(-1/4, 0), on the negative side, so 'positive x-axis' in the question is doubtful. 1225 is entered; decide whether this should be a bonus. |
 | 24 Feb 2021 Shift 2 | Maths | [26](../transcribed/jeemain/2021/2021-02-24-s2-mat/preview.md) | 14 | Permutations and Combinations | The source prints the answer as '(12) or BONUS', but its own working ends with k_max = 10. 12 is entered as printed; decide the answer or whether this should be a bonus. |
+| 25 Feb 2021 Shift 1 | Physics | [24](../transcribed/jeemain/2021/2021-02-25-s1-phy/preview.md) | 14 | Electromagnetic Waves | The paper numbers the numerical-value questions 1-10 again after the single-choice 1-20; this is its printed number 4, entered here as Q24 so that no two questions share a number. Also: the printed working's expression evaluates to about 1 x 10^-9 H (10 x 10^-10 H), not 10 x 10^-8 H, and it ends in 'Hz' instead of H; the printed answer 10 is kept. |
+| 25 Feb 2021 Shift 1 | Chemistry | [25](../transcribed/jeemain/2021/2021-02-25-s1-che/preview.md) | 11 | Chemical Bonding and Molecular Structure | The source itself notes the question is incomplete: sublimation, vaporisation and bond dissociation enthalpies are missing, so the stated data does not give the enthalpy of formation. The key (5576) is obtained by using only the given values. |
+| 25 Feb 2021 Shift 2 | Physics | [1](../transcribed/jeemain/2021/2021-02-25-s2-phy/preview.md) | 2 | System of Particles and Rotational Motion | Resonance's answer is 'No option matching (JEE answer is (1))'. Its working gives 7v0^2/(10 g sin(theta)), which is not option (1), 10v0^2/(7 g sin(theta)), so the printed option is the inverse of the working. |
+| 25 Feb 2021 Shift 2 | Chemistry | [15](../transcribed/jeemain/2021/2021-02-25-s2-che/preview.md) | 6 | Hydrocarbons | The source prints "Reso Ans. is (2) but NTA Ans. is (1)" and its working leads to option (1). NTA's answer, option 1, is used; Resonance's own key is option 2. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 2)) |
+| 25 Feb 2021 Shift 2 | Chemistry | [20](../transcribed/jeemain/2021/2021-02-25-s2-che/preview.md) | 8 | Alcohols, Phenols and Ethers | The source's working ends with CH3CHO (acetaldehyde), which is not one of the options, so it does not lead to the printed answer, option (2) CH2=CH2. |
+| 25 Feb 2021 Shift 2 | Chemistry | [22](../transcribed/jeemain/2021/2021-02-25-s2-che/preview.md) | 9 | The Solid State | The source prints "Reso Ans. is 9122 but NTA Ans. is 9077"; its working gives 9122. NTA's answer, 9077, is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: 9122)) |
+| 25 Feb 2021 Shift 2 | Chemistry | [26](../transcribed/jeemain/2021/2021-02-25-s2-che/preview.md) | 10 | Electrochemistry | The source gives answer 1, but its working ends with "Data Insufficient" and does not reach a value for 2x, so the answer is not supported by the printed solution. |
 
 ## BONUS (19)
 

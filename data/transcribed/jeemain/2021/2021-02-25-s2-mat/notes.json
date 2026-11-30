@@ -1,0 +1,37 @@
+{
+ "notes": {
+  "jeemain-2021-02-25-s2-mat-q14": "The solution prints the curve as x^2 + 2y^2 = 1 in its first line, but uses x^2 + 2y^2 = 2 afterwards; the question has x^2 + 2y^2 = 2."
+ },
+ "pages": {
+  "jeemain-2021-02-25-s2-mat-q1": 2,
+  "jeemain-2021-02-25-s2-mat-q2": 2,
+  "jeemain-2021-02-25-s2-mat-q3": 3,
+  "jeemain-2021-02-25-s2-mat-q4": 3,
+  "jeemain-2021-02-25-s2-mat-q5": 4,
+  "jeemain-2021-02-25-s2-mat-q6": 4,
+  "jeemain-2021-02-25-s2-mat-q7": 5,
+  "jeemain-2021-02-25-s2-mat-q8": 5,
+  "jeemain-2021-02-25-s2-mat-q9": 5,
+  "jeemain-2021-02-25-s2-mat-q10": 6,
+  "jeemain-2021-02-25-s2-mat-q11": 7,
+  "jeemain-2021-02-25-s2-mat-q12": 7,
+  "jeemain-2021-02-25-s2-mat-q13": 8,
+  "jeemain-2021-02-25-s2-mat-q14": 8,
+  "jeemain-2021-02-25-s2-mat-q15": 9,
+  "jeemain-2021-02-25-s2-mat-q16": 10,
+  "jeemain-2021-02-25-s2-mat-q17": 11,
+  "jeemain-2021-02-25-s2-mat-q18": 11,
+  "jeemain-2021-02-25-s2-mat-q19": 12,
+  "jeemain-2021-02-25-s2-mat-q20": 13,
+  "jeemain-2021-02-25-s2-mat-q21": 13,
+  "jeemain-2021-02-25-s2-mat-q22": 14,
+  "jeemain-2021-02-25-s2-mat-q23": 14,
+  "jeemain-2021-02-25-s2-mat-q24": 15,
+  "jeemain-2021-02-25-s2-mat-q25": 16,
+  "jeemain-2021-02-25-s2-mat-q26": 16,
+  "jeemain-2021-02-25-s2-mat-q27": 16,
+  "jeemain-2021-02-25-s2-mat-q28": 17,
+  "jeemain-2021-02-25-s2-mat-q29": 18,
+  "jeemain-2021-02-25-s2-mat-q30": 18
+ }
+}
