@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2019-01-12-s1-phy-q11": "The printed working has typos in its last steps (the equation for the ratio is garbled and '220 + 45 R_g = 1100 + 5 R_g' does not follow from the line above); the answer 22 ohm is correct.",
+  "jeemain-2019-01-12-s1-phy-q23": "The printed working has small typos in the symbols (V_1, V_f, '1v', 'ka'); the answer is unaffected.",
+  "jeemain-2019-01-12-s1-phy-q24": "The printed working has slips: R_PB should be 2k - 2k sqrt(l), the next line should read 2k(1 - sqrt(l)) = 2k sqrt(l), and 1/4 is 0.25 m, not 0.025 m. The answer 0.25 m (option 2) is correct."
+ },
+ "pages": {
+  "jeemain-2019-01-12-s1-phy-q1": 1,
+  "jeemain-2019-01-12-s1-phy-q2": 2,
+  "jeemain-2019-01-12-s1-phy-q3": 2,
+  "jeemain-2019-01-12-s1-phy-q4": 3,
+  "jeemain-2019-01-12-s1-phy-q5": 3,
+  "jeemain-2019-01-12-s1-phy-q6": 3,
+  "jeemain-2019-01-12-s1-phy-q7": 4,
+  "jeemain-2019-01-12-s1-phy-q8": 5,
+  "jeemain-2019-01-12-s1-phy-q9": 5,
+  "jeemain-2019-01-12-s1-phy-q10": 6,
+  "jeemain-2019-01-12-s1-phy-q11": 7,
+  "jeemain-2019-01-12-s1-phy-q12": 7,
+  "jeemain-2019-01-12-s1-phy-q13": 8,
+  "jeemain-2019-01-12-s1-phy-q14": 8,
+  "jeemain-2019-01-12-s1-phy-q15": 9,
+  "jeemain-2019-01-12-s1-phy-q16": 9,
+  "jeemain-2019-01-12-s1-phy-q17": 10,
+  "jeemain-2019-01-12-s1-phy-q18": 10,
+  "jeemain-2019-01-12-s1-phy-q19": 11,
+  "jeemain-2019-01-12-s1-phy-q20": 11,
+  "jeemain-2019-01-12-s1-phy-q21": 12,
+  "jeemain-2019-01-12-s1-phy-q22": 13,
+  "jeemain-2019-01-12-s1-phy-q23": 14,
+  "jeemain-2019-01-12-s1-phy-q24": 15,
+  "jeemain-2019-01-12-s1-phy-q25": 15,
+  "jeemain-2019-01-12-s1-phy-q26": 16,
+  "jeemain-2019-01-12-s1-phy-q27": 16,
+  "jeemain-2019-01-12-s1-phy-q28": 17,
+  "jeemain-2019-01-12-s1-phy-q29": 18,
+  "jeemain-2019-01-12-s1-phy-q30": 19
+ }
+}

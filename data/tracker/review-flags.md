@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-404 flagged: 364 NEEDS_REVIEW, 1 DROPPED, 39 BONUS
+410 flagged: 367 NEEDS_REVIEW, 2 DROPPED, 41 BONUS
 
-## NEEDS_REVIEW (364)
+## NEEDS_REVIEW (367)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -376,16 +376,20 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 11 Jan 2019 Shift 1 | Physics | [11](../transcribed/jeemain/2019/2019-01-11-s1-phy/preview.md) | 5 | Electromagnetic Waves | The answer key says option 2 (89.25 and 85.75 kHz), but the printed solution works out the sideband frequencies as 91 kHz and 84 kHz, which match no option. The solution also uses 572 x 10^3 for f2 where 528 x 10^3 is meant. Typed as printed. |
 | 11 Jan 2019 Shift 2 | Maths | [26](../transcribed/jeemain/2019/2019-01-11-s2-mat/preview.md) | 35 | Probability | The printed answer is [2] (\(3\sqrt{2}\)), but the printed solution works out \(\frac{12}{\sqrt{3}} = 4\sqrt{3}\), which is option 4. The solution is correct (mean 12, S.D. \(\sqrt{3}\)), so the printed answer key looks wrong. Kept as printed. |
 | 11 Jan 2019 Shift 2 | Maths | [27](../transcribed/jeemain/2019/2019-01-11-s2-mat/preview.md) | 36 | Trigonometric Functions | The printed answer is [1] (19, 7, 25), but the printed solution ends with \(\alpha : \beta : \gamma = 7 : 19 : 25\), which is option 2 (7, 19, 25). The working checks out, so the printed answer key looks wrong. Kept as printed. |
+| 12 Jan 2019 Shift 2 | Physics | [22](../transcribed/jeemain/2019/2019-01-12-s2-phy/preview.md) | 13 | Mechanical Properties of Fluids | The source gives answer 3 (P against 1/t) with no working. For a bubble whose volume grows at a constant rate, r is proportional to t^(1/3) and P = P0 + 4T/r, so P is linear in 1/r, i.e. in t^(-1/3); none of the printed axes (log t, 1/t^3, 1/t, t) is exactly that. The axis labels may be misprinted (option 2 may be meant as 1/t^(1/3)). Answer recorded as printed. |
+| 12 Jan 2019 Shift 2 | Physics | [27](../transcribed/jeemain/2019/2019-01-12-s2-phy/preview.md) | 16 | Ray Optics and Optical Instruments | The answer (image disappears) agrees with the conclusion, but the printed working is garbled and inconsistent: it uses mu = 4/3 for the lens in air and 3/2 in water (the refractive indices of glass and water look swapped), gives f' = 4R, then 4.2f/3 and 8f/3, and an unreadable line '3.2 1/7.2'. Typed as printed, leaving out the unreadable line. |
+| 12 Jan 2019 Shift 2 | Chemistry | [11](../transcribed/jeemain/2019/2019-01-12-s2-che/preview.md) | 23 | Thermodynamics | Equation (ii) is misprinted in the question: it shows the product as CO2, but it should be CO (the solution says so). With the printed data no option is correct. The answer key (option 2, x = y + z) is for the corrected equation. The printed solution ends with the incomplete sentence 'Therefore, this question should be' (probably 'bonus' or 'dropped'). |
 
-## DROPPED (1)
+## DROPPED (2)
 
 Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
 
 | Paper | Subject | Q | PDF page | Chapter | Note |
 |---|---|---|---|---|---|
 | 10 Jan 2019 Shift 1 | Chemistry | [13](../transcribed/jeemain/2019/2019-01-10-s1-che/preview.md) | 20 | Amines | The source marks this question as dropped (no answer key). Its solution works to option (4), the ring-expanded alcohol, which is stored as the answer. |
+| 12 Jan 2019 Shift 1 | Chemistry | [10](../transcribed/jeemain/2019/2019-01-12-s1-che/preview.md) | 23 | Some Basic Concepts of Chemistry | The source marks this question as dropped ([DROP], no answer key). Its solution works to 4 g, which is not among the options, so no answer is stored. |
 
-## BONUS (39)
+## BONUS (41)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -430,3 +434,5 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 11 Jan 2019 Shift 1 | Physics | [24](../transcribed/jeemain/2019/2019-01-11-s1-phy/preview.md) | 11 | Work, Energy and Power | The source marks the answer as Bonus; its solution gets x = 2 cm, which matches none of the options. Recorded as BONUS with all four options accepted. |
 | 11 Jan 2019 Shift 2 | Physics | [1](../transcribed/jeemain/2019/2019-01-11-s2-phy/preview.md) | 1 | Moving Charges and Magnetism | The source gives the answer as Bonus: the entry point is not given in the question, and with the assumed entry point (0, d) the acceleration works out to qvB/m (-(sqrt3/2) i - (1/2) j), which is not among the options. The option 1 stored as the answer is a placeholder only. |
 | 11 Jan 2019 Shift 2 | Maths | [14](../transcribed/jeemain/2019/2019-01-11-s2-mat/preview.md) | 30 | Relations and Functions | The source marks the answer as Bonus; its solution finds f not injective with range [0, ∞), which is not the stated codomain (0, ∞), so none of the options is fully right as printed. Recorded as BONUS with all four options accepted. |
+| 12 Jan 2019 Shift 2 | Physics | [13](../transcribed/jeemain/2019/2019-01-12-s2-phy/preview.md) | 9 | Dual Nature of Radiation and Matter | The source marks the answer as Bonus ('Question is not correct'): a lower frequency cannot give a larger stopping potential. Recorded as BONUS with all four options accepted. |
+| 12 Jan 2019 Shift 2 | Physics | [26](../transcribed/jeemain/2019/2019-01-12-s2-phy/preview.md) | 15 | Alternating Current | The source marks the answer as Bonus and says the data is not correct (R2 should be 20 kilo-ohm); even then its working does not give one of the printed angles. Recorded as BONUS with all four options accepted. The two phasor sketches in the working are not reproduced. |
