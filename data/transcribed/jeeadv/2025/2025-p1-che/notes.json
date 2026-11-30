@@ -1,0 +1,23 @@
+{
+ "notes": {
+  "jeeadv-2025-p1-che-q11": "The official key accepts either sign, -29.95 to -29.8 or 29.8 to 29.95. Stored as the magnitude 29.875 with tolerance 0.075; the grader cannot accept the negative range, so check how a negative entry should be handled."
+ },
+ "pages": {
+  "jeeadv-2025-p1-che-q1": 4,
+  "jeeadv-2025-p1-che-q2": 4,
+  "jeeadv-2025-p1-che-q3": 4,
+  "jeeadv-2025-p1-che-q4": 4,
+  "jeeadv-2025-p1-che-q5": 6,
+  "jeeadv-2025-p1-che-q6": 6,
+  "jeeadv-2025-p1-che-q7": 6,
+  "jeeadv-2025-p1-che-q8": 7,
+  "jeeadv-2025-p1-che-q9": 7,
+  "jeeadv-2025-p1-che-q10": 8,
+  "jeeadv-2025-p1-che-q11": 8,
+  "jeeadv-2025-p1-che-q12": 8,
+  "jeeadv-2025-p1-che-q13": 8,
+  "jeeadv-2025-p1-che-q14": 10,
+  "jeeadv-2025-p1-che-q15": 10,
+  "jeeadv-2025-p1-che-q16": 12
+ }
+}
