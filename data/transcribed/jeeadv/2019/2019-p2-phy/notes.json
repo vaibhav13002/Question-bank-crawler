@@ -1,0 +1,25 @@
+{
+ "notes": {
+  "jeeadv-2019-p2-phy-q14": "Resonance's answer: 0.69, and its solution (a reading error of 0.25 cm in each position) gives 0.69. The official key accepts 1.35 to 1.45, shown here as 1.40 with tolerance 0.05. The printed solution therefore does not reach the official answer (the official value takes the error as one full division, 0.5 cm, per reading): replace or drop the solution."
+ },
+ "pages": {
+  "jeeadv-2019-p2-phy-q1": 1,
+  "jeeadv-2019-p2-phy-q2": 2,
+  "jeeadv-2019-p2-phy-q3": 3,
+  "jeeadv-2019-p2-phy-q4": 4,
+  "jeeadv-2019-p2-phy-q5": 4,
+  "jeeadv-2019-p2-phy-q6": 5,
+  "jeeadv-2019-p2-phy-q7": 6,
+  "jeeadv-2019-p2-phy-q8": 6,
+  "jeeadv-2019-p2-phy-q9": 7,
+  "jeeadv-2019-p2-phy-q10": 8,
+  "jeeadv-2019-p2-phy-q11": 8,
+  "jeeadv-2019-p2-phy-q12": 9,
+  "jeeadv-2019-p2-phy-q13": 9,
+  "jeeadv-2019-p2-phy-q14": 9,
+  "jeeadv-2019-p2-phy-q15": 11,
+  "jeeadv-2019-p2-phy-q16": 11,
+  "jeeadv-2019-p2-phy-q17": 13,
+  "jeeadv-2019-p2-phy-q18": 13
+ }
+}
