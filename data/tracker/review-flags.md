@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-458 flagged: 406 NEEDS_REVIEW, 3 DROPPED, 49 BONUS
+464 flagged: 410 NEEDS_REVIEW, 3 DROPPED, 51 BONUS
 
-## NEEDS_REVIEW (406)
+## NEEDS_REVIEW (410)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -418,6 +418,10 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 15 Apr 2018 Shift 2 | Physics | [26](../transcribed/jeemain/2018/2018-04-15-s2-phy/preview.md) | 5 | System of Particles and Rotational Motion | The source prints no solution. Working it out (I = 5mL^2/6 about O, angular momentum m v L if the two impulses oppose) gives 6v/5L (option B) rather than the keyed A, v/6L; the key is doubtful. |
 | 15 Apr 2018 Shift 2 | Physics | [29](../transcribed/jeemain/2018/2018-04-15-s2-phy/preview.md) | 5 | Atoms | The printed solution computes the muon radius as r/100 and then says (A) is correct, although (a) states 200 times smaller; the working for (d) is not shown. Keyed answer (4) kept as printed. |
 | 15 Apr 2018 Shift 2 | Chemistry | [34](../transcribed/jeemain/2018/2018-04-15-s2-che/preview.md) | 6 | Thermodynamics | The printed working drops a minus sign: with \(\Delta G^o = +2300\) cal/mol, \(\Delta G^o = -RT\ln K\) gives \(\ln K = -2.3\), i.e. K (the vapour pressure) = 0.1 atm, option (D). The source's answer key says (3) = 10 atm; kept as printed. |
+| 16 Apr 2018 Shift 1 | Physics | [14](../transcribed/jeemain/2018/2018-04-16-s1-phy/preview.md) | 3 | Units and Measurement | The question's A has \(\sqrt{S}\) in the denominator, so S's error should count with weight 1/2 (giving 5.75 %), but the source's solution uses weight 1 for S and gets 6.5 %, its keyed answer. |
+| 16 Apr 2018 Shift 1 | Physics | [27](../transcribed/jeemain/2018/2018-04-16-s1-phy/preview.md) | 4 | Ray Optics and Optical Instruments | The source's solution finds that the emergent ray is perpendicular to the second face and says it makes 90 degrees with the face, but its answer key gives option (3), 0 degrees (the angle of emergence). The printed key is kept; the intended answer may be option (2), 90 degrees. |
+|  | Chemistry | [41](../transcribed/jeemain/2017/2017-offline-che/preview.md) | 21 | The s-Block Elements | Career Point gives option 3 as the answer but its own solution says it is only the best possible option and the question should be bonus. |
+|  | Physics | [28](../transcribed/jeemain/2016/2016-offline-phy/preview.md) | 18 | Ray Optics and Optical Instruments | The printed answer is option 1 (1.5), but the solution ends with mu < 1.44, which contradicts it (and no option below 1.44 is given). Key kept as printed. |
 
 ## DROPPED (3)
 
@@ -429,7 +433,7 @@ Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
 | 12 Jan 2019 Shift 1 | Chemistry | [10](../transcribed/jeemain/2019/2019-01-12-s1-che/preview.md) | 23 | Some Basic Concepts of Chemistry | The source marks this question as dropped ([DROP], no answer key). Its solution works to 4 g, which is not among the options, so no answer is stored. |
 | 10 Apr 2019 Shift 1 | Physics | [3](../transcribed/jeemain/2019/2019-04-10-s1-phy/preview.md) | 2 | Moving Charges and Magnetism | The source marks this question as dropped by NTA (the data give a negative galvanometer resistance). It has no valid answer; option A is a placeholder. |
 
-## BONUS (49)
+## BONUS (51)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -484,3 +488,5 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 9 Apr 2019 Shift 1 | Physics | [15](../transcribed/jeemain/2019/2019-04-09-s1-phy/preview.md) | 6 | Wave Optics | The source marks the answer as Bonus. Its solution gets t = nλ/(μ−1), which matches none of the options (NTA gave nDλ/(a(μ−1))). Recorded as BONUS with all four options accepted. |
 | 10 Apr 2019 Shift 2 | Physics | [24](../transcribed/jeemain/2019/2019-04-10-s2-phy/preview.md) | 10 | Mechanical Properties of Solids | The source marks the answer as Bonus; its solution gets 8e6 N/m^2, which matches none of the options. Recorded as BONUS with all four options accepted. |
 | 12 Apr 2019 Shift 2 | Physics | [22](../transcribed/jeemain/2019/2019-04-12-s2-phy/preview.md) | 13 | Kinetic Theory | The source marks the answer as Bonus. Its note says the integral cannot be solved so full marks should be given. Recorded as BONUS with all four options accepted. (Substituting u = alpha r^4 gives N proportional to n_0 alpha^(-3/4), which is option (1).) |
+|  | Chemistry | [31](../transcribed/jeemain/2016/2016-offline-che/preview.md) | 20 | Some Basic Concepts of Chemistry | Career Point's answer is Bonus: with 330 mL the working gives \(\mathrm{C_2H_{12}}\), which is not an option. Career Point says a printing error is likely (345 mL instead of 330 mL), which would give \(\mathrm{C_3H_8}\) (option B). |
+|  | Maths | [67](../transcribed/jeemain/2016/2016-offline-mat/preview.md) | 37 | Binomial Theorem | Career Point's answer is Bonus: with a single variable the number of terms is \(2n + 1 = 28\), which gives no integer n. Treating it as a multinomial gives n = 6 and sum of coefficients 729 (option D), but the source says this is conceptually wrong. All options are entered as accepted only because an answer is required. |

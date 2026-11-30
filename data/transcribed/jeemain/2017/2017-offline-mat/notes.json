@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2017-offline-mat-q68": "Printed working has 10ab where 90ab is meant in the second line (450a^2 + 18b^2 + 50c^2 - 150ac - 90ab - 30bc = 0); typed as 90ab. Answer unaffected.",
+  "jeemain-2017-offline-mat-q84": "Printed working writes the cross product as \"|a x b| = 2i - 2j + k\" (modulus bars on a vector); typed here without the bars."
+ },
+ "pages": {
+  "jeemain-2017-offline-mat-q61": 29,
+  "jeemain-2017-offline-mat-q62": 29,
+  "jeemain-2017-offline-mat-q63": 30,
+  "jeemain-2017-offline-mat-q64": 31,
+  "jeemain-2017-offline-mat-q65": 31,
+  "jeemain-2017-offline-mat-q66": 32,
+  "jeemain-2017-offline-mat-q67": 32,
+  "jeemain-2017-offline-mat-q68": 33,
+  "jeemain-2017-offline-mat-q69": 33,
+  "jeemain-2017-offline-mat-q70": 34,
+  "jeemain-2017-offline-mat-q71": 35,
+  "jeemain-2017-offline-mat-q72": 35,
+  "jeemain-2017-offline-mat-q73": 36,
+  "jeemain-2017-offline-mat-q74": 37,
+  "jeemain-2017-offline-mat-q75": 37,
+  "jeemain-2017-offline-mat-q76": 38,
+  "jeemain-2017-offline-mat-q77": 38,
+  "jeemain-2017-offline-mat-q78": 39,
+  "jeemain-2017-offline-mat-q79": 40,
+  "jeemain-2017-offline-mat-q80": 41,
+  "jeemain-2017-offline-mat-q81": 42,
+  "jeemain-2017-offline-mat-q82": 43,
+  "jeemain-2017-offline-mat-q83": 44,
+  "jeemain-2017-offline-mat-q84": 44,
+  "jeemain-2017-offline-mat-q85": 45,
+  "jeemain-2017-offline-mat-q86": 46,
+  "jeemain-2017-offline-mat-q87": 46,
+  "jeemain-2017-offline-mat-q88": 47,
+  "jeemain-2017-offline-mat-q89": 47,
+  "jeemain-2017-offline-mat-q90": 48
+ }
+}

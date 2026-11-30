@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2016-offline-mat-q67": "Career Point's answer is Bonus: with a single variable the number of terms is \\(2n + 1 = 28\\), which gives no integer n. Treating it as a multinomial gives n = 6 and sum of coefficients 729 (option D), but the source says this is conceptually wrong. All options are entered as accepted only because an answer is required.",
+  "jeemain-2016-offline-mat-q79": "The printed working writes \\((h + 4)^2\\) for the distance squared from \\(C_1(4, 4)\\); it should be \\((h - 4)^2\\). The final locus is unaffected.",
+  "jeemain-2016-offline-mat-q81": "The printed working has typos: the distance is written as \\(D = \\sqrt{4 + 4 + (4t + 6)^2}\\) (it should be \\(\\sqrt{4t^4 + (4t + 6)^2}\\)), the derivative is garbled, and the last line reads \\(x^2 + y^2 - 4x + 8y + 12 = 10\\) instead of \\(= 0\\). The answer (option 1) is unaffected; the corrected forms are typed here."
+ },
+ "pages": {
+  "jeemain-2016-offline-mat-q61": 33,
+  "jeemain-2016-offline-mat-q62": 33,
+  "jeemain-2016-offline-mat-q63": 34,
+  "jeemain-2016-offline-mat-q64": 35,
+  "jeemain-2016-offline-mat-q65": 35,
+  "jeemain-2016-offline-mat-q66": 36,
+  "jeemain-2016-offline-mat-q67": 37,
+  "jeemain-2016-offline-mat-q68": 38,
+  "jeemain-2016-offline-mat-q69": 38,
+  "jeemain-2016-offline-mat-q70": 39,
+  "jeemain-2016-offline-mat-q71": 39,
+  "jeemain-2016-offline-mat-q72": 40,
+  "jeemain-2016-offline-mat-q73": 41,
+  "jeemain-2016-offline-mat-q74": 41,
+  "jeemain-2016-offline-mat-q75": 42,
+  "jeemain-2016-offline-mat-q76": 43,
+  "jeemain-2016-offline-mat-q77": 44,
+  "jeemain-2016-offline-mat-q78": 45,
+  "jeemain-2016-offline-mat-q79": 46,
+  "jeemain-2016-offline-mat-q80": 47,
+  "jeemain-2016-offline-mat-q81": 47,
+  "jeemain-2016-offline-mat-q82": 48,
+  "jeemain-2016-offline-mat-q83": 49,
+  "jeemain-2016-offline-mat-q84": 49,
+  "jeemain-2016-offline-mat-q85": 50,
+  "jeemain-2016-offline-mat-q86": 51,
+  "jeemain-2016-offline-mat-q87": 51,
+  "jeemain-2016-offline-mat-q88": 52,
+  "jeemain-2016-offline-mat-q89": 53,
+  "jeemain-2016-offline-mat-q90": 54
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notes": {
+  "jeemain-2016-offline-phy-q2": "The source's answer is [2, 4]: both options 2 and 4 are false as printed, so both are accepted. The solution writes mg instead of mv in one line.",
+  "jeemain-2016-offline-phy-q3": "The solution's last step writes W_f2 = +mgh/2 (it should be negative); the answer is unaffected.",
+  "jeemain-2016-offline-phy-q4": "The printed working has slips (20% written as 2/100, and 9800 instead of 98000); correctly 98000/(0.2 x 3.8e7) = 12.89e-3 kg, matching the answer.",
+  "jeemain-2016-offline-phy-q10": "The solution writes (4A/3)^2 where it should be (2A/3)^2 (the same as the 4A^2/9 on the next line); the answer is unaffected.",
+  "jeemain-2016-offline-phy-q28": "The printed answer is option 1 (1.5), but the solution ends with mu < 1.44, which contradicts it (and no option below 1.44 is given). Key kept as printed.",
+  "jeemain-2016-offline-phy-q30": "The source's answer is [2, 4]: options 2 and 4 are both incorrect relationships, so both are accepted."
+ },
+ "pages": {
+  "jeemain-2016-offline-phy-q1": 1,
+  "jeemain-2016-offline-phy-q2": 2,
+  "jeemain-2016-offline-phy-q3": 3,
+  "jeemain-2016-offline-phy-q4": 3,
+  "jeemain-2016-offline-phy-q5": 4,
+  "jeemain-2016-offline-phy-q6": 5,
+  "jeemain-2016-offline-phy-q7": 5,
+  "jeemain-2016-offline-phy-q8": 5,
+  "jeemain-2016-offline-phy-q9": 6,
+  "jeemain-2016-offline-phy-q10": 8,
+  "jeemain-2016-offline-phy-q11": 8,
+  "jeemain-2016-offline-phy-q12": 9,
+  "jeemain-2016-offline-phy-q13": 10,
+  "jeemain-2016-offline-phy-q14": 11,
+  "jeemain-2016-offline-phy-q15": 11,
+  "jeemain-2016-offline-phy-q16": 12,
+  "jeemain-2016-offline-phy-q17": 12,
+  "jeemain-2016-offline-phy-q18": 13,
+  "jeemain-2016-offline-phy-q19": 13,
+  "jeemain-2016-offline-phy-q20": 14,
+  "jeemain-2016-offline-phy-q21": 14,
+  "jeemain-2016-offline-phy-q22": 15,
+  "jeemain-2016-offline-phy-q23": 16,
+  "jeemain-2016-offline-phy-q24": 16,
+  "jeemain-2016-offline-phy-q25": 16,
+  "jeemain-2016-offline-phy-q26": 17,
+  "jeemain-2016-offline-phy-q27": 17,
+  "jeemain-2016-offline-phy-q28": 18,
+  "jeemain-2016-offline-phy-q29": 19,
+  "jeemain-2016-offline-phy-q30": 19
+ }
+}
