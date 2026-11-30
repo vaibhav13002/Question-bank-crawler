@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2014-offline-mat-q32": "The printed working writes \\(\\ln|\\ldots| = e^{t/2}\\) where it should be \\(\\frac{t}{2}\\) (exponentiating gives \\(e^{t/2}\\)); the answer is unaffected.",
+  "jeemain-2014-offline-mat-q33": "The taxonomy has no Mathematical Reasoning chapter; filed under Sets.",
+  "jeemain-2014-offline-mat-q40": "The question says the equation has no integral solution, while the working takes the equation to have a solution in (0, 1) (non-integral); the answer key (option 2) agrees with the working."
+ },
+ "pages": {
+  "jeemain-2014-offline-mat-q31": 12,
+  "jeemain-2014-offline-mat-q32": 12,
+  "jeemain-2014-offline-mat-q33": 13,
+  "jeemain-2014-offline-mat-q34": 13,
+  "jeemain-2014-offline-mat-q35": 13,
+  "jeemain-2014-offline-mat-q36": 14,
+  "jeemain-2014-offline-mat-q37": 14,
+  "jeemain-2014-offline-mat-q38": 15,
+  "jeemain-2014-offline-mat-q39": 15,
+  "jeemain-2014-offline-mat-q40": 15,
+  "jeemain-2014-offline-mat-q41": 16,
+  "jeemain-2014-offline-mat-q42": 16,
+  "jeemain-2014-offline-mat-q43": 17,
+  "jeemain-2014-offline-mat-q44": 17,
+  "jeemain-2014-offline-mat-q45": 17,
+  "jeemain-2014-offline-mat-q46": 18,
+  "jeemain-2014-offline-mat-q47": 18,
+  "jeemain-2014-offline-mat-q48": 19,
+  "jeemain-2014-offline-mat-q49": 19,
+  "jeemain-2014-offline-mat-q50": 20,
+  "jeemain-2014-offline-mat-q51": 20,
+  "jeemain-2014-offline-mat-q52": 21,
+  "jeemain-2014-offline-mat-q53": 21,
+  "jeemain-2014-offline-mat-q54": 22,
+  "jeemain-2014-offline-mat-q55": 22,
+  "jeemain-2014-offline-mat-q56": 22,
+  "jeemain-2014-offline-mat-q57": 22,
+  "jeemain-2014-offline-mat-q58": 23,
+  "jeemain-2014-offline-mat-q59": 23,
+  "jeemain-2014-offline-mat-q60": 24
+ }
+}

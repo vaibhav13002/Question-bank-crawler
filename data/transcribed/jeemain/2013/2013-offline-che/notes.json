@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2013-offline-che-q65": "The question prints the product as CH3CH2CH2 (amine group missing); the solution shows the product CH3CH2NH2.",
+  "jeemain-2013-offline-che-q82": "The printed answer is [3] (III > II > I), but the printed solution gives III > I > II, which is option (2). Answer kept as printed.",
+  "jeemain-2013-offline-che-q88": "The source gives the answer as 'No option correct': all four statements are true, so the question has no correct option."
+ },
+ "pages": {
+  "jeemain-2013-offline-che-q61": 32,
+  "jeemain-2013-offline-che-q62": 32,
+  "jeemain-2013-offline-che-q63": 32,
+  "jeemain-2013-offline-che-q64": 32,
+  "jeemain-2013-offline-che-q65": 33,
+  "jeemain-2013-offline-che-q66": 33,
+  "jeemain-2013-offline-che-q67": 33,
+  "jeemain-2013-offline-che-q68": 34,
+  "jeemain-2013-offline-che-q69": 34,
+  "jeemain-2013-offline-che-q70": 34,
+  "jeemain-2013-offline-che-q71": 34,
+  "jeemain-2013-offline-che-q72": 34,
+  "jeemain-2013-offline-che-q73": 35,
+  "jeemain-2013-offline-che-q74": 35,
+  "jeemain-2013-offline-che-q75": 35,
+  "jeemain-2013-offline-che-q76": 36,
+  "jeemain-2013-offline-che-q77": 36,
+  "jeemain-2013-offline-che-q78": 36,
+  "jeemain-2013-offline-che-q79": 37,
+  "jeemain-2013-offline-che-q80": 37,
+  "jeemain-2013-offline-che-q81": 37,
+  "jeemain-2013-offline-che-q82": 38,
+  "jeemain-2013-offline-che-q83": 38,
+  "jeemain-2013-offline-che-q84": 38,
+  "jeemain-2013-offline-che-q85": 39,
+  "jeemain-2013-offline-che-q86": 39,
+  "jeemain-2013-offline-che-q87": 39,
+  "jeemain-2013-offline-che-q88": 40,
+  "jeemain-2013-offline-che-q89": 40,
+  "jeemain-2013-offline-che-q90": 40
+ }
+}

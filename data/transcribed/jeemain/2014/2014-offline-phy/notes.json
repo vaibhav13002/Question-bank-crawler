@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2014-offline-phy-q67": "The source gives the answer as option 1 for the English medium and option 2 for the Hindi medium (a Hindi-medium note explains the different wording); the English-medium key is used.",
+  "jeemain-2014-offline-phy-q73": "The options give the unit joule; the source notes the unit should be volt (answer -80 V = option 2).",
+  "jeemain-2014-offline-phy-q77": "The source's working has 4 × 1250 × 0.85 / (340 × 100) = 12.5; the 100 in the denominator is a misprint (it should read 4 × 1250 × 0.85 / 340 = 12.5), the answer 6 is unaffected.",
+  "jeemain-2014-offline-phy-q85": "Bonus: the working gives r = R^2 √(2ρ_w g / 3T), which is none of the four options."
+ },
+ "pages": {
+  "jeemain-2014-offline-phy-q61": 25,
+  "jeemain-2014-offline-phy-q62": 25,
+  "jeemain-2014-offline-phy-q63": 25,
+  "jeemain-2014-offline-phy-q64": 26,
+  "jeemain-2014-offline-phy-q65": 27,
+  "jeemain-2014-offline-phy-q66": 27,
+  "jeemain-2014-offline-phy-q67": 28,
+  "jeemain-2014-offline-phy-q68": 29,
+  "jeemain-2014-offline-phy-q69": 29,
+  "jeemain-2014-offline-phy-q70": 29,
+  "jeemain-2014-offline-phy-q71": 30,
+  "jeemain-2014-offline-phy-q72": 31,
+  "jeemain-2014-offline-phy-q73": 31,
+  "jeemain-2014-offline-phy-q74": 31,
+  "jeemain-2014-offline-phy-q75": 32,
+  "jeemain-2014-offline-phy-q76": 32,
+  "jeemain-2014-offline-phy-q77": 33,
+  "jeemain-2014-offline-phy-q78": 33,
+  "jeemain-2014-offline-phy-q79": 34,
+  "jeemain-2014-offline-phy-q80": 35,
+  "jeemain-2014-offline-phy-q81": 35,
+  "jeemain-2014-offline-phy-q82": 36,
+  "jeemain-2014-offline-phy-q83": 36,
+  "jeemain-2014-offline-phy-q84": 37,
+  "jeemain-2014-offline-phy-q85": 37,
+  "jeemain-2014-offline-phy-q86": 38,
+  "jeemain-2014-offline-phy-q87": 38,
+  "jeemain-2014-offline-phy-q88": 39,
+  "jeemain-2014-offline-phy-q89": 39,
+  "jeemain-2014-offline-phy-q90": 40
+ }
+}

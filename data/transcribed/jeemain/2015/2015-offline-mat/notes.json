@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2015-offline-mat-q77": "The source marks the answer with an asterisk and says the condition x >= 1 is wrong (the equation is divided by x log x, so x cannot be 1), so the question is logically flawed; kept as printed (answer 3).",
+  "jeemain-2015-offline-mat-q86": "The source marks the answer with an asterisk and calls the question conceptually flawed (identical balls and boxes, but the answer treats them as different and fixes one particular box); kept as printed (answer option 1).",
+  "jeemain-2015-offline-mat-q90": "The taxonomy has no Mathematical Reasoning chapter, so this question is filed under Sets."
+ },
+ "pages": {
+  "jeemain-2015-offline-mat-q61": 26,
+  "jeemain-2015-offline-mat-q62": 26,
+  "jeemain-2015-offline-mat-q63": 26,
+  "jeemain-2015-offline-mat-q64": 27,
+  "jeemain-2015-offline-mat-q65": 27,
+  "jeemain-2015-offline-mat-q66": 28,
+  "jeemain-2015-offline-mat-q67": 28,
+  "jeemain-2015-offline-mat-q68": 28,
+  "jeemain-2015-offline-mat-q69": 29,
+  "jeemain-2015-offline-mat-q70": 29,
+  "jeemain-2015-offline-mat-q71": 29,
+  "jeemain-2015-offline-mat-q72": 30,
+  "jeemain-2015-offline-mat-q73": 30,
+  "jeemain-2015-offline-mat-q74": 31,
+  "jeemain-2015-offline-mat-q75": 31,
+  "jeemain-2015-offline-mat-q76": 31,
+  "jeemain-2015-offline-mat-q77": 32,
+  "jeemain-2015-offline-mat-q78": 33,
+  "jeemain-2015-offline-mat-q79": 33,
+  "jeemain-2015-offline-mat-q80": 33,
+  "jeemain-2015-offline-mat-q81": 34,
+  "jeemain-2015-offline-mat-q82": 35,
+  "jeemain-2015-offline-mat-q83": 35,
+  "jeemain-2015-offline-mat-q84": 35,
+  "jeemain-2015-offline-mat-q85": 36,
+  "jeemain-2015-offline-mat-q86": 36,
+  "jeemain-2015-offline-mat-q87": 37,
+  "jeemain-2015-offline-mat-q88": 37,
+  "jeemain-2015-offline-mat-q89": 38,
+  "jeemain-2015-offline-mat-q90": 38
+ }
+}

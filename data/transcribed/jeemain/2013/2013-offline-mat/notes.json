@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2013-offline-mat-q45": "The question is on mathematical logic; the taxonomy has no separate chapter for it, so it is filed under Sets. The two truth tables of the solution are typed as rows of T/F values in the printed column order.",
+  "jeemain-2013-offline-mat-q57": "The working derives \\(m^4 + m^2 - 2 = 0\\) for the common tangent, which differs from the equation printed in Statement-II; \\(m = \\pm 1\\) satisfies both, so the printed answer (4) is kept."
+ },
+ "pages": {
+  "jeemain-2013-offline-mat-q31": 17,
+  "jeemain-2013-offline-mat-q32": 17,
+  "jeemain-2013-offline-mat-q33": 17,
+  "jeemain-2013-offline-mat-q34": 18,
+  "jeemain-2013-offline-mat-q35": 18,
+  "jeemain-2013-offline-mat-q36": 19,
+  "jeemain-2013-offline-mat-q37": 19,
+  "jeemain-2013-offline-mat-q38": 20,
+  "jeemain-2013-offline-mat-q39": 20,
+  "jeemain-2013-offline-mat-q40": 21,
+  "jeemain-2013-offline-mat-q41": 21,
+  "jeemain-2013-offline-mat-q42": 22,
+  "jeemain-2013-offline-mat-q43": 22,
+  "jeemain-2013-offline-mat-q44": 23,
+  "jeemain-2013-offline-mat-q45": 23,
+  "jeemain-2013-offline-mat-q46": 24,
+  "jeemain-2013-offline-mat-q47": 24,
+  "jeemain-2013-offline-mat-q48": 25,
+  "jeemain-2013-offline-mat-q49": 25,
+  "jeemain-2013-offline-mat-q50": 26,
+  "jeemain-2013-offline-mat-q51": 26,
+  "jeemain-2013-offline-mat-q52": 27,
+  "jeemain-2013-offline-mat-q53": 27,
+  "jeemain-2013-offline-mat-q54": 28,
+  "jeemain-2013-offline-mat-q55": 28,
+  "jeemain-2013-offline-mat-q56": 29,
+  "jeemain-2013-offline-mat-q57": 29,
+  "jeemain-2013-offline-mat-q58": 30,
+  "jeemain-2013-offline-mat-q59": 30,
+  "jeemain-2013-offline-mat-q60": 31
+ }
+}
