@@ -1,6 +1,6 @@
 # 11 Jan 2019 Shift 2 · Maths
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-11-s2/careerpoint_que_1733380766.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-11-s2/careerpoint_que_1733380766.pdf`
 
 
 ---
@@ -781,18 +781,18 @@ $\Rightarrow x \in (\cot 2, \infty)$
 
 ---
 
-## Q26 · Probability · NEEDS_REVIEW · PDF page 35
+## Q26 · Probability · OK · PDF page 35
 
 A bag contains 30 white balls and 10 red balls. 16 balls are drawn one by one randomly from the bag with replacement. If X be the number of white balls drawn, then $\left(\frac{\text{mean of X}}{\text{standard deviation of X}}\right)$ is equal to :
 
 - **(A)** 4
-- **(B)** $3\sqrt{2}$ ✅
+- **(B)** $3\sqrt{2}$
 - **(C)** $\frac{4\sqrt{3}}{3}$
-- **(D)** $4\sqrt{3}$
+- **(D)** $4\sqrt{3}$ ✅
 
-**Answer:** B
+**Answer:** D
 
-> ⚠️ The printed answer is [2] ($3\sqrt{2}$), but the printed solution works out $\frac{12}{\sqrt{3}} = 4\sqrt{3}$, which is option 4. The solution is correct (mean 12, S.D. $\sqrt{3}$), so the printed answer key looks wrong. Kept as printed.
+> ⚠️ X is binomial with n = 16, p = 3/4: mean 12, standard deviation sqrt(16 × 3/4 × 1/4) = √3, so the ratio is 12/√3 = 4√3, option 4, as the printed working ends; the printed key (option 2) is wrong.
 
 **Solution:**
 
@@ -809,18 +809,18 @@ $\frac{\text{Mean of x}}{\text{(standerd deviation of x)}} = \frac{12}{\sqrt{3}}
 
 ---
 
-## Q27 · Trigonometric Functions · NEEDS_REVIEW · PDF page 36
+## Q27 · Trigonometric Functions · OK · PDF page 36
 
 Given $\frac{b + c}{11} = \frac{c + a}{12} = \frac{a + b}{13}$ for a $\Delta$ABC with usual notation. If $\frac{\cos A}{\alpha} = \frac{\cos B}{\beta} = \frac{\cos C}{\gamma}$, then the ordered triad $(\alpha, \beta, \gamma)$ has a value
 
-- **(A)** $(19, 7, 25)$ ✅
-- **(B)** $(7, 19, 25)$
+- **(A)** $(19, 7, 25)$
+- **(B)** $(7, 19, 25)$ ✅
 - **(C)** $(5, 12, 13)$
 - **(D)** $(3, 4, 5)$
 
-**Answer:** A
+**Answer:** B
 
-> ⚠️ The printed answer is [1] (19, 7, 25), but the printed solution ends with $\alpha : \beta : \gamma = 7 : 19 : 25$, which is option 2 (7, 19, 25). The working checks out, so the printed answer key looks wrong. Kept as printed.
+> ⚠️ a : b : c = 7 : 6 : 5 gives cos A = 1/5 = 7/35, cos B = 19/35, cos C = 5/7 = 25/35, so (α, β, γ) = (7, 19, 25), option 2, as the printed working ends; the printed key (option 1) is wrong.
 
 **Solution:**
 

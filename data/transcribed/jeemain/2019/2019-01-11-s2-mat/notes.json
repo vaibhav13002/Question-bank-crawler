@@ -1,8 +1,8 @@
 {
  "notes": {
   "jeemain-2019-01-11-s2-mat-q14": "The source marks the answer as Bonus; its solution finds f not injective with range [0, ∞), which is not the stated codomain (0, ∞), so none of the options is fully right as printed. Recorded as BONUS with all four options accepted.",
-  "jeemain-2019-01-11-s2-mat-q26": "The printed answer is [2] (\\(3\\sqrt{2}\\)), but the printed solution works out \\(\\frac{12}{\\sqrt{3}} = 4\\sqrt{3}\\), which is option 4. The solution is correct (mean 12, S.D. \\(\\sqrt{3}\\)), so the printed answer key looks wrong. Kept as printed.",
-  "jeemain-2019-01-11-s2-mat-q27": "The printed answer is [1] (19, 7, 25), but the printed solution ends with \\(\\alpha : \\beta : \\gamma = 7 : 19 : 25\\), which is option 2 (7, 19, 25). The working checks out, so the printed answer key looks wrong. Kept as printed."
+  "jeemain-2019-01-11-s2-mat-q26": "X is binomial with n = 16, p = 3/4: mean 12, standard deviation sqrt(16 × 3/4 × 1/4) = √3, so the ratio is 12/√3 = 4√3, option 4, as the printed working ends; the printed key (option 2) is wrong.",
+  "jeemain-2019-01-11-s2-mat-q27": "a : b : c = 7 : 6 : 5 gives cos A = 1/5 = 7/35, cos B = 19/35, cos C = 5/7 = 25/35, so (α, β, γ) = (7, 19, 25), option 2, as the printed working ends; the printed key (option 1) is wrong."
  },
  "pages": {
   "jeemain-2019-01-11-s2-mat-q1": 24,

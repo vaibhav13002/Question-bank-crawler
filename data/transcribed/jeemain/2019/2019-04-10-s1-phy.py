@@ -9,17 +9,17 @@ at(1)
 q(1, "Kinetic Theory",
   p(r"A \(25 \times 10^{-3}\ \text{m}^3\) volume cylinder is filled with 1 mol of \(\mathrm{O_2}\) gas at room temperature (300 K). The molecular diameter of \(\mathrm{O_2}\), and its root mean square speed, are found to be 0.3 nm and 200 m/s, respectively. What is the average collision rate (per second) for an \(\mathrm{O_2}\) molecule ?"),
   opts(r"\(\sim 10^{12}\)", r"\(\sim 10^{10}\)", r"\(\sim 10^{13}\)", r"\(\sim 10^{11}\)"),
-  ["A"],
+  ["B"],
   p(r"collision frequency \(= \frac{v_{av}}{\lambda}\)",
     r"\(v_{av} = \sqrt{\frac{8}{3\pi}}\, v_{rms}\)",
     r"\(v_{av} = \sqrt{\frac{8}{3\pi}} \times 200\)",
     r"\(\lambda = \frac{RT}{\sqrt{2}\pi d^2 NP}\) \(\because P = \frac{RT}{V}\)",
-    r"\(\lambda = \frac{V}{\sqrt{2}\pi d^2} = \frac{25 \times 10^{-3}}{1.4 \times \pi \times 9 \times 10^{-20}}\)",
+    r"\(\lambda = \frac{V}{\sqrt{2}\pi d^2 N_A} = \frac{25 \times 10^{-3}}{1.4 \times \pi \times 9 \times 10^{-20} \times 6 \times 10^{23}} \approx 1 \times 10^{-7}\) m",
     r"put values frequency \(\simeq 0.2 \times 10^{10}\)/sec",
-    r"Answer by NTA is given as \(10^{12}\) per sec."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Career Point (Career Point's own working: about 0.2 x 10^10 per second)",
-  note="The working gives a collision rate of about 0.2 x 10^10 per second, closest to option (2), but the printed answer is option (1), 10^12 per second, which the solution says is NTA's answer. NTA's answer is recorded here.")
+    r"Answer by NTA is given as \(10^{12}\) per sec.",
+    r"The rate is about \(2 \times 10^{9}\) per second, so of the options it is \(\sim 10^{10}\)."),
+  key="Verified on review (NTA answer as quoted by Career Point: option 1)",
+  note="n = N_A/V = 2.4 × 10^25 m^-3, mean free path 1/(√2 π d^2 n) ≈ 1.0 × 10^-7 m and mean speed ≈ 184 m/s, so the collision rate is about 2 × 10^9 per second, nearest option 2 (~10^10); NTA's 10^12 (option 1) is far off. The working's mean-free-path line, which dropped N_A, is corrected.")
 
 q(2, "System of Particles and Rotational Motion",
   p(r"A thin disc of mass M and radius R has mass per unit area \(\sigma(r) = kr^2\) where r is the distance from its centre. Its moment of inertia about an axis going through its centre of mass and perpendicular to its plane is :"),

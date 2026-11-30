@@ -1,10 +1,10 @@
 {
  "notes": {
   "jeemain-2020-01-09-s2-phy-q1": "The PDF gives the answer as [Bonus] (NTA answer key is option 1) and its solution says no option is matching. Option A, NTA's answer, is entered.",
-  "jeemain-2020-01-09-s2-phy-q6": "Career Point's answer is [3] 1.83, but it also quotes the NTA answer key as option (4) 3.67. NTA's answer, option D, is entered. The working gives 1.089, which Career Point calls 'closest to 1.83'.",
-  "jeemain-2020-01-09-s2-phy-q22": "Career Point's answer is [1819], but it also quotes the NTA answer as 1818. NTA's answer, 1818, is entered. The working ends at 1819 K (600 x 16^0.4 is about 1818.9).",
-  "jeemain-2020-01-09-s2-phy-q24": "Career Point's answer is [40.00], but it also quotes the NTA answer as 12.00. NTA's answer, 12, is entered. Career Point's working (total current 10^-2 A times 4 V) gives 40 mW.",
-  "jeemain-2020-01-09-s2-phy-q25": "Career Point's answer is [-48] (its working gives phi_I - phi_II = 0 - 48 = -48), but it also quotes the NTA answer as 48. NTA's answer, 48, is entered."
+  "jeemain-2020-01-09-s2-phy-q6": "With τ = 1/(√2 nπd²v̅) and v̅ ∝ 1/√M, τ ∝ √M/d², so τ_Ar/τ_Xe = √(40/140) × (0.10/0.07)² ≈ 1.09 (and τ_Xe/τ_Ar ≈ 0.92), as Career Point's own working finds; neither is close to any option (2.3, 4.67, 1.83, 3.67), so all options are accepted.",
+  "jeemain-2020-01-09-s2-phy-q22": "T2 = 300 × 16^0.4 = 909.4 K after the adiabatic compression, and doubling the volume at constant pressure doubles T, so T = 1818.9 K, which is 1819 to the nearest integer as in Career Point's working; the tolerance of 1 also accepts NTA's 1818.",
+  "jeemain-2020-01-09-s2-phy-q24": "In the printed circuit the two 200 Ω resistors are in series between the 12 V input and the 8 V output with no load, so I = (12 − 8)/400 = 10 mA flows through the two identical zeners, each holding 4 V; each dissipates 4 × 0.01 = 40 mW, as in Career Point's working. NTA's quoted 12 does not fit this circuit.",
+  "jeemain-2020-01-09-s2-phy-q25": "ABCD is the face z = 2, where E has no z-component, so φ_I = 0; BCGF is the face x = 3 (area 4 m², outward normal +x), so φ_II = 4 × 3 × 4 = 48; φ_I − φ_II = −48, as in Career Point's working, not NTA's quoted 48."
  },
  "pages": {
   "jeemain-2020-01-09-s2-phy-q1": 1,

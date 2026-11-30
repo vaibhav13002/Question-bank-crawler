@@ -43,8 +43,8 @@ q(3, "Electric Charges and Fields",
     r"\(d^3 = \frac{2kq^2\ell}{mg}\)",
     r"\(\Rightarrow d = \left(\frac{2kq^2\ell}{mg}\right)^{1/3}\)",
     r"\(= \left(\frac{2q^2\ell}{4\pi\varepsilon_0 mg}\right)^{1/3} = \left(\frac{q^2\ell}{2\pi\varepsilon_0 mg}\right)^{1/3}\)"),
-  status="NEEDS_REVIEW",
-  note="Options (2) and (4) are printed identically. The answer key gives (2); since (4) is the same expression, both are accepted.")
+  key="Verified on review (printed key: option 2; option 4 is printed identical)",
+  note="Options (2) and (4) are printed as the same expression. Balancing kq^2/x^2 = mg tan(theta) with tan(theta) = x/(2l) gives x = (q^2 l/(2 pi epsilon_0 m g))^(1/3), which is that expression, so both options are accepted.")
 
 q(4, "Motion in a Straight Line",
   p(r"A ball is thrown up with a certain velocity so that it reaches a height 'h'. Find the ratio of the two different times of the ball reaching \(\frac{h}{3}\) in both the directions."),

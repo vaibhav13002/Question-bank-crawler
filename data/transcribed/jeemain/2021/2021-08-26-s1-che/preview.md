@@ -1,6 +1,6 @@
 # 26 Aug 2021 Shift 1 · Chemistry
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-08-26-s1/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-08-26-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -177,7 +177,7 @@ Adsorption of gas on solid surface is exothermic process &amp; entropy is decrea
 
 ---
 
-## Q9 · The Solid State · NEEDS_REVIEW · PDF page 4
+## Q9 · The Solid State · OK · PDF page 4
 
 Given below are two statements :
 
@@ -194,13 +194,13 @@ Choose the most appropriate answer for the statements from the options given bel
 
 **Answer:** B
 
-> ⚠️ The source prints "Ans. (2)" and "NTA ans. is (2), But Reso ans. Is (1)"; its working supports option 1. NTA's answer, option 2, is used.
+> ⚠️ Resonance answered option 1, saying a Frenkel defect is not an interstitial defect; but a Frenkel defect creates a vacancy and an interstitial ion at once, while F-centres come from metal excess defects, so Statement-I is true and Statement-II false (option 2, NTA's key). The solution has been corrected accordingly.
 
 **Solution:**
 
-Frenkel defect is dislocation defect, it is not interstitial defect and it is not responsible for colour of solid.
+In a Frenkel defect an ion (usually the smaller cation) leaves its lattice site and occupies an interstitial site, so it creates a vacancy as well as an interstitial defect (it is also called a dislocation defect). Statement-I is true.
 
-<strong>Note :</strong> NTA ans. is (2), But Reso ans. Is (1).
+Colour due to F-centres arises from metal excess defects (anionic sites occupied by unpaired electrons), not from Frenkel defects. Statement-II is false.
 
 
 ---
@@ -445,7 +445,7 @@ The major product formed in the following reaction is :
 
 ---
 
-## Q21 · The d- and f-Block Elements · NEEDS_REVIEW · PDF page 9
+## Q21 · The d- and f-Block Elements · OK · PDF page 9
 
 The number of 4f electrons in the ground state electronic configuration of $\mathrm{Gd^{2+}}$ is...........
 
@@ -454,13 +454,13 @@ The number of 4f electrons in the ground state electronic configuration of $\mat
 
 **Answer:** 7 (± 0)
 
-> ⚠️ The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 1). The source's answer is 7, but its own working gives the configuration of Gd2+ as [Xe] 4f^8, which would be 8 electrons.
+> ⚠️ The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 1). The printed key is 7, but the source's working wrongly gives Gd2+ as [Xe] 4f^8. Gd is [Xe] 4f7 5d1 6s2 and Gd2+ loses the two 6s electrons, giving [Xe] 4f7 5d1, so 7 is right; the solution has been corrected.
 
 **Solution:**
 
 Gd = [Xe] $4f^7\ 5d^1\ 6s^2$
 
-$\mathrm{Gd^{2+}}$ = [Xe] $4f^8$ [due to orbital contraction]
+$\mathrm{Gd^{2+}}$ = [Xe] $4f^7\ 5d^1$ (the two 6s electrons are lost and the half-filled $4f^7$ is kept), so it has 7 4f electrons.
 
 
 ---
@@ -601,24 +601,22 @@ So reduction potential depends of sublimation, ionization and Hydration energy.
 
 ---
 
-## Q27 · The d- and f-Block Elements · NEEDS_REVIEW · PDF page 11
+## Q27 · The d- and f-Block Elements · OK · PDF page 11
 
 The ratio of number of water molecules in Mohr's salt and potash alum is......... $\times 10^{-1}$. (integer answer)
 
 
 **Answer:** 5 (± 0)
 
-> ⚠️ The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 7). The source prints "Ans. (5)" and "NTA ans. is 5, but Reso ans. is 2.5"; its working gives 2.5 (x 10^-1). NTA's answer, 5, is used.
+> ⚠️ The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 7). Resonance used the doubled formula K2SO4.Al2(SO4)3.24H2O and got 2.5, which is not an integer as the question requires. Per formula unit potash alum is KAl(SO4)2.12H2O, so the ratio is 6/12 = 0.5 = 5 x 10^-1 (NTA's key); the solution has been corrected.
 
 **Solution:**
 
 Mohr's salt = $\mathrm{FeSO_4(NH_4)_2SO_4 \cdot 6H_2O}$
 
-Potashalum = $\mathrm{K_2SO_4 \cdot Al_2(SO_4)_3 \cdot 24H_2O}$
+Potash alum = $\mathrm{KAl(SO_4)_2 \cdot 12H_2O}$ (also written $\mathrm{K_2SO_4 \cdot Al_2(SO_4)_3 \cdot 24H_2O}$, which is two formula units)
 
-So water molecule ratio = $\left(\dfrac{6}{24}\right) = \dfrac{1}{4} = 0.25 = 2.5 \times 10^{-1}$.
-
-<strong>Note :</strong> NTA ans. is 5, but Reso ans. is 2.5.
+So water molecule ratio = $\left(\dfrac{6}{12}\right) = \dfrac{1}{2} = 0.5 = 5 \times 10^{-1}$.
 
 
 ---

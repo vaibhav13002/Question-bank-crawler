@@ -100,7 +100,8 @@ q(9, "Haloalkanes and Haloarenes",
   ["D"],
   p(img(9, 5, (170, 1140, 500, 1252), "1-chloro-2-methylcyclopentane with NaOH in C2H5OH gives the ring product with CH3 and OH drawn as in option 4", level=L)),
   status="NEEDS_REVIEW",
-  note="The source's answer is option 4, an enol-type ring with OH on a double-bond carbon, and its solution draws the same product. Dehydrohalogenation of 1-chloro-2-methylcyclopentane with alcoholic NaOH would give an alkene such as 1-methylcyclopentene (option 3), so the figure or the key looks wrong in the source.")
+  key="Printed key: option 4",
+  note="Please check options 3 and 4 against the original NTA paper. With alcoholic NaOH, 1-chloro-2-methylcyclopentane undergoes dehydrohalogenation, whose Saytzeff product is 1-methylcyclopentene (option 3); the source's option 4 and its solution show an enol (OH on a ring double-bond carbon), which cannot be the product. If the original option 4 is 3-methylcyclopentene, the key 4 would need stereochemistry not shown here; otherwise the answer should be option 3.")
 
 at(6)
 
@@ -159,13 +160,13 @@ q(14, "Redox Reactions",
        r"\(\mathrm{MnO_4^-}\), \(\mathrm{ClO_2^-}\) and \(\mathrm{Mn^{3+}}\)",
        r"\(\mathrm{ClO_4^-}\), \(\mathrm{MnO_4^-}\) and \(\mathrm{ClO_2^-}\)",
        r"\(\mathrm{Cr_2O_7^{2-}}\), \(\mathrm{MnO_4^-}\), \(\mathrm{ClO_2^-}\) and \(\mathrm{Cl_2}\)"),
-  ["B"],
+  ["A", "B", "C", "D"],
   p("Disproportionation reactions are a special type of redox reactions. One of the reactants in a disproportionation reaction always contains <strong>an element that can exist in at least three oxidation states.</strong> The element of reacting species is in intermediate oxidation state and simultaneously gets oxidised and reduced.",
     r"Note: NTA answer is (2), but Reso ans. is (Bonus).",
     r"\(\mathrm{MnO_4^-}\) do not shows disproportionation reaction."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="Resonance prints \"Ans. (2) (Bonus)\" and notes that NTA's answer is (2) while Resonance's own answer is Bonus, because MnO4- does not disproportionate (and it is in option 2).")
+  status="BONUS",
+  key="NTA key: option 2; Resonance: Bonus",
+  note="MnO4- has Mn in its highest oxidation state (+7) and cannot disproportionate, yet it is in every option (as are Cr2O7^2- and ClO4- in some), so no option has all species disproportionating; the question is a bonus.")
 
 at(8)
 
@@ -224,12 +225,12 @@ q(21, "Some Basic Concepts of Chemistry",
   p(r"Sodium oxide reacts with water to produce sodium hydroxide. 200 g of sodium oxide is dissolved in 500 mL of water. Neglecting the change in volume, the concentration of the resulting NaOH solution is _______ \(\times 10^{-1}\) M. (Nearest integer)",
     "[Atomic mass: Na = 23.0, O = 16.0, H = 1.0]"),
   [],
-  {"value": 13, "tolerance": 0},
+  {"value": 129, "tolerance": 0},
   p(r"\(\mathrm{Na_2O + H_2O \rightarrow 2NaOH}\)",
     r"According to reaction \(\dfrac{200}{62}\) mole of \(\mathrm{Na_2O}\) gives \(\dfrac{400}{62}\) mole of NaOH",
-    r"So molarity of NaOH solution is \(= \dfrac{n_{\text{NaOH}}}{V_{ml}} \times 1000 = \dfrac{400}{62} \times \dfrac{1000}{500} = \dfrac{800}{62} = 12.9\ \mathrm{M} \approx 13\ \mathrm{M}\)"),
-  status="NEEDS_REVIEW",
-  note="The question asks for the value in units of 10^-1 M, but the source's working gives 12.9 M, which is 129 x 10^-1 M, and its answer 13 is in M. The source's answer 13 is kept.")
+    r"So molarity of NaOH solution is \(= \dfrac{n_{\text{NaOH}}}{V_{ml}} \times 1000 = \dfrac{400}{62} \times \dfrac{1000}{500} = \dfrac{800}{62} = 12.9\ \mathrm{M} = 129 \times 10^{-1}\ \mathrm{M}\)"),
+  key="Verified on review (printed key: 13, the value in M)",
+  note="The question asks for the answer in units of 10^-1 M. 200/62 mol Na2O gives 400/62 mol NaOH in 0.5 L, 12.9 M = 129 x 10^-1 M, so the answer is 129; the printed 13 is the value in M. The last line of the solution has been corrected.")
 
 q(22, "The Solid State",
   p(r"The empirical formula for a compound with a cubic close packed arrangement of anions and with cations occupying all the octahedral sites is \(\mathrm{A_xB}\). The value of x is _______."),

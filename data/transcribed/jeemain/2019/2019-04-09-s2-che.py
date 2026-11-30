@@ -102,10 +102,10 @@ q(9, HAL,
   p(img(9, 14, (180, 870, 700, 1045),
         "Order of SN1 reactivity: (C) p-methoxybenzyl chloride greater than (D) benzyl chloride greater than (B) ethyl chloride greater than (A) isobutyl chloride, summarised in a box as C > D > B > A"),
     r"Official answer is \(\rightarrow\) 4 (for NTA)",
-    r"Fact \(\rightarrow\) stability of carbocation \(\propto\) Rate of \(\mathrm{S_N^1}\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Career Point (Career Point's own working, C > D > B > A, i.e. (A) < (B) < (D) < (C), matches option 1)",
-  note="The printed answer is option 4, quoted as NTA's official answer, but the working gives C > D > B > A, which is option 1: (A) < (B) < (D) < (C). The solution also says 'rate of SN2' in its last line.")
+    r"Fact \(\rightarrow\) stability of carbocation \(\propto\) Rate of \(\mathrm{S_N1}\)",
+    r"Between the two primary chlorides, (A) ionises faster than (B): its carbocation is better stabilised by the branched alkyl group and ionisation is assisted by a 1,2-hydride shift to the tertiary cation. So C > D > A > B, i.e. (B) \(\lt\) (A) \(\lt\) (D) \(\lt\) (C)."),
+  key="Verified on review (NTA answer as quoted by Career Point: option 4)",
+  note="The benzylic chlorides react fastest, p-methoxybenzyl (C) ahead of benzyl (D). Of the primary chlorides, isobutyl (A) ionises faster than ethyl (B), since its cation is better stabilised and can shift to a tertiary cation, so the order is (B) < (A) < (D) < (C), option 4 (NTA's key). The printed working's boxed C > D > B > A has A and B swapped (corrected in a text line), and its 'SN2' is corrected to SN1.")
 
 q(10, BOND,
   p("HF has highest boiling point among hydrogen halides, because it has :"),
@@ -255,15 +255,16 @@ q(23, "Thermodynamics",
   p("Work done on system = +10 kJ", "Heat escaped = –2 kJ", r"\(\Delta U = q + w\)", r"\(= 10 - 2 = 8\) kJ."))
 
 q(24, "States of Matter",
-  p(r"At a given temperature T, gases Ne, Ar, Xe and Kr are found to deviate from ideal gas behaviour. Their equation of state is given as \(P = \dfrac{RT}{V - b}\) at T."),
+  p(r"At a given temperature T, gases Ne, Ar, Xe and Kr are found to deviate from ideal gas behaviour. Their equation of state is given as \(P = \dfrac{RT}{V - b}\) at T. Here, b is the van der Waals constant. Which gas will exhibit steepest increase in the plot of Z (compression factor) vs P ?"),
   opts("Kr", "Ar", "Xe", "Ne"),
   ["C"],
   p(r"\(P = \dfrac{RT}{(V - b)}\)", r"\(P(V - b) = RT\)",
     r"\(\left(P + \dfrac{a}{V^2}\right)(V - b) = RT\)", "At high pressure.",
     r"\(P(V - b) = RT\)", r"\(PV - Pb = RT\)", r"\(\dfrac{PV}{RT} - \dfrac{Pb}{RT} = 1\)",
-    r"\(Z = 1 + \dfrac{Pb}{RT}\)", r"\(Z \gt 1,\ Z \propto b\)"),
-  status="NEEDS_REVIEW",
-  note="The question as printed ends 'at T.' and the four gases follow with no question sentence (the source is memory based). The working (Z = 1 + Pb/RT, Z proportional to b, Xe has the largest b) suggests it asked which gas has the highest compressibility factor, but that is not printed.")
+    r"\(Z = 1 + \dfrac{Pb}{RT}\)", r"\(Z \gt 1,\ Z \propto b\)",
+    "The slope of Z against P is b/RT, largest for Xe, which has the largest b."),
+  key="Verified on review (printed key: option 3)",
+  note="The source omits the question sentence after 'at T.'; restored from the paper as 'Here, b is the van der Waals constant. Which gas will exhibit steepest increase in the plot of Z (compression factor) vs P ?', which the working answers. Z = 1 + Pb/RT, so the slope is b/RT, greatest for Xe (largest atoms, largest b): option 3.")
 
 at(19)
 

@@ -1,8 +1,8 @@
 {
  "notes": {
-  "jeemain-2020-01-07-s1-che-q1": "The printed key is option 2, but the printed working gives the order (B) > (A) > (C), which leads to option 3 for increasing pKb.",
-  "jeemain-2020-01-07-s1-che-q10": "The printed key is option 1 (exchange only cations), but synthetic resins exchange both cations and anions (option 3), so the key looks doubtful.",
-  "jeemain-2020-01-07-s1-che-q12": "The printed key is option 3 (a seven-carbon chain with a C=C double bond), but the printed working ends in the alkyne acid CH3CH2C≡CCH2CH2COOH; no option shows that exactly, so key and working disagree."
+  "jeemain-2020-01-07-s1-che-q1": "The printed key is option 2, but its own working gives basic strength (B) > (A) > (C): amidines are stronger bases than amines because the protonated form is resonance-stabilised, and the alkylated cyclic amidine (B) is strongest. Increasing pKb is then (B) < (A) < (C), option 3.",
+  "jeemain-2020-01-07-s1-che-q10": "The printed key is option 1, but synthetic resins exchange both cations (Ca2+, Mg2+) and anions (Cl-, SO4^2-), which makes the method more efficient than zeolite (cations only), option 3.",
+  "jeemain-2020-01-07-s1-che-q12": "The printed key is option 3 (hept-4-enoic acid), but none of the reagents reduces the C≡C bond: NaBH4 gives hex-3-yn-1-ol, PBr3 the bromide, Mg the Grignard and CO2/H3O+ hept-4-ynoic acid, CH3CH2C≡CCH2CH2COOH, which is option 2 and where the printed working ends."
  },
  "pages": {
   "jeemain-2020-01-07-s1-che-q1": 15,

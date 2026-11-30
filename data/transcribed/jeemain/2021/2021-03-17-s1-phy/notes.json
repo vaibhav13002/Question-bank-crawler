@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeemain-2021-03-17-s1-phy-q3": "Resonance's answer is option (2), but its own working gives n = 625 x 10^25, which is option (1). Option (4) is printed without a coefficient (\"x 10^23\").",
-  "jeemain-2021-03-17-s1-phy-q8": "Resonance's answer is option (2) 1.03, but its own working gives 1.067, which matches none of the options exactly.",
+  "jeemain-2021-03-17-s1-phy-q3": "Resonance's key is option 2, but n = I/(eAv_d) = 10/(1.6 x 10^-19 x 5 x 10^-6 x 2 x 10^-3) = 6.25 x 10^27 = 625 x 10^25, option 1, as its own working shows. Option 4 is printed without a coefficient in the source.",
+  "jeemain-2021-03-17-s1-phy-q8": "The printed working counted each vibrational mode once (f = 30, gamma = 1.067, no option). Each vibrational mode contributes 2 to f, so f = 3 + 3 + 48 = 54 and gamma = 1 + 2/54 = 1.037, option 2; the working was corrected.",
   "jeemain-2021-03-17-s1-phy-q10": "The working has typos (t^{2+} r^2 for -t^2 + r^2, and 0.31 for 0.3), which do not change the answer.",
   "jeemain-2021-03-17-s1-phy-q13": "The working labels the base vertices Q (origin) and R, while the question calls them O and Q.",
   "jeemain-2021-03-17-s1-phy-q21": "Printed as question 1 of the numerical-value section (which restarts at 1); numbered 21 here so it does not clash with single-choice Q1.",

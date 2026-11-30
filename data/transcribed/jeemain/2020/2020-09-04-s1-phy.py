@@ -286,7 +286,7 @@ q(22, "Ray Optics and Optical Instruments",
     r"\(4 = \frac{25}{f_e}\) ; \(f_e = \frac{25}{4} = 6.25\) cm"),
   status="NEEDS_REVIEW",
   key="NTA answer as quoted by Resonance (Resonance's own answer: 6.25)",
-  note="The source prints 'NTA answer is 5 and Reso answer is 6.25'. The working gives 6.25 cm, and adds that the question does not say the answer should be an integer, so 6.25 is the better answer.")
+  note="Checked on review: the answer depends on the approximation used, so it cannot be settled from the paper. M = (L/f0)(1 + D/fe) with the image at 25 cm gives 6.25 (Resonance); M = (L/f0)(D/fe) (normal-adjustment formula) gives 5 (NTA); exact lens equations with tube length 20 cm = v0 + ue give fe = 475/106 = 4.48. Human: check the final NTA key for 4 Sep 2020 Shift 1 Q22 (whether 6.25 was also accepted) and set the value or a range to match.")
 
 at(15)
 
@@ -308,17 +308,16 @@ at(16)
 q(24, "Kinetic Theory",
   p(r"A closed vessel contains 0.1 mole of a monoatomic ideal gas at 200 K. If 0.05 mole of the same gas at 400 K is added to it, the final equilibrium temperature (in K) of the gas in the vessel will be close to_______"),
   [],
-  {"value": 266, "tolerance": 0},
+  {"value": 266.67, "tolerance": 0.67},
   p(r"\((0.1)(200) + (0.05)(400) = (0.15)T\)",
     r"\(T = \frac{20 + 20}{0.15} = \frac{800}{3} = 266.67\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 266.67 ≈ 267)",
-  note="The source prints 'NTA answer is 266 and Reso answer is 266.67 ≈ 267'. The working gives 266.67 and adds that the question does not say the answer should be an integer, so 266.67 is the better answer.")
+  key="Verified on review (NTA key: 266, Resonance: 266.67 ≈ 267)",
+  note="Energy conservation gives T = (0.1 x 200 + 0.05 x 400)/0.15 = 800/3 = 266.67 K. The two keys differ only in rounding, so the value is 266.67 with tolerance 0.67, accepting 266 and 267.")
 
 q(25, "Atoms",
-  p(r"In the line spectra of hydrogen atom, difference between the largest and the shortest wavelengths of the Lyman series is 305 &Aring;. The corresponding difference for the Paschan series in &Aring; is :________"),
+  p(r"In the line spectra of hydrogen atom, difference between the largest and the shortest wavelengths of the Lyman series is 304 &Aring;. The corresponding difference for the Paschan series in &Aring; is :________"),
   [],
-  {"value": 10553, "tolerance": 0},
+  {"value": 10553.14, "tolerance": 0.5},
   p(r"Lyman ; \(\frac{1}{\lambda_{\min}} = R(1) = R\) ; \(n = \infty\) to 1",
     r"\(\frac{1}{\lambda_{\max}} = R\left\{1 - \frac{1}{4}\right\} = \frac{3R}{4}\) ; \(n = 2\) to 1",
     r"\(\Rightarrow \lambda_{\max} - \lambda_{\min} = \frac{4}{3R} - \frac{1}{R}\)",
@@ -326,8 +325,7 @@ q(25, "Atoms",
     r"Paschen : \(\frac{1}{\lambda'_{\min}} = R\left(\frac{1}{9}\right)\) and \(\frac{1}{\lambda'_{\max}} = R\left(\frac{1}{9} - \frac{1}{16}\right) = \frac{7R}{16 \times 9}\)",
     r"\(\lambda'_{\max} - \lambda'_{\min} = \frac{16 \times 9}{7R} - \frac{9}{R} = \frac{81}{7R}\) \(\quad\ldots\)(b)",
     r"\(\frac{(b)}{(a)} = \frac{x}{3 \times 304} = \frac{81}{7}\) \(\Rightarrow\) \(x = 10553.14\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 10553.14)",
-  note="The source prints 'NTA answer is 10553 and Reso answer is 10553.14'. The working gives 10553.14 and adds that the question does not say the answer should be an integer, so 10553.14 is the better answer. The working uses 304 Å where the question says 305 Å.")
+  key="Verified on review (NTA key: 10553, Resonance: 10553.14)",
+  note="The question printed 305 Å, but the working and both keys use 304 Å (10553 follows only from 304), so the text is restored to 304 Å. Lyman difference = 1/(3R) = 304 Å and Paschen difference = 81/(7R), giving 304 x 243/7 = 10553.14 Å; tolerance 0.5 accepts 10553.")
 
 paper.save()

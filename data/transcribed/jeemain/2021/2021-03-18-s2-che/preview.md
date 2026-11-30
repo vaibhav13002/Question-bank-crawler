@@ -1,6 +1,6 @@
 # 18 Mar 2021 Shift 2 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-18-s2/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-18-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -533,20 +533,20 @@ $M = 0.05 = 50 \times 10^{-3}$
 
 ---
 
-## Q23 · The p-Block Elements · NEEDS_REVIEW · PDF page 8
+## Q23 · The p-Block Elements · OK · PDF page 8
 
 A xenon compound 'A' upon partial hydrolysis given $\mathrm{XeO_2F_2}$. The number of lone of electrons present in compound A is \_\_\_\_\_\_\_ (Round off to the Nearest Integer).
 
 
-**Answer:** 1 (± 0)
+**Answer:** 19 (± 0)
 
-> ⚠️ The source prints "NTA answer is (1), Reso answer is (19)". NTA's key (1) is kept; the solution given works out 19.
+> ⚠️ NTA gives 1 (the lone pair on Xe only), Resonance 19. The question asks for the lone pairs in compound A = XeF6: 1 on Xe plus 3 on each of the 6 F atoms = 19. The hydrolysis equation in the working was balanced (2H2O, 4HF).
 
 **Solution:**
 
 $\mathrm{XeF_6}$ on partial hydrolysis form $\mathrm{XeO_2F_2}$.
 
-$\mathrm{XeF_6 + H_2O \xrightarrow{Partial\ hydrolysis} XeO_2F_2 + 2HF}$  (A = $\mathrm{XeF_6}$)
+$\mathrm{XeF_6 + 2H_2O \xrightarrow{Partial\ hydrolysis} XeO_2F_2 + 4HF}$  (A = $\mathrm{XeF_6}$)
 
 In $\mathrm{XeF_6}$, central atom has one lone pair and all 6 fluorine's have 3 lone pairs each. so total number of lone pair on A = 1 + (6 $\times$ 3) = 19.
 
@@ -617,16 +617,16 @@ $= 288\ \Omega^{-1}\mathrm{cm^2\,mole^{-1}}$
 
 ---
 
-## Q27 · Solutions · NEEDS_REVIEW · PDF page 9
+## Q27 · Solutions · OK · PDF page 9
 
-A solute A dimerizes in water. The boiling point of a 2 molal solution of A is 100.25$^\circ$C. The percentage association of A is \_\_\_\_\_\_ (Round off to the Nearest Integer).
+A solute A dimerizes in water. The boiling point of a 2 molal solution of A is 100.52$^\circ$C. The percentage association of A is \_\_\_\_\_\_ (Round off to the Nearest Integer).
 
 [Use: $K_b$ for water = 0.52 K kg $\mathrm{mol^{-1}}$, Boiling point of water = 100$^\circ$C]
 
 
 **Answer:** 100 (± 0)
 
-> ⚠️ The question gives a boiling point of 100.25°C (elevation 0.25 K), but the solution works with an elevation of 0.52 K, which does not match the data as printed. The key (100) follows the solution.
+> ⚠️ The source prints the boiling point as 100.25 &deg;C, which would need i = 0.24 and an impossible association of 152%; it was restored to 100.52 &deg;C, the elevation the working uses. Then i = 0.52/(0.52 x 2) = 1/2 and 1 - beta/2 = 1/2 gives 100% association.
 
 **Solution:**
 

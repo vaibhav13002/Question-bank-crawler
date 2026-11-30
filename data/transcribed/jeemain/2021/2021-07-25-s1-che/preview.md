@@ -1,6 +1,6 @@
 # 25 Jul 2021 Shift 1 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-25-s1/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-25-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -89,7 +89,7 @@ Z: 11, 12, 13 for Na, Mg, Al; number of electrons (E): 10, 10, 10.
 
 ---
 
-## Q5 · Chemical Kinetics · NEEDS_REVIEW · PDF page 3
+## Q5 · Chemical Kinetics · OK · PDF page 3
 
 For the following graphs,
 
@@ -97,14 +97,14 @@ For the following graphs,
 
 Choose from the options given below, the correct one regarding order of reaction is :
 
-- **(A)** (b) Zero order (c) and (e) First order ✅
+- **(A)** (b) Zero order (c) and (e) First order
 - **(B)** (b) and (d) Zero order (e) First order
 - **(C)** (a) and (b) Zero order (e) First order
-- **(D)** (a) and (b) Zero order (c) and (e) First order
+- **(D)** (a) and (b) Zero order (c) and (e) First order ✅
 
-**Answer:** A
+**Answer:** D
 
-> ⚠️ The source key is option 1, with no discussion of graph (a). A horizontal rate-time line (a) is also a zero-order graph, so option 4 (a and b zero order, c and e first order) appears to fit the graphs better. Please check against NTA's final key.
+> ⚠️ Resonance keys option 1, which leaves out graph (a). A constant rate with time (a) is zero order as well as (b), and (c) and (e) are first order, so option 4 is the complete, correct classification; a line was added to the working.
 
 **Solution:**
 
@@ -115,6 +115,8 @@ $t_{1/2} = \left(\frac{A_0}{2K}\right)$
 $A = A_0 e^{-Kt}$ ; first order.
 
 $t_{1/2} = \frac{\ln 2}{K}$
+
+(a) constant rate with time and (b) $t_{1/2} \propto [A]_0$: zero order; (c) exponential decay of concentration and (e) rate $\propto$ concentration: first order; (d) constant concentration is neither.
 
 
 ---
@@ -291,24 +293,24 @@ Novolac is linear polymer.
 
 ---
 
-## Q14 · Aldehydes, Ketones and Carboxylic Acids · NEEDS_REVIEW · PDF page 6
+## Q14 · Aldehydes, Ketones and Carboxylic Acids · OK · PDF page 6
 
 <img src="images/jeemain-2021-07-25-s1-che-q14/1.png" alt="methyl vinyl ketone, CH2=CH-CO-CH3, treated with (i) C2H5MgBr in dry ether and (ii) H2O, HCl gives P (major product)">
 
 Consider the above reaction, the major product 'P' is :
 
-- **(A)** <img src="images/jeemain-2021-07-25-s1-che-q14/2.png" alt="option 1: a tertiary alcohol carbon bearing OH, a methyl group and a CH(CH3)Cl group (a chlorohydrin)"> ✅
+- **(A)** <img src="images/jeemain-2021-07-25-s1-che-q14/2.png" alt="option 1: a tertiary alcohol carbon bearing OH, a methyl group and a CH(CH3)Cl group (a chlorohydrin)">
 - **(B)** <img src="images/jeemain-2021-07-25-s1-che-q14/3.png" alt="option 2: skeletal structure, a chain with a tertiary carbon bearing OH">
-- **(C)** <img src="images/jeemain-2021-07-25-s1-che-q14/4.png" alt="option 3: skeletal structure, a vinyl group on a tertiary carbon bearing OH and an ethyl group">
+- **(C)** <img src="images/jeemain-2021-07-25-s1-che-q14/4.png" alt="option 3: skeletal structure, a vinyl group on a tertiary carbon bearing OH and an ethyl group"> ✅
 - **(D)** <img src="images/jeemain-2021-07-25-s1-che-q14/5.png" alt="option 4: skeletal structure, a longer chain with a tertiary carbon bearing OH">
 
-**Answer:** A
+**Answer:** C
 
-> ⚠️ The source gives answer option 1 with no solution. Option 1 is a chlorohydrin, which does not follow from a Grignard addition to methyl vinyl ketone; the usual product is the tertiary allylic alcohol of option 3 (3-methylpent-1-en-3-ol). Please check against NTA's final key.
+> ⚠️ Resonance keys option 1, a chlorohydrin with too few carbons to come from methyl vinyl ketone (4 C) plus an ethyl group. 1,2-addition of C2H5MgBr to the C=O followed by hydrolysis gives 3-methylpent-1-en-3-ol, option 3; a one-line solution was added.
 
 **Solution:**
 
-*No solution in the source.*
+The Grignard reagent adds 1,2 to the carbonyl group of methyl vinyl ketone; hydrolysis gives the tertiary allylic alcohol $\mathrm{CH_2{=}CH{-}C(OH)(CH_3){-}CH_2CH_3}$ (3-methylpent-1-en-3-ol).
 
 
 ---

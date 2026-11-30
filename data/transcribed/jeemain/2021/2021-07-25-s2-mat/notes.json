@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2021-07-25-s2-mat-q11": "The first two options are both printed as 1 in the source (the second is probably a misprint). The answer, option 3 (0), is not affected.",
-  "jeemain-2021-07-25-s2-mat-q18": "The source's answer key says (4), but its own working ends with 'The match will be played and weather is not good or ground is wet', which is option (1). The answer is given here as printed in the key (D); NTA's final key for this question should be checked.",
+  "jeemain-2021-07-25-s2-mat-q18": "The printed key is (4), but 'p only if (q and r)' means p -> (q and r), whose negation is p and (~q or ~r): 'The match will be played and weather is not good or ground is wet', option 1, which is also where the source's own working ends.",
   "jeemain-2021-07-25-s2-mat-q21": "The paper prints its numerical-value (integer type) questions as 1-10; they are numbered 21-30 here so that they do not clash with Q1-Q10 of the multiple-choice section. This is printed number 1.",
   "jeemain-2021-07-25-s2-mat-q22": "The paper prints its numerical-value (integer type) questions as 1-10; they are numbered 21-30 here so that they do not clash with Q1-Q10 of the multiple-choice section. This is printed number 2.",
   "jeemain-2021-07-25-s2-mat-q23": "The paper prints its numerical-value (integer type) questions as 1-10; they are numbered 21-30 here so that they do not clash with Q1-Q10 of the multiple-choice section. This is printed number 3.",

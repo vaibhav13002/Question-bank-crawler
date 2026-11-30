@@ -1,6 +1,6 @@
 # 25 Feb 2021 Shift 2 · Chemistry
 
-30 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-25-s2/resonance_Chemistry.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-25-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -317,7 +317,7 @@ Which among of the following species has unequal bond lengths ?
 
 ---
 
-## Q15 · Hydrocarbons · NEEDS_REVIEW · PDF page 6
+## Q15 · Hydrocarbons · OK · PDF page 6
 
 The major product of the following reaction is :
 
@@ -330,7 +330,7 @@ The major product of the following reaction is :
 
 **Answer:** A
 
-> ⚠️ The source prints "Reso Ans. is (2) but NTA Ans. is (1)" and its working leads to option (1). NTA's answer, option 1, is used; Resonance's own key is option 2.
+> ⚠️ NTA gives option 1, Resonance option 2. The secondary (Markovnikov) carbocation would sit next to the carbon carrying the strongly electron-withdrawing NO2 group, so protonation goes anti-Markovnikov (as in CH2=CH-CF3) and the primary carbocation alkylates benzene, giving option 1.
 
 **Solution:**
 
@@ -415,7 +415,7 @@ This is oxo process to prepare aldehyde from alkene.
 
 ---
 
-## Q20 · Alcohols, Phenols and Ethers · NEEDS_REVIEW · PDF page 8
+## Q20 · Alcohols, Phenols and Ethers · OK · PDF page 8
 
 What is 'X' in the a given reaction ?
 
@@ -428,11 +428,13 @@ What is 'X' in the a given reaction ?
 
 **Answer:** B
 
-> ⚠️ The source's working ends with CH3CHO (acetaldehyde), which is not one of the options, so it does not lead to the printed answer, option (2) CH2=CH2.
+> ⚠️ The printed working ended with CH3CHO (a pinacol-type rearrangement), which is not an option and does not match the key. It was replaced by the glycerol/oxalic acid analogy (adjacent diol to C=C), which gives CH2=CH2, the printed answer.
 
 **Solution:**
 
-<img src="images/jeemain-2021-02-25-s2-che-q20/2.png" alt="ethylene glycol is protonated by H+ to give HOCH2-CH2-OH2(+), which loses water and shifts a hydride to give CH3-CH(OH)(+) and then CH3-CHO">
+Like glycerol with oxalic acid (which gives allyl alcohol), the two adjacent OH groups of ethylene glycol form an oxalate (diformate) ester with oxalic acid; on heating this ester loses $\mathrm{CO_2}$ and $\mathrm{H_2O}$ and the two carbons are left joined by a double bond.
+
+$\mathrm{HOCH_2{-}CH_2OH \xrightarrow[210^\circ C]{(COOH)_2} CH_2{=}CH_2}$
 
 
 ---
@@ -459,16 +461,16 @@ Cs is used as electrode in photoelectric cell. [NCERT Page No.301]
 
 ---
 
-## Q22 · The Solid State · NEEDS_REVIEW · PDF page 9
+## Q22 · The Solid State · OK · PDF page 9
 
 The unit cell of copper corresponds to a face centered cube of edge length 3.596 &Aring; with one copper atom at each lattice point. The calculated density of copper in kg/m$^3$ is \_\_\_\_\_\_ .
 
 [Molar mass of Cu : 63.54 g ; Avogadro Number = $6.022 \times 10^{23}$]
 
 
-**Answer:** 9077 (± 0)
+**Answer:** 9076 (± 1)
 
-> ⚠️ The source prints "Reso Ans. is 9122 but NTA Ans. is 9077"; its working gives 9122. NTA's answer, 9077, is used.
+> ⚠️ Resonance's 9122 comes from a wrong cube: 3.596^3 = 46.50, not 46.268. With the correct value the density is 9076.3 kg/m^3; the answer is 9076 with tolerance 1 so NTA's 9077 is also accepted. The cube and the result in the working were corrected.
 
 **Solution:**
 
@@ -476,11 +478,11 @@ FCC unit cell : $Z = 4$, $a = 3.596$ &Aring;
 
 
 $$
-d = \frac{Z \times M}{N_A \times \text{Volume}} = \frac{4 \times 63.54}{6.022 \times 10^{23} \times [3.596 \times 10^{-8}]^3} = \frac{4 \times 63.54}{6.022 \times 10^{23} \times 46.268 \times 10^{-24}}
+d = \frac{Z \times M}{N_A \times \text{Volume}} = \frac{4 \times 63.54}{6.022 \times 10^{23} \times [3.596 \times 10^{-8}]^3} = \frac{4 \times 63.54}{6.022 \times 10^{23} \times 46.50 \times 10^{-24}}
 $$
 
 
-$= 9.122\ \frac{\text{gram}}{\text{cm}^3} = 9122\ \frac{\text{kg}}{\text{m}^3}$
+$= 9.076\ \frac{\text{gram}}{\text{cm}^3} = 9076\ \frac{\text{kg}}{\text{m}^3}$
 
 Note : Reso Ans. is 9122 but NTA Ans. is 9077.
 
@@ -588,9 +590,9 @@ Copper reduces $\mathrm{NO_3^-}$ into NO and $\mathrm{NO_2}$ depending upon the 
 [Given, $E^0_{Cu^{2+}/Cu} = 0.34$ V, $E^0_{NO_3^-/NO} = 0.96$ V, $E^0_{NO_3^-/NO_2} = 0.79$ V and at 298 K, $\frac{RT}{F}(2.303) = 0.059$]
 
 
-**Answer:** 1 (± 0)
+**Answer:** 4 (± 0)
 
-> ⚠️ The source gives answer 1, but its working ends with "Data Insufficient" and does not reach a value for 2x, so the answer is not supported by the printed solution.
+> ⚠️ Check against NTA's final answer key for 25 Feb 2021 Shift 2 Chemistry: Resonance prints answer 1 but its working ends with "Data Insufficient". Equating the two cell EMFs (Cu2+ terms cancel) gives 0.17 = (0.059/6)(8 log c - 4 log P); only if P\_NO = P\_NO2 = 1 bar is taken does log c = 2.16, so 2x = 4.32, i.e. 4. Best answer: 4 (if pressures are taken as standard); otherwise the data are insufficient and the question is a bonus.
 
 **Solution:**
 

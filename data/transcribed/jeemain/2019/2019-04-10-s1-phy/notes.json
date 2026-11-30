@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2019-04-10-s1-phy-q1": "The working gives a collision rate of about 0.2 x 10^10 per second, closest to option (2), but the printed answer is option (1), 10^12 per second, which the solution says is NTA's answer. NTA's answer is recorded here.",
+  "jeemain-2019-04-10-s1-phy-q1": "n = N_A/V = 2.4 × 10^25 m^-3, mean free path 1/(√2 π d^2 n) ≈ 1.0 × 10^-7 m and mean speed ≈ 184 m/s, so the collision rate is about 2 × 10^9 per second, nearest option 2 (~10^10); NTA's 10^12 (option 1) is far off. The working's mean-free-path line, which dropped N_A, is corrected.",
   "jeemain-2019-04-10-s1-phy-q3": "The source marks this question as dropped by NTA (the data give a negative galvanometer resistance). It has no valid answer; option A is a placeholder."
  },
  "pages": {

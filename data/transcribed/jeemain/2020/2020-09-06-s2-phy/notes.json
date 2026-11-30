@@ -2,7 +2,7 @@
  "notes": {
   "jeemain-2020-09-06-s2-phy-q6": "The working says the maximum displacement is y0 = mg/k, but its last step (y0 x (2 omega)^2 = 2g) needs y0 = 2mg/k; the answer is not affected.",
   "jeemain-2020-09-06-s2-phy-q11": "The last line of the working has a stray factor 2 (F = 2Qq/(4 pi epsilon0 r^2)); the correct force outside is Qq/(4 pi epsilon0 r^2), which is option (4).",
-  "jeemain-2020-09-06-s2-phy-q13": "The printed force is F = k(v_y i + v_x j), which is not k v as the working says (it is k times the velocity reflected about the line y = x). The working's conclusion that a is parallel to v does not follow, but the key's answer (2) is kept.",
+  "jeemain-2020-09-06-s2-phy-q13": "The printed working treated F as k v (parallel to v), which it is not. Correct working: v x a = (k/m)(vx^2 - vy^2) k-hat and d/dt(vx^2 - vy^2) = 0, so v x a is constant, option (2), the printed key; the solution is replaced with this working.",
   "jeemain-2020-09-06-s2-phy-q14": "The question prints the radius as r but the options and working use R; read as R."
  },
  "pages": {

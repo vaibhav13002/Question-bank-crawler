@@ -15,7 +15,7 @@ q(26, "Equilibrium",
         "Graph of [Y] in mM (vertical axis, marks 1, 2, 3) against [X] in mM (horizontal axis, marks 1, 2, 3): a decreasing curve that falls steeply from the top left and flattens towards the horizontal axis")),
   opts(r"\(\mathrm{X_2Y}\), \(2 \times 10^{-9}\ \mathrm{M^3}\)", r"\(\mathrm{XY}\), \(2 \times 10^{-6}\ \mathrm{M^3}\)",
        r"\(\mathrm{XY_2}\), \(4 \times 10^{-9}\ \mathrm{M^3}\)", r"\(\mathrm{XY_2}\), \(1 \times 10^{-9}\ \mathrm{M^3}\)"),
-  ["D"],
+  ["C"],
   p(img(26, 26, (135, 1230, 390, 1470),
         "The same graph with dashed lines marking the points ([X], [Y]) = (1, 2) mM and (2, 1) mM on the curve"),
     r"\([X] = 1 \times 10^{-3}\)", r"\([Y] = 2 \times 10^{-3}\)",
@@ -23,7 +23,7 @@ q(26, "Equilibrium",
     r"\(K_{sp} = [\mathrm{X^{2+}}]\cdot[\mathrm{Y^-}]^2 = (2 \times 10^{-3})^2 \times 10^{-3} = 4 \times 10^{-9}\)",
     r"Corresponding stoichiometry = \(\mathrm{XY_2}\)", r"\(K_{sp} = 4 \times 10^{-9}\ M^3\)"),
   status="NEEDS_REVIEW",
-  note="The printed key is option D (1 x 10^-9 M^3), but the printed working gives K_sp = 4 x 10^-9 M^3, which is option C.")
+  note="Check against NTA's final answer key for 8 Jan 2020 Shift 1 (this question) and set the answer to it. The printed key is (d), the printed working gives (c) (XY2, Ksp = [X][Y]² = 1e-3 × (2e-3)² = 4e-9 M³, from the point where [Y] = 2[X]), and (c) is entered as the best answer. It is left flagged because the drawn curve is ambiguous: it passes near both (1, 2) and (2, 1) mM, which fits [X][Y] = constant (an XY salt, option (b) apart from its M³ unit) better than XY2, and option (a), X2Y with [X]²[Y] = 2e-9 M³, also fits the point (1, 2).")
 
 at(9)
 
@@ -232,7 +232,7 @@ q(46, "Thermodynamics",
     r"\(= \dfrac{1}{2} \times \text{(sum of parallel sides)} \times \text{height}\)",
     r"\(= \dfrac{1}{2} \times (10 + 6) \times 6\)", r"\(= \dfrac{1}{2} \times 16 \times 6\)", r"\(= 48\ \mathrm{J}\)"),
   status="NEEDS_REVIEW",
-  note="The printed answer key gives 1.52 for Q46 and 48.00 for Q49, but the printed working for this question (Vedantu's solution 49) gives 48 J, which matches the figure. 48 is used here. " + MISNUM)
+  note="Check the figure and NTA's final key. The printed working (48 J) takes the area of the trapezium above the horizontal axis, but that axis is drawn at P = 2 Pa (the axes meet at (2, 2)). Measured down to P = 0, the work along ABC is 8 × (8 − 2) + (8 + 2)/2 × (12 − 8) = 48 + 20 = 68 J. Keep 48 if NTA's key gives 48 (the intended reading treats the axes as P = 0); otherwise set 68 or mark BONUS. The printed key's 1.52 for this number belongs to neither question.")
 
 q(47, "Some Basic Concepts of Chemistry",
   p(r"The volume (in mL) of 0.125 M \(\mathrm{AgNO_3}\) required to quantitatively precipitate chloride ions in 0.3 g of \(\mathrm{[Co(NH_3)_6]Cl_3}\) is _________.",
@@ -269,8 +269,8 @@ q(49, "Electrochemistry",
     r"\(E_{OP} = -1.23 - \dfrac{0.0591}{4}\log[\mathrm{H^+}]^4\)",
     r"\(= -1.23 + 0.0591 \times \mathrm{pH} = -1.23 + 0.0591 \times 5\)",
     r"\(= -1.23 + 0.2955 = -0.9345\ \mathrm{V} = -0.93\ \mathrm{V}\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer key gives 48.00 for Q49 (and 1.52 for Q46), which fits neither question. The printed working for this question (Vedantu's solution 46) gives -0.93 V, used here. " + MISNUM)
+  key='Verified on review (printed key: 48.00, which belongs to Q46)',
+  note="The printed key's 48.00 is Q46's value. For the oxidation 2H2O → O2 + 4H+ + 4e⁻, E = −1.23 − (0.0591/4) log[H+]⁴ = −1.23 + 0.0591 × 5 = −0.93 V, as in the printed working (Vedantu's solution 46).")
 
 q(50, "Biomolecules",
   p("The number of chiral centres in penicillin is"),

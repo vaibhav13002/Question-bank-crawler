@@ -1,8 +1,8 @@
 {
  "notes": {
-  "jeemain-2021-07-22-s2-phy-q7": "The question as printed does not say which quantity is averaged (the source's wording appears to have dropped it, presumably the average kinetic energy per atom); the answer (2) 3/2 k_B T is consistent with that reading.",
+  "jeemain-2021-07-22-s2-phy-q7": "The source dropped the quantity being averaged (\"average value for a monoatomic gas\"); \"of energy\" was restored. Naming the gas as monoatomic only matters for the energy per molecule, which is 3 x (1/2)k_B T = (3/2)k_B T, option 2, the printed key. A one-line solution was added.",
   "jeemain-2021-07-22-s2-phy-q9": "The solution uses 612 nm and 1224 eV-nm where the question has 621 nm; it does not change the answer.",
-  "jeemain-2021-07-22-s2-phy-q10": "The question gives only the resistivity of copper, but the solution uses 2.6 x 10^-8 ohm m for aluminium, which is not stated in the question (data missing); the answer (1) follows with that value.",
+  "jeemain-2021-07-22-s2-phy-q10": "The source gives only copper's resistivity; aluminium's, 2.6 x 10^-8 ohm m (the value the working uses), was added to the question. Then R = (l/A) rho1 rho2/(rho1 + rho2) = 0.857 milliohm, option 1; any realistic value for aluminium (2.6 to 2.8 x 10^-8) gives about 0.86 to 0.88 milliohm, so no other option is possible.",
   "jeemain-2021-07-22-s2-phy-q11": "In the printed solution figure the hypotenuse is labelled with A^2 + B instead of A^2 + B^2; written correctly here.",
   "jeemain-2021-07-22-s2-phy-q17": "The solution first quotes the radius of earth as 6400 km but then uses 6.5 x 10^6 m, as given in the question; it does not change the answer.",
   "jeemain-2021-07-22-s2-phy-q20": "The last step of the printed working has sin r in the denominator where it should be cos r (sin r' = cos r); the answer is unaffected.",
@@ -11,7 +11,7 @@
   "jeemain-2021-07-22-s2-phy-q23": "The paper numbers the numerical section 1 to 10 again, which clashes with the single-choice numbers, so it is numbered 21 to 30 here (printed number 3).",
   "jeemain-2021-07-22-s2-phy-q24": "The paper numbers the numerical section 1 to 10 again, which clashes with the single-choice numbers, so it is numbered 21 to 30 here (printed number 4).",
   "jeemain-2021-07-22-s2-phy-q25": "The paper numbers the numerical section 1 to 10 again, which clashes with the single-choice numbers, so it is numbered 21 to 30 here (printed number 5).",
-  "jeemain-2021-07-22-s2-phy-q26": "The printed answer is '4 ε₀', which is not a number in nC, and the working applies the divergence to E instead of D. With the flux density D given, div D = rho = 2 C/m^3, so Q = 2 x 2e-9 C = 4 nC; the answer is recorded as 4.",
+  "jeemain-2021-07-22-s2-phy-q26": "Resonance's working took the divergence of E instead of the given flux density D and printed '4 epsilon0'. Since div D = rho = 2 C/m^3, Q = 2 x 2 x 10^-9 C = 4 nC; the working was corrected to use D.",
   "jeemain-2021-07-22-s2-phy-q27": "The paper numbers the numerical section 1 to 10 again, which clashes with the single-choice numbers, so it is numbered 21 to 30 here (printed number 7). The working ends with 'e = 15 v', but solving (1) and (2) gives 1.5 V (so x = 15); the answer is unaffected.",
   "jeemain-2021-07-22-s2-phy-q28": "The paper numbers the numerical section 1 to 10 again, which clashes with the single-choice numbers, so it is numbered 21 to 30 here (printed number 8). The working has the inequality reversed (for the minimum resistance it should read R ≥ 500 ohm); the answer 500 is unaffected.",
   "jeemain-2021-07-22-s2-phy-q29": "The paper numbers the numerical section 1 to 10 again, which clashes with the single-choice numbers, so it is numbered 21 to 30 here (printed number 9).",

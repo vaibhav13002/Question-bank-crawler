@@ -1,12 +1,12 @@
 {
  "notes": {
-  "jeemain-2020-09-04-s2-phy-q4": "Resonance prints 'Correction answer is (1) but IIT gives (3)'. The key here is option (3), as given by the exam body, but the solution works out \\(\\frac{1}{6}CV_0^2\\), which is option (1).",
-  "jeemain-2020-09-04-s2-phy-q10": "The key (2) pairs isobaric with \\(\\Delta W = 0\\) and isochoric with the general case, which is the wrong way round physically (isochoric has \\(\\Delta W = 0\\)); the solution also says 'In Isochoric \\(\\Delta W \\neq 0\\)'. Kept as printed. Option (4) prints 'IV \\(\\to\\) Cs', read as 'IV \\(\\to\\) C'.",
+  "jeemain-2020-09-04-s2-phy-q4": "Energy loss = C1C2 V0^2 / (2(C1 + C2)) = (C x C/2) V0^2 / (3C) = CV0^2/6, option (1); NTA's option (3) does not follow. Resonance's answer and working are right.",
+  "jeemain-2020-09-04-s2-phy-q10": "The source printed (III) Isobaric and (IV) Isochoric, a swap: with those labels no option is right, and the key (2) needs III = Isochoric (W = 0) and IV = Isobaric (all of U, W, Q nonzero), so the two labels are restored to that order and the solution's 'In Isochoric W != 0' is corrected to W = 0. Option (4) prints 'IV -> Cs', read as 'IV -> C'.",
   "jeemain-2020-09-04-s2-phy-q12": "The printed working has the speed squared as \\((L^1T^{-2})^2\\) and an intermediate step \\(\\frac{M^1L^{-2}T^{-2}}{L^3}\\), which do not follow; written here with the correct \\((L^1T^{-1})^2\\) and the intermediate step left out. The result and the key are unaffected.",
   "jeemain-2020-09-04-s2-phy-q14": "The printed working ends with 'N = 0.25 A/m'; with \\(C = 60\\) from the first case, \\(M = 60 \\times 0.3 / 24 = 0.75\\) A/m, which is option (2). Corrected to 0.75.",
-  "jeemain-2020-09-04-s2-phy-q15": "The key is (2), but the solution works out the current in the 4 ohm branch as 1 A, which is option (4). The options 2 to 4 are printed with the unit 'A/m' (copied from the previous question); written here as A. Kept as printed otherwise.",
-  "jeemain-2020-09-04-s2-phy-q22": "Resonance prints 'Ans. 476.19' and 'Note: NTA Answer is 5'. The key here is NTA's 5; the solution works out 476.19.",
-  "jeemain-2020-09-04-s2-phy-q25": "The working finds \\(n \\lt 100\\) (strict) but then counts 100 minima on each side to reach 200; with a strict inequality the count would be 99 + 99 = 198 (n = 100 gives \\(\\theta = 90^\\circ\\)). The key 200 is kept as printed."
+  "jeemain-2020-09-04-s2-phy-q15": "The printed key (2) and the 'A/m' units of options 2 to 4 are carried over from Q14 (whose answer is (2) 0.75 A/m). The bridge is balanced (2, 2, 2, 2 ohm), so B, D and the midpoint of the 4 ohm path are all at 4 V and the 5 ohm resistors carry no current; i1 = 8/(4 + 4) = 1 A, option (4), as the printed solution itself finds.",
+  "jeemain-2020-09-04-s2-phy-q22": "By the displacement method f = (100^2 - 40^2)/400 = 21 cm, so P = 100/21 D = 4.76 D = N/100 and the integer N is 476. NTA's 5 is the power in dioptres, not N.",
+  "jeemain-2020-09-04-s2-phy-q25": "a/lambda = 100, and the n = 100 minimum would be at theta = 90 degrees, which cannot be formed, so n runs 1 to 99 on each side: 198 minima. The printed working gets n < 100 but then counts 100 per side for 200; its last line is corrected to 99 + 99 = 198."
  },
  "pages": {
   "jeemain-2020-09-04-s2-phy-q1": 3,

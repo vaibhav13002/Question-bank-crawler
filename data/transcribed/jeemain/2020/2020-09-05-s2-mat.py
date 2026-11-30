@@ -297,13 +297,11 @@ at(14)
 q(25, "Binomial Theorem",
   p(r"The coefficient of \(x^4\) in the expansion of \((1 + x + x^2 + x^3)^6\) in powers of x, is ....."),
   [],
-  {"value": 49, "tolerance": 0},
-  p(r"Given \(\log_{7^{1/2}}x + \log_{7^{1/3}}x + \log_{7^{1/4}}x + \ldots\) 20 times \(= 460\)",
-    r"\(\Rightarrow (2 + 3 + 4 + \ldots + 21)\log_7 x = 460\)",
-    r"\(\Rightarrow \frac{20}{2}(2 + 21)\log_7 x = 460\)",
-    r"\(\Rightarrow \log_7 x = 2\)",
-    r"\(\Rightarrow x = 49\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer 49 looks wrong: the coefficient of x^4 in (1 + x + x^2 + x^3)^6 is 120 (= C(9,4) - 6 from (1 - x^4)^6 (1 - x)^(-6)). The printed solution is a copy of the working for Q19 and does not solve this question.")
+  {"value": 120, "tolerance": 0},
+  p(r"\((1 + x + x^2 + x^3)^6 = \left(\frac{1 - x^4}{1 - x}\right)^6 = (1 - x^4)^6(1 - x)^{-6}\)",
+    r"Coefficient of \(x^4\) = (coefficient of \(x^4\) in \((1 - x)^{-6}\)) \(- 6 \times\) (coefficient of \(x^0\) in \((1 - x)^{-6}\))",
+    r"\(= {}^{9}C_{5} - 6 = 126 - 6 = 120\)"),
+  key="Verified on review (printed key: 49)",
+  note="The printed answer 49 and its working belong to another question (a log sum equal to 460). The coefficient of x^4 in (1 - x^4)^6 (1 - x)^-6 is C(9,5) - 6 = 120 (also checked by direct count), so the answer is 120 and the solution is replaced with this working.")
 
 paper.save()

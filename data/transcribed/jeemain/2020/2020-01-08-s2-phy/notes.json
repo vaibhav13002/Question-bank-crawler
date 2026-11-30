@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeemain-2020-01-08-s2-phy-q11": "The printed answer is option (1), but the printed solution ends with \\(\\lambda_0/\\sqrt{1 + e^2E_0^2t^2/(2m^2v_0^2)}\\), which is the form of option (2). Options (1), (2) and (4) print E without the subscript 0.",
-  "jeemain-2020-01-08-s2-phy-q13": "Career Point prints [4] (4.40 %) as its answer, matching its own working, and quotes NTA's answer key as (1) 5.40 %. NTA's key is used here. The stop watch resolution is printed as '1 resolution' (unit missing)."
+  "jeemain-2020-01-08-s2-phy-q11": "Career Point prints answer (1), but the speed at time t is √(2v0² + e²E0²t²/m²), so λ = λ0/√(1 + e²E0²t²/(2m²v0²)), option (2), as its own working ends (option (1) gives √2λ0 at t = 0). Options (1), (2) and (4) print E without the subscript 0.",
+  "jeemain-2020-01-08-s2-phy-q13": "NTA's key is quoted as (1) 5.40 %, but Δg/g = ΔL/L + 2Δt/t = 0.1/25.0 + 2 × 1/50 = 0.004 + 0.04 = 4.40 %, option (4), as in Career Point's answer and working. The stop watch resolution is printed as '1 resolution' (read as 1 s)."
  },
  "pages": {
   "jeemain-2020-01-08-s2-phy-q1": 1,

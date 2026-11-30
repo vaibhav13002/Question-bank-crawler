@@ -103,14 +103,14 @@ q(10, "Electrostatic Potential and Capacitance",
   p(r"In the circuit shown, charge on the \(5\,\mu\)F capacitor is :",
     img(10, 6, (448, 750, 742, 955), "a rectangular circuit: 2 microfarad and 4 microfarad capacitors in the top wire, 6 V cells in the bottom wire on each side of the point O, and a 5 microfarad capacitor in the middle branch between the top wire and O", level=215)),
   opts(r"\(\frac{120}{11}\,\mu\)C", r"\(\frac{150}{11}\,\mu\)C", r"\(\frac{180}{11}\,\mu\)C", r"\(\frac{90}{11}\,\mu\)C"),
-  ["D"],
+  ["C"],
   p(img(10, 6, (180, 1050, 520, 1280), "the circuit with nodes B, C, D along the top and A at the bottom: potentials V_B = 6, V_C = x, V_D = 6, V_A = 0; charges +q1, -q1 on the 2 microfarad capacitor, +q2, -q2 on the 4 microfarad capacitor, +q3, -q3 on the 5 microfarad capacitor", level=215),
     r"\(-q_1 + q_2 + q_3 = 0\)",
     r"\(-2(6 - x) + 4(x - 6) + 5(x - 0) = 0\)",
     r"\(-12 + 2x + 4x - 24 + 5x = 0\)",
     r"\(11x = 36 \Rightarrow x = \frac{36}{11}\) ; \(q_3 = 5 \times \frac{36}{11} = \frac{180}{11}\,\mu\)C"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is (4), 90/11 microcoulomb, but the printed working ends with the charge on the 5 microfarad capacitor equal to 180/11 microcoulomb, which is option (3). The question contradicts its solution.")
+  key="Verified on review (printed key: option 4)",
+  note="Both cells put the outer corners at 6 V above O, so at the middle node 2(x - 6) + 4(x - 6) + 5x = 0 gives x = 36/11 V and q = 5 x 36/11 = 180/11 microcoulomb, option (3), as the printed working itself finds. The printed answer (4) does not follow (opposite cell polarities would give 60/11, not an option either).")
 
 at(7)
 

@@ -1,6 +1,6 @@
 # 16 Mar 2021 Shift 1 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-16-s1/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-16-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -557,16 +557,16 @@ $\mathrm{[Co(NH_3)_4Cl_2]Cl + 2en \longrightarrow [Co(en)_2Cl_2]Cl + 4NH_3}$.
 
 ---
 
-## Q24 · Chemical Kinetics · NEEDS_REVIEW · PDF page 9
+## Q24 · Chemical Kinetics · OK · PDF page 9
 
-The decomposition of formic acid on gold surface follows first order kinetics. If the rate constant at 300 K is $1.0 \times 10^{-3}\ \mathrm{s^{-1}}$ and the activation energy $E_a$ = 11.488 kJ $\mathrm{mol^{-1}}$, the rate constant at 200 K is………… $\times 10^{-1}$. (Round off to the nearest Integer).
+The decomposition of formic acid on gold surface follows first order kinetics. If the rate constant at 300 K is $1.0 \times 10^{-3}\ \mathrm{s^{-1}}$ and the activation energy $E_a$ = 11.488 kJ $\mathrm{mol^{-1}}$, the rate constant at 200 K is………… $\times 10^{-5}\ \mathrm{s^{-1}}$. (Round off to the nearest Integer).
 
 (Given : R = 8.314 J $\mathrm{mol^{-1}\,K^{-1}}$)
 
 
 **Answer:** 10 (± 0)
 
-> ⚠️ The question asks for the value in units of $\times 10^{-1}$, but the solution works out $K_2 = 10 \times 10^{-5}\ \mathrm{s^{-1}}$ (= $10^{-4}\ \mathrm{s^{-1}}$) and gives the answer 10. The printed unit $10^{-1}$ does not match the working (the original question probably reads $\times 10^{-5}$). The printed question and answer are kept.
+> ⚠️ The source prints the unit as "x 10^-1", which cannot give 10; it was restored to "x 10^-5 s^-1". Ea/(2.303R) = 600 and (1/300 - 1/200) = -1/600, so K2 = 10^-4 = 10 x 10^-5 s^-1, answer 10.
 
 **Solution:**
 
@@ -705,9 +705,9 @@ $K_{eq} = \dfrac{[B]}{[A]} = \dfrac{x}{22 - x} = 10$, so x = 20 and millimoles o
 
 ---
 
-## Q29 · Solutions · NEEDS_REVIEW · PDF page 10
+## Q29 · Solutions · OK · PDF page 10
 
-A 6.50 molar solution of KOH(aq.) has a density of 1.89 g $\mathrm{cm^{-3}}$. The molarity of the solution is………… mol $\mathrm{dm^{-3}}$.
+A 6.50 molal solution of KOH(aq.) has a density of 1.89 g $\mathrm{cm^{-3}}$. The molarity of the solution is………… mol $\mathrm{dm^{-3}}$.
 
 (Round off to the Nearest Integer).
 
@@ -716,7 +716,7 @@ A 6.50 molar solution of KOH(aq.) has a density of 1.89 g $\mathrm{cm^{-3}}$. Th
 
 **Answer:** 9 (± 0)
 
-> ⚠️ The question calls the 6.50 value a "molar" solution and asks for the molarity, but the solution treats 6.50 as the molality (it finds the molarity 9 from the molality 6.50). As printed the question is inconsistent with its own answer (the original most likely says 6.50 molal).
+> ⚠️ The source says "6.50 molar" while asking for the molarity; this was restored to "6.50 molal", which the printed working uses. From 6.50 = 1000M/(1890 - 56M), M = 12285/1364 = 9.01, so 9.
 
 **Solution:**
 

@@ -248,7 +248,7 @@ q(21, "Units and Measurement",
     "Answer should be in two digit after decimal so answer should be (1), NTA give (4)"),
   status="NEEDS_REVIEW",
   key="NTA answer as quoted by Career Point (Career Point's own answer: option 1)",
-  note="Career Point's own answer is (1) 37.03 cm^2; it quotes NTA's answer as (4).")
+  note="Option 4 (37.030 cm^2, NTA as quoted) is wrong under any rule: it has more digits than the data. Decide between option 2 (37.0 cm^2: 5.29 has 3 significant figures and 7 is an exact count, so the product keeps 3 significant figures; the usual textbook answer) and option 1 (37.03 cm^2: adding seven 5.29s keeps two decimal places, Career Point's view). Best answer: option 2; check NTA's final key.")
 
 q(22, "Kinetic Theory",
   p(r"The specific heats, \(C_P\) and \(C_V\) of a gas of diatomic molecules, A, are given (in units of \(\text{J mol}^{-1}\ \text{K}^{-1}\)) by 29 and 22, respectively. Another gas of diatomic molecules, B, has the corresponding values 30 and 21. If they are treated as ideal gases, then :"),

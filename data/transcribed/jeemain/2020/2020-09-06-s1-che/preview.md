@@ -1,6 +1,6 @@
 # 6 Sep 2020 Shift 1 · Chemistry
 
-25 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-06-s1/resonance_Chemistry-v1.pdf`
+25 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-06-s1/resonance_Chemistry-v1.pdf`
 
 
 ---
@@ -149,7 +149,7 @@ Zn (z = 30), Cd (z = 48), Hg (z = 80) are not transition element.
 
 ---
 
-## Q7 · Chemical Kinetics · NEEDS_REVIEW · PDF page 5
+## Q7 · Chemical Kinetics · OK · PDF page 5
 
 Consider the following reactions
 
@@ -168,7 +168,7 @@ Among the following, the correct sequence for the order of the reactions is :
 
 **Answer:** A
 
-> ⚠️ The printed answer is option (1), d > b > a > c, which agrees with the slopes in the graph (D steepest, then B, A, C). The printed solution, however, concludes the order A < B < C < D, which would be d > c > b > a and matches no option.
+> ⚠️ The slope of log rate against log conc is the order; in the graph D is steepest, then B, then A, and C is flattest, so d > b > a > c, option (1). The printed solution's last line said A < B < C < D; it is corrected to C < A < B < D.
 
 **Solution:**
 
@@ -180,7 +180,7 @@ so slope of graph is order of reaction.
 
 greater the slope greater is order of reaction
 
-so order of reaction $\Rightarrow$ “A $\lt$ B $\lt$ C $\lt$ D”
+so order of reaction $\Rightarrow$ “C $\lt$ A $\lt$ B $\lt$ D”, i.e. d $\gt$ b $\gt$ a $\gt$ c
 
 
 ---

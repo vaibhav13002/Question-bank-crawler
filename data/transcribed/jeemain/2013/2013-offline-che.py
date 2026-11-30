@@ -222,13 +222,13 @@ q(82, GOC,
         "Three carbocations: I, allyl cation CH2=CH-CH2 with positive charge on the last carbon; II, propyl cation CH3-CH2-CH2 with positive charge on the last carbon; III, benzyl cation, a benzene ring bearing a CH2 group with positive charge"),
     "is -"),
   opts(r"I \(\gt\) II \(\gt\) III", r"III \(\gt\) I \(\gt\) II", r"III \(\gt\) II \(\gt\) I", r"II \(\gt\) III \(\gt\) I"),
-  ["C"],
+  ["B"],
   p(r"\(\mathrm{CH_2{=}CH-\overset{\oplus}{C}H_2}\) (I) : Less conjugation, less stable",
     r"\(\mathrm{CH_3-CH_2-\overset{\oplus}{C}H_2}\) (II) : Non conjugated, least stable",
     "Benzyl cation (III) : More conjugation, more stable",
     r"III \(\gt\) I \(\gt\) II"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is [3] (III > II > I), but the printed solution gives III > I > II, which is option (2). Answer kept as printed.")
+  key="Verified on review (Career Point key: option 3)",
+  note="The printed key is option 3 (III > II > I) but its own solution gives III > I > II: the benzyl cation (III) is delocalised over the ring, the allyl cation (I) over one double bond and the propyl cation (II) not at all, so option 2.")
 
 q(83, CLASS,
   p(r"The first ionisation potential of Na is 5.1 eV. The value of electron gain enthalpy of \(\mathrm{Na^+}\) will be -"),

@@ -1,6 +1,6 @@
 # 8 Apr 2018 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2018/2018-04-08/careerpoint_que_1733380659.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2018/2018-04-08/careerpoint_que_1733380659.pdf`
 
 
 ---
@@ -121,24 +121,26 @@ $= -3263.9 - 3.716358 = -3267.616\ \mathrm{kJ/mol}$
 
 ---
 
-## Q36 · Solutions · NEEDS_REVIEW · PDF page 26
+## Q36 · Solutions · OK · PDF page 26
 
 For 1 molal aqueous solution of the following compounds, which one will show the highest freezing point ?
 
-- **(A)** $\mathrm{[Co(H_2O)_6]Cl_3}$ ✅
+- **(A)** $\mathrm{[Co(H_2O)_6]Cl_3}$
 - **(B)** $\mathrm{[Co(H_2O)_5Cl]Cl_2.H_2O}$
 - **(C)** $\mathrm{[Co(H_2O)_4Cl_2]Cl.2H_2O}$
-- **(D)** $\mathrm{[Co(H_2O)_3Cl_3].3H_2O}$
+- **(D)** $\mathrm{[Co(H_2O)_3Cl_3].3H_2O}$ ✅
 
-**Answer:** A
+**Answer:** D
 
-> ⚠️ The printed answer is [1], but the printed reasoning (fewer particles give a higher freezing point) points to option (4), [Co(H2O)3Cl3].3H2O, which gives no ions. Option (1) gives the most particles, so the lowest freezing point.
+> ⚠️ The printed key is option 1, but its own reasoning (fewer particles, higher freezing point) points to option 4: [Co(H2O)3Cl3].3H2O gives 1 particle while option 1 gives 4 ions (the lowest freezing point). Answer set to option 4 and a concluding line added to the solution.
 
 **Solution:**
 
 $\Delta T_f$ (Freezing point depression) $\propto$ n (no. of particles)
 
 $\therefore$ If no. of particles $\downarrow$, freezing point is more
+
+$\mathrm{[Co(H_2O)_3Cl_3].3H_2O}$ is a non-electrolyte (1 particle), the fewest, so it has the highest freezing point.
 
 
 ---
@@ -439,7 +441,7 @@ $\therefore$ Element M = Al
 
 ---
 
-## Q50 · Coordination Compounds · NEEDS_REVIEW · PDF page 33
+## Q50 · Coordination Compounds · OK · PDF page 33
 
 Consider the following reaction and statements :
 
@@ -454,13 +456,13 @@ $\mathrm{[Co(NH_3)_4Br_2]^+ + Br^- \rightarrow [Co(NH_3)_3Br_3] + NH_3}$
 (IV) Only one isomers is produced if the reactant complex ion is a <em>cis</em>-isomer.
 
 - **(A)** (I) and (II)
-- **(B)** (I) and (III)
+- **(B)** (I) and (III) ✅
 - **(C)** (III) and (IV)
-- **(D)** (II) and (IV) ✅
+- **(D)** (II) and (IV)
 
-**Answer:** D
+**Answer:** B
 
-> ⚠️ The printed answer is [4], statements (II) and (IV), but the printed solution concludes that the cis isomer gives two isomers and the trans isomer gives one, which is statements (I) and (III), option (2).
+> ⚠️ The printed key is option 4, but its own solution shows that the cis isomer gives two products (fac and mer) and the trans isomer only one (mer), which is statements (I) and (III), option 2.
 
 **Solution:**
 

@@ -63,12 +63,12 @@ q(6, "System of Particles and Rotational Motion",
     r"As \(I\uparrow,\ V\downarrow\)"))
 
 q(7, "Kinetic Theory",
-  p(r"What will be the average value for a monoatomic gas in thermal equilibrium at temperature T?"),
+  p(r"What will be the average value of energy for a monoatomic gas in thermal equilibrium at temperature T?"),
   opts(r"\(\frac{1}{2}k_BT\)", r"\(\frac{3}{2}k_BT\)", r"\(\frac{2}{3}k_BT\)", r"\(k_BT\)"),
   ["B"],
-  None,
-  status="NEEDS_REVIEW",
-  note="The question as printed does not say which quantity is averaged (the source's wording appears to have dropped it, presumably the average kinetic energy per atom); the answer (2) 3/2 k_B T is consistent with that reading.")
+  p(r"A monoatomic gas molecule has 3 (translational) degrees of freedom, each with average energy \(\frac{1}{2}k_BT\), so its average energy is \(\frac{3}{2}k_BT\)."),
+  key="Verified on review (printed key: option 2)",
+  note="The source dropped the quantity being averaged (\"average value for a monoatomic gas\"); \"of energy\" was restored. Naming the gas as monoatomic only matters for the energy per molecule, which is 3 x (1/2)k_B T = (3/2)k_B T, option 2, the printed key. A one-line solution was added.")
 
 q(8, "Alternating Current",
   p("Match List-I with List-II :",
@@ -93,15 +93,15 @@ q(9, "Semiconductor Electronics: Materials, Devices and Simple Circuits",
   note="The solution uses 612 nm and 1224 eV-nm where the question has 621 nm; it does not change the answer.")
 
 q(10, "Current Electricity",
-  p(r"A copper (Cu) rod of length 25 cm and cross-sectional area 3 mm<sup>2</sup> is joined with a similar Aluminium (Al) rod as shown in figure. Find the resistance of the combination between the ends A and B. (Take Resistivity of Copper = \(1.7 \times 10^{-8}\ \Omega\)m)",
+  p(r"A copper (Cu) rod of length 25 cm and cross-sectional area 3 mm<sup>2</sup> is joined with a similar Aluminium (Al) rod as shown in figure. Find the resistance of the combination between the ends A and B. (Take Resistivity of Copper = \(1.7 \times 10^{-8}\ \Omega\)m, Resistivity of Aluminium = \(2.6 \times 10^{-8}\ \Omega\)m)",
     img(10, 5, (388, 703, 670, 788), "a copper rod (Cu) and an aluminium rod (Al) drawn one above the other, both joined to the terminal A on the left and to the terminal B on the right, so that they are in parallel")),
   opts(r"0.858 m\(\Omega\)", r"0.0858 m\(\Omega\)", r"2.170 m\(\Omega\)", r"1.420 m\(\Omega\)"),
   ["A"],
   p(r"\(R_{eq} = \frac{R_1R_2}{R_1 + R_2} = \frac{\rho_1\frac{\ell}{A}\,\rho_2\left(\frac{\ell}{A}\right)}{\rho_1\left(\frac{\ell}{A}\right) + \rho_2\left(\frac{\ell}{A}\right)}\)",
     r"\(= \frac{\ell}{A}\left(\frac{\rho_1\rho_2}{\rho_1 + \rho_2}\right) = \frac{0.25}{3\times 10^{-6}}\left(\frac{1.7\times 10^{-8}\times 2.6\times 10^{-8}}{1.7\times 10^{-8} + 2.6\times 10^{-8}}\right)\)",
     r"\(= 0.085 \times 10^{-2} = 0.858\) m\(\Omega\)"),
-  status="NEEDS_REVIEW",
-  note="The question gives only the resistivity of copper, but the solution uses 2.6 x 10^-8 ohm m for aluminium, which is not stated in the question (data missing); the answer (1) follows with that value.")
+  key="Verified on review (printed key: option 1)",
+  note="The source gives only copper's resistivity; aluminium's, 2.6 x 10^-8 ohm m (the value the working uses), was added to the question. Then R = (l/A) rho1 rho2/(rho1 + rho2) = 0.857 milliohm, option 1; any realistic value for aluminium (2.6 to 2.8 x 10^-8) gives about 0.86 to 0.88 milliohm, so no other option is possible.")
 
 at(6)
 
@@ -299,12 +299,11 @@ q(26, "Electric Charges and Fields",
   p(r"The total charge enclosed in an incremental volume of \(2\times 10^{-9}\) m<sup>3</sup> located at the origin is ______ nC, if electric flux density of its field is found as \(D = e^{-x}\sin y\,\hat{i} - e^{-x}\cos y\,\hat{j} + 2z\,\hat{k}\) C/m<sup>2</sup>."),
   [],
   {"value": 4, "tolerance": 0},
-  p(r"\(\vec{\nabla}\cdot\vec{E} = \frac{\rho}{\varepsilon_0}\)",
-    r"\(\frac{\delta E}{\delta x} + \frac{\delta E}{\delta y} + \frac{\delta E}{\delta z} = \frac{\rho}{\varepsilon_0}\)",
-    r"\(\rho = 2\varepsilon_0 \Rightarrow Q = 4\varepsilon_0\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is '4 ε₀', which is not a number in nC, and the working applies the divergence to E instead of D. With the flux density D given, div D = rho = 2 C/m^3, so Q = 2 x 2e-9 C = 4 nC; the answer is recorded as 4.",
-  key="Resonance (provisional, not the NTA final key); Resonance prints '4 ε₀', recorded as 4 (nC)")
+  p(r"\(\vec{\nabla}\cdot\vec{D} = \rho\)",
+    r"\(\frac{\partial D_x}{\partial x} + \frac{\partial D_y}{\partial y} + \frac{\partial D_z}{\partial z} = -e^{-x}\sin y + e^{-x}\sin y + 2 = \rho\)",
+    r"\(\rho = 2\) C/m<sup>3</sup> \(\Rightarrow Q = \rho\,\Delta V = 2 \times 2\times 10^{-9} = 4\times 10^{-9}\) C \(= 4\) nC"),
+  key="Verified on review (Resonance: 4 &epsilon;<sub>0</sub>)",
+  note="Resonance's working took the divergence of E instead of the given flux density D and printed '4 epsilon0'. Since div D = rho = 2 C/m^3, Q = 2 x 2 x 10^-9 C = 4 nC; the working was corrected to use D.")
 
 at(14)
 

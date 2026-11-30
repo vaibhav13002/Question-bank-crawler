@@ -1,6 +1,6 @@
 # 3 Sep 2020 Shift 1 · Chemistry
 
-25 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-03-s1/resonance_Chemistry-v1.pdf`
+25 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-03-s1/resonance_Chemistry-v1.pdf`
 
 
 ---
@@ -121,18 +121,18 @@ Zero order reaction is always multi step reaction.
 
 ---
 
-## Q6 · Electrochemistry · NEEDS_REVIEW · PDF page 4
+## Q6 · Electrochemistry · BONUS · PDF page 4
 
 Let $\mathrm{C_{NaCl}}$ and $\mathrm{C_{BaSO_4}}$ be the conductances (in S) measured for saturated aqueous solutions of NaCl and $\mathrm{BaSO_4}$ respectively, at a temperature T. Which of the following is false?
 
-- **(A)** Ionic mobilities of ions from both salts increase with T.
-- **(B)** $\mathrm{C_{NaCl} \gg C_{BaSO_4}}$ at a given T
-- **(C)** $\mathrm{C_{BaSO_4}(T_2) > C_{BaSO_4}(T_1)}$ for $\mathrm{T_2 \gt T_1}$
+- **(A)** Ionic mobilities of ions from both salts increase with T. ✅
+- **(B)** $\mathrm{C_{NaCl} \gg C_{BaSO_4}}$ at a given T ✅
+- **(C)** $\mathrm{C_{BaSO_4}(T_2) > C_{BaSO_4}(T_1)}$ for $\mathrm{T_2 \gt T_1}$ ✅
 - **(D)** $\mathrm{C_{NaCl}(T_2) > C_{NaCl}(T_1)}$ for $\mathrm{T_2 \gt T_1}$ ✅
 
-**Answer:** D
+**Answer:** A, B, C, D
 
-> ⚠️ Resonance's key is option (1), and its solution supports that (ionic mobilities decrease with temperature, so statement 1 is false); it adds that the NTA answer given is option (4). Option (4) is used as NTA's answer.
+> ⚠️ All four statements are true, so there is no false statement to pick. Ionic mobility increases with temperature (viscosity falls), which also makes the conductance of both saturated solutions rise with T, and NaCl is far more soluble than BaSO4; Resonance's claim that mobility decreases with T is wrong, and NTA's option (4) is a true statement.
 
 **Solution:**
 
@@ -489,7 +489,7 @@ The total number of monohalogenated organic products in the following (including
 
 ---
 
-## Q22 · Electrochemistry · NEEDS_REVIEW · PDF page 9
+## Q22 · Electrochemistry · OK · PDF page 9
 
 The photoelectric current from Na (work function, $\mathrm{w_0}$ = 2.3 eV) is stopped by the output voltage of the cell
 
@@ -502,9 +502,9 @@ Given
 $2.303\dfrac{RT}{F} = 0.06\ \mathrm{V};\ E^0_{\mathrm{AgCl|Ag|Cl^-}} = 0.22\ \mathrm{V}$
 
 
-**Answer:** 58 (± 0)
+**Answer:** 142 (± 0)
 
-> ⚠️ Resonance's answer is 142 (its solution gives pH = 1.42, i.e. 142 x 10^-2); it adds that the NTA answer given is 58. NTA's 58 is used as the answer.
+> ⚠️ Photon energy = 2.3 + 0.34 = 2.64 eV, so K needs a stopping voltage of 0.39 V = 0.22 + 0.12 pH, giving pH = 1.42 = 142 x 10^-2. NTA's 58 does not follow from the data; Resonance's 142 is right.
 
 **Solution:**
 

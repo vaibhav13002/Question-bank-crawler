@@ -104,7 +104,7 @@ q(7, "Mechanical Properties of Solids",
   note="The solution prints the numerator of the first stress as 10.5 in the last step (a typo); the answer is unaffected.")
 
 q(8, "Electromagnetic Waves",
-  p(r"The carrier frequency of a transmitter is provided by a tank circuit of inductance 49 \(\mu\)H and a capacitance of 2.5 \(\mu\)F. It is modulated by an audio signal of 12kHz. The frequency range occupied by the side bands is -"),
+  p(r"The carrier frequency of a transmitter is provided by a tank circuit of inductance 49 \(\mu\)H and a capacitance of 2.5 nF. It is modulated by an audio signal of 12kHz. The frequency range occupied by the side bands is -"),
   opts("18kHz - 30 kHz", "63 kHz - 75kHz", "442kHz - 466 kHz", "13482kHz - 13494kHz"),
   ["C"],
   p(r"Given : Inductance, \(L = 49\ \mu\text{H} = 49\times10^{-6}\)H, capacitance \(C = 2.5\ \text{nF} = 2.5\times10^{-9}\)F",
@@ -115,8 +115,8 @@ q(8, "Electromagnetic Waves",
     r"or, \(f = \frac{10^7}{22} = \frac{10^4}{22}\) kHz = 454.54 kHz",
     r"Therefore frequency range \(454.54 \pm 12\) kHz",
     "i.e., 442 kHz - 466 kHz"),
-  status="NEEDS_REVIEW",
-  note="The question gives the capacitance as 2.5 microfarad, but the printed solution uses 2.5 nF (2.5 x 10^-9 F), which is what gives the keyed answer (C); with 2.5 microfarad the carrier would be about 14 kHz. Kept as printed.")
+  key="Verified on review (Career Point key: option 3)",
+  note="Restored the misprint: the source prints the capacitance as 2.5 microfarad, which gives a carrier of about 14 kHz and fits no option; it now reads 2.5 nF, the value the solution uses. Then f = 1/(2 pi sqrt(LC)) = 455 kHz and the side bands span 442 kHz to 466 kHz, option 3.")
 
 q(9, "Electromagnetic Induction",
   p(r"A copper rod of mass m slides under gravity on two smooth parallel rails, with separation \(\ell\) and set at an angle of \(\theta\) with the horizontal. At the bottom rails are joined by a resistance R. There is a uniform magnetic field B normal to the plane of the rails, as shown in the figure. The terminal speed of the copper rod is -",
@@ -226,7 +226,7 @@ q(16, "Electrostatic Potential and Capacitance",
   ["A"],
   p(r"The sum of final charges on \(C_2\) and \(C_3\) is 36 \(\mu\)C."),
   status="NEEDS_REVIEW",
-  note="The value of C1 is not given in the text or figure, and the source prints no working, only the answer 36 microfarad. Kept as printed.")
+  note="Check the original NTA paper for the value of C1: it is not given in the text or the figure, so the charges cannot be found, and the source prints only the answer 36 microcoulomb (option 1) with no working. If C1 = 1 microfarad, C1's 60 microcoulomb is shared with the series pair C2, C3 (2 microfarad): common voltage 20 V and 40 microcoulomb on each of C2 and C3, i.e. option 4. Set the answer once C1 is known.")
 
 q(17, "Waves",
   p("5 beats/second are heard when a turning fork is sounded with a sonometer wire under tension, when the length of the sonometer wire is either 0.95m or 1m. The frequency of the fork will be -"),
@@ -337,12 +337,15 @@ at(5)
 
 q(26, "System of Particles and Rotational Motion",
   p(r"A thin uniform bar of length L and mass 8m lies on a smooth horizontal table. Two point masses m and 2 m moving in the same horizontal plane from opposite sides of the bar with speeds 2 v and v respectively. The masses stick to the bar after collision at a distance \(\frac{L}{3}\) and \(\frac{L}{6}\) respectively from the centre of the bar. If the bar starts rotating about its center of mass as a result of collision, the angular speed of the bar will be :",
-    img(26, 5, (215, 515, 495, 610), "a horizontal bar with centre O; a mass m moving with speed v hits it from below at L/6 on one side of O and a mass 2m moving with speed 2v hits it from above at L/3 on the other side")),
+    img(26, 5, (215, 515, 495, 610), "a horizontal bar with centre O; a point mass moving with speed v hits it from below at L/6 on one side of O and another moving with speed 2v hits it from above at L/3 on the other side")),
   opts(r"\(\frac{v}{6L}\)", r"\(\frac{6v}{5L}\)", r"\(\frac{3v}{5L}\)", r"\(\frac{v}{5L}\)"),
-  ["A"],
-  None,
-  status="NEEDS_REVIEW",
-  note="The source prints no solution. Working it out (I = 5mL^2/6 about O, angular momentum m v L if the two impulses oppose) gives 6v/5L (option B) rather than the keyed A, v/6L; the key is doubtful.")
+  ["B"],
+  p(r"The masses carry equal and opposite momenta (\(m \times 2v = 2m \times v\)) and the combined centre of mass stays at O, so the bar rotates about O.",
+    r"Angular momentum about O: \(J = m(2v)\frac{L}{3} + 2m(v)\frac{L}{6} = mvL\)",
+    r"Moment of inertia about O: \(I = \frac{8mL^2}{12} + m\left(\frac{L}{3}\right)^2 + 2m\left(\frac{L}{6}\right)^2 = \frac{2mL^2}{3} + \frac{mL^2}{9} + \frac{mL^2}{18} = \frac{5mL^2}{6}\)",
+    r"\(\omega = \frac{J}{I} = \frac{mvL}{5mL^2/6} = \frac{6v}{5L}\)"),
+  key="Verified on review (Career Point key: option 1)",
+  note="No solution is printed and the key gives v/6L. Angular momentum about O is m(2v)(L/3) + 2m(v)(L/6) = mvL and the moment of inertia after the collision is 2mL^2/3 + mL^2/9 + mL^2/18 = 5mL^2/6, so omega = 6v/5L, option 2. A solution was added and the figure description corrected (the figure labels only the speeds).")
 
 q(27, "Dual Nature of Radiation and Matter",
   p(r"If the de Broglie wavelengths associated with a proton and an \(\alpha\)-particle are equal, then the ratio of velocities of the proton and \(\alpha\)-particle will be -"),
@@ -370,21 +373,22 @@ q(29, "Atoms",
     r"(a) Radius of the muonic orbit is 200 times smaller than that of the electron",
     r"(b) the speed of the \(\mu^{-1}\) in the n\(^{th}\) orbit is \(\frac{1}{200}\) times that of the electron in the n\(^{th}\) orbit",
     r"(c) The ionization energy of muonic atom is 200 times more than that of an hydrogen atom",
-    r"(d) The momentum of the muon in the n\(^{th}\) orbit is 20 times more than that of the electron"),
+    r"(d) The momentum of the muon in the n\(^{th}\) orbit is 200 times more than that of the electron"),
   opts("(a), (b), (d)", "(b), (d)", "(c), (d)", "(a), (c), (d)"),
   ["D"],
   p(r"(A) Radius of muon \(= \frac{\text{Radius of hydrogen}}{200}\)",
     r"Radius of atom \(= r = \frac{\epsilon_0 n^2h^2}{\pi me^2}\)",
     r"Radius of muon \(= r_\mu = \frac{\epsilon_0 n^2h^2}{\pi\in200me^2}\)",
-    r"\(r_\mu = \frac{r}{100}\)",
+    r"\(r_\mu = \frac{r}{200}\)",
     "(B) Velocity relation given is wrong",
     "(C) Ionization energy in e⁻–H atom",
     r"\(E = \frac{+me^4}{8\epsilon_0^2n^2h^2}\)",
     r"\(E_\mu = \frac{200me^4}{8\epsilon_0^2n^2h^2} = 200\,E\)",
     r"\(mvr = \frac{nh}{2\pi}\)",
+    r"(D) The speed \(v = \frac{e^2}{2\epsilon_0 nh}\) does not depend on the mass, so the muon's momentum \(200\,m_e v\) is 200 times that of the electron.",
     "Hence (A), (C), (D) are correct."),
-  status="NEEDS_REVIEW",
-  note="The printed solution computes the muon radius as r/100 and then says (A) is correct, although (a) states 200 times smaller; the working for (d) is not shown. Keyed answer (4) kept as printed.")
+  key="Verified on review (Career Point key: option 4)",
+  note="Restored the misprint in statement (d): the source prints '20 times more', but the momentum is 200 times that of the electron since the orbital speed does not depend on mass; with '20' no option would be correct, while (a) and (c) are certainly true, so option 4. Also corrected the solution's r/100 to r/200 and added the working for (d).")
 
 q(30, "Kinetic Theory",
   p(r"The value closed to the thermal velocity of a Helium atom at room temperature (300K) in ms\(^{-1}\) is - [\(k_B = 1.4\times10^{-23}\) J/K; \(m_{He} = 7\times10^{-27}\) kg]"),

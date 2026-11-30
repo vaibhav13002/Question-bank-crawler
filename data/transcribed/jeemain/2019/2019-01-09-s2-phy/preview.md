@@ -1,6 +1,6 @@
 # 9 Jan 2019 Shift 2 · Physics
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-09-s2/careerpoint_que_1733380731.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-09-s2/careerpoint_que_1733380731.pdf`
 
 
 ---
@@ -29,7 +29,7 @@ $= 6.25 \times 10^5$
 
 ---
 
-## Q2 · Dual Nature of Radiation and Matter · NEEDS_REVIEW · PDF page 1
+## Q2 · Dual Nature of Radiation and Matter · OK · PDF page 1
 
 The magnetic field associated with a light wave is given, at the origin, by $B = B_0\,[\sin(3.14 \times 10^7)ct + \sin(6.28 \times 10^7)ct]$.
 
@@ -42,7 +42,7 @@ If this light falls on a silver plate having a work function of 4.7 eV, what wil
 
 **Answer:** D
 
-> ⚠️ The printed answer is option (4), 7.72 eV, but the printed working ends at 7.55 eV, which is not among the options. Answer kept as printed.
+> ⚠️ The higher frequency is f = 10^7 c = 3 x 10^15 Hz, so hf = 6.6e-34 x 3e15 J = 12.375 eV and K = 7.675 eV, closest to 7.72 eV, option (4) (7.73 with h = 6.63e-34). The printed working slipped to 19.6/1.6 = 12.25 (giving 7.55); it is corrected to 19.8/1.6 = 12.375.
 
 **Solution:**
 
@@ -56,9 +56,9 @@ $= \frac{6.6 \times 10^{-34} \times 10^7 c}{1.6 \times 10^{-19}} - \phi$
 
 $K_{max} = \frac{6.6 \times 10^{-27} \times 3 \times 10^8}{1.6 \times 10^{-19}} - 4.7$ eV
 
-$= \frac{19.6}{1.6} - 4.7$
+$= \frac{19.8}{1.6} - 4.7$
 
-$= 12.25 - 4.70 = 7.55$ eV
+$= 12.375 - 4.70 = 7.675 \approx 7.7$ eV
 
 
 ---

@@ -1,6 +1,6 @@
 # 26 Feb 2021 Shift 1 · Physics
 
-30 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-26-s1/resonance_Physics_v1.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-26-s1/resonance_Physics_v1.pdf`
 
 
 ---
@@ -29,24 +29,26 @@ In the light of the above statements, choose the most appropriate answer from th
 
 ---
 
-## Q2 · Electrostatic Potential and Capacitance · NEEDS_REVIEW · PDF page 3
+## Q2 · Electrostatic Potential and Capacitance · BONUS · PDF page 3
 
 Consider the combination of 2 capacitors $C_1$ and $C_2$ with $C_2 \gt C_1$, when connected in parallel, the equivalent capacitance is $\frac{15}{4}$ times the equivalent capacitance of the same connected in series.
 
 Calculate the ratio of capacitors, $\frac{C_2}{C_1}$
 
-- **(A)** $\frac{29}{15}$
-- **(B)** $\frac{15}{11}$
-- **(C)** $\frac{15}{4}$
+- **(A)** $\frac{29}{15}$ ✅
+- **(B)** $\frac{15}{11}$ ✅
+- **(C)** $\frac{15}{4}$ ✅
 - **(D)** $\frac{111}{80}$ ✅
 
-**Answer:** D
+**Answer:** A, B, C, D
 
-> ⚠️ NTA's answer is (4), but Resonance's own answer is Bonus. The question has no solution: with $r = C_2/C_1$ the condition $(1+r)^2/r = 15/4$ gives $4r^2 - 7r + 4 = 0$, which has no real root. No solution is printed.
+> ⚠️ With r = C2/C1 the condition (1+r)^2/r = 15/4 gives 4r^2 - 7r + 4 = 0, which has no real root (Cp/Cs is always at least 4), and none of the options fits; NTA's option 4 gives about 4.11. All options are accepted.
 
 **Solution:**
 
-*No solution in the source.*
+Let $r = \frac{C_2}{C_1}$. $C_p = C_1 + C_2$, $C_s = \frac{C_1C_2}{C_1 + C_2}$, so $\frac{C_p}{C_s} = \frac{(1 + r)^2}{r} = \frac{15}{4}$
+
+$\Rightarrow 4r^2 - 7r + 4 = 0$, whose discriminant $49 - 64 \lt 0$: no real ratio is possible (in fact $\frac{C_p}{C_s} \ge 4$ always). None of the options satisfies the condition.
 
 
 ---
@@ -507,14 +509,14 @@ $T = 2\pi\sqrt{\frac{R^3}{GM}} = 2\pi\sqrt{\frac{R}{g}}$
 
 ---
 
-## Q21 · Kinetic Theory · NEEDS_REVIEW · PDF page 14
+## Q21 · Kinetic Theory · OK · PDF page 14
 
 A container is divided into two chambers by a partition. The volume of first chamber is 4.5 litre and second chamber is 5.5 litre. The first chamber contain 3.0 moles of gas at pressure 2.0 atm and second chamber contain 4.0 moles of gas at pressure 3.0 atm. After the partition is removed and the mixture attains equilibrium, then, the common equilibrium pressure existing in the mixture is $x \times 10^{-1}$ atm. Value of x is :
 
 
-**Answer:** 25 (± 0)
+**Answer:** 25.5 (± 0.5)
 
-> ⚠️ The paper numbers the numerical-value questions 1-10 again after the single-choice 1-20; this is its printed number 1, entered here as Q21 so that no two questions share a number. NTA's answer is 25, but Resonance's own answer, and its working, give 25.5.
+> ⚠️ The paper numbers the numerical-value questions 1-10 again after the single-choice 1-20; this is its printed number 1, entered here as Q21 so that no two questions share a number. NTA gives 25, Resonance 25.5. The total internal energy is conserved, so P = (P1V1 + P2V2)/(V1 + V2) = 25.5/10 = 2.55 atm exactly, i.e. x = 25.5; the answer is stored as 25.5 with tolerance 0.5 so that the integer entries 25 and 26 are also accepted.
 
 **Solution:**
 
@@ -649,16 +651,16 @@ Thus weight of the man will be 492 N
 
 ---
 
-## Q27 · Laws of Motion · NEEDS_REVIEW · PDF page 17
+## Q27 · Laws of Motion · OK · PDF page 17
 
 As shown in the figure, a block of mass $\sqrt{3}$ kg is kept on a horizontal rough surface of coefficient of friction $\frac{1}{3\sqrt{3}}$. The critical force to be applied on the vertical surface as shown at an angle 60&deg; with horizontal such that it does not move, will be 3x. The value of x will be (g = 10 m/s<sup>2</sup> ; $\sin 60^\circ = \frac{\sqrt{3}}{2}$ ; $\cos 60^\circ = \frac{1}{2}$)
 
 <img src="images/jeemain-2021-02-26-s1-phy-q27/1.png" alt="a block of mass root 3 kg on a horizontal rough surface with coefficient of friction 1 over 3 root 3, pushed against a vertical wall on its left side by a force applied at 60 degrees to the horizontal, directed down and to the left">
 
 
-**Answer:** 10 (± 0)
+**Answer:** 3.33 (± 0.01)
 
-> ⚠️ The paper numbers the numerical-value questions 1-10 again after the single-choice 1-20; this is its printed number 7, entered here as Q27 so that no two questions share a number. The printed answer is 10, but the question says the critical force is 3x and the working ends 'so, x = 10/3' (F = 10 is the critical force, not x).
+> ⚠️ The paper numbers the numerical-value questions 1-10 again after the single-choice 1-20; this is its printed number 7, entered here as Q27 so that no two questions share a number. The printed answer 10 is the critical force F; the question sets F = 3x, so x = 10/3 = 3.33 (stored with tolerance 0.01), as the printed working itself concludes.
 
 **Solution:**
 
@@ -680,19 +682,19 @@ $\frac{F}{3} \le \frac{g}{3}$
 
 $F \le 10$
 
-so, $x = \frac{10}{3}$
+Critical force $F = 10$ N $= 3x$, so, $x = \frac{10}{3} \approx 3.33$
 
 
 ---
 
-## Q28 · Waves · NEEDS_REVIEW · PDF page 18
+## Q28 · Waves · OK · PDF page 18
 
 The mass per unit length of a uniform wire is 0.135 g/cm, a transverse wave of the form $y = -0.21\sin(x + 30t)$ is produced in it, where x is in meter and t is in second. Then, the expected value of tension in the wire is $x \times 10^{-2}$ N. Value of x is .......(Round&ndash;off to the nearest integer)
 
 
-**Answer:** 12 (± 0)
+**Answer:** 1215 (± 0)
 
-> ⚠️ The paper numbers the numerical-value questions 1-10 again after the single-choice 1-20; this is its printed number 8, entered here as Q28 so that no two questions share a number. NTA's answer is 12, but Resonance's own answer, and its working, give 1215.
+> ⚠️ The paper numbers the numerical-value questions 1-10 again after the single-choice 1-20; this is its printed number 8, entered here as Q28 so that no two questions share a number. NTA gives 12, Resonance 1215. With mu = 0.0135 kg/m and v = omega/k = 30 m/s, T = mu v^2 = 12.15 N = 1215 x 10^-2 N, so x = 1215 (NTA's 12 is the tension in newtons, not x).
 
 **Solution:**
 

@@ -1,6 +1,6 @@
 # 9 Jan 2020 Shift 1 · Maths
 
-25 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-01-09-s1/careerpoint_que_1733310696.pdf`
+25 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-01-09-s1/careerpoint_que_1733310696.pdf`
 
 
 ---
@@ -31,18 +31,18 @@ $= \frac{11}{16}$
 
 ---
 
-## Q2 · Conic Sections · NEEDS_REVIEW · PDF page 21
+## Q2 · Conic Sections · OK · PDF page 21
 
 A circle touches the y-axis at the point (0, 4) and passes through the point (2, 0). Which of the following lines is not a tangent to this circle?
 
 - **(A)** $3x - 4y - 24 = 0$
 - **(B)** $4x - 3y + 17 = 0$
-- **(C)** $4x + 3y - 8 = 0$
-- **(D)** $3x + 4y - 6 = 0$ ✅
+- **(C)** $4x + 3y - 8 = 0$ ✅
+- **(D)** $3x + 4y - 6 = 0$
 
-**Answer:** D
+**Answer:** C
 
-> ⚠️ The printed answer is option (4), and the working even says that $3x + 4y - 6 = 0$ is a tangent (distance from the centre (5, 4) equals the radius 5). Checking all four lines: (1), (2) and (4) are at distance 5 from the centre, but (3) $4x + 3y - 8 = 0$ is at distance 24/5, so the line that is not a tangent is option (3). The answer key is kept as printed.
+> ⚠️ Career Point prints answer (4), though its own working shows 3x + 4y − 6 = 0 is a tangent. The circle has centre (5, 4) and radius 5; lines (1), (2) and (4) are at distance 5 from the centre, but 4x + 3y − 8 = 0 is at distance 24/5, so the line that is not a tangent is option (3).
 
 **Solution:**
 

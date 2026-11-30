@@ -1,6 +1,6 @@
 # 5 Sep 2020 Shift 2 · Physics
 
-25 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-05-s2/resonance_Physics.pdf`
+25 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-05-s2/resonance_Physics.pdf`
 
 
 ---
@@ -221,7 +221,7 @@ $y = \frac{\ell}{3}$
 
 ---
 
-## Q10 · Electrostatic Potential and Capacitance · NEEDS_REVIEW · PDF page 6
+## Q10 · Electrostatic Potential and Capacitance · OK · PDF page 6
 
 In the circuit shown, charge on the $5\,\mu$F capacitor is :
 
@@ -229,12 +229,12 @@ In the circuit shown, charge on the $5\,\mu$F capacitor is :
 
 - **(A)** $\frac{120}{11}\,\mu$C
 - **(B)** $\frac{150}{11}\,\mu$C
-- **(C)** $\frac{180}{11}\,\mu$C
-- **(D)** $\frac{90}{11}\,\mu$C ✅
+- **(C)** $\frac{180}{11}\,\mu$C ✅
+- **(D)** $\frac{90}{11}\,\mu$C
 
-**Answer:** D
+**Answer:** C
 
-> ⚠️ The printed answer is (4), 90/11 microcoulomb, but the printed working ends with the charge on the 5 microfarad capacitor equal to 180/11 microcoulomb, which is option (3). The question contradicts its solution.
+> ⚠️ Both cells put the outer corners at 6 V above O, so at the middle node 2(x - 6) + 4(x - 6) + 5x = 0 gives x = 36/11 V and q = 5 x 36/11 = 180/11 microcoulomb, option (3), as the printed working itself finds. The printed answer (4) does not follow (opposite cell polarities would give 60/11, not an option either).
 
 **Solution:**
 

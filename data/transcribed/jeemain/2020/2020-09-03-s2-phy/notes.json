@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2020-09-03-s2-phy-q16": "The printed question ends 'The ratio of the number density of photons of the visible light of the given wavelengths is:' with the comparison missing. It is completed here as 'to that of the X-rays', following the solution (n2/n1 = 1/500); the wording is a reconstruction."
+  "jeemain-2020-09-03-s2-phy-q16": "The printed question reads 'The ratio of the number density of photons of the visible light of the given wavelengths is:' with words dropped; it is restored to 'of X-rays to the number density of photons of the visible light', the reading the key and solution use. At equal power n is proportional to wavelength, so n(X-ray)/n(visible) = 1/500."
  },
  "pages": {
   "jeemain-2020-09-03-s2-phy-q1": 3,

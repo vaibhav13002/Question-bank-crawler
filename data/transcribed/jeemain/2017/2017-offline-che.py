@@ -117,9 +117,10 @@ q(41, "The s-Block Elements",
        "Both form basic carbonates",
        "Both form soluble bicarbonates"),
   ["C"],
-  p(r"It is the best possible option but, it should be bonus because \(\mathrm{Li_2CO_3}\) is less basic and \(\mathrm{MgCO_3}\) is basic"),
-  status="NEEDS_REVIEW",
-  note="Career Point gives option 3 as the answer but its own solution says it is only the best possible option and the question should be bonus.")
+  p(r"It is the best possible option but, it should be bonus because \(\mathrm{Li_2CO_3}\) is less basic and \(\mathrm{MgCO_3}\) is basic",
+    r"Magnesium forms a basic carbonate, \(\mathrm{MgCO_3 \cdot Mg(OH)_2}\), while lithium forms only the simple carbonate \(\mathrm{Li_2CO_3}\); the other three statements hold for both, so (3) is the incorrect one."),
+  key="Verified on review (Career Point key: option 3)",
+  note="Career Point gives option 3 but calls it only the best possible option. Statement (3) is genuinely the incorrect one: Mg forms a basic carbonate (MgCO3.Mg(OH)2) while Li forms only Li2CO3; both form nitrides, both nitrates give NO2 and O2, and both bicarbonates exist in solution. A line saying so was added to the solution.")
 
 at(22)
 

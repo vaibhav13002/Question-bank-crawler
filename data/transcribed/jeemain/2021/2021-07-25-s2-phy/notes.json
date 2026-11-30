@@ -11,7 +11,7 @@
   "jeemain-2021-07-25-s2-phy-q27": "The PDF numbers the numerical-value section 1 to 10 again, repeating the numbers of the single-choice section; it is numbered 21 to 30 here.",
   "jeemain-2021-07-25-s2-phy-q28": "The PDF numbers the numerical-value section 1 to 10 again, repeating the numbers of the single-choice section; it is numbered 21 to 30 here.",
   "jeemain-2021-07-25-s2-phy-q29": "The PDF numbers the numerical-value section 1 to 10 again, repeating the numbers of the single-choice section; it is numbered 21 to 30 here.",
-  "jeemain-2021-07-25-s2-phy-q30": "The PDF numbers the numerical-value section 1 to 10 again, repeating the numbers of the single-choice section; it is numbered 21 to 30 here. The question prints the limits as 'from y = 10 m to y = 10 m', which would give zero work; the working integrates from y = 0 to y = 10 m and gives 450 J. The limits look like a misprint (probably y = 0 to y = 10 m); the key 450 is kept."
+  "jeemain-2021-07-25-s2-phy-q30": "The PDF numbers the numerical-value section 1 to 10 again, repeating the numbers of the single-choice section; it is numbered 21 to 30 here. The source prints the limits as 'from y = 10 m to y = 10 m'; they were restored to 'from y = 0 m to y = 10 m', the limits of the printed working and key. W = [5y^2/2 + 20y] from 0 to 10 = 250 + 200 = 450 J."
  },
  "pages": {
   "jeemain-2021-07-25-s2-phy-q1": 2,

@@ -1,6 +1,6 @@
 # 10 Apr 2019 Shift 2 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-10-s2/careerpoint_que_1733380860.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-10-s2/careerpoint_que_1733380860.pdf`
 
 
 ---
@@ -205,7 +205,7 @@ $\mathrm{V_{mp}}$ of $\mathrm{O_2} \lt \mathrm{V_{mp}}$ of $\mathrm{N_2} \lt \ma
 
 ---
 
-## Q11 · Coordination Compounds · NEEDS_REVIEW · PDF page 16
+## Q11 · Coordination Compounds · OK · PDF page 16
 
 The incorrect statement is :
 
@@ -216,11 +216,13 @@ The incorrect statement is :
 
 **Answer:** B
 
-> ⚠️ The key is option 2 (ruby has Cr3+ in corundum, not beryl, so (2) is the incorrect statement), but the printed solution says option 4 is incorrect, which contradicts the key.
+> ⚠️ The printed solution claimed option 4 is incorrect, contradicting its own key. Ruby is Cr3+ in corundum (Al2O3), not beryl, so (2) is the incorrect statement, while both aqua ions in (4) have 4 unpaired electrons; the solution was replaced with this reasoning.
 
 **Solution:**
 
-Because option-4 is incorrect because the hybridisation of $\mathrm{[Fe(H_2O)_6]^{2+}}$ is $\mathrm{sp^3d^2}$ whereas the hybridisation of $\mathrm{[Cr(H_2O)_6]^{2+}}$ is $\mathrm{d^2sp^3}$
+Ruby is aluminium oxide (corundum, $\mathrm{Al_2O_3}$) in which some $\mathrm{Al^{3+}}$ ions in octahedral sites are replaced by $\mathrm{Cr^{3+}}$ ions; $\mathrm{Cr^{3+}}$ in beryl is emerald. So statement (2) is incorrect.
+
+Statement (4) is correct: $\mathrm{Fe^{2+}}$ ($d^6$) and $\mathrm{Cr^{2+}}$ ($d^4$) are both high spin with water, each with 4 unpaired electrons (about 4.90 BM).
 
 
 ---

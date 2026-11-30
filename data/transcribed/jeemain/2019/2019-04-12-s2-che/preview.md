@@ -1,6 +1,6 @@
 # 12 Apr 2019 Shift 2 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-12-s2/careerpoint_que_1733380881.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-12-s2/careerpoint_que_1733380881.pdf`
 
 
 ---
@@ -23,7 +23,7 @@ Osmotic pressure of colloidal solution is lower than true solution of same conce
 
 ---
 
-## Q2 · Hydrocarbons · NEEDS_REVIEW · PDF page 19
+## Q2 · Hydrocarbons · OK · PDF page 19
 
 In the following skew conformation of ethane, H$\prime$&ndash;C&ndash;C&ndash;H$\prime\prime$ dihedral angle is :
 
@@ -36,11 +36,13 @@ In the following skew conformation of ethane, H$\prime$&ndash;C&ndash;C&ndash;H$
 
 **Answer:** D
 
-> ⚠️ The printed solution says 120 degrees, which does not match the answer key (option 4, 149 degrees). Working from the figure (back carbon rotated by 29 degrees from the staggered position) gives 149 degrees, agreeing with the key, so the printed working looks wrong.
+> ⚠️ The printed solution said 120 degrees, contradicting its key. In the figure the back-carbon H next to H' is 29 degrees from it and H'' is 120 degrees further round, so the dihedral angle is 29 + 120 = 149 degrees, option 4; the solution was corrected.
 
 **Solution:**
 
-H$\prime$&ndash;C&ndash;C&ndash;H$\prime\prime$ = $120^\circ$
+The back-carbon H next to H$\prime$ is $29^\circ$ from it, and H$\prime\prime$ is a further $120^\circ$ round from that H.
+
+H$\prime$&ndash;C&ndash;C&ndash;H$\prime\prime$ = $29^\circ + 120^\circ = 149^\circ$
 
 
 ---
@@ -427,7 +429,7 @@ The correct name of the following polymer is :
 
 ---
 
-## Q20 · Hydrocarbons · NEEDS_REVIEW · PDF page 23
+## Q20 · Hydrocarbons · OK · PDF page 23
 
 Heating of 2-chloro-1-phenylbutane with EtOK/EtOH gives X as the major product. Reaction of X with $\mathrm{Hg(OAc)_2/H_2O}$ followed by $\mathrm{NaBH_4}$ gives Y as the major product. Y is :
 
@@ -438,11 +440,13 @@ Heating of 2-chloro-1-phenylbutane with EtOK/EtOH gives X as the major product. 
 
 **Answer:** A
 
-> ⚠️ The question names 2-chloro-1-phenylbutane (PhCH2CHClCH2CH3), but the printed solution draws the chloride on the carbon attached to Ph (PhCHClCH2CH2CH3). Both give the conjugated alkene PhCH=CHCH2CH3 with EtOK, and then the printed key, option 1 (1-phenylbutan-1-ol), so the answer is unchanged. Flagged for the mismatch between the question and its solution.
+> ⚠️ The printed solution draws the chloride with Cl on the benzylic carbon instead of PhCH2CHClCH2CH3 as named; both eliminate to the conjugated alkene PhCH=CHCH2CH3, and Markovnikov hydration (OH on the benzylic carbon) gives 1-phenylbutan-1-ol, option 1. A line noting this was added to the solution.
 
 **Solution:**
 
 <img src="images/jeemain-2019-04-12-s2-che-q20/5.png" alt="Ph-CHCl-CH2-CH2-CH3 (Cl on the carbon attached to Ph, as drawn) with EtOK/EtOH gives X, Ph-CH=CH-CH2-CH3; X with (1) Hg(OAc)2/H2O then (2) NaBH4 gives Y, Ph-CH(OH)-CH2-CH2-CH3">
+
+(The named chloride is $\mathrm{PhCH_2CHClCH_2CH_3}$; the drawing puts Cl on the benzylic carbon. Either way EtOK/EtOH gives the conjugated alkene $\mathrm{PhCH{=}CHCH_2CH_3}$, and oxymercuration&ndash;demercuration puts OH on the benzylic carbon.)
 
 
 ---

@@ -55,13 +55,14 @@ q(5, "Chemical Kinetics",
     "Choose from the options given below, the correct one regarding order of reaction is :"),
   opts("(b) Zero order (c) and (e) First order", "(b) and (d) Zero order (e) First order",
        "(a) and (b) Zero order (e) First order", "(a) and (b) Zero order (c) and (e) First order"),
-  ["A"],
+  ["D"],
   p(r"\(A_t = (A)_0 - Kt\) : zero order.",
     r"\(t_{1/2} = \left(\frac{A_0}{2K}\right)\)",
     r"\(A = A_0 e^{-Kt}\) ; first order.",
-    r"\(t_{1/2} = \frac{\ln 2}{K}\)"),
-  status="NEEDS_REVIEW",
-  note="The source key is option 1, with no discussion of graph (a). A horizontal rate-time line (a) is also a zero-order graph, so option 4 (a and b zero order, c and e first order) appears to fit the graphs better. Please check against NTA's final key.")
+    r"\(t_{1/2} = \frac{\ln 2}{K}\)",
+    r"(a) constant rate with time and (b) \(t_{1/2} \propto [A]_0\): zero order; (c) exponential decay of concentration and (e) rate \(\propto\) concentration: first order; (d) constant concentration is neither."),
+  key="Verified on review (Resonance: option 1)",
+  note="Resonance keys option 1, which leaves out graph (a). A constant rate with time (a) is zero order as well as (b), and (c) and (e) are first order, so option 4 is the complete, correct classification; a line was added to the working.")
 
 at(4)
 
@@ -143,10 +144,10 @@ q(14, "Aldehydes, Ketones and Carboxylic Acids",
        img(14, 6, (346, 845, 502, 918), "option 2: skeletal structure, a chain with a tertiary carbon bearing OH", level=215),
        img(14, 6, (560, 848, 715, 925), "option 3: skeletal structure, a vinyl group on a tertiary carbon bearing OH and an ethyl group", level=215),
        img(14, 6, (778, 838, 1008, 925), "option 4: skeletal structure, a longer chain with a tertiary carbon bearing OH", level=215)),
-  ["A"],
-  None,
-  status="NEEDS_REVIEW",
-  note="The source gives answer option 1 with no solution. Option 1 is a chlorohydrin, which does not follow from a Grignard addition to methyl vinyl ketone; the usual product is the tertiary allylic alcohol of option 3 (3-methylpent-1-en-3-ol). Please check against NTA's final key.")
+  ["C"],
+  p(r"The Grignard reagent adds 1,2 to the carbonyl group of methyl vinyl ketone; hydrolysis gives the tertiary allylic alcohol \(\mathrm{CH_2{=}CH{-}C(OH)(CH_3){-}CH_2CH_3}\) (3-methylpent-1-en-3-ol)."),
+  key="Verified on review (Resonance: option 1)",
+  note="Resonance keys option 1, a chlorohydrin with too few carbons to come from methyl vinyl ketone (4 C) plus an ethyl group. 1,2-addition of C2H5MgBr to the C=O followed by hydrolysis gives 3-methylpent-1-en-3-ol, option 3; a one-line solution was added.")
 
 q(15, "Coordination Compounds",
   p("Which one of the following species responds to an external magnetic field ?"),

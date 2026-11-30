@@ -93,11 +93,10 @@ q(9, "The Solid State",
        "<strong>Statement-I</strong> is false but <strong>Statement-II</strong> is true",
        "Both <strong>Statement-I</strong> and <strong>Statement-II</strong> are true"),
   ["B"],
-  p("Frenkel defect is dislocation defect, it is not interstitial defect and it is not responsible for colour of solid.",
-    "<strong>Note :</strong> NTA ans. is (2), But Reso ans. Is (1)."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 1)",
-  note="The source prints \"Ans. (2)\" and \"NTA ans. is (2), But Reso ans. Is (1)\"; its working supports option 1. NTA's answer, option 2, is used.")
+  p("In a Frenkel defect an ion (usually the smaller cation) leaves its lattice site and occupies an interstitial site, so it creates a vacancy as well as an interstitial defect (it is also called a dislocation defect). Statement-I is true.",
+    "Colour due to F-centres arises from metal excess defects (anionic sites occupied by unpaired electrons), not from Frenkel defects. Statement-II is false."),
+  key="Verified on review (NTA key: option 2, Resonance: option 1)",
+  note="Resonance answered option 1, saying a Frenkel defect is not an interstitial defect; but a Frenkel defect creates a vacancy and an interstitial ion at once, while F-centres come from metal excess defects, so Statement-I is true and Statement-II false (option 2, NTA's key). The solution has been corrected accordingly.")
 
 at(5)
 
@@ -220,9 +219,9 @@ q(21, "The d- and f-Block Elements",
     "[Atomic number of Gd = 64]"),
   [], {"value": 7, "tolerance": 0},
   p(r"Gd = [Xe] \(4f^7\ 5d^1\ 6s^2\)",
-    r"\(\mathrm{Gd^{2+}}\) = [Xe] \(4f^8\) [due to orbital contraction]"),
-  status="NEEDS_REVIEW",
-  note=NUM_NOTE % 1 + " The source's answer is 7, but its own working gives the configuration of Gd2+ as [Xe] 4f^8, which would be 8 electrons.")
+    r"\(\mathrm{Gd^{2+}}\) = [Xe] \(4f^7\ 5d^1\) (the two 6s electrons are lost and the half-filled \(4f^7\) is kept), so it has 7 4f electrons."),
+  key="Verified on review (printed key: 7)",
+  note=NUM_NOTE % 1 + " The printed key is 7, but the source's working wrongly gives Gd2+ as [Xe] 4f^8. Gd is [Xe] 4f7 5d1 6s2 and Gd2+ loses the two 6s electrons, giving [Xe] 4f7 5d1, so 7 is right; the solution has been corrected.")
 
 q(22, "Solutions",
   p(r"An aqueous KCl solution of density 1.20 g \(\mathrm{mL^{-1}}\) has a molality of 3.30 mol \(\mathrm{kg^{-1}}\). The molarity of the solution in mol \(\mathrm{L^{-1}}\) is............. (Nearest integer)"),
@@ -284,12 +283,10 @@ q(27, "The d- and f-Block Elements",
   p(r"The ratio of number of water molecules in Mohr's salt and potash alum is......... \(\times 10^{-1}\). (integer answer)"),
   [], {"value": 5, "tolerance": 0},
   p(r"Mohr's salt = \(\mathrm{FeSO_4(NH_4)_2SO_4 \cdot 6H_2O}\)",
-    r"Potashalum = \(\mathrm{K_2SO_4 \cdot Al_2(SO_4)_3 \cdot 24H_2O}\)",
-    r"So water molecule ratio = \(\left(\dfrac{6}{24}\right) = \dfrac{1}{4} = 0.25 = 2.5 \times 10^{-1}\).",
-    "<strong>Note :</strong> NTA ans. is 5, but Reso ans. is 2.5."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 2.5)",
-  note=NUM_NOTE % 7 + " The source prints \"Ans. (5)\" and \"NTA ans. is 5, but Reso ans. is 2.5\"; its working gives 2.5 (x 10^-1). NTA's answer, 5, is used.")
+    r"Potash alum = \(\mathrm{KAl(SO_4)_2 \cdot 12H_2O}\) (also written \(\mathrm{K_2SO_4 \cdot Al_2(SO_4)_3 \cdot 24H_2O}\), which is two formula units)",
+    r"So water molecule ratio = \(\left(\dfrac{6}{12}\right) = \dfrac{1}{2} = 0.5 = 5 \times 10^{-1}\)."),
+  key="Verified on review (NTA key: 5, Resonance: 2.5)",
+  note=NUM_NOTE % 7 + " Resonance used the doubled formula K2SO4.Al2(SO4)3.24H2O and got 2.5, which is not an integer as the question requires. Per formula unit potash alum is KAl(SO4)2.12H2O, so the ratio is 6/12 = 0.5 = 5 x 10^-1 (NTA's key); the solution has been corrected.")
 
 q(28, "Chemical Kinetics",
   p(r"The following data was obtained for chemical reaction given below at 975 K.",

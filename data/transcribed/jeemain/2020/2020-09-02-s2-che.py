@@ -73,13 +73,12 @@ q(7, "Chemical Bonding and Molecular Structure",
     r"<tr><td></td><td>(d) \(\frac{1}{r^6}\)</td></tr></table>"),
   opts("(i) &ndash; (a); (ii) &ndash; (b); (iii) &ndash; (c)", "(i) &ndash; (a); (ii) &ndash; (b); (iii) &ndash; (d)",
        "(i) &ndash; (b); (ii) &ndash; (d); (iii) &ndash; (c)", "(i) &ndash; (a); (ii) &ndash; (c); (iii) &ndash; (d)"),
-  ["B"],
+  ["D"],
   p(r"(i) ion-ion interaction energy is inversely proportional to the distance between ions \(\left(\frac{1}{r}\right)\).",
     r"(ii) dipole-dipole interaction energy is inversely proportional to the third power of r \(\left(\frac{1}{r^3}\right)\).",
     r"(iii) The interaction energy of London force is inversely proportional to sixth power of distance between two interaction particles \(\left(\frac{1}{r^6}\right)\)."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 4)",
-  note="Resonance prints \"Reso Answer 4 Given NTA Answer 2\". NTA's answer, option 2, is used. Resonance's own working (dipole-dipole is 1/r^3, option 4) differs from NTA's (1/r^2).")
+  key="Verified on review (Resonance: option (4); NTA's key as quoted by Resonance: option (2))",
+  note="Ion-ion energy varies as 1/r, dipole-dipole (stationary dipoles) as 1/r³ and London dispersion as 1/r⁶, which is option (4), as in Resonance's working; 1/r² (NTA's quoted option (2)) is the ion-dipole dependence.")
 
 at(6)
 

@@ -1,6 +1,6 @@
 # 4 Sep 2020 Shift 2 · Chemistry
 
-25 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-04-s2/resonance_Chemistry.pdf`
+25 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-04-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -255,18 +255,18 @@ Seldane acts as an antihistamine and interferes with the natural action of hista
 
 ---
 
-## Q13 · Electrochemistry · NEEDS_REVIEW · PDF page 7
+## Q13 · Electrochemistry · OK · PDF page 7
 
 250 mL of a waste solution obtained from the workshop of a goldsmith contains 0.1 M $\mathrm{AgNO_3}$ and 0.1 M AuCl. The solution was electrolyzed at 2 V by passing a current of 1 A for 15 minutes. The metal/metals electrodeposited will be : $\left(E^\circ_{Ag^+/Ag} = 0.80\,\mathrm{V},\ E^\circ_{Au^+/Au} = 1.69\,\mathrm{V}\right)$
 
-- **(A)** silver and gold in proportion to their atomic weights ✅
+- **(A)** silver and gold in proportion to their atomic weights
 - **(B)** silver and gold in equal mass proportion
 - **(C)** only silver
-- **(D)** only gold
+- **(D)** only gold ✅
 
-**Answer:** A
+**Answer:** D
 
-> ⚠️ Resonance prints "(4) {NTA answer given is (1)}" and its solution concludes that only gold is deposited (option 4). The NTA key option 1 (silver and gold in proportion to their atomic weights) is used as the answer here; the solution supports option 4, so the key is disputed.
+> ⚠️ Au+ (E = 1.69 V) is reduced before Ag+ (0.80 V). The charge passed is 900/96500 = 0.0093 F, less than the 0.025 mol of Au+ present, so only gold is deposited, option (4); NTA's option (1) does not follow.
 
 **Solution:**
 

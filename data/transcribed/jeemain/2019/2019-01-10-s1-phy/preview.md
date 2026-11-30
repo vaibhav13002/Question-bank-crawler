@@ -1,6 +1,6 @@
 # 10 Jan 2019 Shift 1 · Physics
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-10-s1/careerpoint_que_1733380740.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-10-s1/careerpoint_que_1733380740.pdf`
 
 
 ---
@@ -271,18 +271,18 @@ $h = \frac{1}{2g} = \frac{100}{2 \times 9.8} = 5.1$ cm
 
 ---
 
-## Q11 · Magnetism and Matter · NEEDS_REVIEW · PDF page 5
+## Q11 · Magnetism and Matter · BONUS · PDF page 5
 
 A magnet of total magnetic moment $10^{-2}\hat{i}\ \text{A-m}^2$ is placed in a time varying magnetic field, $B\hat{i}\ (\cos\omega t)$ where B = 1 Tesla and $\omega = 0.125$ rad/s. The work done for reversing the direction of the magnetic moment at t = 1 second, is -
 
 - **(A)** 0.014 J ✅
-- **(B)** 0.028 J
-- **(C)** 0.01 J
-- **(D)** 0.007 J
+- **(B)** 0.028 J ✅
+- **(C)** 0.01 J ✅
+- **(D)** 0.007 J ✅
 
-**Answer:** A
+**Answer:** A, B, C, D
 
-> ⚠️ The printed answer is option (1) 0.014 J, but the printed solution ends with 0.019 J, which matches no option.
+> ⚠️ W = 2MB cos(ωt) = 2 × 0.01 × cos(0.125 rad) = 0.0198 J, which matches no option (0.014 J would need cos(ωt) = 0.707). The printed working's line cos(1/8) = 1 is corrected to 0.992; all options accepted.
 
 **Solution:**
 
@@ -296,31 +296,31 @@ $B = \cos(0.125)\,\hat{i}$
 
 $= \cos\left(\frac{125}{1000}\right)\hat{i} = \cos\left(\frac{1}{8}\right)\hat{i}$
 
-$= 1$
+$\approx 0.992$
 
 $W_{ext} = [-MB\cos 180^\circ - (-MB\cos 0^\circ)]$
 
 $= MB + MB = 2MB$
 
-$= 2 \times 10^{-2} \times \cos\left(\frac{1}{8}\right) = 0.019$
+$= 2 \times 10^{-2} \times \cos\left(\frac{1}{8}\right) \approx 0.0198$ J
 
 
 ---
 
-## Q12 · Electrostatic Potential and Capacitance · NEEDS_REVIEW · PDF page 6
+## Q12 · Electrostatic Potential and Capacitance · OK · PDF page 6
 
 Two electric dipoles, A, B with respective dipole moments $\vec{d}_A = -4qa\hat{i}$ and $\vec{d}_B = -2qa\hat{i}$ are placed on the x-axis with a separation R, as shown in the figure. The distance from A at which both of them produce the same potential is -
 
 <img src="images/jeemain-2019-01-10-s1-phy-q12/1.png" alt="points A and B on the x-axis separated by a distance R, with the x-axis pointing to the right">
 
-- **(A)** $\frac{\sqrt{2}R}{\sqrt{2} + 1}$ ✅
+- **(A)** $\frac{\sqrt{2}R}{\sqrt{2} + 1}$
 - **(B)** $\frac{R}{\sqrt{2} + 1}$
-- **(C)** $\frac{\sqrt{2}R}{\sqrt{2} - 1}$
+- **(C)** $\frac{\sqrt{2}R}{\sqrt{2} - 1}$ ✅
 - **(D)** $\frac{R}{\sqrt{2} - 1}$
 
-**Answer:** A
+**Answer:** C
 
-> ⚠️ Career Point's own solution gives option (3), $\frac{\sqrt{2}R}{\sqrt{2}-1}$, and says NTA gave option (1). The printed Ans. is [3]; NTA's answer (1) is used here, as the workflow requires.
+> ⚠️ On the axis the potentials of A and B have opposite signs between them and cannot be equal to the left of A, so the point lies beyond B: 4/x^2 = 2/(x - R)^2 gives x = √2R/(√2 - 1), option 3. NTA's option 1 is the point between A and B where the potentials are equal in size but opposite in sign.
 
 **Solution:**
 
@@ -619,7 +619,7 @@ $= 25$ keV
 
 ---
 
-## Q22 · System of Particles and Rotational Motion · NEEDS_REVIEW · PDF page 11
+## Q22 · System of Particles and Rotational Motion · OK · PDF page 11
 
 A homogeneous solid cylindrical roller of radius R and mass M is pulled on a cricket pitch by a horizontal force. Assuming rolling without slipping, angular acceleration of the cylinder is -
 
@@ -630,7 +630,7 @@ A homogeneous solid cylindrical roller of radius R and mass M is pulled on a cri
 
 **Answer:** B
 
-> ⚠️ The question does not say where the force F is applied; Career Point's answer assumes it acts at the centre of the cylinder.
+> ⚠️ The question does not say where F acts; a roller is pulled by its axle, so F acts at the centre. Torque about the contact point: FR = (3/2)MR^2 α, so α = 2F/(3MR), option 2.
 
 **Solution:**
 

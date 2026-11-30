@@ -11,7 +11,7 @@ body{font:15px/1.55 system-ui,sans-serif;max-width:900px;margin:24px auto;paddin
 img{max-width:100%;vertical-align:middle}
 </style></head><body>
 <h1>4 Sep 2020 Shift 1 · Physics</h1>
-<p>25 questions, 3 flagged for review (orange). Correct option in green. Source: data/raw/jeemain/2020/2020-09-04-s1/resonance_Physics-v2.pdf</p>
+<p>25 questions, 1 flagged for review (orange). Correct option in green. Source: data/raw/jeemain/2020/2020-09-04-s1/resonance_Physics-v2.pdf</p>
 <section class="q OK">
 <div class="meta"><b>Q1</b> · Magnetism and Matter · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 3</div>
 <p>A small bar magnet is placed with its axis at \(30^\circ\) with an external magnetic field of 0.06 T experiences a torque of 0.018 Nm. The minimum work required to rotate it from its stable to unstable equilibrium position is:</p><div class="opt"><b>(A)</b> \(9.2 \times 10^{-3}\) J</div><div class="opt"><b>(B)</b> \(11.7 \times 10^{-3}\) J</div><div class="opt"><b>(C)</b> \(6.4 \times 10^{-2}\) J</div><div class="opt ok"><b>(D)</b> \(7.2 \times 10^{-2}\) J</div>
@@ -120,21 +120,21 @@ img{max-width:100%;vertical-align:middle}
 </section><section class="q NEEDS_REVIEW">
 <div class="meta"><b>Q22</b> · Ray Optics and Optical Instruments · NUMERIC · answer <b>5 (± 0)</b> · <b>NEEDS_REVIEW</b> · PDF page 14</div>
 <p>In a compound microscope, the magnified virtual image is formed at a distance of 25 cm from the eye-piece. The focal length of its objective lens is 1cm. If the magnification is 100 and the tube length of the microscope is 20 cm, then the focal length of the eye-piece lens (in cm) is ________</p>
-<div class="note">The source prints &#x27;NTA answer is 5 and Reso answer is 6.25&#x27;. The working gives 6.25 cm, and adds that the question does not say the answer should be an integer, so 6.25 is the better answer.</div>
+<div class="note">Checked on review: the answer depends on the approximation used, so it cannot be settled from the paper. M = (L/f0)(1 + D/fe) with the image at 25 cm gives 6.25 (Resonance); M = (L/f0)(D/fe) (normal-adjustment formula) gives 5 (NTA); exact lens equations with tube length 20 cm = v0 + ue give fe = 475/106 = 4.48. Human: check the final NTA key for 4 Sep 2020 Shift 1 Q22 (whether 6.25 was also accepted) and set the value or a range to match.</div>
 <details open><summary>Solution</summary><p>\(M = \frac{v_0}{u_0}\left(1 + \frac{D}{f_e}\right)\)</p><p>\(M = \frac{L}{f_0}\left(1 + \frac{D}{f_e}\right)\)</p><p>\(100 = \frac{20}{(1)}\left(1 + \frac{25}{f_e}\right)\) ; \(5 = 1 + \frac{25}{f_e}\)</p><p>\(4 = \frac{25}{f_e}\) ; \(f_e = \frac{25}{4} = 6.25\) cm</p></details>
 </section><section class="q OK">
 <div class="meta"><b>Q23</b> · System of Particles and Rotational Motion · NUMERIC · answer <b>20 (± 0)</b> · <b>OK</b> · PDF page 15</div>
 <p>A circular disc of mass M and radius R is rotating about its axis with angular speed \(\omega_1\). If another stationary disc having radius \(\frac{R}{2}\) and same mass M is dropped co-axially on to the rotating disc. Gradually both discs attain constant angular speed \(\omega_2\). The energy lost in the process is p% of the initial energy. Value of p is ___________</p>
 
 <details open><summary>Solution</summary><p><img src="images/jeemain-2020-09-04-s1-phy-q23/1.png" alt="three pictures of discs on a common vertical axis: a disc of moment of inertia I1 rotating with angular speed omega 1, a stationary disc of moment of inertia I2 with omega 2, and the two discs together rotating with angular speed omega"></p><p>Angular momentum conservation</p><p>\(I_1\omega_1 + I_2\omega_2 = (I_1 + I_2) \times \omega_f\)</p><p>\(\frac{MR^2}{2} \times \omega + 0 = \left(\frac{MR^2}{2} + \frac{MR^2}{8}\right)\omega_f\)</p><p>\(\omega_f = \frac{4}{5}\omega\)</p><p>Final K.E., \(K_f = \frac{1}{2}\left(\frac{MR^2}{2} + \frac{MR^2}{8}\right)\frac{16}{25}\omega^2\)</p><p>\(K_f = \frac{MR^2\omega^2}{5}\) ; \(K_i = \frac{1}{2}\left(\frac{MR^2}{2}\right)\omega^2 = \frac{MR^2\omega^2}{4}\)</p><p>Percentage loss in kinetic energy \(\%\ \text{loss} = \frac{\frac{MR^2\omega^2}{4} - \frac{MR^2\omega^2}{5}}{\frac{MR^2\omega^2}{4}} \times 100 = 20\%\)</p></details>
-</section><section class="q NEEDS_REVIEW">
-<div class="meta"><b>Q24</b> · Kinetic Theory · NUMERIC · answer <b>266 (± 0)</b> · <b>NEEDS_REVIEW</b> · PDF page 16</div>
+</section><section class="q OK">
+<div class="meta"><b>Q24</b> · Kinetic Theory · NUMERIC · answer <b>266.67 (± 0.67)</b> · <b>OK</b> · PDF page 16</div>
 <p>A closed vessel contains 0.1 mole of a monoatomic ideal gas at 200 K. If 0.05 mole of the same gas at 400 K is added to it, the final equilibrium temperature (in K) of the gas in the vessel will be close to_______</p>
-<div class="note">The source prints &#x27;NTA answer is 266 and Reso answer is 266.67 ≈ 267&#x27;. The working gives 266.67 and adds that the question does not say the answer should be an integer, so 266.67 is the better answer.</div>
+<div class="note">Energy conservation gives T = (0.1 x 200 + 0.05 x 400)/0.15 = 800/3 = 266.67 K. The two keys differ only in rounding, so the value is 266.67 with tolerance 0.67, accepting 266 and 267.</div>
 <details open><summary>Solution</summary><p>\((0.1)(200) + (0.05)(400) = (0.15)T\)</p><p>\(T = \frac{20 + 20}{0.15} = \frac{800}{3} = 266.67\)</p></details>
-</section><section class="q NEEDS_REVIEW">
-<div class="meta"><b>Q25</b> · Atoms · NUMERIC · answer <b>10553 (± 0)</b> · <b>NEEDS_REVIEW</b> · PDF page 16</div>
-<p>In the line spectra of hydrogen atom, difference between the largest and the shortest wavelengths of the Lyman series is 305 &Aring;. The corresponding difference for the Paschan series in &Aring; is :________</p>
-<div class="note">The source prints &#x27;NTA answer is 10553 and Reso answer is 10553.14&#x27;. The working gives 10553.14 and adds that the question does not say the answer should be an integer, so 10553.14 is the better answer. The working uses 304 Å where the question says 305 Å.</div>
+</section><section class="q OK">
+<div class="meta"><b>Q25</b> · Atoms · NUMERIC · answer <b>10553.14 (± 0.5)</b> · <b>OK</b> · PDF page 16</div>
+<p>In the line spectra of hydrogen atom, difference between the largest and the shortest wavelengths of the Lyman series is 304 &Aring;. The corresponding difference for the Paschan series in &Aring; is :________</p>
+<div class="note">The question printed 305 Å, but the working and both keys use 304 Å (10553 follows only from 304), so the text is restored to 304 Å. Lyman difference = 1/(3R) = 304 Å and Paschen difference = 81/(7R), giving 304 x 243/7 = 10553.14 Å; tolerance 0.5 accepts 10553.</div>
 <details open><summary>Solution</summary><p>Lyman ; \(\frac{1}{\lambda_{\min}} = R(1) = R\) ; \(n = \infty\) to 1</p><p>\(\frac{1}{\lambda_{\max}} = R\left\{1 - \frac{1}{4}\right\} = \frac{3R}{4}\) ; \(n = 2\) to 1</p><p>\(\Rightarrow \lambda_{\max} - \lambda_{\min} = \frac{4}{3R} - \frac{1}{R}\)</p><p>\(304 = \frac{1}{3R}\) \(\quad\ldots\)(a)</p><p>Paschen : \(\frac{1}{\lambda'_{\min}} = R\left(\frac{1}{9}\right)\) and \(\frac{1}{\lambda'_{\max}} = R\left(\frac{1}{9} - \frac{1}{16}\right) = \frac{7R}{16 \times 9}\)</p><p>\(\lambda'_{\max} - \lambda'_{\min} = \frac{16 \times 9}{7R} - \frac{9}{R} = \frac{81}{7R}\) \(\quad\ldots\)(b)</p><p>\(\frac{(b)}{(a)} = \frac{x}{3 \times 304} = \frac{81}{7}\) \(\Rightarrow\) \(x = 10553.14\)</p></details>
 </section></body></html>

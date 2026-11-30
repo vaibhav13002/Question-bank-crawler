@@ -83,7 +83,7 @@ at(4)
 q(5, "Thermodynamics",
   p(r"A Carnot engine has an efficiency of 1/6. When the temperature of the sink is reduced by 62\(^\circ\)C, its efficiency is doubled. The temperatures of the source and the sink are, respectively,"),
   opts(r"99\(^\circ\)C, 37\(^\circ\)C", r"124\(^\circ\)C, 62\(^\circ\)C", r"37\(^\circ\)C, 99\(^\circ\)C", r"62\(^\circ\)C, 124\(^\circ\)C"),
-  ["C"],
+  ["A"],
   p(r"\(\eta = \frac{1}{6}\)",
     r"\(\frac{1}{6} = 1 - \frac{T_L}{T_H}\) ... (1)",
     r"\(\frac{1}{3} = 1 - \frac{(T_L - 62)}{T_H}\) ... (2)",
@@ -97,9 +97,8 @@ q(5, "Thermodynamics",
     r"\(T_L = 310 - 273 = 37\,^\circ\text{C}\)",
     "Source temp. is higher &amp; sink temp. is lower",
     r"\(T_H = \frac{6T_L}{5} = \frac{6 \times 310}{5} = 372\ \text{K} = 99\,^\circ\text{C}\)"),
-  note="The source key is option (3), but its own working gives sink 37 C and source 99 C, which is option (1). Typed with the printed key.",
-  status="NEEDS_REVIEW",
-  key="Career Point answer key (key says option 3, 37 C, 99 C, but its own working gives source 99 C and sink 37 C, which is option 1)")
+  key="Verified on review (Career Point key: option 3; its own working gives option 1)",
+  note="The source key is option 3 (37 C, 99 C), but the source must be the hotter reservoir: the working gives sink 310 K = 37 C and source 372 K = 99 C, which is option 1. Check: 1 - 310/372 = 1/6 and 1 - 248/372 = 1/3.")
 
 at(5)
 

@@ -1,8 +1,8 @@
 {
  "notes": {
-  "jeemain-2021-03-18-s1-che-q3": "The source prints \"NTA answer is (2), Reso answer is Bonus\". NTA's answer (option 2) is used; Resonance considers the question a bonus.",
+  "jeemain-2021-03-18-s1-che-q3": "Both statements are false: on boiling, Mg(HCO3)2 gives Mg(OH)2, not MgCO3, and the Ksp of Mg(OH)2 (1.8 x 10^-11) is smaller, not greater, than that of MgCO3 (3.5 x 10^-8), as the printed solution itself shows. No option says both are false, so NTA's option 2 cannot be right; all options are accepted.",
   "jeemain-2021-03-18-s1-che-q6": "The question says \"Products A & B\" although the reaction labels them X and Y. In the source's solution the coupling product is drawn at the ortho position of N,N-dimethylaniline, which does not match the para-coupled structure of its answer, option (3).",
-  "jeemain-2021-03-18-s1-che-q15": "The source prints the stem of question 14 again as question 15 (a copy-paste error), while the options and the solution are about a binary compound of M and A with an hcp lattice. The stem as printed does not match its options; the real question is probably: \"In a binary compound, atoms of element A form an hcp structure and those of element M occupy 2/3 of the tetrahedral voids of the hcp structure. The formula of the binary compound is\".",
+  "jeemain-2021-03-18-s1-che-q15": "The source repeated the stem of Q14 (ionisable hydrogens) as Q15; the stem was restored from the printed solution, which states the hcp/tetrahedral-void question its options belong to. M : A = (2/3 x 2) : 1 = 4 : 3, so M4A3, option 1; a line of working was added.",
   "jeemain-2021-03-18-s1-che-q22": "The source prints \"O : 160 u\", a typo for 16.0 u.",
   "jeemain-2021-03-18-s1-che-q29": "The question asks for the total number of \"elements\" in AX; the intended quantity, as the solution shows, is the total number of electrons (15)."
  },

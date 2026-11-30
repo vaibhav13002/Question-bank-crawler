@@ -1,6 +1,6 @@
 # 25 Jul 2021 Shift 2 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-25-s2/resonance_Physics-v1.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-25-s2/resonance_Physics-v1.pdf`
 
 
 ---
@@ -785,14 +785,14 @@ $T_{1/2} = 10$ Yrs.
 
 ---
 
-## Q30 · Work, Energy and Power · NEEDS_REVIEW · PDF page 17
+## Q30 · Work, Energy and Power · OK · PDF page 17
 
-A force of $F = (5y + 20)\ \hat{j}$ N acts on a particle. The work done by this force when the particle is moved from y = 10 m to y = 10 m is \_\_\_\_\_\_\_
+A force of $F = (5y + 20)\ \hat{j}$ N acts on a particle. The work done by this force when the particle is moved from y = 0 m to y = 10 m is \_\_\_\_\_\_\_
 
 
 **Answer:** 450 (± 0)
 
-> ⚠️ The PDF numbers the numerical-value section 1 to 10 again, repeating the numbers of the single-choice section; it is numbered 21 to 30 here. The question prints the limits as 'from y = 10 m to y = 10 m', which would give zero work; the working integrates from y = 0 to y = 10 m and gives 450 J. The limits look like a misprint (probably y = 0 to y = 10 m); the key 450 is kept.
+> ⚠️ The PDF numbers the numerical-value section 1 to 10 again, repeating the numbers of the single-choice section; it is numbered 21 to 30 here. The source prints the limits as 'from y = 10 m to y = 10 m'; they were restored to 'from y = 0 m to y = 10 m', the limits of the printed working and key. W = [5y^2/2 + 20y] from 0 to 10 = 250 + 200 = 450 J.
 
 **Solution:**
 

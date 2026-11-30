@@ -140,11 +140,12 @@ q(12, "Thermodynamics",
        r"\(E_{AB} = E_{AC} = E_{AD}\), \(W_{AB} > 0\), \(W_{AC} = 0\), \(W_{AD} > 0\)",
        r"\(E_{AB} \lt E_{AC} \lt E_{AD}\), \(W_{AB} > 0\), \(W_{AC} > W_{AD}\)",
        r"\(E_{AB} = E_{AC} \lt E_{AD}\), \(W_{AB} > 0\), \(W_{AC} = 0\), \(W_{AD} \lt 0\)"),
-  ["B"],
+  ["A", "B", "C", "D"],
   p(r"\(\Delta T\) is same for \(E_{AB} = E_{AC} = E_{AD}\)",
     r"Note : In second option \(W_{AD} \lt 0\) but it is correct option is NTA."),
-  status="NEEDS_REVIEW",
-  note="Resonance's own note says that in option (2) the work W_AD is negative (the gas is compressed along A to D), yet option (2) says W_AD > 0; the source nevertheless gives (2) as the correct option, the NTA answer.")
+  status="BONUS",
+  key="Bonus on review (NTA key: option 2)",
+  note="B, C and D all lie on the isotherm T1 and A on T2, so E_AB = E_AC = E_AD, W_AB > 0 (expansion), W_AC = 0 (isochoric) and W_AD < 0 (D is at smaller volume). Option (2) says W_AD > 0 and option (4) says E_AC < E_AD, so no option is fully correct; Resonance's own note says the same about option (2).")
 
 q(13, "Nuclei",
   p(r"Activities of three radioactive substances A, B and C are represented by the curves A, B and C, in the figure. Then their half-lives \(T_{1/2}(A) : T_{1/2}(B) : T_{1/2}(C)\) are in the ratio :",

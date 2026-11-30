@@ -1,11 +1,11 @@
 # 3 Sep 2020 Shift 1 · Physics
 
-25 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-03-s1/resonance_Physics-v2.pdf`
+25 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-03-s1/resonance_Physics-v2.pdf`
 
 
 ---
 
-## Q1 · Electromagnetic Waves · NEEDS_REVIEW · PDF page 3
+## Q1 · Electromagnetic Waves · OK · PDF page 3
 
 The magnetic field of a plane electromagnetic wave is
 
@@ -18,11 +18,11 @@ the corresponding electric field is :
 - **(A)** $\vec{E} = 9\sin[200\pi(y+ct)]\,\hat{k}$ V/m
 - **(B)** $\vec{E} = 10^{-6}\sin[200\pi(y+ct)]\,\hat{k}$ V/m
 - **(C)** $\vec{E} = 3\times10^{-8}\sin[200\pi(y+ct)]\,\hat{k}$ V/m
-- **(D)** $\vec{E} = 9\sin[200\pi(y+ct)]\,\hat{k}$ V/m ✅
+- **(D)** $\vec{E} = -9\sin[200\pi(y+ct)]\,\hat{k}$ V/m ✅
 
 **Answer:** D
 
-> ⚠️ Options (1) and (4) are printed identically (no minus sign in either), but the solution gives the field along $-\hat{k}$ and the key is (4), so the minus sign has probably been lost from option (4). Kept as printed. The options also print the unit as kV/m while the working gives 9 V/m.
+> ⚠️ Options (1) and (4) are printed identically; the minus sign of option (4) was lost and is restored (E = −9 sin[200π(y + ct)] k̂ V/m), as the key (4) and the working show. B is along î and the wave moves along −ĵ, so E is along −k̂ with E0 = cB0 = 9 V/m. The options print the unit as kV/m; corrected to V/m.
 
 **Solution:**
 

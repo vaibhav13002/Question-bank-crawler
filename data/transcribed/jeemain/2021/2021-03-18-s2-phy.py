@@ -348,13 +348,13 @@ q(29, "Semiconductor Electronics: Materials, Devices and Simple Circuits",
 q(30, "Work, Energy and Power",
   p(r"A ball of mass 4 kg, moving with a velocity of 10 ms<sup>&minus;1</sup>, collides with a spring of length 8 m and force constant 10 Nm<sup>&minus;1</sup>. The length of the compressed spring is x m. The value of x, to the nearest integer, is ___________."),
   [],
-  {"value": 6, "tolerance": 0},
+  {"value": 2, "tolerance": 0},
   p(img(30, 13, (605, 910, 905, 1045), "a 4 kg block moving left at 10 m/s towards a spring attached to a wall, the spring's natural length marked as 8 m"),
     r"\(\frac{1}{2}kx^2 = \frac{1}{2}mv^2\)",
-    r"\(100 \times x^2 = 4 \times 10^2\)",
-    r"\(x = 2\)m compression in spring",
-    "Length of spring will be 6m"),
-  status="NEEDS_REVIEW",
-  note=NUM_NOTE.format(n=10) + " The working writes \\(100 \\times x^2\\) for \\(\\frac{1}{2}kx^2\\), which does not match k = 10 N/m (that gives \\(x = \\sqrt{40} \\approx 6.3\\) m compression); the printed answer 6 follows only from the printed working.")
+    r"\(10 \times x^2 = 4 \times 10^2\)",
+    r"\(x = \sqrt{40} \approx 6.32\) m compression in spring",
+    r"Length of spring will be \(8 - 6.32 = 1.68 \approx 2\) m"),
+  key="Verified on review (Resonance: 6)",
+  note=NUM_NOTE.format(n=10) + " Resonance's working used 100 x^2 instead of 10 x^2 (k = 10 N/m), getting a 2 m compression and a 6 m length. Correctly, 10 x^2 = 400 gives a compression of 6.32 m, so the compressed spring is 8 - 6.32 = 1.68 m long, i.e. 2; the working was corrected.")
 
 paper.save()

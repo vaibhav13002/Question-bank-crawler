@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2021-03-17-s1-che-q26": "The question gives the enthalpy of formation of CaO as -625 kJ/mol, but the solution uses -635 kJ/mol to get 230 (with -625 the result would be 200). The answer 230 is the printed key; the question data and solution disagree."
+  "jeemain-2021-03-17-s1-che-q26": "The source prints the enthalpy of formation of CaO as -625 kJ/mol, but its key (230) and working use -635 kJ/mol, the standard value; the question was restored to -635. Then 0 + (-1675) - 3(-635) - 0 = 230 kJ."
  },
  "pages": {
   "jeemain-2021-03-17-s1-che-q1": 2,

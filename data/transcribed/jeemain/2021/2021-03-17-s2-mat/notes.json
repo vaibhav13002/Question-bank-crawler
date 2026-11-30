@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2021-03-17-s2-mat-q10": "The printed working uses a different parametrisation of the first line and a different point and direction for the second line than the question gives (the question's lines are \\(\\frac{x+1}{2}=\\frac{y-3}{1}=\\frac{z+2}{-1}\\) and \\(\\frac{x-2}{3}=\\frac{1-y}{2}=\\frac{z+1}{1}\\)). The image point \\((-2, 4, -6)\\) and the plane \\(7x + 11y + z = 24\\) are nevertheless correct, so the keyed answer 19 stands.",
-  "jeemain-2021-03-17-s2-mat-q21": "The PDF prints the numerical answer as 3, which is the position of the term (\\(T_3\\)) and not its value. With \\(n = 6\\) and \\(a = \\frac{1}{2}\\) (from the given ratio 12:8:3), the term independent of \\(x\\) is \\({}^6C_2a^2 = \\frac{15}{4}\\). The printed key is kept; the answer needs checking against the NTA key.",
+  "jeemain-2021-03-17-s2-mat-q21": "The printed answer 3 is the position of the term (T3), not its value. The ratio gives n = 6 and a = 1/2, so the term independent of x is 6C2 a^2 = 15/4 = 3.75; it is stored as 3.75 with tolerance 0.25 so that the rounded entry 4 is also accepted. Lines finding a and the value were added to the working.",
   "jeemain-2021-03-17-s2-mat-q22": "The PDF numbers the numerical-value questions 1 to 10 again; they are numbered 21 to 30 here (Q21 is the PDF's numerical Q1, Q22 its Q2, and so on)."
  },
  "pages": {

@@ -73,9 +73,11 @@ q(7, "Haloalkanes and Haloarenes",
        img(7, 4, (635, 1140, 745, 1240), "CH3-C(Br)(H)-C6H13 with Br above the carbon and C6H13 below", level=L),
        img(7, 4, (850, 1170, 980, 1240), "CH3-CH(C6H5)-Br", level=L)),
   ["A"],
-  p(img(7, 5, (170, 117, 850, 375), "CH3-CH(C2H5)-CH2-Br undergoes SN1 to give CH3-CH(C2H5)-CH3 as the cation (drawn without the charge), which by rearrangement gives the tertiary carbocation CH3-C+(C2H5)-CH3, which gives the alcohol CH3-C(OH)(C2H5)-CH3", level=L)),
-  status="NEEDS_REVIEW",
-  note="The printed solution is only a scheme showing SN1 with rearrangement to a tertiary carbocation and the alcohol; it does not explain retention of configuration, and the question asks which compound shows retention. The printed answer is option (1).")
+  p(r"Option (1): \(\mathrm{CH_3CH(C_2H_5)CH_2Br}\) is a primary halide, so \(\mathrm{OH^-}\) attacks the \(\mathrm{CH_2}\) carbon (S<sub>N</sub>2).",
+    "The C-Br bond that breaks is not at the chiral carbon, so no bond to the stereocentre is broken and its configuration is retained.",
+    "In (2) the carbon is not chiral, in (3) S<sub>N</sub>2 at the chiral carbon gives inversion, and in (4) the benzylic carbocation (S<sub>N</sub>1) gives racemisation."),
+  key='Verified on review (Resonance: option (1))',
+  note='Option (1), a primary bromide, is substituted by OH⁻ at the CH2 carbon (SN2); the bond to the stereocentre is never broken, so its configuration is retained. (2) is achiral, (3) inverts (SN2) and (4), a benzylic bromide, racemises (SN1). The printed solution (an SN1 scheme with rearrangement to a tertiary alcohol, which would destroy the stereocentre) was wrong and is replaced by this explanation.')
 
 at(5)
 
@@ -211,16 +213,15 @@ q(21, "Surface Chemistry",
   p(r"The mass of gas adsorbed, x, per unit mass of adsorbate, m, was measured at various pressures, p. A graph between \(\log \dfrac{x}{m}\) and \(\log p\) gives a straight line with slope equal to 2 and the intercept equal to 0.4771. The value of \(\dfrac{x}{m}\) at a pressure of 4 atm is :",
     "(Given log 3 = 0.4771)"),
   [],
-  {"value": 6, "tolerance": 0},
+  {"value": 48, "tolerance": 0},
   p(img(21, 10, (740, 150, 1030, 350), "graph of log(x/m) against log p: a straight line of slope 2 with intercept log k = 0.477 on the log(x/m) axis", level=L),
     r"\(\left(\dfrac{x}{m}\right) = k(P)^{1/n}\)",
     r"\(\log\left(\dfrac{x}{m}\right) = \log k + \dfrac{1}{n}\log P\)",
     r"Slope \(= \dfrac{1}{n} = 2\), so \(n = \dfrac{1}{2}\).",
     r"Intercept \(\Rightarrow \log k = 0.477\), so \(k = \text{Antilog}(0.477) = 3\)",
     r"So \(\left(\dfrac{x}{m}\right) = k(P)^{1/n} = 3[4]^2 = 48\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 48)",
-  note="Resonance prints its own answer 48 (from its solution, 3 x 4^2) and adds \"NTA answer is given 6\". NTA's answer, 6, is used as the key; the solution printed here works out to 48.")
+  key="Verified on review (Resonance: 48; NTA's answer as quoted by Resonance: 6)",
+  note="With log(x/m) = log k + (1/n) log p, slope 2 gives 1/n = 2 and intercept 0.4771 gives k = 3, so x/m = 3 × 4² = 48 at 4 atm, as in Resonance's working; NTA's quoted 6 (3 × 4^(1/2)) uses the slope upside down.")
 
 at(10)
 

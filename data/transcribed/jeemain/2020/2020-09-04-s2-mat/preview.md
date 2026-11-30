@@ -1,6 +1,6 @@
 # 4 Sep 2020 Shift 2 · Maths
 
-25 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-04-s2/resonance_Mathematics.pdf`
+25 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-04-s2/resonance_Mathematics.pdf`
 
 
 ---
@@ -591,7 +591,7 @@ $\therefore\ \frac{\beta\gamma}{\lambda} = \frac{\frac{2}{3} \cdot 3}{\frac{1}{9
 
 ---
 
-## Q20 · Determinants · NEEDS_REVIEW · PDF page 12
+## Q20 · Determinants · OK · PDF page 12
 
 If the system of equations
 
@@ -601,6 +601,8 @@ $2x + 4y - z = 6$
 
 $3x + 2y + \lambda z = \mu$
 
+has infinitely many solutions, then :
+
 - **(A)** $\lambda + 2\mu = 14$
 - **(B)** $2\lambda - \mu = 5$
 - **(C)** $2\lambda + \mu = 14$ ✅
@@ -608,7 +610,7 @@ $3x + 2y + \lambda z = \mu$
 
 **Answer:** C
 
-> ⚠️ The question as printed stops after the three equations: the condition (the system has infinitely many solutions, which the working uses as D = 0 and D\_3 = 0) is missing from the question text.
+> ⚠️ The printed question stops after the three equations; the missing condition 'has infinitely many solutions, then :' is restored, as the working (D = 0, D3 = 0) and key require. D = 2 lambda - 9 = 0 and D3 = 2 mu - 10 = 0 give lambda = 9/2, mu = 5, so 2 lambda + mu = 14.
 
 **Solution:**
 

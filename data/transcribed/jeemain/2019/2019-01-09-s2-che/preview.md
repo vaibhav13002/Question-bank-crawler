@@ -1,6 +1,6 @@
 # 9 Jan 2019 Shift 2 · Chemistry
 
-30 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-09-s2/careerpoint_que_1733380731.pdf`
+30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-09-s2/careerpoint_que_1733380731.pdf`
 
 
 ---
@@ -119,9 +119,9 @@ Complex $\mathrm{K_3\,[Co(CN)_6]}$ have $\mathrm{CN^-}$ ligand which is a strong
 
 ---
 
-## Q6 · Some Basic Concepts of Chemistry · NEEDS_REVIEW · PDF page 17
+## Q6 · Some Basic Concepts of Chemistry · OK · PDF page 17
 
-For the following reaction, the mass of water produced from 4.45 g of $\mathrm{C_{57}H_{110}O_6}$ is :
+For the following reaction, the mass of water produced from 445 g of $\mathrm{C_{57}H_{110}O_6}$ is :
 
 $\mathrm{2C_{57}H_{110}O_6(s) + 163O_2(g) \rightarrow 114CO_2(g) + 110\,H_2O(\ell)}$
 
@@ -132,15 +132,15 @@ $\mathrm{2C_{57}H_{110}O_6(s) + 163O_2(g) \rightarrow 114CO_2(g) + 110\,H_2O(\el
 
 **Answer:** C
 
-> ⚠️ The question prints 4.45 g, but the solution (and the options) work with 445 g (445/890 = 0.5 mol). The mass is probably a misprint for 445 g; kept as printed.
+> ⚠️ The question printed 4.45 g, a misprint for 445 g (the solution and all options use 445 g); restored to 445 g. M = 890 g/mol, so 0.5 mol gives 0.5 × 55 = 27.5 mol of water = 495 g, option 3.
 
 **Solution:**
 
-Moles of $\mathrm{C_{57}H_{10}O_6}$ = $\frac{445}{890}$ = 0.5
+Moles of $\mathrm{C_{57}H_{110}O_6}$ = $\frac{445}{890}$ = 0.5
 
 $\frac{n_{C_{57}H_{110}O_6}}{2} = \frac{n_{H_2O}}{110}$
 
-$n_{H_2O}$ = 55 $\times$ 0.5 $\times$ 18 = 495 gm
+Mass of $\mathrm{H_2O}$ = 55 $\times$ 0.5 $\times$ 18 = 495 gm
 
 
 ---
@@ -488,7 +488,7 @@ The major product of the following reaction is :
 
 **Answer:** C
 
-> ⚠️ Career Point prints answer 1 and says NTA's answer 3 is incorrect. NTA's answer (option 3) is used here.
+> ⚠️ Decide between option 1 and option 3 against NTA's final key. Option 1 (C=O para to OH) follows from direct C-acylation of o-cresol para to OH, then ring closure para to CH3, as Career Point argues; option 3 (C=O ortho to OH) follows if the acylation goes ortho, as in a high-temperature Fries rearrangement. Both options are drawn consistently with o-cresol. Best answer: option 1 on directing effects, but NTA kept 3 (used here); check NTA's final key and pick.
 
 **Solution:**
 
@@ -552,7 +552,7 @@ The transition element that has lowest enthalpy of atomization, is :
 
 **Answer:** A
 
-> ⚠️ Career Point prints answer 3 (Cu), arguing that Zn is not a transition element, but says NTA gave option 1 (Zn). NTA's answer (option 1) is used here.
+> ⚠️ Enthalpies of atomization: Zn 126, Cu 339, Fe 416, V 515 kJ/mol. The intended answer is clearly Zn (NTA's key, option 1), but strictly Zn is not a transition element, which makes Cu (option 3) the answer, as Career Point argues. Decide whether to keep option 1 (NTA), or accept both 1 and 3.
 
 **Solution:**
 
@@ -655,7 +655,7 @@ $\mathrm{6Li + N_2 \rightarrow 2Li_3N}$
 
 ---
 
-## Q29 · Haloalkanes and Haloarenes · NEEDS_REVIEW · PDF page 25
+## Q29 · Haloalkanes and Haloarenes · OK · PDF page 25
 
 The major product of the following reaction is :
 
@@ -668,7 +668,7 @@ The major product of the following reaction is :
 
 **Answer:** A
 
-> ⚠️ The printed option (1) is drawn unclearly (a ring with O and NH and a CH(CH3) group), while the solution's product is 3-methylisoindolin-1-one (a five-membered lactam). The printed answer 1 is kept; the figure is unclear and should be checked against the source.
+> ⚠️ Benzylic bromination gives ArCH(Br)CH3, and the amide anion closes a five-membered ring onto that carbon, giving 3-methylisoindolin-1-one. Option 1 is the only option with a five-membered ring carrying the methyl group (its carbonyl is drawn as a ring O in the source); options 2, 3 and 4 lack the methyl, the carbonyl or the right ring size.
 
 **Solution:**
 

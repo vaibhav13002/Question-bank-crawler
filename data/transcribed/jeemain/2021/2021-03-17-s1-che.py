@@ -221,14 +221,14 @@ q(25, "Chemical Kinetics",
     r"\(= \dfrac{2.303}{570} \times 0.5 = 2 \times 10^{-3}\ \mathrm{sec^{-1}}\)"))
 
 q(26, "Thermodynamics",
-  p(r"The standard enthalpies of formation of \(\mathrm{Al_2O_3}\) and CaO are \(-1675\) kJ \(\mathrm{mol^{-1}}\) and \(-625\) kJ \(\mathrm{mol^{-1}}\) respectively. For the reaction",
+  p(r"The standard enthalpies of formation of \(\mathrm{Al_2O_3}\) and CaO are \(-1675\) kJ \(\mathrm{mol^{-1}}\) and \(-635\) kJ \(\mathrm{mol^{-1}}\) respectively. For the reaction",
     r"\(\mathrm{3CaO + 2Al \longrightarrow 3Ca + Al_2O_3}\) the standard reaction enthalpy \(\Delta_r H^\circ\) = ______ kJ. (Round off to the Nearest Integer)."),
   [], {"value": 230, "tolerance": 0},
   p(r"\(\mathrm{3CaO + 2Al \longrightarrow 3Ca + Al_2O_3}\)",
     r"\(\Delta H^\circ_{reaction} = 3\Delta H^\circ_f(\mathrm{Ca,s}) + \Delta H^\circ_f(\mathrm{Al_2O_3,s}) - 3\Delta H^\circ_f(\mathrm{CaO,s}) - 2\Delta H^\circ_f(\mathrm{Al,s})\)",
     r"\(= 0 + (-1675) - 3(-635) - 0 = -1675 + 1905 = 230\) kJ"),
-  status="NEEDS_REVIEW",
-  note="The question gives the enthalpy of formation of CaO as -625 kJ/mol, but the solution uses -635 kJ/mol to get 230 (with -625 the result would be 200). The answer 230 is the printed key; the question data and solution disagree.")
+  key="Verified on review (printed key: 230)",
+  note="The source prints the enthalpy of formation of CaO as -625 kJ/mol, but its key (230) and working use -635 kJ/mol, the standard value; the question was restored to -635. Then 0 + (-1675) - 3(-635) - 0 = 230 kJ.")
 
 at(10)
 

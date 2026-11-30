@@ -1,6 +1,6 @@
 # 8 Apr 2019 Shift 2 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-08-s2/careerpoint_que_1733380826.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-08-s2/careerpoint_que_1733380826.pdf`
 
 
 ---
@@ -59,18 +59,18 @@ $= 5(8)(100) = 4000$ J $= 4$ kJ
 
 ---
 
-## Q3 · Coordination Compounds · NEEDS_REVIEW · PDF page 13
+## Q3 · Coordination Compounds · OK · PDF page 13
 
-The calculated spin-only magnetic moments (BM) of the anionic and cationic species of $\mathrm{[Fe(H_2O)_6]_2}$ and $\mathrm{[Fe(CN)_6]}$, respectively, are
+The calculated spin-only magnetic moments (BM) of the anionic and cationic species of $\mathrm{[Fe(H_2O)_6]_2[Fe(CN)_6]}$, respectively, are
 
 - **(A)** 2.84 and 5.92
 - **(B)** 0 and 5.92
-- **(C)** 0 and 4.9
-- **(D)** 4.9 and 0 ✅
+- **(C)** 0 and 4.9 ✅
+- **(D)** 4.9 and 0
 
-**Answer:** D
+**Answer:** C
 
-> ⚠️ The question asks for the anionic and cationic species 'respectively', which would give 0 and 4.9 (option C), but the printed answer is option D (4.9 and 0), which is cation then anion as in the solution. The question wording and the key do not agree.
+> ⚠️ The source printed 'of [Fe(H2O)6]2 and [Fe(CN)6]'; the stray 'and' is removed, since the species belong to the one salt [Fe(H2O)6]2[Fe(CN)6], as the solution says. The anion [Fe(CN)6]4- (low-spin d6) has μ = 0 and the cation [Fe(H2O)6]2+ (high-spin d6, 4 unpaired) has μ = 4.9 BM, so 'anionic and cationic, respectively' is 0 and 4.9, option 3; the printed key (4.9 and 0) has them in cation-anion order.
 
 **Solution:**
 

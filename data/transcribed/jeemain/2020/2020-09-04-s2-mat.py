@@ -277,13 +277,14 @@ q(20, "Determinants",
   p("If the system of equations",
     r"\(x + y + z = 2\)",
     r"\(2x + 4y - z = 6\)",
-    r"\(3x + 2y + \lambda z = \mu\)"),
+    r"\(3x + 2y + \lambda z = \mu\)",
+    "has infinitely many solutions, then :"),
   opts(r"\(\lambda + 2\mu = 14\)", r"\(2\lambda - \mu = 5\)", r"\(2\lambda + \mu = 14\)", r"\(\lambda - 2\mu = -5\)"),
   ["C"],
   p(r"\(D = 0 \Rightarrow \begin{vmatrix}1 & 1 & 1\\ 2 & 4 & -1\\ 3 & 2 & \lambda\end{vmatrix} = 0 \Rightarrow \lambda = \frac{9}{2}\)",
     r"\(D_3 = 0 \Rightarrow \begin{vmatrix}1 & 1 & 2\\ 2 & 4 & 6\\ 3 & 2 & \mu\end{vmatrix} = 0 \Rightarrow \mu = 5\)"),
-  status="NEEDS_REVIEW",
-  note="The question as printed stops after the three equations: the condition (the system has infinitely many solutions, which the working uses as D = 0 and D_3 = 0) is missing from the question text.")
+  key="Verified on review (printed key: option 3)",
+  note="The printed question stops after the three equations; the missing condition 'has infinitely many solutions, then :' is restored, as the working (D = 0, D3 = 0) and key require. D = 2 lambda - 9 = 0 and D3 = 2 mu - 10 = 0 give lambda = 9/2, mu = 5, so 2 lambda + mu = 14.")
 
 q(21, "Straight Lines",
   p(r"Let PQ be a diameter of the circle \(x^2 + y^2 = 9\). If \(\alpha\) and \(\beta\) are the lengths of the perpendiculars from P and Q on the straight line, \(x + y = 2\) respectively, then the maximum value of \(\alpha\beta\) is ......"),

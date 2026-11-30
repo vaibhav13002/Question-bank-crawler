@@ -37,15 +37,14 @@ at(4)
 q(4, "Electrostatic Potential and Capacitance",
   p(r"A capacitor C is fully charged with voltage \(V_0\). After disconnecting the voltage source, it is connected in parallel with another uncharged capacitor of capacitance C/2. The energy loss in the process after the charge is distributed between the two capacitors is :"),
   opts(r"\(\frac{1}{6}CV_0^2\)", r"\(\frac{1}{2}CV_0^2\)", r"\(\frac{1}{4}CV_0^2\)", r"\(\frac{1}{3}CV_0^2\)"),
-  ["C"],
+  ["A"],
   p(img(4, 4, (225, 680, 615, 870), "a charged capacitor C0 with its plus plate on the left and voltage V0, above an uncharged capacitor C0/2, joined in parallel as the arrow shows"),
     "heat loss",
     r"\(H = \frac{C_1C_2}{2(C_1 + C_2)}(V_1 - V_2)^2\)",
     r"\(= \frac{C \times \frac{C}{2}}{2\left(C + \frac{C}{2}\right)}(V_0 - 0)^2 = \frac{C}{6}V_0^2\)",
     r"\(H = \frac{1}{6}C_0V_0^2\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 1)",
-  note="Resonance prints 'Correction answer is (1) but IIT gives (3)'. The key here is option (3), as given by the exam body, but the solution works out \\(\\frac{1}{6}CV_0^2\\), which is option (1).")
+  key="Verified on review (NTA key: option 3, Resonance: option 1)",
+  note="Energy loss = C1C2 V0^2 / (2(C1 + C2)) = (C x C/2) V0^2 / (3C) = CV0^2/6, option (1); NTA's option (3) does not follow. Resonance's answer and working are right.")
 
 at(5)
 
@@ -108,16 +107,16 @@ q(10, "Thermodynamics",
     "Match the following",
     r"(I) Adiabatic &nbsp;&nbsp; (A) \(\Delta W = 0\)",
     r"(II) Isothermal &nbsp;&nbsp; (B) \(\Delta Q = 0\)",
-    r"(III) Isobaric &nbsp;&nbsp; (C) \(\Delta U \neq 0,\ \Delta W \neq 0,\ \Delta Q \neq 0\)",
-    r"(IV) Isochoric &nbsp;&nbsp; (D) \(\Delta U = 0\)"),
+    r"(III) Isochoric &nbsp;&nbsp; (C) \(\Delta U \neq 0,\ \Delta W \neq 0,\ \Delta Q \neq 0\)",
+    r"(IV) Isobaric &nbsp;&nbsp; (D) \(\Delta U = 0\)"),
   opts(r"I \(\to\) A, II \(\to\) A, III \(\to\) B, IV \(\to\) C", r"I \(\to\) B, II \(\to\) D, III \(\to\) A, IV \(\to\) C",
        r"I \(\to\) A, II \(\to\) B, III \(\to\) D, IV \(\to\) D", r"I \(\to\) B, II \(\to\) A, III \(\to\) D, IV \(\to\) C"),
   ["B"],
   p(r"In Adiabatic \(\Delta Q = 0\)",
     r"In Isothermal \(\Delta U = 0\)",
-    r"In Isochoric \(\Delta W \neq 0\)"),
-  status="NEEDS_REVIEW",
-  note="The key (2) pairs isobaric with \\(\\Delta W = 0\\) and isochoric with the general case, which is the wrong way round physically (isochoric has \\(\\Delta W = 0\\)); the solution also says 'In Isochoric \\(\\Delta W \\neq 0\\)'. Kept as printed. Option (4) prints 'IV \\(\\to\\) Cs', read as 'IV \\(\\to\\) C'.")
+    r"In Isochoric \(\Delta W = 0\)"),
+  key="Verified on review (printed key: option 2)",
+  note="The source printed (III) Isobaric and (IV) Isochoric, a swap: with those labels no option is right, and the key (2) needs III = Isochoric (W = 0) and IV = Isobaric (all of U, W, Q nonzero), so the two labels are restored to that order and the solution's 'In Isochoric W != 0' is corrected to W = 0. Option (4) prints 'IV -> Cs', read as 'IV -> C'.")
 
 q(11, "System of Particles and Rotational Motion",
   p(r"Consider two uniform discs of the same thickness and different radii \(R_1 = R\) and \(R_2 = \alpha R\) made of the same material. If the ratio of their moments of inertia \(I_1\) and \(I_2\), respectively, about their axes is \(I_1 : I_2 = 1 : 16\) then the value of \(\alpha\) is :"),
@@ -162,11 +161,11 @@ q(15, "Current Electricity",
   p(r"The value of current \(i_1\) flowing from A to C in the circuit diagram is :",
     img(15, 8, (450, 905, 775, 1170), "an 8 V battery across the points A and C of a bridge: A to B 2 ohm, B to C 2 ohm, A to D 2 ohm, D to C 2 ohm, B to D through two 5 ohm resistors in series, and A to C through two 4 ohm resistors in series, the current i1 flowing in the 4 ohm resistor from A")),
   opts("5A", "0.75 A", "2.25 A", "1 A"),
-  ["B"],
+  ["D"],
   p(img(15, 9, (225, 140, 495, 375), "the same bridge redrawn with the 8 V battery below: currents i1, i2 and i3 leaving the left node through the upper 2 ohm, the 4 ohm and the lower 2 ohm resistors"),
     r"\(i_2 = \frac{8}{4 + 4} = 1\) Amp"),
-  status="NEEDS_REVIEW",
-  note="The key is (2), but the solution works out the current in the 4 ohm branch as 1 A, which is option (4). The options 2 to 4 are printed with the unit 'A/m' (copied from the previous question); written here as A. Kept as printed otherwise.")
+  key="Verified on review (printed key: option 2)",
+  note="The printed key (2) and the 'A/m' units of options 2 to 4 are carried over from Q14 (whose answer is (2) 0.75 A/m). The bridge is balanced (2, 2, 2, 2 ohm), so B, D and the midpoint of the 4 ohm path are all at 4 V and the 5 ohm resistors carry no current; i1 = 8/(4 + 4) = 1 A, option (4), as the printed solution itself finds.")
 
 at(9)
 
@@ -233,13 +232,12 @@ at(12)
 
 q(22, "Ray Optics and Optical Instruments",
   p(r"The distance between an object and a screen is 100 cm. A lens can produce real image of the object on the screen for two different positions between the screen and the object. The distance between these two positions is 40 cm. If the power of the lens is close to \(\left(\frac{N}{100}\right)\)D where N is an integer, the value of N is .........."),
-  [], {"value": 5, "tolerance": 0},
+  [], {"value": 476, "tolerance": 0},
   p(r"\(f = \frac{D^2 - d^2}{4D} = \frac{100^2 - 40^2}{4(100)} = \frac{(100 + 40)(100 - 40)}{4(100)} = 21\) cm",
     r"\(P = \frac{1}{f} = \frac{100}{21} = \frac{N}{100}\)",
     r"\(N = 476.19\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 476.19)",
-  note="Resonance prints 'Ans. 476.19' and 'Note: NTA Answer is 5'. The key here is NTA's 5; the solution works out 476.19.")
+  key="Verified on review (NTA key: 5, Resonance: 476.19)",
+  note="By the displacement method f = (100^2 - 40^2)/400 = 21 cm, so P = 100/21 D = 4.76 D = N/100 and the integer N is 476. NTA's 5 is the power in dioptres, not N.")
 
 q(23, "Kinetic Theory",
   p(r"The change in the magnitude of the volume of an ideal gas when a small additional pressure \(\Delta P\) is applied at a constant temperature, is the same as the change when the temperature is reduced by a small quantity \(\Delta T\) at constant pressure. The initial temperature and pressure of the gas were 300 K and 2 atm. respectively. If \(|\Delta T| = C|\Delta P|\) then value of C in (K/atm) is ...."),
@@ -268,7 +266,7 @@ q(24, "Motion in a Straight Line",
 
 q(25, "Wave Optics",
   p(r"Orange light of wavelength \(6000 \times 10^{-10}\) m illuminates a single slit of width \(0.6 \times 10^{-4}\) m. the maximum possible number of diffraction minima produced on both sides of the central maximum is :...."),
-  [], {"value": 200, "tolerance": 0},
+  [], {"value": 198, "tolerance": 0},
   p(r"Light of wavelength \(6000 \times 10^{-10}\) m passes through a single slit of width \(0.6 \times 10^{-4}\) m. Find height of highest order of minima on both side central maxima",
     "for minima",
     r"\(d\sin\theta = n\lambda\)",
@@ -276,8 +274,8 @@ q(25, "Wave Optics",
     r"\(n \le \frac{d}{\lambda}\)",
     r"\(n \lt \frac{0.6\times 10^{-4}}{6000\times 10^{-10}}\)",
     r"\(n \lt 100\)",
-    "The total number of maxima of both side at central maxima = 100 + 100 = 200"),
-  status="NEEDS_REVIEW",
-  note="The working finds \\(n \\lt 100\\) (strict) but then counts 100 minima on each side to reach 200; with a strict inequality the count would be 99 + 99 = 198 (n = 100 gives \\(\\theta = 90^\\circ\\)). The key 200 is kept as printed.")
+    "So n = 1, 2, ..., 99 on each side, and the total number of minima on both sides of the central maximum = 99 + 99 = 198"),
+  key="Verified on review (printed key: 200)",
+  note="a/lambda = 100, and the n = 100 minimum would be at theta = 90 degrees, which cannot be formed, so n runs 1 to 99 on each side: 198 minima. The printed working gets n < 100 but then counts 100 per side for 200; its last line is corrected to 99 + 99 = 198.")
 
 paper.save()

@@ -1,6 +1,6 @@
 # 18 Mar 2021 Shift 2 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-18-s2/resonance_Physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-18-s2/resonance_Physics.pdf`
 
 
 ---
@@ -759,14 +759,14 @@ $\beta = \frac{\Delta i_C}{\Delta i_B} = \frac{2 \times 10^{-3}}{10 \times 10^{-
 
 ---
 
-## Q30 · Work, Energy and Power · NEEDS_REVIEW · PDF page 13
+## Q30 · Work, Energy and Power · OK · PDF page 13
 
 A ball of mass 4 kg, moving with a velocity of 10 ms<sup>&minus;1</sup>, collides with a spring of length 8 m and force constant 10 Nm<sup>&minus;1</sup>. The length of the compressed spring is x m. The value of x, to the nearest integer, is \_\_\_\_\_\_\_\_\_\_\_.
 
 
-**Answer:** 6 (± 0)
+**Answer:** 2 (± 0)
 
-> ⚠️ The PDF restarts the numerical-value section at 1; it is numbered 21-30 here (printed number 10). The working writes $100 \times x^2$ for $\frac{1}{2}kx^2$, which does not match k = 10 N/m (that gives $x = \sqrt{40} \approx 6.3$ m compression); the printed answer 6 follows only from the printed working.
+> ⚠️ The PDF restarts the numerical-value section at 1; it is numbered 21-30 here (printed number 10). Resonance's working used 100 x^2 instead of 10 x^2 (k = 10 N/m), getting a 2 m compression and a 6 m length. Correctly, 10 x^2 = 400 gives a compression of 6.32 m, so the compressed spring is 8 - 6.32 = 1.68 m long, i.e. 2; the working was corrected.
 
 **Solution:**
 
@@ -774,8 +774,8 @@ A ball of mass 4 kg, moving with a velocity of 10 ms<sup>&minus;1</sup>, collide
 
 $\frac{1}{2}kx^2 = \frac{1}{2}mv^2$
 
-$100 \times x^2 = 4 \times 10^2$
+$10 \times x^2 = 4 \times 10^2$
 
-$x = 2$m compression in spring
+$x = \sqrt{40} \approx 6.32$ m compression in spring
 
-Length of spring will be 6m
+Length of spring will be $8 - 6.32 = 1.68 \approx 2$ m

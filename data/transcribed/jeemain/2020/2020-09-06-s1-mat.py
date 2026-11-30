@@ -125,19 +125,19 @@ at(7)
 
 q(12, "Complex Numbers and Quadratic Equations",
   p(r"The region represented by \(\{z = x + iy \in C : |z| - \text{Re}(z) \le 1\}\) is also given by the inequality"),
-  opts(r"\(y^2 \ge 2(x + 1)\)", r"\(y^2 \le x + \frac{1}{2}\)", r"\(y^2 \le \left(x + \frac{1}{2}\right)\)", r"\(y^2 \ge x + 1\)"),
+  opts(r"\(y^2 \ge 2(x + 1)\)", r"\(y^2 \le x + \frac{1}{2}\)", r"\(y^2 \le 2\left(x + \frac{1}{2}\right)\)", r"\(y^2 \ge x + 1\)"),
   ["C"],
   p(r"\(\sqrt{x^2 + y^2} - x \le 1\)",
     r"\(\Rightarrow \sqrt{x^2 + y^2} \le x + 1\)",
     r"\(\Rightarrow x^2 + y^2 \le x^2 + 2x + 1\)",
     r"\(\Rightarrow y^2 \le 2x + 1\)."),
-  status="NEEDS_REVIEW",
-  note="Options (2) and (3) are printed with the same right-hand side, \\(x + \\frac{1}{2}\\), although the printed solution gives \\(y^2 \\le 2x + 1 = 2\\left(x + \\frac{1}{2}\\right)\\) and marks (3). A factor 2 appears to be missing from option (3) in the source. Kept as printed.")
+  key="Verified on review (printed key: option 3)",
+  note="Option (3) was printed as y^2 <= (x + 1/2), the same region as option (2), with the factor 2 before the bracket lost; it is restored to y^2 <= 2(x + 1/2). Squaring sqrt(x^2 + y^2) <= x + 1 gives y^2 <= 2x + 1 = 2(x + 1/2), option (3).")
 
 q(13, "Differential Equations",
   p(r"The general solution of the differential equation \(\sqrt{1 + x^2 + y^2 + x^2y^2} + xy\frac{dy}{dx} = 0\) (where C is a constant of integration)"),
   opts(r"\(\sqrt{1 + y^2} + \sqrt{1 + x^2} = \frac{1}{2}\log_e\left(\frac{\sqrt{1 + x^2} - 1}{\sqrt{1 + x^2} + 1}\right) + C\)",
-       r"\(\sqrt{1 + y^2} + \sqrt{1 + x^2} = \frac{1}{2}\log_e\left(\frac{\sqrt{1 + x^2} + 1}{\sqrt{1 + x^2} + 1}\right) + C\)",
+       r"\(\sqrt{1 + y^2} + \sqrt{1 + x^2} = \frac{1}{2}\log_e\left(\frac{\sqrt{1 + x^2} + 1}{\sqrt{1 + x^2} - 1}\right) + C\)",
        r"\(\sqrt{1 + y^2} - \sqrt{1 + x^2} = \frac{1}{2}\log_e\left(\frac{\sqrt{1 + x^2} - 1}{\sqrt{1 + x^2} + 1}\right) + C\)",
        r"\(\sqrt{1 + y^2} - \sqrt{1 + x^2} = \frac{1}{2}\log_e\left(\frac{\sqrt{1 + x^2} + 1}{\sqrt{1 + x^2} - 1}\right) + C\)"),
   ["B"],
@@ -148,8 +148,8 @@ q(13, "Differential Equations",
     r"\(\Rightarrow \sqrt{1 + y^2} + \sqrt{1 + x^2} = -\displaystyle\int \frac{1}{t^2 - 1}dt\)",
     r"\(= \frac{1}{2(1)}\ln\left(\frac{t + 1}{t - 1}\right) + C\)",
     r"\(\Rightarrow \sqrt{1 + y^2} + \sqrt{1 + x^2} = \frac{1}{2}\ln\left[\frac{\sqrt{1 + x^2} + 1}{\sqrt{1 + x^2} - 1}\right] + C\)."),
-  status="NEEDS_REVIEW",
-  note="The printed answer is option (2), but option (2) is printed with \\(\\sqrt{1 + x^2} + 1\\) in both the numerator and the denominator of the logarithm, whereas the printed solution ends with \\(\\frac{\\sqrt{1 + x^2} + 1}{\\sqrt{1 + x^2} - 1}\\). The options as printed contain a source error; kept as printed.")
+  key="Verified on review (printed key: option 2)",
+  note="Option (2) was printed with sqrt(1 + x^2) + 1 in both numerator and denominator of the log; the denominator is restored to sqrt(1 + x^2) - 1, as the solution ends. Separating variables, sqrt(1 + y^2) = -sqrt(1 + x^2) + (1/2) ln[(t + 1)/(t - 1)] + C with t = sqrt(1 + x^2), which is option (2).")
 
 at(8)
 
@@ -264,13 +264,14 @@ at(12)
 q(24, "Sets",
   p(r"Set A has m elements and Set B has n elements. If the total number of subsets of A is 112 more than the total number of subsets of B, then the value of m-n is _____."),
   [],
-  {"value": 28, "tolerance": 0},
+  {"value": 3, "tolerance": 0},
   p(r"\(2^m = 2^n + 112\)",
     r"\(2^m - 2^n = 112\)",
     r"\(\Rightarrow 2^n \cdot (2^{m-n} - 1) = 2^4 \cdot (2^3 - 1)\)",
-    r"\(\Rightarrow n = 4,\ m = 7\)."),
-  status="NEEDS_REVIEW",
-  note="The printed answer is 28, but the printed solution gives m = 7 and n = 4, so m - n = 3 (28 is the value of mn). Answer kept as printed.")
+    r"\(\Rightarrow n = 4,\ m = 7\).",
+    r"\(\therefore m - n = 3\)"),
+  key="Verified on review (printed key: 28)",
+  note="2^n (2^(m-n) - 1) = 112 = 2^4 x 7 forces n = 4 and m - n = 3 (m = 7). The printed 28 is mn, not m - n; the answer is 3 and a final line m - n = 3 is added to the solution.")
 
 q(25, "Continuity and Differentiability",
   p(r"Let \(f : R \to R\) be defined as",

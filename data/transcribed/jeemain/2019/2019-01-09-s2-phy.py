@@ -25,10 +25,10 @@ q(2, "Dual Nature of Radiation and Matter",
     r"\(K_{max} = \frac{hc}{\lambda} - \phi = hf - \phi\)",
     r"\(= \frac{6.6 \times 10^{-34} \times 10^7 c}{1.6 \times 10^{-19}} - \phi\)",
     r"\(K_{max} = \frac{6.6 \times 10^{-27} \times 3 \times 10^8}{1.6 \times 10^{-19}} - 4.7\) eV",
-    r"\(= \frac{19.6}{1.6} - 4.7\)",
-    r"\(= 12.25 - 4.70 = 7.55\) eV"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is option (4), 7.72 eV, but the printed working ends at 7.55 eV, which is not among the options. Answer kept as printed.")
+    r"\(= \frac{19.8}{1.6} - 4.7\)",
+    r"\(= 12.375 - 4.70 = 7.675 \approx 7.7\) eV"),
+  key="Verified on review (printed key: option 4)",
+  note="The higher frequency is f = 10^7 c = 3 x 10^15 Hz, so hf = 6.6e-34 x 3e15 J = 12.375 eV and K = 7.675 eV, closest to 7.72 eV, option (4) (7.73 with h = 6.63e-34). The printed working slipped to 19.6/1.6 = 12.25 (giving 7.55); it is corrected to 19.8/1.6 = 12.375.")
 
 at(2)
 

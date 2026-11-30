@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeemain-2019-04-12-s1-che-q25": "The question prints the mass of 5 moles of AB2 as 125 x 10^-5 kg, but the solution (and the given answer) use 125 g, that is 125 x 10^-3 kg. With the printed value no option fits.",
-  "jeemain-2019-04-12-s1-che-q26": "The solution gives the order A < C < D < B, which does not match the answer key (option 3) for the pKb order, and its effects (A: -M, C: -I) look swapped (F is -I, NO2 is -M). Answer kept as printed."
+  "jeemain-2019-04-12-s1-che-q25": "The source prints the mass of 5 moles of AB2 as 125 x 10^-5 kg, for which no option fits; restored it to 125 x 10^-3 kg, the value the solution uses. Then M_A + 2M_B = 25 g and 2M_A + 2M_B = 30 g give M_A = 5 g/mol and M_B = 10 g/mol, option 3.",
+  "jeemain-2019-04-12-s1-che-q26": "The printed solution gave A < C < D < B with the effects of F and NO2 swapped, contradicting its key. Electron-donating OCH3 and CH3 raise the basicity (lower pKb) and electron-withdrawing F and NO2 lower it, so pKb increases B < D < A < C, option 3; the solution was corrected to this."
  },
  "pages": {
   "jeemain-2019-04-12-s1-che-q1": 22,

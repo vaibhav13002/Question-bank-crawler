@@ -14,12 +14,12 @@ q(1, "Electromagnetic Waves",
   opts(r"\(\vec{E} = 9\sin[200\pi(y+ct)]\,\hat{k}\) V/m",
        r"\(\vec{E} = 10^{-6}\sin[200\pi(y+ct)]\,\hat{k}\) V/m",
        r"\(\vec{E} = 3\times10^{-8}\sin[200\pi(y+ct)]\,\hat{k}\) V/m",
-       r"\(\vec{E} = 9\sin[200\pi(y+ct)]\,\hat{k}\) V/m"),
+       r"\(\vec{E} = -9\sin[200\pi(y+ct)]\,\hat{k}\) V/m"),
   ["D"],
   p(r"\(E_0 = cB_0\)  \(\because\ \vec{E}\times\vec{B}\parallel\vec{C} \Rightarrow \hat{k}\times\hat{i} = \hat{j}\)",
     r"\(\vec{E} = 3\times10^{8}\times3\times10^{-8}\sin[200\pi(y+ct)]\,(-\hat{k}) = 9\sin[200\pi(y+ct)]\,(-\hat{k})\)"),
-  status="NEEDS_REVIEW",
-  note="Options (1) and (4) are printed identically (no minus sign in either), but the solution gives the field along \\(-\\hat{k}\\) and the key is (4), so the minus sign has probably been lost from option (4). Kept as printed. The options also print the unit as kV/m while the working gives 9 V/m.")
+  key='Verified on review (Resonance: option (4))',
+  note='Options (1) and (4) are printed identically; the minus sign of option (4) was lost and is restored (E = −9 sin[200π(y + ct)] k̂ V/m), as the key (4) and the working show. B is along î and the wave moves along −ĵ, so E is along −k̂ with E0 = cB0 = 9 V/m. The options print the unit as kV/m; corrected to V/m.')
 
 q(2, "Mechanical Properties of Fluids",
   p("Pressure inside two soap bubbles are 1.01 and 1.02 atmosphere, respectively. The ratio of their volumes is :"),

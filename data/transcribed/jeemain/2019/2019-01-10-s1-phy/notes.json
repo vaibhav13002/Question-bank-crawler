@@ -1,8 +1,8 @@
 {
  "notes": {
-  "jeemain-2019-01-10-s1-phy-q11": "The printed answer is option (1) 0.014 J, but the printed solution ends with 0.019 J, which matches no option.",
-  "jeemain-2019-01-10-s1-phy-q12": "Career Point's own solution gives option (3), \\(\\frac{\\sqrt{2}R}{\\sqrt{2}-1}\\), and says NTA gave option (1). The printed Ans. is [3]; NTA's answer (1) is used here, as the workflow requires.",
-  "jeemain-2019-01-10-s1-phy-q22": "The question does not say where the force F is applied; Career Point's answer assumes it acts at the centre of the cylinder."
+  "jeemain-2019-01-10-s1-phy-q11": "W = 2MB cos(ωt) = 2 × 0.01 × cos(0.125 rad) = 0.0198 J, which matches no option (0.014 J would need cos(ωt) = 0.707). The printed working's line cos(1/8) = 1 is corrected to 0.992; all options accepted.",
+  "jeemain-2019-01-10-s1-phy-q12": "On the axis the potentials of A and B have opposite signs between them and cannot be equal to the left of A, so the point lies beyond B: 4/x^2 = 2/(x - R)^2 gives x = √2R/(√2 - 1), option 3. NTA's option 1 is the point between A and B where the potentials are equal in size but opposite in sign.",
+  "jeemain-2019-01-10-s1-phy-q22": "The question does not say where F acts; a roller is pulled by its axle, so F acts at the centre. Torque about the contact point: FR = (3/2)MR^2 α, so α = 2F/(3MR), option 2."
  },
  "pages": {
   "jeemain-2019-01-10-s1-phy-q1": 1,

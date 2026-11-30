@@ -157,9 +157,10 @@ q(12, "Chemical Kinetics",
     r"and N'' is increasing through first -order kinetics. So \(\frac{N_0}{N}\) in initial time decrease.",
     img(12, 18, (500, 255, 705, 425),
         "Graph of N0/N against t(h): a curve that starts on the vertical axis, falls to a minimum, then rises"),
-    r"But after 1 hour the value of N decrease with a faster rate. So \(\frac{N_0}{N}\) will increase."),
-  status="NEEDS_REVIEW",
-  note="The printed answer is option 1, but the printed solution and its graph (falls first, then rises) match option 2.")
+    r"But after 1 hour the value of N decrease with a faster rate. So \(\frac{N_0}{N}\) will increase.",
+    r"After 1 hour, \(\frac{dN}{dt} = -5N^2\) integrates to \(\frac{1}{N} = \frac{1}{N_1} + 5(t - 1)\), so \(\frac{N_0}{N} = \frac{N_0}{N_1} + 5N_0(t - 1)\): a straight line with positive slope and positive intercept, as in option 1 (the curve above is the plot from t = 0)."),
+  key="Verified on review (printed key: option 1)",
+  note="After the antibiotic arrives, dN/dt = -5N^2 gives N0/N = N0/N1 + 5N0(t - 1), a straight rising line with positive intercept, option 1 (the printed key). The printed working drew the whole curve from t = 0 (falling, then rising, like option 2); a line deriving the linear plot after 1 hour is added.")
 
 at(18)
 
@@ -274,9 +275,10 @@ q(20, PHENOL,
        img(20, 21, (835, 535, 1005, 660), "Benzene ring with I at the meta position to a CH(OH)CN group")),
   ["A"],
   p(img(20, 21, (180, 750, 730, 1050),
-        "Mechanism: protonation of the ether oxygens by H+, loss of isopropanol gives the phenol and a benzylic carbocation CH(+)CN, which is attacked by I(-) giving the benzene ring with OH and CH(I)CN")),
-  status="NEEDS_REVIEW",
-  note="The printed answer is option 1, but the printed solution ends with the product of option 2 (OH on the ring and I on the side chain).")
+        "Mechanism: protonation of the ether oxygens by H+, loss of isopropanol gives the phenol and a benzylic carbocation CH(+)CN, which is attacked by I(-) giving the benzene ring with OH and CH(I)CN"),
+    r"Correction: the carbocation next to the CN group is strongly destabilised by it, so the benzylic C-O bond does not break. The protonated ether is cleaved on the isopropyl side instead (isopropyl iodide is formed), and the aryl methyl ether gives the phenol and \(\mathrm{CH_3I}\). The product is the cyanohydrin with OH on the ring, option 1."),
+  key="Verified on review (printed key: option 1)",
+  note="Excess HI cleaves the aryl methyl ether to the phenol, and the benzylic isopropyl ether on the isopropyl side, because a carbocation next to CN is strongly destabilised; the product is m-HO-C6H4-CH(OH)CN, option 1 (the printed key). The printed mechanism forms the alpha-cyano benzylic cation and ends at option 2; a correction line is added after it.")
 
 q(21, COORD,
   p("The species that can have a trans-isomer is:",

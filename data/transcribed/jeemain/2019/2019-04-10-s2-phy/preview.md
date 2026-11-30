@@ -1,6 +1,6 @@
 # 10 Apr 2019 Shift 2 · Physics
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-10-s2/careerpoint_que_1733380860.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-10-s2/careerpoint_que_1733380860.pdf`
 
 
 ---
@@ -41,9 +41,9 @@ $= M^{-3}L^{-2}T^8A^4$
 
 ---
 
-## Q2 · Electrostatic Potential and Capacitance · NEEDS_REVIEW · PDF page 1
+## Q2 · Electrostatic Potential and Capacitance · OK · PDF page 1
 
-In free space, a particle A of charge $1\ \mu\text{C}$ is held fixed at a point P. Another particle B of the same charge and mass $4\ \mu\text{g}$ is kept at a distance of 1 mm from P. If B is released, then its velocity at a distance of 9 mm from P is :
+In free space, a particle A of charge $1\ \mu\text{C}$ is held fixed at a point P. Another particle B of the same charge and mass $4\ \text{mg}$ is kept at a distance of 1 mm from P. If B is released, then its velocity at a distance of 9 mm from P is :
 
 [Take $\frac{1}{4\pi\epsilon_0} = 9 \times 10^9\ \text{Nm}^2\text{C}^{-2}$]
 
@@ -54,7 +54,7 @@ In free space, a particle A of charge $1\ \mu\text{C}$ is held fixed at a point 
 
 **Answer:** C
 
-> ⚠️ The question gives the mass as 4 micro-gram (4e-9 kg), for which the source's own working gives about 6e4 m/s (not an option). The source's answer, option 3 (2.0e3 m/s), holds only if the mass is 4e-6 kg, as its last line says. Answer kept as printed.
+> ⚠️ The source prints the mass as 4 micro-gram, which gives v of about 6.3e4 m/s (no option); its own working notes that 4e-6 kg gives option 3. Restored the mass to 4 mg (4e-6 kg) and finished the working with that value: (1/2)mv^2 = 8 J gives v = 2.0e3 m/s, option 3.
 
 **Solution:**
 
@@ -68,13 +68,9 @@ $= 9 \times 10^9 \times 10^{-9}\left[\frac{8}{9}\right] = 8$
 
 $\frac{1}{2}mv^2 = 8$
 
-$v = \sqrt{\frac{16}{m}} = \sqrt{\frac{16}{4 \times 10^{-9}}}$
+$v = \sqrt{\frac{16}{m}} = \sqrt{\frac{16}{4 \times 10^{-6}}}$
 
-$= 2 \times 10^4 \times \sqrt{10}$
-
-$\simeq 6 \times 10^4$ m/s
-
-If mass is considered as $m = 4 \times 10^{-6}$ kg then $v = 2 \times 10^3$ m/s
+$= 2 \times 10^3$ m/s
 
 
 ---

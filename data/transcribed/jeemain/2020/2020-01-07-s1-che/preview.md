@@ -1,30 +1,30 @@
 # 7 Jan 2020 Shift 1 · Chemistry
 
-25 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-01-07-s1/careerpoint_que_1733310643.pdf`
+25 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-01-07-s1/careerpoint_que_1733310643.pdf`
 
 
 ---
 
-## Q1 · Amines · NEEDS_REVIEW · PDF page 15
+## Q1 · Amines · OK · PDF page 15
 
 The increasing order of $\mathrm{pK_b}$ for the following compounds will be
 
 <img src="images/jeemain-2020-01-07-s1-che-q1/1.png" alt="Three compounds: (A) NH2-CH=NH; (B) a bicyclic compound of two fused six-membered rings sharing a central carbon, with ring nitrogens N and N and a double bond C=N, and an NH on the right; (C) CH3NHCH3">
 
 - **(A)** (B) $\lt$ (C) $\lt$ (A)
-- **(B)** (C) $\lt$ (A) $\lt$ (B) ✅
-- **(C)** (B) $\lt$ (A) $\lt$ (C)
+- **(B)** (C) $\lt$ (A) $\lt$ (B)
+- **(C)** (B) $\lt$ (A) $\lt$ (C) ✅
 - **(D)** (A) $\lt$ (B) $\lt$ (C)
 
-**Answer:** B
+**Answer:** C
 
-> ⚠️ The printed key is option 2, but the printed working gives the order (B) > (A) > (C), which leads to option 3 for increasing pKb.
+> ⚠️ The printed key is option 2, but its own working gives basic strength (B) > (A) > (C): amidines are stronger bases than amines because the protonated form is resonance-stabilised, and the alkylated cyclic amidine (B) is strongest. Increasing pKb is then (B) < (A) < (C), option 3.
 
 **Solution:**
 
 $\mathrm{pK_b \propto \dfrac{1}{K_b} \propto \dfrac{1}{\text{Basic strength}}}$
 
-(B) &gt; (A) &gt; (C)
+Basic strength: (B) &gt; (A) &gt; (C) (cyclic amidine &gt; amidine &gt; secondary amine), so increasing $\mathrm{pK_b}$: (B) $\lt$ (A) $\lt$ (C)
 
 
 ---
@@ -199,22 +199,22 @@ Electron gain enthalpy increases with electro negativity chlorine has higher ele
 
 ---
 
-## Q10 · Hydrogen · NEEDS_REVIEW · PDF page 17
+## Q10 · Hydrogen · OK · PDF page 17
 
 In comparison to the zeolite process for the removal of permanent hardness, the synthetic resins method is :
 
-- **(A)** More efficient as it can exchange only cations ✅
+- **(A)** More efficient as it can exchange only cations
 - **(B)** Less efficient as the resins cannot be regenerated
-- **(C)** More efficient as it can exchange both cations as well as anions
+- **(C)** More efficient as it can exchange both cations as well as anions ✅
 - **(D)** Less efficient as it exchanges only anions.
 
-**Answer:** A
+**Answer:** C
 
-> ⚠️ The printed key is option 1 (exchange only cations), but synthetic resins exchange both cations and anions (option 3), so the key looks doubtful.
+> ⚠️ The printed key is option 1, but synthetic resins exchange both cations (Ca2+, Mg2+) and anions (Cl-, SO4^2-), which makes the method more efficient than zeolite (cations only), option 3.
 
 **Solution:**
 
-Theory based
+Synthetic ion exchange resins (cation exchange and anion exchange resins) remove both cations and anions, giving deionised water, whereas zeolite exchanges only cations; so the resin method is more efficient.
 
 
 ---
@@ -241,20 +241,20 @@ $\xrightarrow{HBr}$ $\mathrm{CH_3-CH(Br)-CH_2Br}$
 
 ---
 
-## Q12 · Hydrocarbons · NEEDS_REVIEW · PDF page 18
+## Q12 · Hydrocarbons · OK · PDF page 18
 
 What is the product of following reactions ?
 
 Hex-3-ynal $\xrightarrow[\text{(iii) Mg/ether (iv) } CO_2/H_3O^+]{\text{(i) } NaBH_4 \text{ (ii) } PBr_3}$
 
-- **(A)** <img src="images/jeemain-2020-01-07-s1-che-q12/1.png" alt="Zigzag chain with a double bond ending in COOH">
-- **(B)** <img src="images/jeemain-2020-01-07-s1-che-q12/2.png" alt="Zigzag chain with a triple bond near the middle, ending in COOH">
-- **(C)** <img src="images/jeemain-2020-01-07-s1-che-q12/3.png" alt="Longer zigzag chain with a double bond near the middle, ending in COOH"> ✅
-- **(D)** <img src="images/jeemain-2020-01-07-s1-che-q12/4.png" alt="Saturated zigzag chain ending in COOH">
+- **(A)** <img src="images/jeemain-2020-01-07-s1-che-q12/1.png" alt="option 1: CH3CH2CH=CHCH2COOH, hex-3-enoic acid, drawn as a zigzag chain with a C=C double bond">
+- **(B)** <img src="images/jeemain-2020-01-07-s1-che-q12/2.png" alt="option 2: CH3CH2C≡CCH2CH2COOH, hept-4-ynoic acid, drawn as a chain with a linear C≡C triple bond"> ✅
+- **(C)** <img src="images/jeemain-2020-01-07-s1-che-q12/3.png" alt="option 3: CH3CH2CH=CHCH2CH2COOH, hept-4-enoic acid, drawn as a zigzag chain with a C=C double bond">
+- **(D)** <img src="images/jeemain-2020-01-07-s1-che-q12/4.png" alt="option 4: CH3(CH2)4COOH, hexanoic acid, a saturated zigzag chain">
 
-**Answer:** C
+**Answer:** B
 
-> ⚠️ The printed key is option 3 (a seven-carbon chain with a C=C double bond), but the printed working ends in the alkyne acid CH3CH2C≡CCH2CH2COOH; no option shows that exactly, so key and working disagree.
+> ⚠️ The printed key is option 3 (hept-4-enoic acid), but none of the reagents reduces the C≡C bond: NaBH4 gives hex-3-yn-1-ol, PBr3 the bromide, Mg the Grignard and CO2/H3O+ hept-4-ynoic acid, CH3CH2C≡CCH2CH2COOH, which is option 2 and where the printed working ends.
 
 **Solution:**
 

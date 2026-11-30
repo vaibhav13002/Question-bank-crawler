@@ -1,6 +1,6 @@
 # 17 Mar 2021 Shift 1 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-17-s1/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-17-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -537,16 +537,16 @@ $= \dfrac{2.303}{570} \times 0.5 = 2 \times 10^{-3}\ \mathrm{sec^{-1}}$
 
 ---
 
-## Q26 · Thermodynamics · NEEDS_REVIEW · PDF page 9
+## Q26 · Thermodynamics · OK · PDF page 9
 
-The standard enthalpies of formation of $\mathrm{Al_2O_3}$ and CaO are $-1675$ kJ $\mathrm{mol^{-1}}$ and $-625$ kJ $\mathrm{mol^{-1}}$ respectively. For the reaction
+The standard enthalpies of formation of $\mathrm{Al_2O_3}$ and CaO are $-1675$ kJ $\mathrm{mol^{-1}}$ and $-635$ kJ $\mathrm{mol^{-1}}$ respectively. For the reaction
 
 $\mathrm{3CaO + 2Al \longrightarrow 3Ca + Al_2O_3}$ the standard reaction enthalpy $\Delta_r H^\circ$ = \_\_\_\_\_\_ kJ. (Round off to the Nearest Integer).
 
 
 **Answer:** 230 (± 0)
 
-> ⚠️ The question gives the enthalpy of formation of CaO as -625 kJ/mol, but the solution uses -635 kJ/mol to get 230 (with -625 the result would be 200). The answer 230 is the printed key; the question data and solution disagree.
+> ⚠️ The source prints the enthalpy of formation of CaO as -625 kJ/mol, but its key (230) and working use -635 kJ/mol, the standard value; the question was restored to -635. Then 0 + (-1675) - 3(-635) - 0 = 230 kJ.
 
 **Solution:**
 

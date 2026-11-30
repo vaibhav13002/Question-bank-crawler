@@ -109,20 +109,20 @@ $R = 12.5$
 
 ---
 
-## Q4 · Alternating Current · NEEDS_REVIEW · PDF page 5
+## Q4 · Alternating Current · BONUS · PDF page 5
 
 In the given circuit the AC source has $\omega = 100\ \mathrm{rad\ s^{-1}}$. Considering the inductor and capacitor to be ideal, what will be the current I flowing through the circuit ?
 
 <img src="images/jeemain-2021-08-26-s2-phy-q4/1.png" alt="an AC source of 200 V driving two parallel branches: a 100 microfarad capacitor in series with a 100 ohm resistor, and a 0.50 henry inductor in series with a 50 ohm resistor; the total current I leaves the source">
 
-- **(A)** 0.94 A
-- **(B)** 5.9 A
+- **(A)** 0.94 A ✅
+- **(B)** 5.9 A ✅
 - **(C)** 4.24 A ✅
-- **(D)** 6 A
+- **(D)** 6 A ✅
 
-**Answer:** C
+**Answer:** A, B, C, D
 
-> ⚠️ NTA's answer is (3), but Resonance's own answer is Bonus: its working gives I = sqrt(10) A (about 3.16 A), which matches none of the options.
+> ⚠️ The two branch currents are sqrt(2) A (leading by 45 degrees) and 2 sqrt(2) A (lagging by 45 degrees), 90 degrees apart, so I = sqrt(2 + 8) = sqrt(10) = 3.16 A, which is none of the options. NTA's 4.24 A (3 sqrt(2)) adds the branch currents as if in phase, so the question is a bonus.
 
 **Solution:**
 

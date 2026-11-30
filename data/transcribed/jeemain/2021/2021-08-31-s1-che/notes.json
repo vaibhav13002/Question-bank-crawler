@@ -1,11 +1,11 @@
 {
  "notes": {
-  "jeemain-2021-08-31-s1-che-q18": "The structure printed in the question shows an O (not OH) on a carbon that also carries CH3, CH2CH3 and CH3, which does not match the starting alcohol used in the solution (3,3-dimethylbutan-2-ol, drawn with CH3, H and OH). The question figure is kept as printed; the key (option 3) follows the solution.",
+  "jeemain-2021-08-31-s1-che-q18": "Please check the reactant against the original NTA paper. The question figure (English and Hindi) shows CH3-C(O)(CH3)-CH2-CH3, i.e. 2-methylbutan-2-ol with OH printed as O, which on dehydration gives 2-methylbut-2-ene, option 4; the printed solution instead starts from 3,3-dimethylbutan-2-ol, which after a methyl shift gives 2,3-dimethylbut-2-ene, option 3 (the key). If the original reactant is 3,3-dimethylbutan-2-ol, redraw the question figure and keep option 3; if it is 2-methylbutan-2-ol, change the answer to option 4 and the solution.",
   "jeemain-2021-08-31-s1-che-q21": "Section B of the paper restarts its numbering at 1; this is printed Section B question 1.",
   "jeemain-2021-08-31-s1-che-q22": "Printed as Section B question 2.",
   "jeemain-2021-08-31-s1-che-q23": "Printed as Section B question 3.",
   "jeemain-2021-08-31-s1-che-q24": "Printed as Section B question 4.",
-  "jeemain-2021-08-31-s1-che-q25": "Printed as Section B question 5. The printed answer is 5, but the solution names only four reagents (Sn-HCl, Fe-HCl, H2/Pd, H2/Raney Ni); Zn-HCl (IV) would make five, which is what the key counts.",
+  "jeemain-2021-08-31-s1-che-q25": "Printed as Section B question 5. The printed solution lists only four reagents, but Zn-HCl (IV) also reduces nitrobenzene to aniline, so the count is 5 (I, III, IV, V, VI), the printed key; Zn-HCl has been added to the solution.",
   "jeemain-2021-08-31-s1-che-q26": "Printed as Section B question 6.",
   "jeemain-2021-08-31-s1-che-q27": "Printed as Section B question 7.",
   "jeemain-2021-08-31-s1-che-q28": "Printed as Section B question 8.",

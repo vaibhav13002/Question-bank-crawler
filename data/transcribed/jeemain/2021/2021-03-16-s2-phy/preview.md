@@ -1,6 +1,6 @@
 # 16 Mar 2021 Shift 2 · Physics
 
-30 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-16-s2/resonance_Physics.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-16-s2/resonance_Physics.pdf`
 
 
 ---
@@ -103,7 +103,7 @@ $u = 831.43$ m/s
 
 ---
 
-## Q5 · Nuclei · NEEDS_REVIEW · PDF page 4
+## Q5 · Nuclei · OK · PDF page 4
 
 The half-life of $\mathrm{Au^{198}}$ is 2.7 days. The activity of 1.50 mg of $\mathrm{Au^{198}}$ if its atomic weight is 198 gmol<sup>&minus;1</sup> is, ($N_A = 6 \times 10^{23}$/mol.)
 
@@ -114,7 +114,7 @@ The half-life of $\mathrm{Au^{198}}$ is 2.7 days. The activity of 1.50 mg of $\m
 
 **Answer:** B
 
-> ⚠️ The printed answer is (2) 357 Ci, but the working gives 366 Ci, which is not one of the options (357 Ci is the nearest).
+> ⚠️ The exact value is about 365 Ci (366 Ci with N\_A = 6.023 x 10^23), which is not printed; 357 Ci, the printed key, is within about 2% and is the only option near it (the next nearest are 252 and 535 Ci), so option 2 is kept. The last line of the working was changed from "= 366 Ci" to show this.
 
 **Solution:**
 
@@ -124,7 +124,7 @@ $= \frac{\ln 2}{T_{1/2}} \times \frac{1.5 \times 10^{-3}}{198} \times 6.023 \tim
 
 $= \frac{\ln 2}{2.7 \times 3600 \times 24} \times \frac{1.5 \times 10^{-3}}{198} \times \frac{6.023 \times 10^{23}}{3.7 \times 10^{10}}$ Ci
 
-= 366 Ci
+$\approx 365$ Ci $\approx 357$ Ci (nearest option)
 
 
 ---
@@ -259,36 +259,36 @@ NOR gate
 
 ---
 
-## Q11 · Mechanical Properties of Fluids · NEEDS_REVIEW · PDF page 7
+## Q11 · Mechanical Properties of Fluids · OK · PDF page 7
 
 What will be the nature of flow of water from a circular tap, when its flow rate increased from 0.18 L/min to 0.48 L/min? The radius of the tap and viscosity of water are 0.5 cm and $10^{-3}$ Pa s, respectively. (Density of water : $10^3$ kg/m<sup>3</sup>)
 
-- **(A)** Remains steady flow
+- **(A)** Remains steady flow ✅
 - **(B)** Unsteady to steady flow
-- **(C)** Steady flow to unsteady flow ✅
+- **(C)** Steady flow to unsteady flow
 - **(D)** Remains turbulent flow
 
-**Answer:** C
+**Answer:** A
 
-> ⚠️ The answer line is blank in the PDF. The working shows laminar flow (Re = 2290) becoming turbulent (Re = 6111), which best fits option (3), so (3) is entered here; the source does not say which option it intended.
+> ⚠️ The source leaves the answer blank and its working took the flow rate per second and the radius as 5 cm, getting Re = 2290 and 6111. With 0.18 and 0.48 L/min and r = 0.5 cm, Re = 382 and 1019, both below 2000, so the flow remains steady (option 1); the working was corrected accordingly.
 
 **Solution:**
 
-$V = \frac{Q}{\pi r^2} = \frac{0.18 \times 10^{-3}}{\pi (5 \times 10^{-2})^2} = 22.91 \times 10^{-3}$ m/s
+$Q_1 = 0.18$ L/min $= \frac{0.18 \times 10^{-3}}{60} = 3 \times 10^{-6}$ m<sup>3</sup>/s, $r = 0.5 \times 10^{-2}$ m, $D = 10^{-2}$ m
 
-$R_e = \frac{\rho V D}{\eta} = \frac{10^3 (22.9 \times 10^{-3}) \times (10 \times 10^{-2})}{10^{-3}}$
+$V_1 = \frac{Q_1}{\pi r^2} = \frac{3 \times 10^{-6}}{\pi (0.5 \times 10^{-2})^2} = 3.82 \times 10^{-2}$ m/s
 
-$R_e = 2290$ Laminar
+$R_{e1} = \frac{\rho V_1 D}{\eta} = \frac{10^3 \times 3.82 \times 10^{-2} \times 10^{-2}}{10^{-3}} \approx 382$ Laminar
 
-when $Q_2 = 0.48 \times 10^{-3}$ m<sup>3</sup>/s
+when $Q_2 = 0.48$ L/min $= 8 \times 10^{-6}$ m<sup>3</sup>/s
 
-$V_2 = \frac{0.48 \times 10^{-3}}{\pi (25 \times 10^{-4})} = 61.11 \times 10^{-3}$ m/s
+$V_2 = \frac{8 \times 10^{-6}}{\pi (25 \times 10^{-6})} = 10.19 \times 10^{-2}$ m/s
 
-$Re_2 = \frac{\rho V_2 D}{\eta} = \frac{10^3 \times (61.11 \times 10^{-3}) \times (10 \times 10^{-2})}{10^{-3}} = 6111$
+$R_{e2} = \frac{10^3 \times 10.19 \times 10^{-2} \times 10^{-2}}{10^{-3}} \approx 1019$
 
-$Re_2 > 4000$
+$R_{e2} \lt 2000$
 
-so flow is turbulent
+so the flow remains steady (laminar).
 
 
 ---
@@ -382,7 +382,7 @@ A mosquito is moving with a velocity $\vec{v} = 0.5t^2\hat{i} + 3t\hat{j} + 9\ha
 
 **Answer:** 
 
-> ⚠️ The answer line is blank in the PDF and the working says none of the options matches.
+> ⚠️ Check NTA's final answer key for 16 Mar 2021 Shift 2 Physics. The velocity at t = 2 s is 2i + 6j + 9k (|v| = 11), whose direction matches no option, so as printed the question is a bonus. Only the acceleration a = ti + 3j = 2i + 3j at t = 2 s fits an option: tan^-1(2/3) from the y-axis, option 1. If NTA keyed option 1, use A; if NTA dropped it, mark it BONUS.
 
 **Solution:**
 
@@ -755,14 +755,14 @@ $\alpha = 90 + \theta = 120^\circ$
 
 ---
 
-## Q29 · Thermodynamics · NEEDS_REVIEW · PDF page 17
+## Q29 · Thermodynamics · OK · PDF page 17
 
 For an ideal heat engine, the temperature of the source is 127&deg;C. In order to have 60% efficiency the temperature of the sink should be\_\_\_\_\_\_&deg;C. (Round off to the Nearest Integer)
 
 
-**Answer:** 113 (± 0)
+**Answer:** -113 (± 0)
 
-> ⚠️ The PDF restarts the numerical-value section at 1; it is numbered 21-30 here (printed number 9). The printed answer is 113, but the working gives the sink temperature as &minus;113 &deg;C, so the correct answer is probably &minus;113.
+> ⚠️ The PDF restarts the numerical-value section at 1; it is numbered 21-30 here (printed number 9). The printed answer 113 drops the minus sign: T\_L = 0.4 x 400 K = 160 K = -113 &deg;C, as the printed working shows, so the answer is -113.
 
 **Solution:**
 

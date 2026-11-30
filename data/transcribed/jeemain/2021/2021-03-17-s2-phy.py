@@ -131,9 +131,10 @@ q(12, "Alternating Current",
   opts("(a) &ndash; (ii), (b) &ndash; (iv), (c) &ndash; (iii), (d) &ndash; (i)", "(a) &ndash; (ii), (b) &ndash; (iii), (c) &ndash; (i), (d) &ndash; (iv)",
        "(a) &ndash; (i), (b) &ndash; (iii), (c) &ndash; (iv), (d) &ndash; (ii)", "(a) &ndash; (ii), (b) &ndash; (iii), (c) &ndash; (iv), (d) &ndash; (i)"),
   ["B"],
-  None,
-  status="NEEDS_REVIEW",
-  note="The two lists are badly jumbled in the PDF: the text naming the circuits runs into the List II entries, the circuit in (b) is not printed, and (c)'s entry is labelled (i) again with \"legs\". The lists here are reconstructed in the standard form of this question; the printed answer (2) agrees with it.")
+  p("Purely resistive: current and voltage in phase, phase difference zero. Purely inductive: current lags voltage by \\(\\pi/2\\). Purely capacitive: current leads voltage by \\(\\pi/2\\). Series LCR: phase difference \\(\\tan^{-1}\\left(\\frac{X_C - X_L}{R}\\right)\\).",
+    "So (a) &ndash; (ii), (b) &ndash; (iii), (c) &ndash; (i), (d) &ndash; (iv)."),
+  key="Verified on review (printed key: option 2)",
+  note="The lists are jumbled in the PDF (circuit names run into List II, (b)'s circuit is missing and (c)'s entry is labelled (i) again with \"legs\"); they were reconstructed in the standard form. Resistive: zero, inductive: current lags by pi/2, capacitive: current leads by pi/2, LCR: tan^-1((XC - XL)/R), which is option 2, the printed key. A short solution was added.")
 
 at(7)
 
@@ -169,13 +170,13 @@ q(14, "Alternating Current",
 q(15, "Dual Nature of Radiation and Matter",
   p(r"Two identical photocathodes receive the light of frequencies \(f_1\) and \(f_2\) respectively. If the velocities of the photo &ndash; electrons coming out are \(v_1\) and \(v_2\) respectively then"),
   opts(r"\(v_1^2 + v_2^2 = \frac{2h}{m}[f_1 + f_2]\)", r"\(v_1 + v_2 = \left[\frac{2h}{m}(f_1 + f_2)\right]^{\frac{1}{2}}\)",
-       r"\(v_1^2 + v_2^2 = \frac{2h}{m}[f_1 - f_2]\)", r"\(v_1 - v_2 = \left[\frac{2h}{m}(f_1 - f_2)\right]^{\frac{1}{2}}\)"),
+       r"\(v_1^2 - v_2^2 = \frac{2h}{m}[f_1 - f_2]\)", r"\(v_1 - v_2 = \left[\frac{2h}{m}(f_1 - f_2)\right]^{\frac{1}{2}}\)"),
   ["C"],
   p(r"\(\frac{1}{2}mV_2^2 = hf_2 - \phi\)",
     r"\(\frac{1}{2}m\left(V_2^2 - V_1^2\right) = h(f_2 - f_1)\)",
     r"\(V_2^2 - V_1^2 = \frac{2h(f_2 - f_1)}{m}\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is (3), with a sum of squares \\(v_1^2 + v_2^2\\) on the left, but the working gives the difference \\(V_2^2 - V_1^2\\) (and none of the options is this difference); the sign in option (3) looks misprinted.")
+  key="Verified on review (printed key: option 3)",
+  note="Option 3 is printed as v1^2 + v2^2 = (2h/m)[f1 - f2], which is impossible; it was restored to v1^2 - v2^2 = (2h/m)[f1 - f2], the relation the working derives (subtracting the two photoelectric equations), and is the printed key.")
 
 at(9)
 

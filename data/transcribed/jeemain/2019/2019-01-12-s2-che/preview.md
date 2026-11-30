@@ -1,6 +1,6 @@
 # 12 Jan 2019 Shift 2 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-12-s2/careerpoint_que_1733380784.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-12-s2/careerpoint_que_1733380784.pdf`
 
 
 ---
@@ -219,13 +219,13 @@ $\Rightarrow \dfrac{n}{z} = 0.75$
 
 ---
 
-## Q11 · Thermodynamics · NEEDS_REVIEW · PDF page 23
+## Q11 · Thermodynamics · OK · PDF page 23
 
 Given
 
 (i) C(graphite) + $\mathrm{O_2(g) \rightarrow CO_2(g)}$; $\Delta_r H^\ominus = x\ \mathrm{kJ\,mol^{-1}}$
 
-(ii) C(graphite) + $\frac{1}{2}\mathrm{O_2(g) \rightarrow CO_2(g)}$; $\Delta_r H^\ominus = y\ \mathrm{kJ\,mol^{-1}}$
+(ii) C(graphite) + $\frac{1}{2}\mathrm{O_2(g) \rightarrow CO(g)}$; $\Delta_r H^\ominus = y\ \mathrm{kJ\,mol^{-1}}$
 
 (iii) CO(g) + $\frac{1}{2}\mathrm{O_2(g) \rightarrow CO_2(g)}$; $\Delta_r H^\ominus = z\ \mathrm{kJ\,mol^{-1}}$
 
@@ -238,7 +238,7 @@ Based on the above thermochemical equations, find out which one of the following
 
 **Answer:** B
 
-> ⚠️ Equation (ii) is misprinted in the question: it shows the product as CO2, but it should be CO (the solution says so). With the printed data no option is correct. The answer key (option 2, x = y + z) is for the corrected equation. The printed solution ends with the incomplete sentence 'Therefore, this question should be' (probably 'bonus' or 'dropped').
+> ⚠️ Equation (ii) was printed as C + 1/2 O2 -> CO2, which is unbalanced; it is restored to C + 1/2 O2 -> CO, as the solution uses. Then (i) = (ii) + (iii) by Hess's law, so x = y + z, option 2. The solution's unfinished closing remark about the misprint ('Therefore, this question should be') is dropped.
 
 **Solution:**
 
@@ -251,8 +251,6 @@ CO(g) + $\frac{1}{2}\mathrm{O_2(g) \rightarrow CO_2(g)}$; $\Delta H_f^\circ = z$
 (i) = (ii) + (iii)
 
 $x = y + z$
-
-But in the question, equation (ii) is wrong. Therefore, this question should be
 
 
 ---

@@ -193,7 +193,7 @@ q(13, "Electric Charges and Fields",
   opts(r"\(\frac{|\vec{p}|}{4\pi\epsilon_0 d^2}, \frac{-\vec{p}}{4\pi\epsilon_0 d^3}\)",
        r"\(0, \frac{-\vec{p}}{4\pi\epsilon_0 d^3}\)",
        r"\(\frac{|\vec{p}|}{4\pi\epsilon_0 d^2}, \frac{\vec{p}}{4\pi\epsilon_0 d^3}\)",
-       r"\(0, \frac{-\vec{p}}{4\pi\epsilon_0 d^3}\)"),
+       r"\(0, \frac{\vec{p}}{4\pi\epsilon_0 d^3}\)"),
   ["B"],
   p(img(13, 9, (180, 965, 410, 1135), "x and y axes with a dipole p = -p0 x-hat at the origin O pointing in the negative x direction, and point A on the y axis at distance d, where the field E points in the positive x direction"),
     "A is an equatorial point w.r.t the dipole :",
@@ -201,8 +201,8 @@ q(13, "Electric Charges and Fields",
     r"\(= -\left\{\frac{1}{4\pi\varepsilon_0}\frac{(-p_0\hat{x})}{d^3}\right\}\)",
     r"\(= \frac{p_0}{4\pi\varepsilon_0 d^3}\hat{x}\)",
     "Electric potential at A = 0"),
-  status="NEEDS_REVIEW",
-  note="Options (2) and (4) are printed identically in the source (both read: 0, -p/(4 pi eps0 d^3)). The source's answer is option 2; a student choosing option 4 would be marked wrong for the same content.")
+  key="Verified on review (Career Point key: option 2)",
+  note="Options (2) and (4) are printed identically in the source; option (4) was restored to 0, p/(4 pi eps0 d^3), mirroring options (1) and (3), which differ only in the sign of the field. On the y-axis (the equatorial line) V = 0 and E = -p/(4 pi eps0 d^3), so option (2).")
 
 at(10)
 

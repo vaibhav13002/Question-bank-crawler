@@ -328,7 +328,7 @@ q(24, "Statistics",
     r"\(x_1x_2 = 48\)"))
 
 q(25, "Application of Integrals",
-  p(r"The area (in sq. units) of the region \(A = \{(x, y) \in R \times R\,|\,0 \le x \le 3,\ 0 \le y \le 4,\ y \le x^2 + 3\}\) is –"),
+  p(r"The area (in sq. units) of the region \(A = \{(x, y) \in R \times R\,|\,0 \le x \le 3,\ 0 \le y \le 4,\ y \le x^2 + 3x\}\) is –"),
   opts(r"\(8\)", r"\(\frac{53}{6}\)", r"\(\frac{26}{3}\)", r"\(\frac{59}{6}\)"),
   ["D"],
   p(r"\(y \le x^2 + 3x\)",
@@ -338,13 +338,13 @@ q(25, "Application of Integrals",
     r"\(= \displaystyle\int_0^1 [x^2 + 3x]\,dx + [2 \times 4]\)",
     r"\(= \left[\dfrac{x^3}{3} + \dfrac{3}{2}x^2\right]_0^1 + 8\)",
     r"\(= \dfrac{2 + 9 + 48}{6} = \dfrac{59}{6}\)"),
-  status="NEEDS_REVIEW",
-  note="The question prints the bound as y ≤ x² + 3, but the solution and figure use y ≤ x² + 3x (the answer 59/6 only works for x² + 3x). Printed as in the source.")
+  key="Verified on review (printed key: option 4)",
+  note="The question printed y ≤ x^2 + 3, a misprint for y ≤ x^2 + 3x (the solution and figure use it, and x^2 + 3 would give 34/3, no option); restored. The curve meets y = 4 at x = 1, so the area is 1/3 + 3/2 + 2 × 4 = 59/6, option 4.")
 
 at(32)
 
 q(26, "Inverse Trigonometric Functions",
-  p(r"If \(\alpha = \cos^{-1}\left(\dfrac{3}{5}\right)\), \(\beta = \tan^{-1}\), where \(0 \lt \alpha, \beta \lt \dfrac{\pi}{2}\), then \(\alpha - \beta\) is equal to –"),
+  p(r"If \(\alpha = \cos^{-1}\left(\dfrac{3}{5}\right)\), \(\beta = \tan^{-1}\left(\dfrac{1}{3}\right)\), where \(0 \lt \alpha, \beta \lt \dfrac{\pi}{2}\), then \(\alpha - \beta\) is equal to –"),
   opts(r"\(\tan^{-1}\left(\frac{9}{5\sqrt{10}}\right)\)", r"\(\sin^{-1}\left(\frac{9}{5\sqrt{10}}\right)\)",
        r"\(\tan^{-1}\left(\frac{9}{14}\right)\)", r"\(\cos^{-1}\left(\frac{9}{5\sqrt{10}}\right)\)"),
   ["B"],
@@ -354,8 +354,8 @@ q(26, "Inverse Trigonometric Functions",
     r"\(= \tan^{-1}\left(\dfrac{\frac{4}{3} - \frac{1}{3}}{1 + \frac{4}{3} \times \frac{1}{3}}\right) = \tan^{-1}\left(\dfrac{1}{1 + \frac{4}{9}}\right) = \tan^{-1}\left(\dfrac{9}{13}\right)\)",
     r"\(= \sin^{-1}\left(\dfrac{9}{\sqrt{(13)^2 + 9^2}}\right) = \sin^{-1}\left(\dfrac{9}{\sqrt{250}}\right)\)",
     r"\(= \sin^{-1}\left(\dfrac{9}{5\sqrt{10}}\right)\)"),
-  status="NEEDS_REVIEW",
-  note="The argument of β = tan⁻¹ is missing in the printed question; the solution takes β = tan⁻¹(1/3). Printed as in the source.")
+  key="Verified on review (printed key: option 2)",
+  note="The argument of β = tan^-1 was missing in the source; restored as 1/3, the value the solution uses. Then α - β = tan^-1(4/3) - tan^-1(1/3) = tan^-1(9/13) = sin^-1(9/√250) = sin^-1(9/(5√10)), option 2.")
 
 q(27, "Application of Derivatives",
   p(r"If \(S_1\) and \(S_2\) are respectively the sets of local minimum and local maximum points of the function, \(f(x) = 9x^4 + 12x^3 - 36x^2 + 25\), \(x \in R\), then –"),

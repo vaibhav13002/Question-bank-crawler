@@ -1,6 +1,6 @@
 # 15 Apr 2018 Shift 2 · Physics
 
-30 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2018/2018-04-15-s2/careerpoint_que_1733380685.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2018/2018-04-15-s2/careerpoint_que_1733380685.pdf`
 
 
 ---
@@ -233,9 +233,9 @@ Solving we get, x = 0.25 cm
 
 ---
 
-## Q8 · Electromagnetic Waves · NEEDS_REVIEW · PDF page 2
+## Q8 · Electromagnetic Waves · OK · PDF page 2
 
-The carrier frequency of a transmitter is provided by a tank circuit of inductance 49 $\mu$H and a capacitance of 2.5 $\mu$F. It is modulated by an audio signal of 12kHz. The frequency range occupied by the side bands is -
+The carrier frequency of a transmitter is provided by a tank circuit of inductance 49 $\mu$H and a capacitance of 2.5 nF. It is modulated by an audio signal of 12kHz. The frequency range occupied by the side bands is -
 
 - **(A)** 18kHz - 30 kHz
 - **(B)** 63 kHz - 75kHz
@@ -244,7 +244,7 @@ The carrier frequency of a transmitter is provided by a tank circuit of inductan
 
 **Answer:** C
 
-> ⚠️ The question gives the capacitance as 2.5 microfarad, but the printed solution uses 2.5 nF (2.5 x 10^-9 F), which is what gives the keyed answer (C); with 2.5 microfarad the carrier would be about 14 kHz. Kept as printed.
+> ⚠️ Restored the misprint: the source prints the capacitance as 2.5 microfarad, which gives a carrier of about 14 kHz and fits no option; it now reads 2.5 nF, the value the solution uses. Then f = 1/(2 pi sqrt(LC)) = 455 kHz and the side bands span 442 kHz to 466 kHz, option 3.
 
 **Solution:**
 
@@ -514,7 +514,7 @@ A capacitor $C_1$ is charged up to a voltage V = 60 V by connecting it to batter
 
 **Answer:** A
 
-> ⚠️ The value of C1 is not given in the text or figure, and the source prints no working, only the answer 36 microfarad. Kept as printed.
+> ⚠️ Check the original NTA paper for the value of C1: it is not given in the text or the figure, so the charges cannot be found, and the source prints only the answer 36 microcoulomb (option 1) with no working. If C1 = 1 microfarad, C1's 60 microcoulomb is shared with the series pair C2, C3 (2 microfarad): common voltage 20 V and 40 microcoulomb on each of C2 and C3, i.e. option 4. Set the answer once C1 is known.
 
 **Solution:**
 
@@ -777,24 +777,30 @@ $\frac{10}{(50 - \theta)} = \frac{60}{\theta} \Rightarrow \theta = 42.85^\circ\t
 
 ---
 
-## Q26 · System of Particles and Rotational Motion · NEEDS_REVIEW · PDF page 5
+## Q26 · System of Particles and Rotational Motion · OK · PDF page 5
 
 A thin uniform bar of length L and mass 8m lies on a smooth horizontal table. Two point masses m and 2 m moving in the same horizontal plane from opposite sides of the bar with speeds 2 v and v respectively. The masses stick to the bar after collision at a distance $\frac{L}{3}$ and $\frac{L}{6}$ respectively from the centre of the bar. If the bar starts rotating about its center of mass as a result of collision, the angular speed of the bar will be :
 
-<img src="images/jeemain-2018-04-15-s2-phy-q26/1.png" alt="a horizontal bar with centre O; a mass m moving with speed v hits it from below at L/6 on one side of O and a mass 2m moving with speed 2v hits it from above at L/3 on the other side">
+<img src="images/jeemain-2018-04-15-s2-phy-q26/1.png" alt="a horizontal bar with centre O; a point mass moving with speed v hits it from below at L/6 on one side of O and another moving with speed 2v hits it from above at L/3 on the other side">
 
-- **(A)** $\frac{v}{6L}$ ✅
-- **(B)** $\frac{6v}{5L}$
+- **(A)** $\frac{v}{6L}$
+- **(B)** $\frac{6v}{5L}$ ✅
 - **(C)** $\frac{3v}{5L}$
 - **(D)** $\frac{v}{5L}$
 
-**Answer:** A
+**Answer:** B
 
-> ⚠️ The source prints no solution. Working it out (I = 5mL^2/6 about O, angular momentum m v L if the two impulses oppose) gives 6v/5L (option B) rather than the keyed A, v/6L; the key is doubtful.
+> ⚠️ No solution is printed and the key gives v/6L. Angular momentum about O is m(2v)(L/3) + 2m(v)(L/6) = mvL and the moment of inertia after the collision is 2mL^2/3 + mL^2/9 + mL^2/18 = 5mL^2/6, so omega = 6v/5L, option 2. A solution was added and the figure description corrected (the figure labels only the speeds).
 
 **Solution:**
 
-*No solution in the source.*
+The masses carry equal and opposite momenta ($m \times 2v = 2m \times v$) and the combined centre of mass stays at O, so the bar rotates about O.
+
+Angular momentum about O: $J = m(2v)\frac{L}{3} + 2m(v)\frac{L}{6} = mvL$
+
+Moment of inertia about O: $I = \frac{8mL^2}{12} + m\left(\frac{L}{3}\right)^2 + 2m\left(\frac{L}{6}\right)^2 = \frac{2mL^2}{3} + \frac{mL^2}{9} + \frac{mL^2}{18} = \frac{5mL^2}{6}$
+
+$\omega = \frac{J}{I} = \frac{mvL}{5mL^2/6} = \frac{6v}{5L}$
 
 
 ---
@@ -853,7 +859,7 @@ On solving we get h = 9.5 m
 
 ---
 
-## Q29 · Atoms · NEEDS_REVIEW · PDF page 5
+## Q29 · Atoms · OK · PDF page 5
 
 Muon ($\mu^{-1}$) is negatively charged ($|q| = |e|$) with a mass $m_\mu = 200\ m_e$, where $m_e$ is the mass of the electron and e is the electronic charge. If $\mu^{-1}$ is bound to a proton to form a hydrogen like atom, identify the correct statements -
 
@@ -863,7 +869,7 @@ Muon ($\mu^{-1}$) is negatively charged ($|q| = |e|$) with a mass $m_\mu = 200\ 
 
 (c) The ionization energy of muonic atom is 200 times more than that of an hydrogen atom
 
-(d) The momentum of the muon in the n$^{th}$ orbit is 20 times more than that of the electron
+(d) The momentum of the muon in the n$^{th}$ orbit is 200 times more than that of the electron
 
 - **(A)** (a), (b), (d)
 - **(B)** (b), (d)
@@ -872,7 +878,7 @@ Muon ($\mu^{-1}$) is negatively charged ($|q| = |e|$) with a mass $m_\mu = 200\ 
 
 **Answer:** D
 
-> ⚠️ The printed solution computes the muon radius as r/100 and then says (A) is correct, although (a) states 200 times smaller; the working for (d) is not shown. Keyed answer (4) kept as printed.
+> ⚠️ Restored the misprint in statement (d): the source prints '20 times more', but the momentum is 200 times that of the electron since the orbital speed does not depend on mass; with '20' no option would be correct, while (a) and (c) are certainly true, so option 4. Also corrected the solution's r/100 to r/200 and added the working for (d).
 
 **Solution:**
 
@@ -882,7 +888,7 @@ Radius of atom $= r = \frac{\epsilon_0 n^2h^2}{\pi me^2}$
 
 Radius of muon $= r_\mu = \frac{\epsilon_0 n^2h^2}{\pi\in200me^2}$
 
-$r_\mu = \frac{r}{100}$
+$r_\mu = \frac{r}{200}$
 
 (B) Velocity relation given is wrong
 
@@ -893,6 +899,8 @@ $E = \frac{+me^4}{8\epsilon_0^2n^2h^2}$
 $E_\mu = \frac{200me^4}{8\epsilon_0^2n^2h^2} = 200\,E$
 
 $mvr = \frac{nh}{2\pi}$
+
+(D) The speed $v = \frac{e^2}{2\epsilon_0 nh}$ does not depend on the mass, so the muon's momentum $200\,m_e v$ is 200 times that of the electron.
 
 Hence (A), (C), (D) are correct.
 

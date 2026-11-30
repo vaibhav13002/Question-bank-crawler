@@ -1,6 +1,6 @@
 # 3 Sep 2020 Shift 2 · Physics
 
-25 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-03-s2/resonance_Physics-v2.pdf`
+25 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-03-s2/resonance_Physics-v2.pdf`
 
 
 ---
@@ -373,9 +373,9 @@ $= \frac{M^1L^2T^{-2}}{TL^2} = M^1L^0T^{-3}$
 
 ---
 
-## Q16 · Dual Nature of Radiation and Matter · NEEDS_REVIEW · PDF page 9
+## Q16 · Dual Nature of Radiation and Matter · OK · PDF page 9
 
-Two sources of light emit X-rays of wavelength 1 nm and visible light of wavelength 500 nm, respectively. Both the sources emit light of the same power 200 W. The ratio of the number density of photons of the visible light to that of the X-rays is:
+Two sources of light emit X-rays of wavelength 1 nm and visible light of wavelength 500 nm, respectively. Both the sources emit light of the same power 200 W. The ratio of the number density of photons of X-rays to the number density of photons of the visible light of the given wavelengths is:
 
 - **(A)** 250
 - **(B)** $\frac{1}{500}$ ✅
@@ -384,7 +384,7 @@ Two sources of light emit X-rays of wavelength 1 nm and visible light of wavelen
 
 **Answer:** B
 
-> ⚠️ The printed question ends 'The ratio of the number density of photons of the visible light of the given wavelengths is:' with the comparison missing. It is completed here as 'to that of the X-rays', following the solution (n2/n1 = 1/500); the wording is a reconstruction.
+> ⚠️ The printed question reads 'The ratio of the number density of photons of the visible light of the given wavelengths is:' with words dropped; it is restored to 'of X-rays to the number density of photons of the visible light', the reading the key and solution use. At equal power n is proportional to wavelength, so n(X-ray)/n(visible) = 1/500.
 
 **Solution:**
 

@@ -1,10 +1,10 @@
 {
  "notes": {
   "jeemain-2021-02-25-s2-che-q13": "The question lists (ii) as [Co(NH3)6]3+ but the solution works with [Co(CN)6]3-; in both the Co3+ is low spin with no unpaired electrons, so the answer is the same.",
-  "jeemain-2021-02-25-s2-che-q15": "The source prints \"Reso Ans. is (2) but NTA Ans. is (1)\" and its working leads to option (1). NTA's answer, option 1, is used; Resonance's own key is option 2.",
-  "jeemain-2021-02-25-s2-che-q20": "The source's working ends with CH3CHO (acetaldehyde), which is not one of the options, so it does not lead to the printed answer, option (2) CH2=CH2.",
-  "jeemain-2021-02-25-s2-che-q22": "The source prints \"Reso Ans. is 9122 but NTA Ans. is 9077\"; its working gives 9122. NTA's answer, 9077, is used.",
-  "jeemain-2021-02-25-s2-che-q26": "The source gives answer 1, but its working ends with \"Data Insufficient\" and does not reach a value for 2x, so the answer is not supported by the printed solution.",
+  "jeemain-2021-02-25-s2-che-q15": "NTA gives option 1, Resonance option 2. The secondary (Markovnikov) carbocation would sit next to the carbon carrying the strongly electron-withdrawing NO2 group, so protonation goes anti-Markovnikov (as in CH2=CH-CF3) and the primary carbocation alkylates benzene, giving option 1.",
+  "jeemain-2021-02-25-s2-che-q20": "The printed working ended with CH3CHO (a pinacol-type rearrangement), which is not an option and does not match the key. It was replaced by the glycerol/oxalic acid analogy (adjacent diol to C=C), which gives CH2=CH2, the printed answer.",
+  "jeemain-2021-02-25-s2-che-q22": "Resonance's 9122 comes from a wrong cube: 3.596^3 = 46.50, not 46.268. With the correct value the density is 9076.3 kg/m^3; the answer is 9076 with tolerance 1 so NTA's 9077 is also accepted. The cube and the result in the working were corrected.",
+  "jeemain-2021-02-25-s2-che-q26": "Check against NTA's final answer key for 25 Feb 2021 Shift 2 Chemistry: Resonance prints answer 1 but its working ends with \"Data Insufficient\". Equating the two cell EMFs (Cu2+ terms cancel) gives 0.17 = (0.059/6)(8 log c - 4 log P); only if P_NO = P_NO2 = 1 bar is taken does log c = 2.16, so 2x = 4.32, i.e. 4. Best answer: 4 (if pressures are taken as standard); otherwise the data are insufficient and the question is a bonus.",
   "jeemain-2021-02-25-s2-che-q27": "The working uses h = 6.62 × 10⁻³⁴ Js although the question gives 6.63 × 10⁻³⁴ Js; the rounded answer, 180, is unchanged."
  },
  "pages": {

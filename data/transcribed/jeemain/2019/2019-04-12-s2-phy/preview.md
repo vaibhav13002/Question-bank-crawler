@@ -1,6 +1,6 @@
 # 12 Apr 2019 Shift 2 · Physics
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-12-s2/careerpoint_que_1733380881.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-12-s2/careerpoint_que_1733380881.pdf`
 
 
 ---
@@ -163,18 +163,18 @@ $\Rightarrow a = R\,8^{-1/4}$
 
 ---
 
-## Q5 · Thermodynamics · NEEDS_REVIEW · PDF page 4
+## Q5 · Thermodynamics · OK · PDF page 4
 
 A Carnot engine has an efficiency of 1/6. When the temperature of the sink is reduced by 62$^\circ$C, its efficiency is doubled. The temperatures of the source and the sink are, respectively,
 
-- **(A)** 99$^\circ$C, 37$^\circ$C
+- **(A)** 99$^\circ$C, 37$^\circ$C ✅
 - **(B)** 124$^\circ$C, 62$^\circ$C
-- **(C)** 37$^\circ$C, 99$^\circ$C ✅
+- **(C)** 37$^\circ$C, 99$^\circ$C
 - **(D)** 62$^\circ$C, 124$^\circ$C
 
-**Answer:** C
+**Answer:** A
 
-> ⚠️ The source key is option (3), but its own working gives sink 37 C and source 99 C, which is option (1). Typed with the printed key.
+> ⚠️ The source key is option 3 (37 C, 99 C), but the source must be the hotter reservoir: the working gives sink 310 K = 37 C and source 372 K = 99 C, which is option 1. Check: 1 - 310/372 = 1/6 and 1 - 248/372 = 1/3.
 
 **Solution:**
 

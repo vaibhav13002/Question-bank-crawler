@@ -31,11 +31,11 @@ at(3)
 q(3, "Current Electricity",
   p(r"A current of 10 A exist in a wire of crossectional area of 5 mm<sup>2</sup> with a drift velocity of \(2 \times 10^{-3}\) ms<sup>&minus;1</sup>. The number of free electrons in each cubic meter of the wire is"),
   opts(r"\(625 \times 10^{25}\)", r"\(2 \times 10^{25}\)", r"\(2 \times 10^{6}\)", r"\(\times 10^{23}\)"),
-  ["B"],
+  ["A"],
   p(r"\(I = n e A V_d\)",
     r"\(n = \frac{I}{eAV_d} = \frac{10}{1.6\times10^{-19} \times 5\times10^{-6} \times 2\times10^{-3}} = 625 \times 10^{25}\)"),
-  status="NEEDS_REVIEW",
-  note="Resonance's answer is option (2), but its own working gives n = 625 x 10^25, which is option (1). Option (4) is printed without a coefficient (\"x 10^23\").")
+  key="Verified on review (Resonance: option 2)",
+  note="Resonance's key is option 2, but n = I/(eAv_d) = 10/(1.6 x 10^-19 x 5 x 10^-6 x 2 x 10^-3) = 6.25 x 10^27 = 625 x 10^25, option 1, as its own working shows. Option 4 is printed without a coefficient in the source.")
 
 q(4, "System of Particles and Rotational Motion",
   p(r"A mass M hangs on a massless rod of length l which rotates at a constant angular frequency. The mass M moves with steady speed in a circular path of constant radius. Assume that the system is in steady circular motion with constant angular velocity \(\omega\). The angular momentum of M about point A is \(L_A\) which lies in the positive z direction and the angular momentum of M about point B is \(L_B\). The correct statement for this system is",
@@ -82,11 +82,12 @@ q(8, "Kinetic Theory",
   opts("10.3", "1.03", "1.30", "1.37"),
   ["B"],
   p(r"\(\gamma = 1 + \frac{2}{f}\)",
-    "f = 3(rotational) + 3(translational) + 24(vibrational)",
-    "f = 30",
-    r"\(\gamma = 1 + \frac{2}{30} \Rightarrow \frac{16}{15} \Rightarrow 1.067\)"),
-  status="NEEDS_REVIEW",
-  note="Resonance's answer is option (2) 1.03, but its own working gives 1.067, which matches none of the options exactly.")
+    "Each vibrational mode contributes 2 degrees of freedom (kinetic and potential energy).",
+    r"f = 3(rotational) + 3(translational) + \(2 \times 24\)(vibrational)",
+    "f = 54",
+    r"\(\gamma = 1 + \frac{2}{54} = \frac{28}{27} \approx 1.037 \approx 1.03\)"),
+  key="Verified on review (printed key: option 2)",
+  note="The printed working counted each vibrational mode once (f = 30, gamma = 1.067, no option). Each vibrational mode contributes 2 to f, so f = 3 + 3 + 48 = 54 and gamma = 1 + 2/54 = 1.037, option 2; the working was corrected.")
 
 q(9, "Atoms",
   p(r"If an electron is moving in the n<sup>th</sup> orbit of the hydrogen atom, then its velocity (\(v_n\)) for the n<sup>th</sup> orbit is given as"),

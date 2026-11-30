@@ -168,14 +168,14 @@ q(15, "Units and Measurement",
 at(9)
 
 q(16, "Dual Nature of Radiation and Matter",
-  p(r"Two sources of light emit X-rays of wavelength 1 nm and visible light of wavelength 500 nm, respectively. Both the sources emit light of the same power 200 W. The ratio of the number density of photons of the visible light to that of the X-rays is:"),
+  p(r"Two sources of light emit X-rays of wavelength 1 nm and visible light of wavelength 500 nm, respectively. Both the sources emit light of the same power 200 W. The ratio of the number density of photons of X-rays to the number density of photons of the visible light of the given wavelengths is:"),
   opts("250", r"\(\frac{1}{500}\)", "500", r"\(\frac{1}{250}\)"),
   ["B"],
   p(r"\(P_s\) &ndash; Power of source",
     r"\(P_s = n\frac{hc}{\lambda}\); n = no. of photons emitted /s",
     r"\(\Rightarrow n \propto \lambda \Rightarrow \frac{n_2}{n_1} = \frac{\lambda_2}{\lambda_1} = 1/500\)"),
-  status="NEEDS_REVIEW",
-  note="The printed question ends 'The ratio of the number density of photons of the visible light of the given wavelengths is:' with the comparison missing. It is completed here as 'to that of the X-rays', following the solution (n2/n1 = 1/500); the wording is a reconstruction.")
+  key="Verified on review (printed key: option 2)",
+  note="The printed question reads 'The ratio of the number density of photons of the visible light of the given wavelengths is:' with words dropped; it is restored to 'of X-rays to the number density of photons of the visible light', the reading the key and solution use. At equal power n is proportional to wavelength, so n(X-ray)/n(visible) = 1/500.")
 
 q(17, "Semiconductor Electronics: Materials, Devices and Simple Circuits",
   p("Which of the following will NOT be observed when a multimeter (operating in resistance measuring mode) probes connected across a component, are just reversed?"),

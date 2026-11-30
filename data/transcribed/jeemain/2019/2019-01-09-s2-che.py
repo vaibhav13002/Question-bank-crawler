@@ -57,15 +57,15 @@ q(5, "Coordination Compounds",
   p(r"Complex \(\mathrm{K_3\,[Co(CN)_6]}\) have \(\mathrm{CN^-}\) ligand which is a strong field ligand amongst the given ligands in all complexes, therefore CFSE is highest."))
 
 q(6, "Some Basic Concepts of Chemistry",
-  p(r"For the following reaction, the mass of water produced from 4.45 g of \(\mathrm{C_{57}H_{110}O_6}\) is :",
+  p(r"For the following reaction, the mass of water produced from 445 g of \(\mathrm{C_{57}H_{110}O_6}\) is :",
     r"\(\mathrm{2C_{57}H_{110}O_6(s) + 163O_2(g) \rightarrow 114CO_2(g) + 110\,H_2O(\ell)}\)"),
   opts("445g", "490 g", "495g", "890 g"),
   ["C"],
-  p(r"Moles of \(\mathrm{C_{57}H_{10}O_6}\) = \(\frac{445}{890}\) = 0.5",
+  p(r"Moles of \(\mathrm{C_{57}H_{110}O_6}\) = \(\frac{445}{890}\) = 0.5",
     r"\(\frac{n_{C_{57}H_{110}O_6}}{2} = \frac{n_{H_2O}}{110}\)",
-    r"\(n_{H_2O}\) = 55 \(\times\) 0.5 \(\times\) 18 = 495 gm"),
-  status="NEEDS_REVIEW",
-  note="The question prints 4.45 g, but the solution (and the options) work with 445 g (445/890 = 0.5 mol). The mass is probably a misprint for 445 g; kept as printed.")
+    r"Mass of \(\mathrm{H_2O}\) = 55 \(\times\) 0.5 \(\times\) 18 = 495 gm"),
+  key="Verified on review (printed key: option 3)",
+  note="The question printed 4.45 g, a misprint for 445 g (the solution and all options use 445 g); restored to 445 g. M = 890 g/mol, so 0.5 mol gives 0.5 × 55 = 27.5 mol of water = 495 g, option 3.")
 
 q(7, "Electrochemistry",
   p(r"If the standard electrode potential for a cell is 2 V at 300 K, the equilibrium constant (K) for the reaction",
@@ -244,7 +244,7 @@ q(21, "Hydrocarbons",
     "As shown answer is 1 but NTA has given ans. 3 which is incorrect."),
   status="NEEDS_REVIEW",
   key="NTA answer as quoted by Career Point (Career Point's own answer: option 1)",
-  note="Career Point prints answer 1 and says NTA's answer 3 is incorrect. NTA's answer (option 3) is used here.")
+  note="Decide between option 1 and option 3 against NTA's final key. Option 1 (C=O para to OH) follows from direct C-acylation of o-cresol para to OH, then ring closure para to CH3, as Career Point argues; option 3 (C=O ortho to OH) follows if the acylation goes ortho, as in a high-temperature Fries rearrangement. Both options are drawn consistently with o-cresol. Best answer: option 1 on directing effects, but NTA kept 3 (used here); check NTA's final key and pick.")
 
 q(22, "Alcohols, Phenols and Ethers",
   p(r"The products formed in the reaction of cumene with \(\mathrm{O_2}\) followed by treatment with dil. HCl are :"),
@@ -277,7 +277,7 @@ q(24, "The d- and f-Block Elements",
     "but Zn is not transition element."),
   status="NEEDS_REVIEW",
   key="NTA answer as quoted by Career Point (Career Point's own answer: option 3)",
-  note="Career Point prints answer 3 (Cu), arguing that Zn is not a transition element, but says NTA gave option 1 (Zn). NTA's answer (option 1) is used here.")
+  note="Enthalpies of atomization: Zn 126, Cu 339, Fe 416, V 515 kJ/mol. The intended answer is clearly Zn (NTA's key, option 1), but strictly Zn is not a transition element, which makes Cu (option 3) the answer, as Career Point argues. Decide whether to keep option 1 (NTA), or accept both 1 and 3.")
 
 q(25, ENV,
   p("Which of the following conditions in drinking water causes methemoglobinemia?"),
@@ -334,8 +334,8 @@ q(29, "Haloalkanes and Haloarenes",
   ["A"],
   p(img(29, 25, (180, 569, 780, 975),
         "Reaction scheme: the amide undergoes benzylic bromination with Br2/hv to give the compound with CH(Br)CH3; KOH (dil.) removes N-H (acid-base reaction) to give the amide anion; intramolecular nucleophilic substitution gives the ring product, a benzene ring fused to a five-membered lactam C(=O)-NH-CH(CH3)")),
-  status="NEEDS_REVIEW",
-  note="The printed option (1) is drawn unclearly (a ring with O and NH and a CH(CH3) group), while the solution's product is 3-methylisoindolin-1-one (a five-membered lactam). The printed answer 1 is kept; the figure is unclear and should be checked against the source.")
+  key="Verified on review (printed key: option 1)",
+  note="Benzylic bromination gives ArCH(Br)CH3, and the amide anion closes a five-membered ring onto that carbon, giving 3-methylisoindolin-1-one. Option 1 is the only option with a five-membered ring carrying the methyl group (its carbonyl is drawn as a ring O in the source); options 2, 3 and 4 lack the methyl, the carbonyl or the right ring size.")
 
 q(30, "Biomolecules",
   p("The correct sequence of amino acids present in the tripetide given below is :",

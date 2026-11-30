@@ -1,8 +1,8 @@
 {
  "notes": {
   "jeemain-2021-03-17-s2-phy-q11": "The working uses g = 10 m/s² and gives 0.56 s; with g = 9.8 m/s² the time is 0.57 s, the option marked.",
-  "jeemain-2021-03-17-s2-phy-q12": "The two lists are badly jumbled in the PDF: the text naming the circuits runs into the List II entries, the circuit in (b) is not printed, and (c)'s entry is labelled (i) again with \"legs\". The lists here are reconstructed in the standard form of this question; the printed answer (2) agrees with it.",
-  "jeemain-2021-03-17-s2-phy-q15": "The printed answer is (3), with a sum of squares \\(v_1^2 + v_2^2\\) on the left, but the working gives the difference \\(V_2^2 - V_1^2\\) (and none of the options is this difference); the sign in option (3) looks misprinted.",
+  "jeemain-2021-03-17-s2-phy-q12": "The lists are jumbled in the PDF (circuit names run into List II, (b)'s circuit is missing and (c)'s entry is labelled (i) again with \"legs\"); they were reconstructed in the standard form. Resistive: zero, inductive: current lags by pi/2, capacitive: current leads by pi/2, LCR: tan^-1((XC - XL)/R), which is option 2, the printed key. A short solution was added.",
+  "jeemain-2021-03-17-s2-phy-q15": "Option 3 is printed as v1^2 + v2^2 = (2h/m)[f1 - f2], which is impossible; it was restored to v1^2 - v2^2 = (2h/m)[f1 - f2], the relation the working derives (subtracting the two photoelectric equations), and is the printed key.",
   "jeemain-2021-03-17-s2-phy-q17": "The PDF gives the answer as \"Bonus\": the working gives b = 1.16 × 10⁻² kg s⁻¹, which is not among the options.",
   "jeemain-2021-03-17-s2-phy-q18": "The working is sloppy: it takes the strain as 1.36 (not 0.0136) and the stress as 19.6×10⁶ then 19.6×10⁸; the printed answer 1.44×10⁹ N/m² is correct.",
   "jeemain-2021-03-17-s2-phy-q21": "The PDF restarts the numerical-value section at 1; it is numbered 21-30 here (printed number 1).",

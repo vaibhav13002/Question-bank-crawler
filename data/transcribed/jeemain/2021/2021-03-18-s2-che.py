@@ -202,13 +202,12 @@ at(8)
 
 q(23, "The p-Block Elements",
   p(r"A xenon compound 'A' upon partial hydrolysis given \(\mathrm{XeO_2F_2}\). The number of lone of electrons present in compound A is _______ (Round off to the Nearest Integer)."),
-  [], {"value": 1, "tolerance": 0},
+  [], {"value": 19, "tolerance": 0},
   p(r"\(\mathrm{XeF_6}\) on partial hydrolysis form \(\mathrm{XeO_2F_2}\).",
-    r"\(\mathrm{XeF_6 + H_2O \xrightarrow{Partial\ hydrolysis} XeO_2F_2 + 2HF}\)  (A = \(\mathrm{XeF_6}\))",
+    r"\(\mathrm{XeF_6 + 2H_2O \xrightarrow{Partial\ hydrolysis} XeO_2F_2 + 4HF}\)  (A = \(\mathrm{XeF_6}\))",
     r"In \(\mathrm{XeF_6}\), central atom has one lone pair and all 6 fluorine's have 3 lone pairs each. so total number of lone pair on A = 1 + (6 \(\times\) 3) = 19."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 19)",
-  note="The source prints \"NTA answer is (1), Reso answer is (19)\". NTA's key (1) is kept; the solution given works out 19.")
+  key="Verified on review (NTA key: 1, Resonance: 19)",
+  note="NTA gives 1 (the lone pair on Xe only), Resonance 19. The question asks for the lone pairs in compound A = XeF6: 1 on Xe plus 3 on each of the 6 F atoms = 19. The hydrolysis equation in the working was balanced (2H2O, 4HF).")
 
 q(24, "Chemical Kinetics",
   p("A reaction has a half life of 1 min. The time required for 99.9% completion of the reaction is ______ min. (Round off to the Nearest Integer)."),
@@ -239,15 +238,15 @@ q(26, "Electrochemistry",
     r"\(= 288\ \Omega^{-1}\mathrm{cm^2\,mole^{-1}}\)"))
 
 q(27, "Solutions",
-  p(r"A solute A dimerizes in water. The boiling point of a 2 molal solution of A is 100.25\(^\circ\)C. The percentage association of A is ______ (Round off to the Nearest Integer).",
+  p(r"A solute A dimerizes in water. The boiling point of a 2 molal solution of A is 100.52\(^\circ\)C. The percentage association of A is ______ (Round off to the Nearest Integer).",
     r"[Use: \(K_b\) for water = 0.52 K kg \(\mathrm{mol^{-1}}\), Boiling point of water = 100\(^\circ\)C]"),
   [], {"value": 100, "tolerance": 0},
   p(r"\(\Delta T_b = i \times K_b \times m\)", r"\(0.52 = i \times 0.52 \times 2\)", r"\(i = \frac{1}{2}\)",
     r"\(i = 1 + \left(\frac{1}{n} - 1\right)\beta = \frac{1}{2}\)",
     r"\(1 + \left(\frac{1}{2} - 1\right)\beta = \frac{1}{2}\)", r"\(1 - \frac{\beta}{2} = \frac{1}{2}\)",
     r"So, \(\beta = 1\)", "% association = 100"),
-  status="NEEDS_REVIEW",
-  note="The question gives a boiling point of 100.25°C (elevation 0.25 K), but the solution works with an elevation of 0.52 K, which does not match the data as printed. The key (100) follows the solution.")
+  key="Verified on review (printed key: 100)",
+  note="The source prints the boiling point as 100.25 &deg;C, which would need i = 0.24 and an impossible association of 152%; it was restored to 100.52 &deg;C, the elevation the working uses. Then i = 0.52/(0.52 x 2) = 1/2 and 1 - beta/2 = 1/2 gives 100% association.")
 
 q(28, "Equilibrium",
   p(r"The gas phase reaction", r"\(\mathrm{2A(g) \rightleftharpoons A_2(g)}\)",

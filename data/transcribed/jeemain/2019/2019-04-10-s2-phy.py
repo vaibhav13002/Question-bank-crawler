@@ -22,7 +22,7 @@ q(1, "Units and Measurement",
     r"\(= M^{-3}L^{-2}T^8A^4\)"))
 
 q(2, "Electrostatic Potential and Capacitance",
-  p(r"In free space, a particle A of charge \(1\ \mu\text{C}\) is held fixed at a point P. Another particle B of the same charge and mass \(4\ \mu\text{g}\) is kept at a distance of 1 mm from P. If B is released, then its velocity at a distance of 9 mm from P is :",
+  p(r"In free space, a particle A of charge \(1\ \mu\text{C}\) is held fixed at a point P. Another particle B of the same charge and mass \(4\ \text{mg}\) is kept at a distance of 1 mm from P. If B is released, then its velocity at a distance of 9 mm from P is :",
     r"[Take \(\frac{1}{4\pi\epsilon_0} = 9 \times 10^9\ \text{Nm}^2\text{C}^{-2}\)]"),
   opts(r"1.0 m/s", r"\(3.0 \times 10^4\) m/s", r"\(2.0 \times 10^3\) m/s", r"\(1.5 \times 10^2\) m/s"),
   ["C"],
@@ -31,12 +31,10 @@ q(2, "Electrostatic Potential and Capacitance",
     r"\(= k \times 10^{-12}\left[1 - \frac{1}{9}\right] \times 10^3\)",
     r"\(= 9 \times 10^9 \times 10^{-9}\left[\frac{8}{9}\right] = 8\)",
     r"\(\frac{1}{2}mv^2 = 8\)",
-    r"\(v = \sqrt{\frac{16}{m}} = \sqrt{\frac{16}{4 \times 10^{-9}}}\)",
-    r"\(= 2 \times 10^4 \times \sqrt{10}\)",
-    r"\(\simeq 6 \times 10^4\) m/s",
-    r"If mass is considered as \(m = 4 \times 10^{-6}\) kg then \(v = 2 \times 10^3\) m/s"),
-  status="NEEDS_REVIEW",
-  note="The question gives the mass as 4 micro-gram (4e-9 kg), for which the source's own working gives about 6e4 m/s (not an option). The source's answer, option 3 (2.0e3 m/s), holds only if the mass is 4e-6 kg, as its last line says. Answer kept as printed.")
+    r"\(v = \sqrt{\frac{16}{m}} = \sqrt{\frac{16}{4 \times 10^{-6}}}\)",
+    r"\(= 2 \times 10^3\) m/s"),
+  key="Verified on review (Career Point key: option 3)",
+  note="The source prints the mass as 4 micro-gram, which gives v of about 6.3e4 m/s (no option); its own working notes that 4e-6 kg gives option 3. Restored the mass to 4 mg (4e-6 kg) and finished the working with that value: (1/2)mv^2 = 8 J gives v = 2.0e3 m/s, option 3.")
 
 q(3, "Semiconductor Electronics: Materials, Devices and Simple Circuits",
   p(r"The figure represents a voltage regulator circuit using a Zener diode. The breakdown voltage of the Zener diode is 6 V and the load resistance is, \(R_L = 4\,\text{k}\Omega\). The series resistance of the circuit is \(R_i = 1\,\text{k}\Omega\). If the battery voltage \(V_B\) varies from 8 V to 16 V, what are the minimum and maximum values of the current through Zener diode?",

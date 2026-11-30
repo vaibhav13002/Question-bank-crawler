@@ -1,6 +1,6 @@
 # 27 Jul 2021 Shift 2 · Chemistry
 
-30 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-27-s2/resonance_Chemistry.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-27-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -213,18 +213,18 @@ $5^{th}$ group cation $\mathrm{Ba^{2+}}$
 
 ---
 
-## Q9 · The p-Block Elements · NEEDS_REVIEW · PDF page 4
+## Q9 · The p-Block Elements · OK · PDF page 4
 
 Number of Cl=O bonds in chlorous acid, chloric acid and perchloric acid respectively are:
 
 - **(A)** 4, 1 and 0
-- **(B)** 1, 1 and 3 ✅
+- **(B)** 1, 1 and 3
 - **(C)** 3, 1 and 1
-- **(D)** 1, 2 and 3
+- **(D)** 1, 2 and 3 ✅
 
-**Answer:** B
+**Answer:** D
 
-> ⚠️ The printed answer is option (2), "1, 1 and 3", but the solution table gives chlorous acid 1, chloric acid 2 and perchloric acid 3 Cl=O bonds, which is option (4), "1, 2 and 3". The printed answer (2) is used; it contradicts the working.
+> ⚠️ The printed key is option (2), but chlorous acid HOClO has 1, chloric acid HOClO2 has 2 and perchloric acid HOClO3 has 3 Cl=O bonds (as the source's own table shows), which is option (4).
 
 **Solution:**
 
@@ -541,22 +541,20 @@ $i = \dfrac{a + 0.25a}{a} = 1.25 = 125 \times 10^{-2}$ &nbsp; Ans. 125
 
 ---
 
-## Q23 · Coordination Compounds · NEEDS_REVIEW · PDF page 10
+## Q23 · Coordination Compounds · OK · PDF page 10
 
 3 moles of metal complex with formula $\mathrm{Co(en)_2Cl_3}$ gives 3 moles of silver chloride on treatment with excess of silver nitrate. The secondary valency of Co in the complex is \_\_\_\_\_\_ (Round off to the nearest integer)
 
 
 **Answer:** 6 (± 0)
 
-> ⚠️ The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 3). The source prints "NTA answer (6), but Reso answer is (4)" and its working gives 4 (counting en as one site each). NTA's answer, 6, is used; Resonance's own key is 4.
+> ⚠️ The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 3). Resonance's working (answer 4) wrongly treats all three chlorides as ionisable: 3 moles of complex giving 3 moles of AgCl means one ionisable Cl- per unit, [Co(en)2Cl2]Cl, so the secondary valency is 6, NTA's answer. The solution has been corrected accordingly.
 
 **Solution:**
 
-As complex give 3 moles AgCl precipitate so all 3 chloride ions are in ionisation sphere so complex is $\mathrm{[Co(en)_2]Cl_3}$
+3 moles of the complex give 3 moles of AgCl, so each formula unit has only one ionisable chloride: the complex is $\mathrm{[Co(en)_2Cl_2]Cl}$.
 
-Secondary valency of complex = 4.
-
-Note : NTA answer (6), but Reso answer is (4)
+Secondary valency (coordination number) of Co = 2 $\times$ 2 (two bidentate en) + 2 (two Cl) = 6.
 
 
 ---
@@ -586,9 +584,9 @@ For the first order reaction $\mathrm{A \rightarrow 2B}$, 1 mole of reactant A g
 Properties of logarithms : $\ln x^y = y \ln x$; $\ln\left(\dfrac{x}{y}\right) = \ln x - \ln y$]
 
 
-**Answer:** 752 (± 0)
+**Answer:** 658 (± 0)
 
-> ⚠️ The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 5). The source prints "NTA answer (300), but Reso answer is (752)"; its working gives 752.3. NTA's answer, 300, is used.
+> ⚠️ The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 5). Please decide by hand. As printed (A -> 2B, so 0.2 mol B means 0.1 mol A used), k = ln(10/9)/100 and t1/2 = 0.693 x 100/0.10536 = 658 min (655 with ln 2 = 0.69); this needs ln 3, which the question does not give. NTA's 300 comes from treating 0.2 mol of A as used (ln(10/8) = 2.3 - 3 x 0.69 = 0.23, t1/2 = 300), which fits the given data but not the stoichiometry; Resonance's 752 uses log 9 = 0.96 (it is 0.954). Check NTA's final key: if it kept 300, consider marking the question BONUS; the value is set to 658 for now.
 
 **Solution:**
 
@@ -643,28 +641,26 @@ $= 1575 \times 10^{-2}$ g/l
 
 ---
 
-## Q27 · Some Basic Concepts of Chemistry · NEEDS_REVIEW · PDF page 11
+## Q27 · Some Basic Concepts of Chemistry · OK · PDF page 11
 
 $\mathrm{2SO_2(g) + O_2(g) \rightarrow 2SO_3(g)}$
 
 The above reaction is carried out in a vessel starting with partial pressures $P_{O_2} = 250$ m bar, $P_{SO_2} = 750$ m bar and $P_{SO_3} = 0$ bar. When the reaction is complete, the total pressure in the reaction vessel is \_\_\_\_\_ m bar. (Round off to the nearest integer).
 
 
-**Answer:** 875 (± 0)
+**Answer:** 750 (± 0)
 
-> ⚠️ The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 7). The source prints "NTA answer (875), but Reso answer is (750)"; its working gives 750. NTA's answer, 875, is used.
+> ⚠️ The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 7). O2 is limiting: 250 m bar O2 uses 500 m bar SO2 and forms 500 m bar SO3, leaving 250 m bar SO2, so the total is 750 m bar (Resonance's answer); NTA's 875 does not follow from the data.
 
 **Solution:**
 
 $\mathrm{2SO_2(g) + O_2(g) \longrightarrow 2SO_3(g)}$
 
-Initially: $\mathrm{SO_2}$ 750 bar, $\mathrm{O_2}$ 250 bar, $\mathrm{SO_3}$ 0 (LR is $\mathrm{O_2}$)
+Initially: $\mathrm{SO_2}$ 750 m bar, $\mathrm{O_2}$ 250 m bar, $\mathrm{SO_3}$ 0 (LR is $\mathrm{O_2}$)
 
 Finally: $750 - 2 \times 250 = 250$, 0, $2 \times 250 = 500$
 
-$P_{Total} = 250 + 500 = 750$ bar
-
-Note : NTA answer (875), but Reso answer is (750)
+$P_{Total} = 250 + 500 = 750$ m bar
 
 
 ---

@@ -123,14 +123,13 @@ q(12, "Chemistry in Everyday Life",
 q(13, "Electrochemistry",
   p(r"250 mL of a waste solution obtained from the workshop of a goldsmith contains 0.1 M \(\mathrm{AgNO_3}\) and 0.1 M AuCl. The solution was electrolyzed at 2 V by passing a current of 1 A for 15 minutes. The metal/metals electrodeposited will be : \(\left(E^\circ_{Ag^+/Ag} = 0.80\,\mathrm{V},\ E^\circ_{Au^+/Au} = 1.69\,\mathrm{V}\right)\)"),
   opts("silver and gold in proportion to their atomic weights", "silver and gold in equal mass proportion", "only silver", "only gold"),
-  ["A"],
+  ["D"],
   p(r"Charge \(q = \frac{it}{96500}\,F = \frac{1 \times 15 \times 60}{96500} = \frac{900}{96500} = \frac{9}{965}\,F = 0.0093\,F\)",
     r"No. of moles of \(\mathrm{Au^+}\) = 0.025 and no. of moles of \(\mathrm{Ag^+}\) = 0.025.",
     "Species with the higher value of SRP will get deposited first at the cathode.",
     r"(i) \(\mathrm{Au^+(aq) + e^- \longrightarrow Au(s)}\): 0.025 mol of \(\mathrm{Au^+}\) and 0.0093 mol of \(\mathrm{e^-}\), so only Au will get deposited."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 4)",
-  note="Resonance prints \"(4) {NTA answer given is (1)}\" and its solution concludes that only gold is deposited (option 4). The NTA key option 1 (silver and gold in proportion to their atomic weights) is used as the answer here; the solution supports option 4, so the key is disputed.")
+  key="Verified on review (NTA key: option 1, Resonance: option 4)",
+  note="Au+ (E = 1.69 V) is reduced before Ag+ (0.80 V). The charge passed is 900/96500 = 0.0093 F, less than the 0.025 mol of Au+ present, so only gold is deposited, option (4); NTA's option (1) does not follow.")
 
 at(8)
 

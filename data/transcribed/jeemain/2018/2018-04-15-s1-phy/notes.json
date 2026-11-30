@@ -1,15 +1,15 @@
 {
  "notes": {
-  "jeemain-2018-04-15-s1-phy-q2": "Options (A) and (B) print the same expression (only the outer brackets differ), and the printed solution ends with tan^-1((rho1 - rho2)/(rho1 + rho2)) with no factor pi/2, then says 'closest answer is (1)'. The answer key (option 1) is kept but the question is doubtful.",
-  "jeemain-2018-04-15-s1-phy-q5": "The printed solution only redraws the circuit and marks a part of it as R_eq = 2R (which would give a total different from 5R/2); it never reaches the final value. The answer key (option 2, 5R/2) is kept but cannot be verified from the solution.",
+  "jeemain-2018-04-15-s1-phy-q2": "Balancing pressures at the interface gives tan(theta) = (rho1 - rho2)/(rho1 + rho2), with no factor pi/2; options (A) and (B) both carry pi/2 (they print the same expression) and (C), (D) have a different form, so no option is correct. The printed solution reaches the same result and only called (1) 'closest'; its last line was changed to say no option matches.",
+  "jeemain-2018-04-15-s1-phy-q5": "The answer table gives option 2 (5R/2) while the printed solution is headed [1]. The resistors from A and B both end on one node (the points marked C, joined by plain wires), and the remaining resistors hang off that node and carry no current, so R_AB = R + R = 2R, option 1; the conclusion was added to the solution.",
   "jeemain-2018-04-15-s1-phy-q7": "The figure marks l1 as 39.8 whereas the question text says 39.5 cm; the text value is used in the solution.",
   "jeemain-2018-04-15-s1-phy-q10": "The printed solution has typos: it writes the modulating frequency as 15 Hz (should be 15 kHz) and the band width as 330 kHz (should be 300 kHz). The answer 10 is unaffected.",
   "jeemain-2018-04-15-s1-phy-q11": "Typos in the printed working (e.g. the last line should read -2/3 + 1/2, not -2/3 + 1/3); the answer -GMm/6R is correct.",
-  "jeemain-2018-04-15-s1-phy-q12": "The question asks for the second minimum, for which a sin(theta) = 2 lambda gives sin(theta) = 0.5, theta = pi/6 (option D). The printed solution instead uses the formula for the second maximum (3 lambda / 2a) and gets about pi/8. The answer key (option 1) is kept as printed.",
+  "jeemain-2018-04-15-s1-phy-q12": "The key (option 1, pi/8) comes from a solution that used the second-maximum formula 3 lambda/2a. For the second minimum a sin(theta) = 2 lambda gives sin(theta) = 1100 nm / 2200 nm = 1/2, theta = pi/6, option 4; the solution was corrected.",
   "jeemain-2018-04-15-s1-phy-q19": "The printed solution writes the force on the earth due to the sun with the moon's mass m in the second line of dF2 (typo); the working is otherwise as printed and the answer 2 is correct.",
   "jeemain-2018-04-15-s1-phy-q21": "In the printed working the first term of the case II equation is written (mu - 1)/2; from the next line it should be 2(mu - 1)/R = 1/28. The answer 1.55 is unaffected.",
   "jeemain-2018-04-15-s1-phy-q24": "The printed solution uses e^(-lambda t) = 0.7927, whereas the question gives 0.84 (which gives about 4.97 litres); the answer 5 litres is the same.",
-  "jeemain-2018-04-15-s1-phy-q27": "No solution is printed. The key gives option (1), but its wave vector direction (i - j)/sqrt2 is not the stated propagation direction (i + j)/sqrt2; option (B) has the right propagation direction and a magnetic field along (i - j)/sqrt2 perpendicular to both the propagation direction and k. The answer key (option 1) is kept as printed."
+  "jeemain-2018-04-15-s1-phy-q27": "No solution is printed and the key gives option 1, whose phase uses (i - j)/sqrt2 instead of the propagation direction. With k = omega/c = 10^4 along (i + j)/sqrt2 and B along (i + j)/sqrt2 x k = (i - j)/sqrt2, the field is option 2; a short solution was added."
  },
  "pages": {
   "jeemain-2018-04-15-s1-phy-q1": 1,

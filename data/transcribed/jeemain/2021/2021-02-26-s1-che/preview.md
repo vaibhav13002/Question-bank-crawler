@@ -1,6 +1,6 @@
 # 26 Feb 2021 Shift 1 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-26-s1/resonance_Chemistry.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-26-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -580,7 +580,7 @@ So x = 1
 
 **Answer:** 12 (± 0)
 
-> ⚠️ The source prints "Reso answer is 2382 but NTA answer is 12"; its working gives 2382 (and is garbled: it calls the lowering of vapour pressure 23.82 mm of Hg). NTA's answer, 12, is used.
+> ⚠️ Check NTA's final answer key for 26 Feb 2021 Shift 1 Chemistry. The printed key is 12 (NTA) and Resonance's own 2382 is not a lowering at all (it is the vapour pressure of the solution). The answer depends on which salt is assumed: 9.15 mmol SO2 with 10 mmol NaOH gives, at full dissociation, 10 mmol Na+ plus 9.15 mmol sulphite/bisulphite = 19.15 mmol particles, so the lowering is 24 x 19.15/2000 = 0.23 mm (x = 23); taking 5 mmol Na2SO3 with i = 3 (Resonance's step) gives x = 18. No reading found gives 12; if NTA's final key is not confirmed, consider the question a bonus.
 
 **Solution:**
 
@@ -623,16 +623,16 @@ Volume of $\mathrm{O_2}$ adsorbed by per gram of adsorbent $= \frac{2.4}{1.2} = 
 
 ---
 
-## Q28 · Equilibrium · NEEDS_REVIEW · PDF page 10
+## Q28 · Equilibrium · OK · PDF page 10
 
 A homogeneous ideal gaseous reaction $\mathrm{AB_{2(g)} \rightleftharpoons A_{(g)} + 2B_{(g)}}$ is carried out in a 25 litre flask at $27^\circ$C. The initial amount of $\mathrm{AB_2}$ was 1 mole and the equilibrium pressure was 1.9 atm. the value of $K_p$ is $x \times 10^{-2}$. The value of x is ........ . (Integer answer)
 
 [R = 0.08206 $\mathrm{dm^3\,atm\,K^{-1}\,mol^{-1}}$]
 
 
-**Answer:** 74 (± 0)
+**Answer:** 73 (± 0)
 
-> ⚠️ The source prints "Ans. (73)" and "Reso answer is 73 but NTA answer is 74"; its working gives 72.7, rounded to 73. NTA's answer, 74, is used.
+> ⚠️ NTA gives 74, Resonance 73. With R = 0.08206, n\_total = 1.9 x 25/(0.08206 x 300) = 1.9295, alpha = 0.4648 and Kp = 4 alpha^3/(1 - alpha) x (RT/V)^2 = 0.727, so x = 72.7, which rounds to 73.
 
 **Solution:**
 

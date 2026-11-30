@@ -4,7 +4,7 @@
   "jeemain-2016-offline-phy-q3": "The solution's last step writes W_f2 = +mgh/2 (it should be negative); the answer is unaffected.",
   "jeemain-2016-offline-phy-q4": "The printed working has slips (20% written as 2/100, and 9800 instead of 98000); correctly 98000/(0.2 x 3.8e7) = 12.89e-3 kg, matching the answer.",
   "jeemain-2016-offline-phy-q10": "The solution writes (4A/3)^2 where it should be (2A/3)^2 (the same as the 4A^2/9 on the next line); the answer is unaffected.",
-  "jeemain-2016-offline-phy-q28": "The printed answer is option 1 (1.5), but the solution ends with mu < 1.44, which contradicts it (and no option below 1.44 is given). Key kept as printed.",
+  "jeemain-2016-offline-phy-q28": "The solution's bound mu < 1.44 looked like it contradicted the answer, but the question asks which option is closest to the maximum possible value: with A = 74 degrees and delta_m < 40 degrees, mu < sin 57 / sin 37 = 1.39, and 1.5 is the closest option. A concluding line was added.",
   "jeemain-2016-offline-phy-q30": "The source's answer is [2, 4]: options 2 and 4 are both incorrect relationships, so both are accepted."
  },
  "pages": {

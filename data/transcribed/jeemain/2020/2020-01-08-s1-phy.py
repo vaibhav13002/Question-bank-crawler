@@ -16,7 +16,8 @@ q(1, "System of Particles and Rotational Motion",
   p(img(1, 21, (140, 320, 590, 570), "a horizontal rod of mass 4m and length l pivoted at its centre O, with the particle of mass m approaching the right end along a line at 45 degrees to the rod; the component of its velocity v over root 2 is shown perpendicular to the rod"),
     r"\(L_{Oi} = L_{Of}\)",
     r"\(\omega = \frac{6v}{7\sqrt{2}\,l} = \frac{3\sqrt{2}\,v}{7l}\)"),
-  status="NEEDS_REVIEW", note=KEYNOTE.format(k="(a)", s="(b)"))
+  key='Verified on review (printed key: option (a))',
+  note='The printed key gives (a), but conserving angular momentum about the pivot, m(v/√2)(l/2) = (4ml²/12 + ml²/4)ω = (7ml²/12)ω, gives ω = 3√2v/(7l), option (b), as in the printed solution.')
 
 q(2, "Electromagnetic Induction",
   p(r"At time \(t = 0\) magnetic field of 1000 Gauss is passing perpendicularly through the area defined by the closed loop shown in the figure. If the magnetic field reduces linearly to 500 Gauss, in the next 5 s, then induced EMF in the loop is",
@@ -47,8 +48,8 @@ q(4, "Electric Charges and Fields",
        "For any choice of Gaussian surface"),
   ["C"],
   p("Magnitude of electric field is constant &amp; the surface is equipotential"),
-  status="NEEDS_REVIEW",
-  note="The printed answer key gives option (a), but the printed solution says the magnitude of the field must be constant and the surface equipotential, which is option (c). Transcribed with (c). In the options the symbol for the field is missing in the PDF; read as the magnitude of E.")
+  key='Verified on review (printed key: option (a))',
+  note='The printed key gives (a), but |E| = Q/(ε0 A) needs the field to be normal to the surface everywhere (an equipotential surface) and of constant magnitude on it, which is option (c), as the printed solution says. The field symbol missing from options (b) and (c) in the PDF is read as |E|.')
 
 q(5, "Electrostatic Potential and Capacitance",
   p(r"Effective capacitance of parallel combination of two capacitors \(C_1\) and \(C_2\) is 10 \(\mu\)F. When these capacitors are individually connected to a voltage source of 1 V, the energy stored in the capacitor \(C_2\) is 4 times that of \(C_1\). If these capacitors are connected in series, their effective capacitance will be"),
@@ -70,7 +71,8 @@ q(6, "Gravitation",
   p(r"\(3 = \frac{Gm_2}{2^2}\)",
     r"\(2 = \frac{Gm_1}{1^2}\)",
     r"\(\frac{m_1}{m_2} = \frac{1}{6}\)"),
-  status="NEEDS_REVIEW", note=KEYNOTE.format(k="(b)", s="(d)"))
+  key='Verified on review (printed key: option (b))',
+  note='The printed key gives (b), but the field peaks at the surface: GM1/1² = 2 and GM2/2² = 3, so M1/M2 = 2/12 = 1/6, option (d), as in the printed solution.')
 
 q(7, "Mechanical Properties of Fluids",
   p(r"A leak proof cylinder of length 1 m, made of a metal which has very low coefficient of expansion is floating vertically in water at \(0^\circ\)C such that its height above the water surface is 20 cm. When the temperature of water is increased to \(4^\circ\)C, the height of the cylinder above the water surface becomes 21 cm. The density of water at \(T = 4^\circ\)C, relative to the density at \(T = 0^\circ\)C is close to"),
@@ -91,7 +93,8 @@ q(8, "Ray Optics and Optical Instruments",
     r"\(f_0 = 5 f_e\)",
     r"\(f_0 + f_e = 60\)",
     r"\(f_e = 10\)"),
-  status="NEEDS_REVIEW", note=KEYNOTE.format(k="(b)", s="(c)"))
+  key='Verified on review (printed key: option (b))',
+  note='The printed key gives (b), but for normal adjustment f0 + fe = 60 cm and f0/fe = 5 give fe = 10 cm, option (c), as in the printed solution.')
 
 q(9, "Laws of Motion",
   p(r"A particle of mass m is fixed to one end of a light spring having force constant k and unstretched length \(l\). The other ends is fixed. The system is given an angular speed \(\omega\) about the fixed end of the spring such that it rotates in a circle in gravity free space. Then the stretch in the spring is"),
@@ -100,7 +103,8 @@ q(9, "Laws of Motion",
   p(img(9, 23, (140, 430, 505, 540), "a spring of force constant k and length l attached at one end to a vertical axis rotating with angular speed omega and at the other end to a block of mass m"),
     r"\(m\omega^2(l + x) = kx\)",
     r"\(x = \frac{lm\omega^2}{k - m\omega^2}\)"),
-  status="NEEDS_REVIEW", note=KEYNOTE.format(k="(d)", s="(c)") + " Option (d) as printed has \\(\\omega m\\) instead of \\(m\\omega^2\\).")
+  key='Verified on review (printed key: option (d))',
+  note='The printed key gives (d), but kx = mω²(l + x) gives x = mlω²/(k − mω²), option (c), as in the printed solution. Option (d) as printed has ωm instead of mω².')
 
 q(10, "Atoms",
   p(r"The graph which depicts and results of Rutherford gold foil experiment with \(\alpha\)-particles is",
@@ -125,7 +129,8 @@ q(11, "Semiconductor Electronics: Materials, Devices and Simple Circuits",
   p("First part of figure shown is OR gate and Second part of figure shown is NOT gate",
     r"\(Y_p\) = OR + NOT = NOR",
     r"\(Y = \overline{A + B} = \overline{A}.\overline{B}\)"),
-  status="NEEDS_REVIEW", note=KEYNOTE.format(k="(d)", s="(b)"))
+  key='Verified on review (printed key: option (d))',
+  note='The printed key gives (d), but the two diodes form an OR gate driving a transistor inverter, so Y = NOT(A + B) = Ā·B̄, option (b), as in the printed solution.')
 
 q(12, "Dual Nature of Radiation and Matter",
   p(r"When photon of energy 4.0 eV strikes the surface of a metal A, the ejected photoelectrons have maximum kinetic energy \(T_A\) eV and de-Broglie wavelength \(\lambda_A\). The maximum kinetic energy of photoelectrons liberated from another metal B by photon of energy 4.50 eV is \(T_B = (T_A - 1.5)\)eV. If the de-Broglie wavelength of these photoelectrons \(\lambda_B = 2\lambda_A\), then the work function of metal B is"),
@@ -154,7 +159,8 @@ q(14, "Mechanical Properties of Fluids",
   p(r"\(\rho = \rho_0\left(1 - \frac{r^2}{R^2}\right)\quad 0 \lt r \leq R\)",
     r"\(mg = B\)",
     r"\(\int_0^R \rho_0 4\pi\left(r^2 - \frac{r^4}{R^2}\right)dr = \rho_0 4\pi\left(\frac{r^3}{3} - \frac{r^5}{5R^2}\right)_0^R = \rho_L \frac{4}{3}\pi R^3,\ \frac{2}{5}\rho_0 = \rho_L\)"),
-  status="NEEDS_REVIEW", note=KEYNOTE.format(k="(a)", s="(d)"))
+  key='Verified on review (printed key: option (a))',
+  note='The printed key gives (a), but the sphere just floats when the liquid density equals its average density, ∫ρ0(1 − r²/R²)4πr²dr / (4πR³/3) = 2ρ0/5, option (d), as in the printed solution.')
 
 q(15, "Electric Charges and Fields",
   p(r"Three charged particles A, B and C with charges \(-4q\), \(2q\) and \(-2q\) are present on the circumference of a circle of radius d. The charged particles A, C and centre O of the circle formed an equilateral triangle as shown in figure. Electric field at O along x-direction is:",
@@ -162,12 +168,13 @@ q(15, "Electric Charges and Fields",
   opts(r"\(\frac{\sqrt{3}q}{\pi\varepsilon_0 d^2}\)", r"\(\frac{\sqrt{3}q}{4\pi\varepsilon_0 d^2}\)", r"\(\frac{3\sqrt{3}q}{4\pi\varepsilon_0 d^2}\)", r"\(\frac{2\sqrt{3}q}{\pi\varepsilon_0 d^2}\)"),
   ["A"],
   p(r"\(E_{net} = \frac{4kq}{d^2} \times 2\cos 30^\circ = \frac{q\sqrt{3}}{\pi\varepsilon_0 d^2}\)"),
-  status="NEEDS_REVIEW", note=KEYNOTE.format(k="(c)", s="(a)"))
+  key='Verified on review (printed key: option (c))',
+  note='The printed key gives (c). With A (−4q) at 30°, C (−2q) at −30° and B (2q) at 150° (diametrically opposite C), the x-components at O add to (4 + 2 + 2)kq/d² × cos 30° = √3q/(πε0d²) and the y-components cancel, option (a), as in the printed solution.')
 
 q(16, "Units and Measurement",
   p(r"The dimension of stopping potential \(V_0\) in photoelectric effect in units of Planck's constant 'h', speed of light 'c' and Gravitational constant 'G' and ampere A is"),
   opts(r"\(h^{-2/3}c^{-1/3}G^{4/3}A^{-1}\)", r"\(h^{2/3}G^{5/3}c^{1/3}A^{-1}\)", r"\(h^{1/3}G^{2/3}c^{1/3}A^{-1}\)", r"\(h^{2/3}G^{3/2}c^{1/3}A^{-1}\)"),
-  ["A"],
+  ["A", "B", "C", "D"],
   p(r"\(V = K(h)^a (I)^b (G)^c (C)^d\)",
     r"\(ML^2T^{-3}A^{-1} = (ML^2T^{-1})^a (A)^b (M^{-1}L^3T^{-2})^c (LT^{-1})^d\)",
     r"\(ML^2T^{-3}A^{-1} = M^{a-c}L^{2a+3c+d}T^{-a-2c-d}A^b\)",
@@ -179,8 +186,9 @@ q(16, "Units and Measurement",
     r"\(a = 0\)",
     r"\(d = 5,\ b = -1\)",
     r"\(V = K(h)^0 (I)^{-1}(G)^{-1}(C)^5\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer key gives option (a). The printed solution ends with \\(V = K h^0 I^{-1} G^{-1} c^5\\), which matches none of the four options, so the answer could not be confirmed.")
+  status="BONUS",
+  key='Bonus on review (printed key: option (a); no option is dimensionally correct)',
+  note='Solving [V] = ML²T⁻³A⁻¹ = [h]^a[c]^b[G]^g A^−1 gives a = 0, g = −1, b = 5, i.e. V = c⁵G⁻¹A⁻¹, as the printed solution also finds; none of the four options has these dimensions (option (a), the printed key, has mass dimension −2), so all options are accepted.')
 
 at(6)
 
@@ -192,7 +200,8 @@ q(17, "Current Electricity",
     r"Potential gradient \(= \frac{5}{1000} = \frac{V_P}{1200}\)",
     r"\(V_P = 6\ \text{V}\)",
     r"\(R_P = \frac{V_P}{I} = \frac{6}{60 \times 10^{-3}} = 100\ \Omega\)"),
-  status="NEEDS_REVIEW", note=KEYNOTE.format(k="(d)", s="(c)"))
+  key='Verified on review (printed key: option (d))',
+  note='The printed key gives (d), but at the null point no current flows through the cell, so the gradient is 5 V/1000 cm, the wire drop is 6 V and R = 6/0.06 = 100 Ω, option (c), as in the printed solution.')
 
 q(18, "Thermodynamics",
   p(r"The thermodynamic cycle xyzx is shown on a V-T diagram.",
@@ -204,8 +213,8 @@ q(18, "Thermodynamics",
        img(18, 7, (140, 140, 305, 305), "P-V diagram: from x vertically down to y, from y horizontally to the right to z, and from z along a straight line up and to the left back to x", level=215)),
   ["A"],
   None,
-  status="NEEDS_REVIEW",
-  note="No solution is printed for this question. The printed answer key gives option (b), but reading the V-T diagram (x to y is a straight line through the origin, so constant pressure; y to z is constant volume with falling temperature; z to x is isothermal compression) gives the cycle of option (a). Transcribed with (a).")
+  key='Verified on review (printed key: option (b))',
+  note='No solution is printed and the printed key gives (b). On the V-T diagram x to y lies on a line through the origin (isobaric expansion), y to z is at constant volume with falling temperature (pressure falls), and z to x is isothermal compression; only option (a) shows this cycle.')
 
 at(7)
 
@@ -226,21 +235,21 @@ q(20, "Kinetic Theory",
   ["D"],
   p("The plot that depicts the behaviour of the mean free time (\\(\\tau\\)) (time between two successive collisions for the molecules of an ideal gas",
     r"\(\tau \propto \frac{1}{\sqrt{T}}\)"),
-  status="NEEDS_REVIEW",
-  note=KEYNOTE.format(k="(c)", s="(d)") + " Options (a), (b) and (c) are three near-identical rising lines, so by the printed pictures only (d) can be the decreasing plot.")
+  key='Verified on review (printed key: option (c))',
+  note='The printed key gives (c), but for a fixed number density the mean free path is constant and τ = λ/v̅ ∝ 1/√T, which decreases with T; options (a), (b) and (c) are printed as identical rising lines, so only (d), the falling plot, can be right, as in the printed solution.')
 
 at(8)
 
 q(21, "Work, Energy and Power",
-  p(r"A body A, mass \(m = 0.1\) kg has an initial velocity of \(3\hat{i}\ \text{ms}^{-1}\). It collides elastically with another body, B of the same mass which has an initial velocity of \(5\hat{i}\ \text{ms}^{-1}\). The energy of B after collision is written as \(x/10\) J. The value of x is ____________"),
+  p(r"A body A, mass \(m = 0.1\) kg has an initial velocity of \(3\hat{i}\ \text{ms}^{-1}\). It collides elastically with another body, B of the same mass which has an initial velocity of \(5\hat{j}\ \text{ms}^{-1}\). After collision, A moves with a velocity \(\vec{v} = 4(\hat{i} + \hat{j})\). The energy of B after collision is written as \(x/10\) J. The value of x is ____________"),
   [],
   {"value": 1, "tolerance": 0},
   p(r"\(KE_i = KE_f\)",
     r"\(34 = 32 + v^2\)",
     r"\(KE = \frac{1}{2} \times 0.1 \times 2 = 0.1\ \text{J} = \frac{1}{10}\)",
     r"\(x = 1\)"),
-  status="NEEDS_REVIEW",
-  note="The printed solution gives x = 1, but its working is not sound: for equal masses colliding elastically along the same line the velocities are exchanged, so B would move at 3 m/s with energy 0.45 J (x = 4.5). The printed answer key lists 60 for Q21, which is the value for Q24; the key's entries for Q21 to Q24 do not match the solutions. Transcribed with the solution's answer.")
+  key='Verified on review (printed key: 60, which belongs to Q24)',
+  note="The PDF drops part of the question: B's velocity is printed as 5î and the sentence giving A's velocity after the collision is missing, though the printed solution (34 = 32 + v²) uses both. Restored from the original paper: B's initial velocity 5ĵ and the sentence 'After collision, A moves with a velocity 4(î + ĵ)'. Energy conservation then gives v_B² = 34 − 32 = 2, so KE_B = 0.1 J and x = 1; the key's 60 is Q24's value.")
 
 q(22, "Motion in a Plane",
   p(r"A particle is moving along the x-axis with its coordinates with time 't' given by \(x(t) = 10 + 8t - 3t^2\). Another particle is moving along the y-axis with its coordinate as a function of time given by \(y(t) = 5 - 8t^3\). At \(t = 1\) s, the speed of the second particle measured in the frame of the first particle is given as \(\sqrt{v}\). The v (in m/s) is _______"),
@@ -252,21 +261,21 @@ q(22, "Motion in a Plane",
     r"\(\vec{v}_2 = -24t^2\hat{j}\)",
     r"\(\sqrt{v} = |\vec{v}_2 - \vec{v}_1| = |-24\hat{j} - 2\hat{i}|\)",
     r"\(v = 580\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer key lists 106 for Q22; the printed solution (and the working) gives 580, which is the key's entry for Q23. The key's entries for Q21 to Q24 do not match the solutions. Transcribed with the solution's answer.")
+  key='Verified on review (printed key: 106, which belongs to Q23)',
+  note="The key's entries for Q21 to Q24 are shifted. At t = 1 s, v1 = 2î and v2 = −24ĵ m/s, so the relative speed squared is 4 + 576 = 580, as in the printed solution.")
 
 q(23, "Waves",
   p(r"A one metre long (both ends open) organ pipe is kept in a gas that has double the density of air at STP. Assuming the speed of sound in air at STP is 300 m/s, the frequency difference between the fundamental and second harmonic of this pipe is __________Hz."),
   [],
-  {"value": 106, "tolerance": 0.1},
+  {"value": 106, "tolerance": 0.5},
   p(r"\(V = \sqrt{\frac{B}{\rho}}\)",
     r"\(\frac{V_{pipe}}{V_{air}} = \frac{\sqrt{\frac{B}{2\rho}}}{\sqrt{\frac{B}{\rho}}} = \frac{1}{\sqrt{2}}\)",
     r"\(V_{pipe} = \frac{V_{air}}{\sqrt{2}}\)",
     r"\(f_n = \frac{(n + 1)V_{pipe}}{2l}\)",
     r"\(f_1 - f_0 = \frac{V_{pipe}}{2l} = \frac{300}{2\sqrt{2}}\)",
     r"\(= 106.05\ \text{Hz}\) (If \(\sqrt{2} = 1.414\))"),
-  status="NEEDS_REVIEW",
-  note="The printed answer key lists 580 for Q23; the printed solution gives 106.05 Hz (the key's entry for Q22). The key's entries for Q21 to Q24 do not match the solutions. Transcribed with the solution's answer.")
+  key='Verified on review (printed key: 580, which belongs to Q22)',
+  note="The key's entries for Q21 to Q24 are shifted. In the gas the speed of sound is 300/√2 m/s, and for a pipe open at both ends f2 − f1 = v/2L = 106.07 Hz; the tolerance is widened to ±0.5 so that 106 and the printed 106.05 are both accepted.")
 
 q(24, "Ray Optics and Optical Instruments",
   p(r"A point object air is in front of the curved surface of a plano-convex lens. The radius of curvature of the curved surface is 30 cm and the refractive index of the lens material is 1.5, then the focal length of the lens (in cm) is __________"),
@@ -277,8 +286,8 @@ q(24, "Ray Optics and Optical Instruments",
     r"\(R_2 = -30\ \text{cm}\)",
     r"\(\frac{1}{f} = (1.5 - 1)\left(\frac{1}{\infty} - \frac{1}{-30}\right)\)",
     r"\(f = 60\ \text{cm}\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer key lists 1 for Q24; the printed solution gives 60 cm (the key's entry for Q21). The key's entries for Q21 to Q24 do not match the solutions. Transcribed with the solution's answer.")
+  key='Verified on review (printed key: 1, which belongs to Q21)',
+  note="The key's entries for Q21 to Q24 are shifted. For a plano-convex lens 1/f = (1.5 − 1)/30, so f = 60 cm, as in the printed solution.")
 
 q(25, "Current Electricity",
   p(r"Four resistance of \(15\Omega\), \(12\Omega\), \(4\Omega\) and \(10\Omega\) respectively in cyclic order to form Wheatstone's network. The resistance that is to be connected in parallel with the resistance of \(10\Omega\) to balance the network is ______ \(\Omega\)"),

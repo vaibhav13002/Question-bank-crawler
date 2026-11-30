@@ -76,7 +76,7 @@ An emf of 20 V is applied at time t = 0 to a circuit containing in series 10 mH 
 
 **Answer:** B
 
-> ⚠️ With the data as printed (L = 10 mH, R = 5 ohm, t = 40 s) the exponent is -20000 and the ratio is 1, as the source's own working says, yet the source picks 1.06 (the hint e^2 = 7.389 suggests the intended data differ). Answer B is kept as printed.
+> ⚠️ Please decide by hand against NTA's final key. As printed (L = 10 mH, R = 5 ohm, t = 40 s) Rt/L = 20000 and the ratio is exactly 1, which is no option; 1.06 is merely the nearest option, as the source argues. The hint e^2 = 7.389 suggests intended data with Rt/L = 2 (e.g. t = 4 ms), giving 1/(1 - e^-2) = 1.156, option 1 (1.15). If NTA's key is 1.06 keep B; if it is 1.15, restore the intended data and set A; if NTA dropped it, mark BONUS.
 
 **Solution:**
 

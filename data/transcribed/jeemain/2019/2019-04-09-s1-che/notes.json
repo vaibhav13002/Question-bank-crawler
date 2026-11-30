@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeemain-2019-04-09-s1-che-q20": "The printed answer is option 3, but the printed solution (sp3d2 hybridization, none of the options correct) contradicts it. In an octahedral complex the d(xz) and d(yz) orbitals are degenerate (t2g), so option 3 may be right.",
-  "jeemain-2019-04-09-s1-che-q25": "The printed answer is option 2, '(A) and (B)', but the printed solution says (A) is a state function and (B) and (C) are path functions, so the correct set (B) and (C) is not among the printed options. The options and key may be misprinted.",
+  "jeemain-2019-04-09-s1-che-q20": "In octahedral [Cr(H2O)6]3+ the t2g set (dxy, dyz, dxz) and the eg set (dx2-y2, dz2) are each degenerate; only option 3 pairs two orbitals of the same set. The printed working's 'none of the options are correct' is replaced by this reasoning.",
+  "jeemain-2019-04-09-s1-che-q25": "q and w are path functions, while q + w = ΔU and H - TS = G are state functions, so the answer is (B) and (C), which none of the printed options gives (the printed key, '(A) and (B)', includes the state function q + w); all options accepted. If the original paper shows an option '(B) and (C)', restore it and use that.",
   "jeemain-2019-04-09-s1-che-q29": "In the PDF the sentence 'The glycosidic linkage is present' is printed at the end of option (2) and continues on the next line as option (3) 'between C1 of alpha-glucose and C1 of beta-fructose'; it is joined here into option (3), as the answer and solution show."
  },
  "pages": {

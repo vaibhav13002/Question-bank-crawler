@@ -117,7 +117,7 @@ at(23)
 q(11, "Thermodynamics",
   p("Given",
     r"(i) C(graphite) + \(\mathrm{O_2(g) \rightarrow CO_2(g)}\); \(\Delta_r H^\ominus = x\ \mathrm{kJ\,mol^{-1}}\)",
-    r"(ii) C(graphite) + \(\frac{1}{2}\mathrm{O_2(g) \rightarrow CO_2(g)}\); \(\Delta_r H^\ominus = y\ \mathrm{kJ\,mol^{-1}}\)",
+    r"(ii) C(graphite) + \(\frac{1}{2}\mathrm{O_2(g) \rightarrow CO(g)}\); \(\Delta_r H^\ominus = y\ \mathrm{kJ\,mol^{-1}}\)",
     r"(iii) CO(g) + \(\frac{1}{2}\mathrm{O_2(g) \rightarrow CO_2(g)}\); \(\Delta_r H^\ominus = z\ \mathrm{kJ\,mol^{-1}}\)",
     "Based on the above thermochemical equations, find out which one of the following algebraic relationships is correct ?"),
   opts(r"\(z = x + y\)", r"\(x = y + z\)", r"\(x = y - z\)", r"\(y = 2z - x\)"),
@@ -125,10 +125,9 @@ q(11, "Thermodynamics",
   p(r"C(graphite) + \(\mathrm{O_2(g) \rightarrow CO_2(g)}\); \(\Delta H_f^\circ = x\) kJ/mole &hellip;. (i)",
     r"C(graphite) + \(\frac{1}{2}\mathrm{O_2(g) \rightarrow CO(g)}\); \(\Delta H_f^\circ = y\) kJ/mole &hellip;. (ii)",
     r"CO(g) + \(\frac{1}{2}\mathrm{O_2(g) \rightarrow CO_2(g)}\); \(\Delta H_f^\circ = z\) kJ/mole &hellip;. (iii)",
-    "(i) = (ii) + (iii)", r"\(x = y + z\)",
-    "But in the question, equation (ii) is wrong. Therefore, this question should be"),
-  status="NEEDS_REVIEW",
-  note="Equation (ii) is misprinted in the question: it shows the product as CO2, but it should be CO (the solution says so). With the printed data no option is correct. The answer key (option 2, x = y + z) is for the corrected equation. The printed solution ends with the incomplete sentence 'Therefore, this question should be' (probably 'bonus' or 'dropped').")
+    "(i) = (ii) + (iii)", r"\(x = y + z\)"),
+  key="Verified on review (printed key: option 2)",
+  note="Equation (ii) was printed as C + 1/2 O2 -> CO2, which is unbalanced; it is restored to C + 1/2 O2 -> CO, as the solution uses. Then (i) = (ii) + (iii) by Hess's law, so x = y + z, option 2. The solution's unfinished closing remark about the misprint ('Therefore, this question should be') is dropped.")
 
 q(12, ENV,
   p("The upper stratosphere consisting of the ozone layer protects us from sun's radiation that falls in the wavelength region of -"),

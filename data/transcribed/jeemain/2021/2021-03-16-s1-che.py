@@ -225,7 +225,7 @@ q(23, "Coordination Compounds",
   p(r"\(\mathrm{[Co(NH_3)_4Cl_2]Cl + 2en \longrightarrow [Co(en)_2Cl_2]Cl + 4NH_3}\)."))
 
 q(24, "Chemical Kinetics",
-  p(r"The decomposition of formic acid on gold surface follows first order kinetics. If the rate constant at 300 K is \(1.0 \times 10^{-3}\ \mathrm{s^{-1}}\) and the activation energy \(E_a\) = 11.488 kJ \(\mathrm{mol^{-1}}\), the rate constant at 200 K is………… \(\times 10^{-1}\). (Round off to the nearest Integer).",
+  p(r"The decomposition of formic acid on gold surface follows first order kinetics. If the rate constant at 300 K is \(1.0 \times 10^{-3}\ \mathrm{s^{-1}}\) and the activation energy \(E_a\) = 11.488 kJ \(\mathrm{mol^{-1}}\), the rate constant at 200 K is………… \(\times 10^{-5}\ \mathrm{s^{-1}}\). (Round off to the nearest Integer).",
     r"(Given : R = 8.314 J \(\mathrm{mol^{-1}\,K^{-1}}\))"),
   [], {"value": 10, "tolerance": 0},
   p(r"\(T_1\) = 300 K, \(K_1 = 1 \times 10^{-3}\ \mathrm{s^{-1}}\); \(T_2\) = 200 K, \(K_2\) = ?",
@@ -234,8 +234,8 @@ q(24, "Chemical Kinetics",
     r"\[ \log\frac{10^{-3}}{K_2} = 1 = \log 10 \]",
     r"\[ \frac{10^{-3}}{K_2} = 10 \]",
     r"\(K_2 = \dfrac{10^{-3}}{10} = 10^{-4} = 10 \times 10^{-5}\ \mathrm{s^{-1}}\)"),
-  status="NEEDS_REVIEW",
-  note="The question asks for the value in units of \\(\\times 10^{-1}\\), but the solution works out \\(K_2 = 10 \\times 10^{-5}\\ \\mathrm{s^{-1}}\\) (= \\(10^{-4}\\ \\mathrm{s^{-1}}\\)) and gives the answer 10. The printed unit \\(10^{-1}\\) does not match the working (the original question probably reads \\(\\times 10^{-5}\\)). The printed question and answer are kept.")
+  key="Verified on review (printed key: 10)",
+  note="The source prints the unit as \"x 10^-1\", which cannot give 10; it was restored to \"x 10^-5 s^-1\". Ea/(2.303R) = 600 and (1/300 - 1/200) = -1/600, so K2 = 10^-4 = 10 x 10^-5 s^-1, answer 10.")
 
 q(25, "Solutions",
   p(r"\(\mathrm{AB_2}\) is 10% dissociated in water to \(\mathrm{A^{2+}}\) and \(\mathrm{B^-}\). The boiling point of a 10.0 molar aqueous solution of \(\mathrm{AB_2}\) is …………°C. (Round off to the Nearest Integer).",
@@ -278,7 +278,7 @@ q(28, "Equilibrium",
 at(10)
 
 q(29, "Solutions",
-  p(r"A 6.50 molar solution of KOH(aq.) has a density of 1.89 g \(\mathrm{cm^{-3}}\). The molarity of the solution is………… mol \(\mathrm{dm^{-3}}\).",
+  p(r"A 6.50 molal solution of KOH(aq.) has a density of 1.89 g \(\mathrm{cm^{-3}}\). The molarity of the solution is………… mol \(\mathrm{dm^{-3}}\).",
     r"(Round off to the Nearest Integer).",
     r"[Atomic masses : K : 39.0 u; O : 16.0 u; H : 1.0 u]"),
   [], {"value": 9, "tolerance": 0},
@@ -289,8 +289,8 @@ q(29, "Solutions",
     r"\(1364M = 12285\)",
     r"\(M = \dfrac{12285}{1364}\)",
     r"\(M = 9\ \mathrm{M} = 9\ \mathrm{mol\,dm^{-3}}\)"),
-  status="NEEDS_REVIEW",
-  note="The question calls the 6.50 value a \"molar\" solution and asks for the molarity, but the solution treats 6.50 as the molality (it finds the molarity 9 from the molality 6.50). As printed the question is inconsistent with its own answer (the original most likely says 6.50 molal).")
+  key="Verified on review (printed key: 9)",
+  note="The source says \"6.50 molar\" while asking for the molarity; this was restored to \"6.50 molal\", which the printed working uses. From 6.50 = 1000M/(1890 - 56M), M = 12285/1364 = 9.01, so 9.")
 
 q(30, "Equilibrium",
   p(r"Two salts \(\mathrm{A_2X}\) and MX have the same value of solubility product of \(4.0 \times 10^{-12}\). The ratio of their molar solubilities i.e. \(\dfrac{S(\mathrm{A_2X})}{S(\mathrm{MX})}\) = ………",

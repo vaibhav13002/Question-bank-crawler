@@ -230,9 +230,9 @@ q(20, COORD,
   opts(r"\(d_{z^2}\) and \(d_{xz}\)", r"\(d_{yz}\) and \(d_{z^2}\)", r"\(d_{xz}\) and \(d_{yz}\)", r"\(d_{x^2-y^2}\) and \(d_{xy}\)"),
   ["C"],
   p(r"\(\mathrm{[Cr(H_2O)_6]^{+3}}\) has \(sp^3d^2\) hybridization orbitals involved are s, \(p_x\), \(p_y\), \(p_z\), \(d_{x^2-y^2}\) and \(d_{z^2}\).",
-    "None of the options are correct."),
-  status="NEEDS_REVIEW",
-  note="The printed answer is option 3, but the printed solution (sp3d2 hybridization, none of the options correct) contradicts it. In an octahedral complex the d(xz) and d(yz) orbitals are degenerate (t2g), so option 3 may be right.")
+    r"In the octahedral field the d orbitals split into \(t_{2g}\) (\(d_{xy}, d_{yz}, d_{xz}\)) and \(e_g\) (\(d_{x^2-y^2}, d_{z^2}\)); \(d_{xz}\) and \(d_{yz}\) are both \(t_{2g}\), so they are degenerate."),
+  key="Verified on review (printed key: option 3)",
+  note="In octahedral [Cr(H2O)6]3+ the t2g set (dxy, dyz, dxz) and the eg set (dx2-y2, dz2) are each degenerate; only option 3 pairs two orbitals of the same set. The printed working's 'none of the options are correct' is replaced by this reasoning.")
 
 q(21, "States of Matter",
   p(r"Consider the van der Waals constants, a and b, for the following gases.",
@@ -282,13 +282,14 @@ q(25, "Thermodynamics",
   p("Among the following, the set of parameters that represents path functions, is :",
     r"(A) \(q + w\) &nbsp; (B) \(q\) &nbsp; (C) \(w\) &nbsp; (D) \(H - TS\)"),
   opts("(A), (B) and (C)", "(A) and (B)", "(A) and (D)", "(B), (C) and (D)"),
-  ["B"],
+  ["A", "B", "C", "D"],
   p(r"(A) \(q + w = \Delta E\) &nbsp; state function",
     r"(B) \(q\) = Path function",
     r"(C) \(w\) = Path function",
     r"(D) \(H - TS = G\) = State function"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is option 2, '(A) and (B)', but the printed solution says (A) is a state function and (B) and (C) are path functions, so the correct set (B) and (C) is not among the printed options. The options and key may be misprinted.")
+  status="BONUS",
+  key="Bonus on review (printed key: option 2)",
+  note="q and w are path functions, while q + w = ΔU and H - TS = G are state functions, so the answer is (B) and (C), which none of the printed options gives (the printed key, '(A) and (B)', includes the state function q + w); all options accepted. If the original paper shows an option '(B) and (C)', restore it and use that.")
 
 q(26, HAL,
   p("The major product of the following reaction is :",

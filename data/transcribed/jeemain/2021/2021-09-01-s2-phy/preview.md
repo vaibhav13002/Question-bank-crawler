@@ -1,6 +1,6 @@
 # 1 Sep 2021 Shift 2 · Physics
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-09-01-s2/resonance_Physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-09-01-s2/resonance_Physics.pdf`
 
 
 ---
@@ -355,9 +355,9 @@ $I = \frac{30}{3} = 10$ A
 
 ---
 
-## Q14 · Units and Measurement · NEEDS_REVIEW · PDF page 9
+## Q14 · Units and Measurement · OK · PDF page 9
 
-Two resistors $R_1 = (4\pm 0.4)\ \Omega$ and $R_2 = (4\pm 0.4)\ \Omega$ are connected in parallel. The equivalent resistance of their parallel combination will be:
+Two resistors $R_1 = (4\pm 0.8)\ \Omega$ and $R_2 = (4\pm 0.4)\ \Omega$ are connected in parallel. The equivalent resistance of their parallel combination will be:
 
 - **(A)** $(4\pm 0.3)\ \Omega$
 - **(B)** $(2\pm 0.4)\ \Omega$
@@ -366,7 +366,7 @@ Two resistors $R_1 = (4\pm 0.4)\ \Omega$ and $R_2 = (4\pm 0.4)\ \Omega$ are conn
 
 **Answer:** D
 
-> ⚠️ The working takes the error of the first resistor as 0.8 (also in its figure), but the question gives 0.4 for both; with 0.4 the combined error would be 0.2, not 0.3. The answer key is (4) $(2\pm 0.3)\ \Omega$.
+> ⚠️ The source prints R1 = (4 ± 0.4) Ω, but its figure and working use R1 = (4 ± 0.8) Ω; with 0.4 for both the error would be 0.2 and no option fits. R1 is restored here to (4 ± 0.8) Ω, which gives ΔR = 2^2 (0.8/16 + 0.4/16) = 0.3, so R = (2 ± 0.3) Ω, option 4.
 
 **Solution:**
 
@@ -409,28 +409,30 @@ $B = \frac{\mu_0 I}{4\pi x} + \frac{\mu_0 I}{4\pi y} + \frac{\mu_0 I}{4\pi}\left
 
 ---
 
-## Q16 · Electromagnetic Induction · NEEDS_REVIEW · PDF page 10
+## Q16 · Electromagnetic Induction · OK · PDF page 10
 
 A square loop of side 20 cm and resistance 1$\Omega$ is moved towards right a constant speed $v_0$. The right arm of the loop is in a uniform magnetic field of 5 T. The field is perpendicular to the plane of the plane of loop and is going into it. The loop is connected to a network of resistor each of value 4 $\Omega$. What should be the value of $v_0$ so that a steady current of 2 mA flows in the loop?
 
 <img src="images/jeemain-2021-09-01-s2-phy-q16/1.png" alt="a square loop at the right, with its right-hand part inside a region of crosses (field into the page), moving right with speed v0; its left side is joined by two wires to a network at the left of four 4 ohm resistors, two in the upper row either side of a point P and two in the lower row either side of a point Q">
 
-- **(A)** 1 cm/s
+- **(A)** 1 cm/s ✅
 - **(B)** $10^{-2}$ cm/s
 - **(C)** $10^2$ m/s
-- **(D)** 1 m/s ✅
+- **(D)** 1 m/s
 
-**Answer:** D
+**Answer:** A
 
-> ⚠️ The printed answer is '1' without brackets, which could be read as option (1) 1 cm/s; the working gives 1 m/s, which is option (4), so (4) is used. The working also uses 200 mA although the question says 2 mA.
+> ⚠️ The printed key is '1', i.e. option (1) 1 cm/s, but the printed working uses 200 mA instead of the question's 2 mA and reaches 1 m/s. With 2 mA and R\_eq = 1 + (8 || 8) = 5 Ω, v0 = 2 x 10^-3 x 5/(5 x 0.2) = 1 cm/s, option (1); the solution has been corrected.
 
 **Solution:**
 
-$\frac{B\ell V}{R_{eq}} = 200\ \mathrm{mA}$
+The loop is joined to P and Q; between P and Q the network is two paths of $4 + 4 = 8\ \Omega$ in parallel, i.e. $4\ \Omega$. So $R_{eq} = 1 + 4 = 5\ \Omega$.
 
-$V = \frac{200\ \mathrm{mA}\times R_{eq}}{B\ell}$
+$\frac{B\ell v_0}{R_{eq}} = 2\ \mathrm{mA}$
 
-$= \frac{200\times 10^{-3}\times 5}{5\times(0.2)} = 1$ m/s
+$v_0 = \frac{2\ \mathrm{mA}\times R_{eq}}{B\ell}$
+
+$= \frac{2\times 10^{-3}\times 5}{5\times(0.2)} = 10^{-2}$ m/s = 1 cm/s
 
 
 ---
@@ -723,22 +725,22 @@ Now $\frac{P_1+P_2}{P} = \frac{4V^2/R}{V^2/R} = 4$
 
 ---
 
-## Q28 · Wave Optics · NEEDS_REVIEW · PDF page 16
+## Q28 · Wave Optics · OK · PDF page 16
 
 The width of one of the two slits in a Young's double slit experiment is three times the other slit. If the amplitude of the light coming from a slit is proportional to the slit-width, the ratio of minimum to maximum intensity in the interference pattern is x : 4 where x is\_\_\_\_\_.
 
 
-**Answer:** 16 (± 0)
+**Answer:** 1 (± 0)
 
-> ⚠️ The PDF numbers the numerical-value questions 1 to 10 again after the single-choice questions 1 to 20; they are numbered 21 to 30 here. The question asks for the ratio of minimum to maximum intensity as x : 4, which with the intensity ratio of 4 : 1 gives x = 1; the working instead takes I<sub>max</sub>/I<sub>min</sub> = 4 = x/4 and answers x = 16, which is the answer key.
+> ⚠️ The PDF numbers the numerical-value questions 1 to 10 again after the single-choice questions 1 to 20; they are numbered 21 to 30 here. The printed answer 16 comes from treating intensity as proportional to slit width and equating Imax/Imin = 4 to x/4. With amplitudes in the ratio 3 : 1 as stated, Imin : Imax = (3-1)^2 : (3+1)^2 = 1 : 4, so x = 1; the solution has been corrected. (The Hindi version says 'nine times', a translation slip.)
 
 **Solution:**
 
-Slit width is proportional to intensity
+Amplitude is proportional to slit width, so the amplitudes are in the ratio $A_1 : A_2 = 3 : 1$.
 
-$\frac{I_{max}}{I_{min}} = \frac{\left(\sqrt{I_1}+\sqrt{I_2}\right)^2}{\left(\sqrt{I_1}-\sqrt{I_2}\right)^2} = \left[\frac{\sqrt{9I}+\sqrt{I}}{\sqrt{9I}-\sqrt{I}}\right]^2 = \left[\frac{(3+1)\sqrt{I}}{(3-1)\sqrt{I}}\right]^2 = 4 = \frac{x}{4}$
+$\frac{I_{min}}{I_{max}} = \frac{\left(A_1-A_2\right)^2}{\left(A_1+A_2\right)^2} = \left[\frac{3-1}{3+1}\right]^2 = \frac{1}{4} = \frac{x}{4}$
 
-$x = 16$ Ans.
+$x = 1$ Ans.
 
 
 ---

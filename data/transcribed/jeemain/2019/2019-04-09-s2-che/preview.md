@@ -1,6 +1,6 @@
 # 9 Apr 2019 Shift 2 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-09-s2/careerpoint_que_1733380843.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-09-s2/careerpoint_que_1733380843.pdf`
 
 
 ---
@@ -195,7 +195,7 @@ $\therefore$ According to question statement I and III are correct $\therefore$ 
 
 ---
 
-## Q9 · Haloalkanes and Haloarenes · NEEDS_REVIEW · PDF page 14
+## Q9 · Haloalkanes and Haloarenes · OK · PDF page 14
 
 Increasing order of reactivity of the following compounds for $\mathrm{S_N1}$ substitution is :
 
@@ -208,7 +208,7 @@ Increasing order of reactivity of the following compounds for $\mathrm{S_N1}$ su
 
 **Answer:** D
 
-> ⚠️ The printed answer is option 4, quoted as NTA's official answer, but the working gives C > D > B > A, which is option 1: (A) < (B) < (D) < (C). The solution also says 'rate of SN2' in its last line.
+> ⚠️ The benzylic chlorides react fastest, p-methoxybenzyl (C) ahead of benzyl (D). Of the primary chlorides, isobutyl (A) ionises faster than ethyl (B), since its cation is better stabilised and can shift to a tertiary cation, so the order is (B) < (A) < (D) < (C), option 4 (NTA's key). The printed working's boxed C > D > B > A has A and B swapped (corrected in a text line), and its 'SN2' is corrected to SN1.
 
 **Solution:**
 
@@ -216,7 +216,9 @@ Increasing order of reactivity of the following compounds for $\mathrm{S_N1}$ su
 
 Official answer is $\rightarrow$ 4 (for NTA)
 
-Fact $\rightarrow$ stability of carbocation $\propto$ Rate of $\mathrm{S_N^1}$
+Fact $\rightarrow$ stability of carbocation $\propto$ Rate of $\mathrm{S_N1}$
+
+Between the two primary chlorides, (A) ionises faster than (B): its carbocation is better stabilised by the branched alkyl group and ionisation is assisted by a 1,2-hydride shift to the tertiary cation. So C > D > A > B, i.e. (B) $\lt$ (A) $\lt$ (D) $\lt$ (C).
 
 
 ---
@@ -537,9 +539,9 @@ $= 10 - 2 = 8$ kJ.
 
 ---
 
-## Q24 · States of Matter · NEEDS_REVIEW · PDF page 18
+## Q24 · States of Matter · OK · PDF page 18
 
-At a given temperature T, gases Ne, Ar, Xe and Kr are found to deviate from ideal gas behaviour. Their equation of state is given as $P = \dfrac{RT}{V - b}$ at T.
+At a given temperature T, gases Ne, Ar, Xe and Kr are found to deviate from ideal gas behaviour. Their equation of state is given as $P = \dfrac{RT}{V - b}$ at T. Here, b is the van der Waals constant. Which gas will exhibit steepest increase in the plot of Z (compression factor) vs P ?
 
 - **(A)** Kr
 - **(B)** Ar
@@ -548,7 +550,7 @@ At a given temperature T, gases Ne, Ar, Xe and Kr are found to deviate from idea
 
 **Answer:** C
 
-> ⚠️ The question as printed ends 'at T.' and the four gases follow with no question sentence (the source is memory based). The working (Z = 1 + Pb/RT, Z proportional to b, Xe has the largest b) suggests it asked which gas has the highest compressibility factor, but that is not printed.
+> ⚠️ The source omits the question sentence after 'at T.'; restored from the paper as 'Here, b is the van der Waals constant. Which gas will exhibit steepest increase in the plot of Z (compression factor) vs P ?', which the working answers. Z = 1 + Pb/RT, so the slope is b/RT, greatest for Xe (largest atoms, largest b): option 3.
 
 **Solution:**
 
@@ -569,6 +571,8 @@ $\dfrac{PV}{RT} - \dfrac{Pb}{RT} = 1$
 $Z = 1 + \dfrac{Pb}{RT}$
 
 $Z \gt 1,\ Z \propto b$
+
+The slope of Z against P is b/RT, largest for Xe, which has the largest b.
 
 
 ---

@@ -1,6 +1,6 @@
 # 12 Apr 2019 Shift 2 · Maths
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-12-s2/careerpoint_que_1733380881.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-12-s2/careerpoint_que_1733380881.pdf`
 
 
 ---
@@ -837,9 +837,9 @@ $\Rightarrow n = 40$ and $\text{Re}(z) = -10$
 
 ---
 
-## Q26 · Limits and Derivatives · NEEDS_REVIEW · PDF page 37
+## Q26 · Limits and Derivatives · OK · PDF page 37
 
-Let $f(x) = 5 - |x - 2|$ and $g(x) = |x + 1|$, $x \in R$. If $f(x)$ attains minimum value at $\beta$, then $\displaystyle\lim_{x \to -\alpha\beta} \frac{(x - 1)(x^2 - 5x + 6)}{x^2 - 6x + 8}$ is equal to :
+Let $f(x) = 5 - |x - 2|$ and $g(x) = |x + 1|$, $x \in R$. If $f(x)$ attains maximum value at $\alpha$ and $g(x)$ attains minimum value at $\beta$, then $\displaystyle\lim_{x \to -\alpha\beta} \frac{(x - 1)(x^2 - 5x + 6)}{x^2 - 6x + 8}$ is equal to :
 
 - **(A)** $\frac{1}{2}$ ✅
 - **(B)** $-\frac{1}{2}$
@@ -848,7 +848,7 @@ Let $f(x) = 5 - |x - 2|$ and $g(x) = |x + 1|$, $x \in R$. If $f(x)$ attains mini
 
 **Answer:** A
 
-> ⚠️ The question as printed says f(x) attains a minimum at beta and never defines alpha. f(x) = 5 - |x - 2| has no minimum; the solution (and the key, option 1) take alpha = 2 as the point where f attains its maximum and beta = -1 as the point where g attains its minimum, so the limit is as x tends to 2. The question statement appears to be misprinted (it should refer to f's maximum at alpha and g's minimum at beta).
+> ⚠️ Restored the misprinted question: the source reads 'If f(x) attains minimum value at beta' and never defines alpha; it now reads 'If f(x) attains maximum value at alpha and g(x) attains minimum value at beta', as the solution uses. Then alpha = 2, beta = -1, and the limit as x tends to 2 is (1)(-1)/(-2) = 1/2.
 
 **Solution:**
 

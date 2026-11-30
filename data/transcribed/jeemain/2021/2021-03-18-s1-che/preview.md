@@ -1,6 +1,6 @@
 # 18 Mar 2021 Shift 1 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-18-s1/resonance_Chemistry.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-18-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -71,7 +71,7 @@ So orbital is 3s.
 
 ---
 
-## Q3 · Hydrogen · NEEDS_REVIEW · PDF page 2
+## Q3 · Hydrogen · BONUS · PDF page 2
 
 Given below are two Statements: One is labelled as <strong>Assertion A</strong> and the other is labelled as <strong>Reason R</strong>:
 
@@ -81,14 +81,14 @@ Given below are two Statements: One is labelled as <strong>Assertion A</strong> 
 
 In the light of the above statements, choose the most appropriate answer from the options given below:
 
-- **(A)** Both <strong>A</strong> and <strong>R</strong> are true and <strong>R</strong> is the correct explanation of <strong>A</strong>
+- **(A)** Both <strong>A</strong> and <strong>R</strong> are true and <strong>R</strong> is the correct explanation of <strong>A</strong> ✅
 - **(B)** <strong>A</strong> is false but <strong>R</strong> is true ✅
-- **(C)** Both <strong>A</strong> and <strong>R</strong> are true and <strong>R</strong> is NOT the correct explanation of <strong>A</strong>
-- **(D)** <strong>A</strong> is true but <strong>R</strong> is false
+- **(C)** Both <strong>A</strong> and <strong>R</strong> are true and <strong>R</strong> is NOT the correct explanation of <strong>A</strong> ✅
+- **(D)** <strong>A</strong> is true but <strong>R</strong> is false ✅
 
-**Answer:** B
+**Answer:** A, B, C, D
 
-> ⚠️ The source prints "NTA answer is (2), Reso answer is Bonus". NTA's answer (option 2) is used; Resonance considers the question a bonus.
+> ⚠️ Both statements are false: on boiling, Mg(HCO3)2 gives Mg(OH)2, not MgCO3, and the Ksp of Mg(OH)2 (1.8 x 10^-11) is smaller, not greater, than that of MgCO3 (3.5 x 10^-8), as the printed solution itself shows. No option says both are false, so NTA's option 2 cannot be right; all options are accepted.
 
 **Solution:**
 
@@ -361,9 +361,9 @@ NCERT Based.
 
 ---
 
-## Q15 · The Solid State · NEEDS_REVIEW · PDF page 6
+## Q15 · The Solid State · OK · PDF page 6
 
-The number of ionisable hydrogen present in the product obtained from a reaction of phosphorus trichloride and phosphonic acid is
+In a binary compound, atoms of element A form a hcp structure and those of element M occupy 2/3 of the tetrahedral voids of the hcp structure. The formula of the binary compound is :
 
 - **(A)** $\mathrm{M_4A_3}$ ✅
 - **(B)** $\mathrm{MA_3}$
@@ -372,11 +372,13 @@ The number of ionisable hydrogen present in the product obtained from a reaction
 
 **Answer:** A
 
-> ⚠️ The source prints the stem of question 14 again as question 15 (a copy-paste error), while the options and the solution are about a binary compound of M and A with an hcp lattice. The stem as printed does not match its options; the real question is probably: "In a binary compound, atoms of element A form an hcp structure and those of element M occupy 2/3 of the tetrahedral voids of the hcp structure. The formula of the binary compound is".
+> ⚠️ The source repeated the stem of Q14 (ionisable hydrogens) as Q15; the stem was restored from the printed solution, which states the hcp/tetrahedral-void question its options belong to. M : A = (2/3 x 2) : 1 = 4 : 3, so M4A3, option 1; a line of working was added.
 
 **Solution:**
 
 In binary compound atoms of element A form an hcp structure and those of element M occupy 2/3 of the tetrahedral voids of the hcp structure. The formula of binary compound is $\mathrm{M_4A_3}$.
+
+If A = N per hcp lattice, tetrahedral voids = 2N, so M = $\frac{2}{3} \times 2N = \frac{4N}{3}$; M : A = 4 : 3, i.e. $\mathrm{M_4A_3}$.
 
 
 ---

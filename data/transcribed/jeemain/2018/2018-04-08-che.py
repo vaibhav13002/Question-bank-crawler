@@ -66,11 +66,12 @@ q(36, "Solutions",
   p("For 1 molal aqueous solution of the following compounds, which one will show the highest freezing point ?"),
   opts(r"\(\mathrm{[Co(H_2O)_6]Cl_3}\)", r"\(\mathrm{[Co(H_2O)_5Cl]Cl_2.H_2O}\)",
        r"\(\mathrm{[Co(H_2O)_4Cl_2]Cl.2H_2O}\)", r"\(\mathrm{[Co(H_2O)_3Cl_3].3H_2O}\)"),
-  ["A"],
+  ["D"],
   p(r"\(\Delta T_f\) (Freezing point depression) \(\propto\) n (no. of particles)",
-    r"\(\therefore\) If no. of particles \(\downarrow\), freezing point is more"),
-  note="The printed answer is [1], but the printed reasoning (fewer particles give a higher freezing point) points to option (4), [Co(H2O)3Cl3].3H2O, which gives no ions. Option (1) gives the most particles, so the lowest freezing point.",
-  status="NEEDS_REVIEW")
+    r"\(\therefore\) If no. of particles \(\downarrow\), freezing point is more",
+    r"\(\mathrm{[Co(H_2O)_3Cl_3].3H_2O}\) is a non-electrolyte (1 particle), the fewest, so it has the highest freezing point."),
+  key="Verified on review (Career Point key: option 1)",
+  note="The printed key is option 1, but its own reasoning (fewer particles, higher freezing point) points to option 4: [Co(H2O)3Cl3].3H2O gives 1 particle while option 1 gives 4 ions (the lowest freezing point). Answer set to option 4 and a concluding line added to the solution.")
 
 at(27)
 
@@ -206,7 +207,7 @@ q(50, COORD,
     "(III) Only one isomer is produced if the reactant complex ion is a <em>trans</em>-isomer.",
     "(IV) Only one isomers is produced if the reactant complex ion is a <em>cis</em>-isomer."),
   opts("(I) and (II)", "(I) and (III)", "(III) and (IV)", "(II) and (IV)"),
-  ["D"],
+  ["B"],
   p("When <em>cis</em>-isomer reacts -",
     img(50, 33, (180, 665, 665, 1080),
         "The cis-isomer of [Co(NH3)4Br2]+ (two Br next to each other) reacts with Br- to give two products: the facial isomer (three Br on one face of the octahedron) and the meridional isomer (three Br in a plane through the metal)"),
@@ -214,8 +215,8 @@ q(50, COORD,
     img(50, 33, (180, 1125, 665, 1310),
         "The trans-isomer of [Co(NH3)4Br2]+ (Br on opposite positions, top and bottom) reacts with Br- to give only one product, the isomer with Br at top, bottom and one side position"),
     r"\(\therefore\) <em>cis</em> isomer gives two isomer where as <em>trans</em> isomer gives one isomer"),
-  note="The printed answer is [4], statements (II) and (IV), but the printed solution concludes that the cis isomer gives two isomers and the trans isomer gives one, which is statements (I) and (III), option (2).",
-  status="NEEDS_REVIEW")
+  key="Verified on review (Career Point key: option 4)",
+  note="The printed key is option 4, but its own solution shows that the cis isomer gives two products (fac and mer) and the trans isomer only one (mer), which is statements (I) and (III), option 2.")
 
 at(34)
 

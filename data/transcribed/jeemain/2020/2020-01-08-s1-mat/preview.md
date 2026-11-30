@@ -1,6 +1,6 @@
 # 8 Jan 2020 Shift 1 · Maths
 
-25 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-01-08-s1/careerpoint_que_1733310672.pdf`
+25 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-01-08-s1/careerpoint_que_1733310672.pdf`
 
 
 ---
@@ -640,7 +640,7 @@ Let $f(x) = (\sin(\tan^{-1}x) + \sin(\cot^{-1}x))^2 - 1,\ |x| > 1$. If $\frac{dy
 
 **Answer:** B
 
-> ⚠️ The printed answer is option (2), but the source's own closing note says a different constant of integration is needed on each of the two intervals, so that no option is correct. Answer kept as printed; the question may deserve BONUS.
+> ⚠️ Check NTA's final answer key and decide between option (2) and BONUS. The question is flawed: f(x) = 2x/(1 + x²) and dy/dx = −1/(1 + x²) on each of x > 1 and x < −1, but y(√3) fixes the constant only on x > 1, so y(−√3) is not determined (the source's own closing note says no option is correct). Taking one constant for both intervals gives y = −tan⁻¹x + π/2 and 5π/6 (option (2), entered); writing y = ½ sin⁻¹ f(x) + C with one C gives −π/6 (option (3)). If NTA kept (2), leave B; if it dropped the question, mark BONUS.
 
 **Solution:**
 
@@ -769,18 +769,18 @@ $\Rightarrow (f(x))_{\min} = 1 + 2 = 3$ at $x = 0$
 
 ---
 
-## Q19 · Limits and Derivatives · NEEDS_REVIEW · PDF page 33
+## Q19 · Limits and Derivatives · OK · PDF page 33
 
 $\displaystyle\lim_{x \to 0}\left(\frac{3x^2 + 2}{7x^2 + 2}\right)^{1/x^2}$ is equal to -
 
-- **(A)** $\frac{1}{e^2}$
+- **(A)** $\frac{1}{e^2}$ ✅
 - **(B)** $e$
 - **(C)** $e^2$
-- **(D)** $\frac{1}{e}$ ✅
+- **(D)** $\frac{1}{e}$
 
-**Answer:** D
+**Answer:** A
 
-> ⚠️ The printed answer is option (4), $\frac{1}{e}$, but the source's own working gives $e^{-2}$, which is option (1) $\frac{1}{e^2}$ (and the limit is indeed $e^{-2}$). Printed answer and working kept as they are.
+> ⚠️ Career Point prints answer (4), 1/e, but its own working gives e^(−2): the limit is e^lim[(1/x²)(−4x²/(7x² + 2))] = e^(−4/2) = 1/e², option (1).
 
 **Solution:**
 

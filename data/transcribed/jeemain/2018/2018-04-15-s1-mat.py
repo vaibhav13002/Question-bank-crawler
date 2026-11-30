@@ -56,7 +56,7 @@ q(64, "Integrals",
     r"\(\therefore \int f(x)\,dx = -12\log_e|1 - x| - 3x + c\)"))
 
 q(65, "Complex Numbers and Quadratic Equations",
-  p(r"If \(\lambda \in R\) is such that the sum of the cubes of the roots of the equation, \(x^2 + (2 - \lambda)x + (10 - \lambda) = 10\) is minimum, then the magnitude of the difference of the roots of this equation is"),
+  p(r"If \(\lambda \in R\) is such that the sum of the cubes of the roots of the equation, \(x^2 + (2 - \lambda)x + (10 - \lambda) = 0\) is minimum, then the magnitude of the difference of the roots of this equation is"),
   opts(r"20", r"\(2\sqrt{5}\)", r"\(2\sqrt{7}\)", r"\(4\sqrt{2}\)"),
   ["B"],
   p(r"Let, the roots of the equation, \(x^2 + (2 - \lambda)x + (10 - \lambda) = 0\) are \(\alpha\) and \(\beta\).",
@@ -68,8 +68,8 @@ q(65, "Complex Numbers and Quadratic Equations",
     r"\(= (\lambda - 2)(\lambda^2 - \lambda - 26) = f(\lambda)\)",
     r"As \(f(\lambda)\) attains its minimum value at \(\lambda = 4\).",
     r"Therefore, the magnitude of the difference of the roots is \(\left|i\sqrt{20}\right| = 2\sqrt{5}\)"),
-  status="NEEDS_REVIEW",
-  note="The question as printed ends with '= 10' instead of '= 0'. The solution works with the equation x^2 + (2 - λ)x + (10 - λ) = 0 and reaches option (B); with '= 10' as printed there is no minimum, so the printed '= 10' looks like a misprint.")
+  key="Verified on review (Career Point key: option 2)",
+  note="Restored the misprint: the source prints the equation ending '= 10', for which the sum of cubes has no minimum; it now ends '= 0', as the solution uses. Then alpha^3 + beta^3 = (lambda - 2)(lambda^2 - lambda - 26) has its minimum at lambda = 4, where the discriminant lambda^2 - 36 = -20, so |alpha - beta| = 2 sqrt5, option 2.")
 
 q(66, "Relations and Functions",
   p(r"Consider the following two binary relations on the set \(A = \{a, b, c\}\) : \(R_1 = \{(c, a), (b, b), (a, c), (c, c), (b, c), (a, a)\}\) and \(R_2 = \{(a, b), (b, a), (c, c), (c, a), (a, a), (b, b), (a, c)\}\). Then"),
@@ -105,15 +105,15 @@ q(67, "Continuity and Differentiability",
 q(68, "Conic Sections",
   p(r"A circle passes through the points \((2, 3)\) and \((4, 5)\). If its centre lies on the line, \(y - 4x + 3 = 0\), then its radius is equal to"),
   opts(r"\(\sqrt{5}\)", r"1", r"\(\sqrt{2}\)", r"2"),
-  ["C"],
+  ["D"],
   p(r"Equation of the line passing through the points \((2, 3)\) and \((4, 5)\) is",
     r"\(y - 3 = \left(\frac{5 - 3}{4 - 2}\right)(x - 2) \Rightarrow x - y + 1 = 0\) \(\quad\ldots(1)\)",
     r"Equation of the perpendicular line passing through the midpoint \((3, 4)\) is",
     r"\(x + y - 7 = 0\) \(\quad\ldots(2)\)",
-    r"Lines (1) and (2) intersect at the center of the circle. So, the center of the circle is \((3, 4)\)",
-    r"Therefore, the radius is \(\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} = \sqrt{(2 - 3)^2 + (3 - 4)^2} = \sqrt{2}\) units"),
-  status="NEEDS_REVIEW",
-  note="The printed solution takes the midpoint (3, 4) of the chord as the centre, which is wrong (it also ignores the condition that the centre lies on y - 4x + 3 = 0). The centre is the intersection of x + y = 7 and y = 4x - 3, i.e. (2, 5), and the radius is 2 (option D). The key's answer (3) is kept as printed.")
+    r"The centre lies on (2) and on \(y - 4x + 3 = 0\). Solving \(x + y = 7\) and \(y = 4x - 3\): \(5x = 10\), so the centre is \((2, 5)\)",
+    r"Therefore, the radius is \(\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} = \sqrt{(2 - 2)^2 + (3 - 5)^2} = 2\) units"),
+  key="Verified on review (Career Point key: option 3)",
+  note="The printed solution took the midpoint (3, 4) of the chord as the centre and got sqrt2 (the key, option 3). The centre is where the perpendicular bisector x + y = 7 meets y - 4x + 3 = 0, i.e. (2, 5), so the radius is 2, option 4; the last two steps of the solution were corrected.")
 
 at(23)
 
@@ -200,19 +200,20 @@ q(74, "Binomial Theorem",
     r"\(\left[\dfrac{1}{\sqrt{5x^3 + 1} - \sqrt{5x^3 - 1}}\right]^8 + \left[\dfrac{1}{\sqrt{5x^3 + 1} + \sqrt{5x^3 - 1}}\right]^8\)",
     r"and m is the coefficient of \(x^n\) in it, then the ordered pair \((n, m)\) is equal to"),
   opts(r"\((12, (20)^4)\)", r"\((8, 5(10)^4)\)", r"\((24, (10)^8)\)", r"\((12, 8(10)^4)\)"),
-  ["D"],
+  ["A", "B", "C", "D"],
   p(r"After rationalise the polynomial we get",
     r"\(\left[\dfrac{1}{\sqrt{5x^3 + 1} - \sqrt{5x^3 - 1}} \times \dfrac{\sqrt{5x^3 + 1} + \sqrt{5x^3 - 1}}{\sqrt{5x^3 + 1} + \sqrt{5x^3 - 1}}\right]^8 + \left[\dfrac{1}{\sqrt{5x^3 + 1} + \sqrt{5x^3 - 1}} \times \dfrac{\sqrt{5x^3 + 1} - \sqrt{5x^3 - 1}}{\sqrt{5x^3 + 1} - \sqrt{5x^3 - 1}}\right]^8\)",
     r"\(= \left[\dfrac{\sqrt{5x^3 + 1} + \sqrt{5x^3 - 1}}{(5x^3 + 1) - (5x^3 - 1)}\right]^8 + \left[\dfrac{\sqrt{5x^3 + 1} - \sqrt{5x^3 - 1}}{(5x^3 + 1) - (5x^3 - 1)}\right]^8\)",
     r"\(= \dfrac{1}{2^8}\left[\left(\sqrt{5x^3 + 1} + \sqrt{5x^3 - 1}\right)^8 + \left(\sqrt{5x^3 + 1} - \sqrt{5x^3 - 1}\right)^8\right]\)",
-    r"\(= \dfrac{1}{2^8}\left[{}^8C_0\left(\sqrt{5x^3 + 1}\right)^8 + {}^8C_2\left(\sqrt{5x^3 + 1}\right)^6\left(\sqrt{5x^3 - 1}\right)^2 + {}^8C_4\left(\sqrt{5x^3 + 1}\right)^4\left(\sqrt{5x^3 - 1}\right)^4 + {}^8C_6\left(\sqrt{5x^3 + 1}\right)^2\left(\sqrt{5x^3 - 1}\right)^6 + {}^8C_8\left(\sqrt{5x^3 - 1}\right)^8\right]\)",
-    r"\(= \dfrac{1}{2^8}\left[{}^8C_0(5x^3 + 1)^4 + {}^8C_2(5x^3 + 1)^3(5x^3 - 1) + {}^8C_4(5x^3 + 1)^2(5x^3 - 1)^2 + {}^8C_6(5x^3 + 1)(5x^3 - 1)^3 + {}^8C_8(5x^3 - 1)^4\right]\)",
+    r"\(= \dfrac{2}{2^8}\left[{}^8C_0\left(\sqrt{5x^3 + 1}\right)^8 + {}^8C_2\left(\sqrt{5x^3 + 1}\right)^6\left(\sqrt{5x^3 - 1}\right)^2 + {}^8C_4\left(\sqrt{5x^3 + 1}\right)^4\left(\sqrt{5x^3 - 1}\right)^4 + {}^8C_6\left(\sqrt{5x^3 + 1}\right)^2\left(\sqrt{5x^3 - 1}\right)^6 + {}^8C_8\left(\sqrt{5x^3 - 1}\right)^8\right]\)",
+    r"\(= \dfrac{2}{2^8}\left[{}^8C_0(5x^3 + 1)^4 + {}^8C_2(5x^3 + 1)^3(5x^3 - 1) + {}^8C_4(5x^3 + 1)^2(5x^3 - 1)^2 + {}^8C_6(5x^3 + 1)(5x^3 - 1)^3 + {}^8C_8(5x^3 - 1)^4\right]\)",
     r"So, the degree of polynomial is 12,",
-    r"Now, coefficient of \(x^{12} = \left[{}^8C_0 5^4 + {}^8C_2 5^4 + {}^8C_4 5^4 + {}^8C_6 5^4 + {}^8C_8 5^4\right]\)",
-    r"\(= 5^4 \times \frac{2^8}{2} = 5^4 \times 2^4 \times \frac{2^2}{2}\)",
-    r"\(= 10^4 \times 2^3 = 8(10)^4\)"),
-  status="NEEDS_REVIEW",
-  note="Doubtful answer. The printed working drops the factor 1/2^8 when taking the coefficient of x^12 (and the last two steps do not follow from each other). With the factor, the coefficient is 5^4 = 625, so (12, 625), which is not among the options. The key's option (D) is kept as printed.")
+    r"Now, coefficient of \(x^{12} = \dfrac{2}{2^8}\left[{}^8C_0 5^4 + {}^8C_2 5^4 + {}^8C_4 5^4 + {}^8C_6 5^4 + {}^8C_8 5^4\right]\)",
+    r"\(= \dfrac{2}{2^8} \times 5^4 \times 2^7 = 5^4 = 625\)",
+    r"So \((n, m) = (12, 625)\), which is not among the options."),
+  status="BONUS",
+  key="Bonus on review (Career Point key: option 4)",
+  note="Rationalising gives ((a + b)^8 + (a - b)^8)/2^8 with a = sqrt(5x^3 + 1), b = sqrt(5x^3 - 1), a polynomial of degree 12 whose x^12 coefficient is 2 x 2^7 x 5^4 / 2^8 = 625, so (n, m) = (12, 625), which is not an option. The printed working reached 8(10)^4 by dropping the factors 2 and 1/2^8; the solution was corrected.")
 
 q(75, "Determinants",
   p(r"Let S be the set of all real values of k for which the system of linear equations",
@@ -285,7 +286,7 @@ q(78, "Application of Derivatives",
     r"\(= \pi \cdot 2\sqrt{2}\,\sqrt{4^2 + 8} = 8\sqrt{3}\,\pi\ \text{cm}^2\)"))
 
 q(79, "Trigonometric Functions",
-  p(r"If \(\tan A\) and \(\tan B\) are the roots of the quadratic equation, \(3x^2 - 10x - 25 = 10\) then the value of \(3\sin^2(A + B) - 10\sin(A + B)\cdot\cos(A + B) - 25\cos^2(A + B)\) is"),
+  p(r"If \(\tan A\) and \(\tan B\) are the roots of the quadratic equation, \(3x^2 - 10x - 25 = 0\) then the value of \(3\sin^2(A + B) - 10\sin(A + B)\cdot\cos(A + B) - 25\cos^2(A + B)\) is"),
   opts(r"25", r"\(-25\)", r"\(-10\)", r"10"),
   ["B"],
   p(r"As \(\tan A\) and \(\tan B\) are the roots of \(3x^2 - 10x - 25 = 0\),",
@@ -296,8 +297,8 @@ q(79, "Trigonometric Functions",
     r"\(= \cos^2(A + B)\left[3\tan^2(A + B) - 10\tan(A + B) - 25\right]\)",
     r"\(= \frac{75 - 700 - 4900}{196} \times \frac{196}{221} = -\frac{5525}{196} \times \frac{196}{221}\)",
     r"\(= -25\)"),
-  status="NEEDS_REVIEW",
-  note="The question as printed ends with '= 10' instead of '= 0'. The solution uses 3x^2 - 10x - 25 = 0 and gets -25 (option B); with '= 10' as printed the value would not match any option, so the printed '= 10' looks like a misprint.")
+  key="Verified on review (Career Point key: option 2)",
+  note="Restored the misprint: the source prints the equation as 3x^2 - 10x - 25 = 10; it now reads = 0, as the solution uses (with = 10 the value is not an option). Then tan(A + B) = 5/14, cos^2(A + B) = 196/221 and the expression equals -25, option 2.")
 
 at(26)
 

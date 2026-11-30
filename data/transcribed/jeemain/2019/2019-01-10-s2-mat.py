@@ -302,14 +302,14 @@ q(22, "Differential Equations",
   note="The printed working writes the right-hand integral as dy/x; it should be dx/x. This does not change the answer.")
 
 q(23, "Continuity and Differentiability",
-  p(r"Let \(f : (-1, 1) \to R\) be a function defined by \(f(x) = \max\left\{|x|, -\sqrt{1 - x^2}\right\}\). If K be the set of all points at which f is not differentiable, then K has exactly -"),
+  p(r"Let \(f : (-1, 1) \to R\) be a function defined by \(f(x) = \max\left\{-|x|, -\sqrt{1 - x^2}\right\}\). If K be the set of all points at which f is not differentiable, then K has exactly -"),
   opts(r"one element", r"three elements", r"five elements", r"two elements"),
   ["B"],
   p(r"\(x \in (-1, 1)\)",
     img(23, 38, (180, 1105, 520, 1310), "graph of the curves y equals minus the square root of 1 minus x squared (a lower semicircular arc through (-1, 0), (0, -1) and (1, 0)) and y equals minus the modulus of x (two lines meeting at the origin), with the upper envelope of the two hatched along the lines from the origin and along the arc near x equals minus 1 and x equals 1"),
     r"three points"),
-  status="NEEDS_REVIEW",
-  note="The question as printed takes the maximum of |x| and -sqrt(1 - x^2). Since |x| is never below -sqrt(1 - x^2), that maximum is |x|, which is not differentiable only at 0 (one element). The solution instead graphs y = -|x| with y = -sqrt(1 - x^2) and finds three points (0 and the two points where the line meets the arc), giving the printed answer [2]. The question text and its solution disagree.")
+  key="Verified on review (printed key: option 2)",
+  note="The source prints max{-|x|, -sqrt(1 - x^2)}; the minus before |x| had been lost in typing and is restored. f = -|x| for |x| ≤ 1/√2 and -sqrt(1 - x^2) beyond, with corners at x = 0 and x = ±1/√2 (slopes -1 and +1 meet there), so K has three elements, option 2.")
 
 at(39)
 

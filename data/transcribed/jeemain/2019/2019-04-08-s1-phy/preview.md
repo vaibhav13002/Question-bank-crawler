@@ -408,7 +408,7 @@ An upright object is placed at a distance of 40 cm in front of a convergent lens
 
 **Answer:** D
 
-> ⚠️ Career Point's solution says the NTA option is [4] but its own option is 'bonus'. The question prints the focal length of the lens as 2 cm, while the figure in the solution shows 20 cm.
+> ⚠️ Decide between option 4 (NTA) and bonus (Career Point). As printed (lens f = 2 cm) no option fits; the figure shows f = 20 cm, a clear misprint. With f = 20 cm the lens images the object 40 cm beyond it, 20 cm in front of the mirror (its centre of curvature), where the mirror forms a same-size image 20 cm from it: option 4 if that is taken as the final image. Light then passes back through the lens and the true final image is at the object itself (40 cm from the lens, same size), which no option states. Best answer: option 4 with the lens focal length restored to 20 cm, or bonus.
 
 **Solution:**
 
@@ -579,18 +579,18 @@ $N = 5000$
 
 ---
 
-## Q27 · Kinetic Theory · NEEDS_REVIEW · PDF page 9
+## Q27 · Kinetic Theory · BONUS · PDF page 9
 
 If $10^{22}$ gas molecules each of mass $10^{-26}$ kg collide with a surface (perpendicular to it) elastically per second over an area 1 m$^2$ with a speed $10^4$ m/s, the pressure exerted by the gas molecules will be of the order of -
 
-- **(A)** $10^8\ \text{N/m}^2$
-- **(B)** $10^4\ \text{N/m}^2$
-- **(C)** $10^{16}\ \text{N/m}^2$
+- **(A)** $10^8\ \text{N/m}^2$ ✅
+- **(B)** $10^4\ \text{N/m}^2$ ✅
+- **(C)** $10^{16}\ \text{N/m}^2$ ✅
 - **(D)** $10^3\ \text{N/m}^2$ ✅
 
-**Answer:** D
+**Answer:** A, B, C, D
 
-> ⚠️ Career Point's solution gives P = 2 N/m², which matches none of the options, and says 'NTA answer is [4]; Career Point option [Bonus]'.
+> ⚠️ P = 2mvN/A = 2 × 10^-26 × 10^4 × 10^22 / 1 = 2 N/m^2, of the order of 1 N/m^2, which matches no option (NTA's 10^3 N/m^2 is off by three orders); all options accepted.
 
 **Solution:**
 

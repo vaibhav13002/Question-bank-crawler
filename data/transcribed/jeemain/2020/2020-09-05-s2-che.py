@@ -80,10 +80,11 @@ q(7, "Chemistry in Everyday Life",
 q(8, "Thermodynamics",
   p(r"Lattice enthalpy and enthalpy of solution of NaCl are 788 kJ \(\mathrm{mol^{-1}}\) and 4 kJ \(\mathrm{mol^{-1}}\), respectively. The hydration enthalpy of NaCl is :"),
   opts(r"\(-784\) kJ \(\mathrm{mol^{-1}}\)", r"\(-780\) kJ \(\mathrm{mol^{-1}}\)", r"780 kJ \(\mathrm{mol^{-1}}\)", r"784 kJ \(\mathrm{mol^{-1}}\)"),
-  ["D"],
-  p("Incorrect terminology is used in the question."),
-  status="NEEDS_REVIEW",
-  note="The source gives option 4 (784 kJ/mol) and says only that incorrect terminology is used in the question. With the usual sign convention the hydration enthalpy is 4 - 788 = -784 kJ/mol (option 1), so the key is doubtful.")
+  ["A"],
+  p("Incorrect terminology is used in the question.",
+    r"\(\Delta_{sol}H = \Delta_{lattice}H + \Delta_{hyd}H \Rightarrow \Delta_{hyd}H = 4 - 788 = -784\) kJ \(\mathrm{mol^{-1}}\)"),
+  key="Verified on review (printed key: option 4)",
+  note="Dissolution = breaking the lattice (+788) followed by hydration, so the hydration enthalpy is 4 - 788 = -784 kJ/mol, option (1); hydration is always exothermic, so +784 (the printed key) cannot be right. A line with this working is added to the solution.")
 
 q(9, "Classification of Elements and Periodicity in Properties",
   p(r"The correct order of the ionic radii of \(\mathrm{O^{2-}}\), \(\mathrm{N^{3-}}\), \(\mathrm{F^-}\), \(\mathrm{Mg^{2+}}\), \(\mathrm{Na^+}\) and \(\mathrm{Al^{3+}}\) is :"),
@@ -154,7 +155,7 @@ q(15, "Organic Chemistry: Some Basic Principles and Techniques",
     "(1) The presence of a restricted rotation (double bond or a ring structure).",
     "(2) Two different groups should be attached to any two carbon atoms of restricted rotation."),
   status="NEEDS_REVIEW",
-  note="The source gives option 1 but adds \"{Answer should be 1 and 3 both}\" next to its answer.")
+  note="Checked on review: two options qualify, so a single key cannot be settled. (1) shows E/Z isomerism about the exocyclic C=CHCl because the two ring sides differ (one leads to C-CH3). (3) has no E/Z isomer about the double bond for trans-3,5-dimethyl, but it does show ring cis/trans isomerism (CH3 and H on C3 and C5), which the printed solution's own criterion counts; (2) and (4) show none. Human: check the final NTA key for 5 Sep 2020 Shift 2 Q15; set ['A', 'C'] if both were accepted, otherwise ['A'].")
 
 q(16, "Amines",
   p("The final major product of the following reaction is :",
@@ -210,11 +211,10 @@ q(21, "Redox Reactions",
   {"value": 50, "tolerance": 0},
   p(r"milliequivalent of \(\mathrm{K_2Cr_2O_7}\) = milliequivalent of \(\mathrm{FeC_2O_4}\)",
     r"\(V_{ml} \times 0.02 \times 6 = \frac{0.288}{144} \times 3 \times 1000\)",
-    r"\(V_{ml} \times 0.02 \times 6 = 2 \times 6\)",
-    r"\(V_{ml} = 100\) ml"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 100)",
-  note="The source prints 100 as its answer and adds \"{NTA answer is 50}\". Its working has an arithmetic slip: 0.288/144 x 3 x 1000 = 6, not 2 x 6 = 12, which would give 50 mL.")
+    r"\(V_{ml} \times 0.02 \times 6 = 6\)",
+    r"\(V_{ml} = 50\) ml"),
+  key="Verified on review (NTA key: 50, Resonance: 100)",
+  note="FeC2O4 (144 g/mol) has n-factor 3, so 0.288 g is 0.002 x 3 x 1000 = 6 meq, and V x 0.02 x 6 = 6 gives 50 mL. Resonance's working slipped to 2 x 6 = 12 (giving 100); that line and the result are corrected to 6 and 50 mL.")
 
 at(12)
 

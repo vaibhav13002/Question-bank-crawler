@@ -1,22 +1,22 @@
 # 10 Apr 2019 Shift 1 · Physics
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-10-s1/careerpoint_que_1733380852.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-10-s1/careerpoint_que_1733380852.pdf`
 
 
 ---
 
-## Q1 · Kinetic Theory · NEEDS_REVIEW · PDF page 1
+## Q1 · Kinetic Theory · OK · PDF page 1
 
 A $25 \times 10^{-3}\ \text{m}^3$ volume cylinder is filled with 1 mol of $\mathrm{O_2}$ gas at room temperature (300 K). The molecular diameter of $\mathrm{O_2}$, and its root mean square speed, are found to be 0.3 nm and 200 m/s, respectively. What is the average collision rate (per second) for an $\mathrm{O_2}$ molecule ?
 
-- **(A)** $\sim 10^{12}$ ✅
-- **(B)** $\sim 10^{10}$
+- **(A)** $\sim 10^{12}$
+- **(B)** $\sim 10^{10}$ ✅
 - **(C)** $\sim 10^{13}$
 - **(D)** $\sim 10^{11}$
 
-**Answer:** A
+**Answer:** B
 
-> ⚠️ The working gives a collision rate of about 0.2 x 10^10 per second, closest to option (2), but the printed answer is option (1), 10^12 per second, which the solution says is NTA's answer. NTA's answer is recorded here.
+> ⚠️ n = N\_A/V = 2.4 × 10^25 m^-3, mean free path 1/(√2 π d^2 n) ≈ 1.0 × 10^-7 m and mean speed ≈ 184 m/s, so the collision rate is about 2 × 10^9 per second, nearest option 2 (~10^10); NTA's 10^12 (option 1) is far off. The working's mean-free-path line, which dropped N\_A, is corrected.
 
 **Solution:**
 
@@ -28,11 +28,13 @@ $v_{av} = \sqrt{\frac{8}{3\pi}} \times 200$
 
 $\lambda = \frac{RT}{\sqrt{2}\pi d^2 NP}$ $\because P = \frac{RT}{V}$
 
-$\lambda = \frac{V}{\sqrt{2}\pi d^2} = \frac{25 \times 10^{-3}}{1.4 \times \pi \times 9 \times 10^{-20}}$
+$\lambda = \frac{V}{\sqrt{2}\pi d^2 N_A} = \frac{25 \times 10^{-3}}{1.4 \times \pi \times 9 \times 10^{-20} \times 6 \times 10^{23}} \approx 1 \times 10^{-7}$ m
 
 put values frequency $\simeq 0.2 \times 10^{10}$/sec
 
 Answer by NTA is given as $10^{12}$ per sec.
+
+The rate is about $2 \times 10^{9}$ per second, so of the options it is $\sim 10^{10}$.
 
 
 ---

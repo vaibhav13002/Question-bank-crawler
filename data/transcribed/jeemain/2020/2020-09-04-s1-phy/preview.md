@@ -1,6 +1,6 @@
 # 4 Sep 2020 Shift 1 · Physics
 
-25 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-04-s1/resonance_Physics-v2.pdf`
+25 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-04-s1/resonance_Physics-v2.pdf`
 
 
 ---
@@ -594,7 +594,7 @@ In a compound microscope, the magnified virtual image is formed at a distance of
 
 **Answer:** 5 (± 0)
 
-> ⚠️ The source prints 'NTA answer is 5 and Reso answer is 6.25'. The working gives 6.25 cm, and adds that the question does not say the answer should be an integer, so 6.25 is the better answer.
+> ⚠️ Checked on review: the answer depends on the approximation used, so it cannot be settled from the paper. M = (L/f0)(1 + D/fe) with the image at 25 cm gives 6.25 (Resonance); M = (L/f0)(D/fe) (normal-adjustment formula) gives 5 (NTA); exact lens equations with tube length 20 cm = v0 + ue give fe = 475/106 = 4.48. Human: check the final NTA key for 4 Sep 2020 Shift 1 Q22 (whether 6.25 was also accepted) and set the value or a range to match.
 
 **Solution:**
 
@@ -637,14 +637,14 @@ Percentage loss in kinetic energy $\%\ \text{loss} = \frac{\frac{MR^2\omega^2}{4
 
 ---
 
-## Q24 · Kinetic Theory · NEEDS_REVIEW · PDF page 16
+## Q24 · Kinetic Theory · OK · PDF page 16
 
 A closed vessel contains 0.1 mole of a monoatomic ideal gas at 200 K. If 0.05 mole of the same gas at 400 K is added to it, the final equilibrium temperature (in K) of the gas in the vessel will be close to\_\_\_\_\_\_\_
 
 
-**Answer:** 266 (± 0)
+**Answer:** 266.67 (± 0.67)
 
-> ⚠️ The source prints 'NTA answer is 266 and Reso answer is 266.67 ≈ 267'. The working gives 266.67 and adds that the question does not say the answer should be an integer, so 266.67 is the better answer.
+> ⚠️ Energy conservation gives T = (0.1 x 200 + 0.05 x 400)/0.15 = 800/3 = 266.67 K. The two keys differ only in rounding, so the value is 266.67 with tolerance 0.67, accepting 266 and 267.
 
 **Solution:**
 
@@ -655,14 +655,14 @@ $T = \frac{20 + 20}{0.15} = \frac{800}{3} = 266.67$
 
 ---
 
-## Q25 · Atoms · NEEDS_REVIEW · PDF page 16
+## Q25 · Atoms · OK · PDF page 16
 
-In the line spectra of hydrogen atom, difference between the largest and the shortest wavelengths of the Lyman series is 305 &Aring;. The corresponding difference for the Paschan series in &Aring; is :\_\_\_\_\_\_\_\_
+In the line spectra of hydrogen atom, difference between the largest and the shortest wavelengths of the Lyman series is 304 &Aring;. The corresponding difference for the Paschan series in &Aring; is :\_\_\_\_\_\_\_\_
 
 
-**Answer:** 10553 (± 0)
+**Answer:** 10553.14 (± 0.5)
 
-> ⚠️ The source prints 'NTA answer is 10553 and Reso answer is 10553.14'. The working gives 10553.14 and adds that the question does not say the answer should be an integer, so 10553.14 is the better answer. The working uses 304 Å where the question says 305 Å.
+> ⚠️ The question printed 305 Å, but the working and both keys use 304 Å (10553 follows only from 304), so the text is restored to 304 Å. Lyman difference = 1/(3R) = 304 Å and Paschen difference = 81/(7R), giving 304 x 243/7 = 10553.14 Å; tolerance 0.5 accepts 10553.
 
 **Solution:**
 

@@ -1,6 +1,6 @@
 # 2 Sep 2020 Shift 1 · Chemistry
 
-25 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-02-s1/resonance_Chemistry-v1.pdf`
+25 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-02-s1/resonance_Chemistry-v1.pdf`
 
 
 ---
@@ -139,7 +139,7 @@ On heating compound (A) gives a gas (B) which is a constituent of air. This gas 
 
 ---
 
-## Q7 · Haloalkanes and Haloarenes · NEEDS_REVIEW · PDF page 4
+## Q7 · Haloalkanes and Haloarenes · OK · PDF page 4
 
 Which of the following compounds will show retention in configuration on nucleophile substitution by $\mathrm{OH^-}$ ion ?
 
@@ -150,11 +150,15 @@ Which of the following compounds will show retention in configuration on nucleop
 
 **Answer:** A
 
-> ⚠️ The printed solution is only a scheme showing SN1 with rearrangement to a tertiary carbocation and the alcohol; it does not explain retention of configuration, and the question asks which compound shows retention. The printed answer is option (1).
+> ⚠️ Option (1), a primary bromide, is substituted by OH⁻ at the CH2 carbon (SN2); the bond to the stereocentre is never broken, so its configuration is retained. (2) is achiral, (3) inverts (SN2) and (4), a benzylic bromide, racemises (SN1). The printed solution (an SN1 scheme with rearrangement to a tertiary alcohol, which would destroy the stereocentre) was wrong and is replaced by this explanation.
 
 **Solution:**
 
-<img src="images/jeemain-2020-09-02-s1-che-q7/5.png" alt="CH3-CH(C2H5)-CH2-Br undergoes SN1 to give CH3-CH(C2H5)-CH3 as the cation (drawn without the charge), which by rearrangement gives the tertiary carbocation CH3-C+(C2H5)-CH3, which gives the alcohol CH3-C(OH)(C2H5)-CH3">
+Option (1): $\mathrm{CH_3CH(C_2H_5)CH_2Br}$ is a primary halide, so $\mathrm{OH^-}$ attacks the $\mathrm{CH_2}$ carbon (S<sub>N</sub>2).
+
+The C-Br bond that breaks is not at the chiral carbon, so no bond to the stereocentre is broken and its configuration is retained.
+
+In (2) the carbon is not chiral, in (3) S<sub>N</sub>2 at the chiral carbon gives inversion, and in (4) the benzylic carbocation (S<sub>N</sub>1) gives racemisation.
 
 
 ---
@@ -449,16 +453,16 @@ Consider the following reactions :
 
 ---
 
-## Q21 · Surface Chemistry · NEEDS_REVIEW · PDF page 9
+## Q21 · Surface Chemistry · OK · PDF page 9
 
 The mass of gas adsorbed, x, per unit mass of adsorbate, m, was measured at various pressures, p. A graph between $\log \dfrac{x}{m}$ and $\log p$ gives a straight line with slope equal to 2 and the intercept equal to 0.4771. The value of $\dfrac{x}{m}$ at a pressure of 4 atm is :
 
 (Given log 3 = 0.4771)
 
 
-**Answer:** 6 (± 0)
+**Answer:** 48 (± 0)
 
-> ⚠️ Resonance prints its own answer 48 (from its solution, 3 x 4^2) and adds "NTA answer is given 6". NTA's answer, 6, is used as the key; the solution printed here works out to 48.
+> ⚠️ With log(x/m) = log k + (1/n) log p, slope 2 gives 1/n = 2 and intercept 0.4771 gives k = 3, so x/m = 3 × 4² = 48 at 4 atm, as in Resonance's working; NTA's quoted 6 (3 × 4^(1/2)) uses the slope upside down.
 
 **Solution:**
 

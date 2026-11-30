@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2020-09-03-s1-phy-q1": "Options (1) and (4) are printed identically (no minus sign in either), but the solution gives the field along \\(-\\hat{k}\\) and the key is (4), so the minus sign has probably been lost from option (4). Kept as printed. The options also print the unit as kV/m while the working gives 9 V/m.",
+  "jeemain-2020-09-03-s1-phy-q1": "Options (1) and (4) are printed identically; the minus sign of option (4) was lost and is restored (E = −9 sin[200π(y + ct)] k̂ V/m), as the key (4) and the working show. B is along î and the wave moves along −ĵ, so E is along −k̂ with E0 = cB0 = 9 V/m. The options print the unit as kV/m; corrected to V/m.",
   "jeemain-2020-09-03-s1-phy-q7": "The printed solution stops after the least count; the readings are not given.",
   "jeemain-2020-09-03-s1-phy-q22": "The solution ends with \"9 rev/sec\"; the question asks for rpm and the answer 9 is in rpm."
  },

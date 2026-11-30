@@ -41,7 +41,8 @@ q(3, "Electromagnetic Induction",
     r"\(\frac{i_0}{i} \approx 1\)",
     "Then most appropriate option is 1.06"),
   status="NEEDS_REVIEW",
-  note="With the data as printed (L = 10 mH, R = 5 ohm, t = 40 s) the exponent is -20000 and the ratio is 1, as the source's own working says, yet the source picks 1.06 (the hint e^2 = 7.389 suggests the intended data differ). Answer B is kept as printed.")
+  key="Printed key: option 2 (1.06)",
+  note="Please decide by hand against NTA's final key. As printed (L = 10 mH, R = 5 ohm, t = 40 s) Rt/L = 20000 and the ratio is exactly 1, which is no option; 1.06 is merely the nearest option, as the source argues. The hint e^2 = 7.389 suggests intended data with Rt/L = 2 (e.g. t = 4 ms), giving 1/(1 - e^-2) = 1.156, option 1 (1.15). If NTA's key is 1.06 keep B; if it is 1.15, restore the intended data and set A; if NTA dropped it, mark BONUS.")
 
 q(4, "Wave Optics",
   p(r"In a Young's double slit experiment, the separation between the slits is 0.15 mm. In the experiment, a source of light of wavelength 589 nm is used and the interference pattern is observed on a screen kept 1.5 m away. The separation between the successive bright fringes on the screen is -"),

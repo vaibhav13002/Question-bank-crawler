@@ -149,9 +149,10 @@ q(11, COORD,
        r"the spin-only magnetic moment of \(\mathrm{[Ni(NH_3)_4(H_2O)_2]^{2+}}\) is 2.83 BM.",
        r"the spin-only magnetic moments of \(\mathrm{[Fe(H_2O)_6]^{2+}}\) and \(\mathrm{[Cr(H_2O)_6]^{2+}}\) are nearly similar."),
   ["B"],
-  p(r"Because option-4 is incorrect because the hybridisation of \(\mathrm{[Fe(H_2O)_6]^{2+}}\) is \(\mathrm{sp^3d^2}\) whereas the hybridisation of \(\mathrm{[Cr(H_2O)_6]^{2+}}\) is \(\mathrm{d^2sp^3}\)"),
-  status="NEEDS_REVIEW",
-  note="The key is option 2 (ruby has Cr3+ in corundum, not beryl, so (2) is the incorrect statement), but the printed solution says option 4 is incorrect, which contradicts the key.")
+  p(r"Ruby is aluminium oxide (corundum, \(\mathrm{Al_2O_3}\)) in which some \(\mathrm{Al^{3+}}\) ions in octahedral sites are replaced by \(\mathrm{Cr^{3+}}\) ions; \(\mathrm{Cr^{3+}}\) in beryl is emerald. So statement (2) is incorrect.",
+    r"Statement (4) is correct: \(\mathrm{Fe^{2+}}\) (\(d^6\)) and \(\mathrm{Cr^{2+}}\) (\(d^4\)) are both high spin with water, each with 4 unpaired electrons (about 4.90 BM)."),
+  key="Verified on review (Career Point key: option 2)",
+  note="The printed solution claimed option 4 is incorrect, contradicting its own key. Ruby is Cr3+ in corundum (Al2O3), not beryl, so (2) is the incorrect statement, while both aqua ions in (4) have 4 unpaired electrons; the solution was replaced with this reasoning.")
 
 q(12, PB,
   p(r"The number of pentagons in \(\mathrm{C_{60}}\) and trigons (triangles) in white phosphorus, respectively, are :"),

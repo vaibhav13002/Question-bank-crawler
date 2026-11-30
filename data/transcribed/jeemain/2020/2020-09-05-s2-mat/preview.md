@@ -1,6 +1,6 @@
 # 5 Sep 2020 Shift 2 · Maths
 
-25 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-05-s2/resonance_Mathematics.pdf`
+25 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-05-s2/resonance_Mathematics.pdf`
 
 
 ---
@@ -649,23 +649,19 @@ $\therefore \frac{a}{b} = \frac{1}{2} = 0.5$
 
 ---
 
-## Q25 · Binomial Theorem · NEEDS_REVIEW · PDF page 14
+## Q25 · Binomial Theorem · OK · PDF page 14
 
 The coefficient of $x^4$ in the expansion of $(1 + x + x^2 + x^3)^6$ in powers of x, is .....
 
 
-**Answer:** 49 (± 0)
+**Answer:** 120 (± 0)
 
-> ⚠️ The printed answer 49 looks wrong: the coefficient of x^4 in (1 + x + x^2 + x^3)^6 is 120 (= C(9,4) - 6 from (1 - x^4)^6 (1 - x)^(-6)). The printed solution is a copy of the working for Q19 and does not solve this question.
+> ⚠️ The printed answer 49 and its working belong to another question (a log sum equal to 460). The coefficient of x^4 in (1 - x^4)^6 (1 - x)^-6 is C(9,5) - 6 = 120 (also checked by direct count), so the answer is 120 and the solution is replaced with this working.
 
 **Solution:**
 
-Given $\log_{7^{1/2}}x + \log_{7^{1/3}}x + \log_{7^{1/4}}x + \ldots$ 20 times $= 460$
+$(1 + x + x^2 + x^3)^6 = \left(\frac{1 - x^4}{1 - x}\right)^6 = (1 - x^4)^6(1 - x)^{-6}$
 
-$\Rightarrow (2 + 3 + 4 + \ldots + 21)\log_7 x = 460$
+Coefficient of $x^4$ = (coefficient of $x^4$ in $(1 - x)^{-6}$) $- 6 \times$ (coefficient of $x^0$ in $(1 - x)^{-6}$)
 
-$\Rightarrow \frac{20}{2}(2 + 21)\log_7 x = 460$
-
-$\Rightarrow \log_7 x = 2$
-
-$\Rightarrow x = 49$
+$= {}^{9}C_{5} - 6 = 126 - 6 = 120$

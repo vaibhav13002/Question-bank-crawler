@@ -356,11 +356,11 @@ q(29, "Nuclei",
   note=NUM)
 
 q(30, "Work, Energy and Power",
-  p(r"A force of \(F = (5y + 20)\ \hat{j}\) N acts on a particle. The work done by this force when the particle is moved from y = 10 m to y = 10 m is _______"),
+  p(r"A force of \(F = (5y + 20)\ \hat{j}\) N acts on a particle. The work done by this force when the particle is moved from y = 0 m to y = 10 m is _______"),
   [], {"value": 450, "tolerance": 0},
   p(r"\(W = \int F\,dy\)",
     r"\(W = \int_0^{10}(5y + 20)\,dy = \left[\frac{5y^2}{2} + 20y\right]_0^{10} \Rightarrow \frac{5 \times 100}{2} + 200 = 450\) J"),
-  status="NEEDS_REVIEW",
-  note=NUM + " The question prints the limits as 'from y = 10 m to y = 10 m', which would give zero work; the working integrates from y = 0 to y = 10 m and gives 450 J. The limits look like a misprint (probably y = 0 to y = 10 m); the key 450 is kept.")
+  key="Verified on review (printed key: 450)",
+  note=NUM + " The source prints the limits as 'from y = 10 m to y = 10 m'; they were restored to 'from y = 0 m to y = 10 m', the limits of the printed working and key. W = [5y^2/2 + 20y] from 0 to 10 = 250 + 200 = 450 J.")
 
 paper.save()

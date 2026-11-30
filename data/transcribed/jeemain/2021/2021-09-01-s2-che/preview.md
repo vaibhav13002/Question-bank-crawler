@@ -1,6 +1,6 @@
 # 1 Sep 2021 Shift 2 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-09-01-s2/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-09-01-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -573,20 +573,22 @@ Concentration of the copper sulphate solution $= \frac{\text{mole}}{\text{volume
 
 ---
 
-## Q27 · Thermodynamics · NEEDS_REVIEW · PDF page 9
+## Q27 · Thermodynamics · OK · PDF page 9
 
 For the reaction $\mathrm{2NO_2(g) \rightleftharpoons N_2O_4(g)}$, when $\Delta S = -176.0\ \mathrm{J\,K^{-1}}$ and $\Delta H = -57.8\ \mathrm{kJ\,mol^{-1}}$, the magnitude of $\Delta G$ at 298 K for the reaction is \_\_\_\_\_\_\_\_\_\_ $\mathrm{kJ\,mol^{-1}}$. (Nearest integer)
 
 
 **Answer:** 5 (± 0)
 
-> ⚠️ The source's working uses values that are not in the question (-158.73, -58.1) and ends at 141.4 kJ, which does not match its printed answer 5. With the question's data, ΔG = -57.8 + 298 × 176/1000 = -5.35 kJ/mol, magnitude 5, so the printed answer is kept.
+> ⚠️ The printed working uses numbers not in the question (-158.73, -58.1) and ends at 141.4 kJ. With the given data, ΔG = -57.8 + 298 x 0.176 = -5.35 kJ/mol, magnitude 5, the printed key; the working has been corrected.
 
 **Solution:**
 
 $\Delta G = \Delta H - T\Delta S$
 
-$= -158.73 - \frac{298(-58.1)}{1000} = -158.73 + 17.31 = 141.4\ \mathrm{kJ}$
+$= -57.8 - \frac{298 \times (-176.0)}{1000} = -57.8 + 52.45 = -5.35\ \mathrm{kJ\,mol^{-1}}$
+
+Magnitude of $\Delta G \approx 5\ \mathrm{kJ\,mol^{-1}}$
 
 
 ---
@@ -631,7 +633,7 @@ Number of sodium atom $= \left[\frac{8}{23}\right] \times 6 \times 10^{23} = 2.0
 
 ---
 
-## Q30 · Structure of Atom · NEEDS_REVIEW · PDF page 10
+## Q30 · Structure of Atom · OK · PDF page 10
 
 A 50 watt bulb emits monochromatic red light of wavelength of 795 nm. The number of photons emitted per second by the bulb is $x \times 10^{20}$. The value of x is .......................... . (Nearest integer)
 
@@ -640,12 +642,12 @@ A 50 watt bulb emits monochromatic red light of wavelength of 795 nm. The number
 
 **Answer:** 2 (± 0)
 
-> ⚠️ The source's working uses data that differ from the question (power 120 J/s instead of 50 W, wavelength 920 nm instead of 795 nm, h = 6.62) and gives 5.5589 × 10^20, which does not match its printed answer 2. With the question's data, n = 50 × 795 × 10^-9 / (6.63 × 10^-34 × 3 × 10^8) ≈ 2.0 × 10^20, so the printed answer 2 is kept.
+> ⚠️ The printed working uses other data (120 J/s, 920 nm, h = 6.62) and gets 5.56 x 10^20. With the question's data n = Pλ/(hc) = 50 x 795 x 10^-9/(6.63 x 10^-34 x 3 x 10^8) = 2.0 x 10^20, so x = 2, the printed key; the working has been corrected.
 
 **Solution:**
 
-Power = 120 J/sec.
+Power = 50 J/sec.
 
 $E = n\left[\frac{hc}{\lambda}\right]$
 
-$120 = n\left[\frac{120 \times 920 \times 10^{-9}}{6.62 \times 10^{-34} \times 3 \times 10^8}\right] = 5558.9 \times 10^{17} = 5.5589 \times 10^{20}$
+$n = \frac{50 \times 795 \times 10^{-9}}{6.63 \times 10^{-34} \times 3 \times 10^8} = 1.998 \times 10^{20} \approx 2 \times 10^{20}$

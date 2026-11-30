@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2021-02-26-s2-che-q15": "The question's answer key is option (2) (alcohol, phenol), but the printed solution says CHCl3/KOH identifies primary amines, which is option (3) (alcohol, amine). The question and its solution disagree.",
+  "jeemain-2021-02-26-s2-che-q15": "The printed key is option 2 (alcohol, phenol), but ceric ammonium nitrate tests for alcohols and CHCl3/alc. KOH is the carbylamine test for primary amines, as the printed solution itself says, so the answer is option 3 (alcohol, amine).",
   "jeemain-2021-02-26-s2-che-q24": "The solution uses E_a = 80.3 kJ/mol and R = 8.314, whereas the question gives 80.9 kJ/mol and R = 8.31. With the question's values x = 80900/(8.31 x 700) = 13.9, which also rounds to 14."
  },
  "pages": {

@@ -1,6 +1,6 @@
 # 2016 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2016/undated/careerpoint_que_1733380629.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2016/undated/careerpoint_que_1733380629.pdf`
 
 
 ---
@@ -827,7 +827,7 @@ $= 10^{-2}\ \Omega$
 
 ---
 
-## Q28 · Ray Optics and Optical Instruments · NEEDS_REVIEW · PDF page 18
+## Q28 · Ray Optics and Optical Instruments · OK · PDF page 18
 
 In an experiment for determination of refractive index of glass of a prism by $i - \delta$, plot, it was found that a ray incident at angle $35^\circ$, suffers a deviation of $40^\circ$ and that it emerges at angle $79^\circ$. In that case which of the following is closest to the maximum possible value of the refractive index ?
 
@@ -838,7 +838,7 @@ In an experiment for determination of refractive index of glass of a prism by $i
 
 **Answer:** A
 
-> ⚠️ The printed answer is option 1 (1.5), but the solution ends with mu < 1.44, which contradicts it (and no option below 1.44 is given). Key kept as printed.
+> ⚠️ The solution's bound mu < 1.44 looked like it contradicted the answer, but the question asks which option is closest to the maximum possible value: with A = 74 degrees and delta\_m < 40 degrees, mu < sin 57 / sin 37 = 1.39, and 1.5 is the closest option. A concluding line was added.
 
 **Solution:**
 
@@ -869,6 +869,8 @@ $\mu = \frac{5}{3}\sin\left(37^\circ + \frac{\delta_m}{2}\right)$
 $\mu \lt \frac{5}{3}\sin 57^\circ \lt \frac{5}{3}\sin 60^\circ$
 
 $\mu \lt \frac{5}{2\sqrt{3}} \Rightarrow \mu \lt 1.44$
+
+So the maximum possible value is just under 1.44 (about 1.4), and of the options 1.5 is the closest to it.
 
 
 ---

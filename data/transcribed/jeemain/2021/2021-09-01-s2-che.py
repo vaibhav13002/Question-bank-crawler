@@ -248,9 +248,10 @@ q(27, "Thermodynamics",
   [],
   {"value": 5, "tolerance": 0},
   p(r"\(\Delta G = \Delta H - T\Delta S\)",
-    r"\(= -158.73 - \frac{298(-58.1)}{1000} = -158.73 + 17.31 = 141.4\ \mathrm{kJ}\)"),
-  status="NEEDS_REVIEW",
-  note="The source's working uses values that are not in the question (-158.73, -58.1) and ends at 141.4 kJ, which does not match its printed answer 5. With the question's data, ΔG = -57.8 + 298 × 176/1000 = -5.35 kJ/mol, magnitude 5, so the printed answer is kept.")
+    r"\(= -57.8 - \frac{298 \times (-176.0)}{1000} = -57.8 + 52.45 = -5.35\ \mathrm{kJ\,mol^{-1}}\)",
+    r"Magnitude of \(\Delta G \approx 5\ \mathrm{kJ\,mol^{-1}}\)"),
+  key="Verified on review (printed key: 5)",
+  note="The printed working uses numbers not in the question (-158.73, -58.1) and ends at 141.4 kJ. With the given data, ΔG = -57.8 + 298 x 0.176 = -5.35 kJ/mol, magnitude 5, the printed key; the working has been corrected.")
 
 q(28, "Chemical Bonding and Molecular Structure",
   p(r"The spin-only magnetic moment value of \(\mathrm{B_2^+}\) species is ................ \(\times 10^{-2}\) BM. (Nearest integer)",
@@ -277,10 +278,10 @@ q(30, "Structure of Atom",
     r"[Given : \(h = 6.63 \times 10^{-34}\) Js and \(c = 3.0 \times 10^8\ \mathrm{ms^{-1}}\)]"),
   [],
   {"value": 2, "tolerance": 0},
-  p(r"Power = 120 J/sec.",
+  p(r"Power = 50 J/sec.",
     r"\(E = n\left[\frac{hc}{\lambda}\right]\)",
-    r"\(120 = n\left[\frac{120 \times 920 \times 10^{-9}}{6.62 \times 10^{-34} \times 3 \times 10^8}\right] = 5558.9 \times 10^{17} = 5.5589 \times 10^{20}\)"),
-  status="NEEDS_REVIEW",
-  note="The source's working uses data that differ from the question (power 120 J/s instead of 50 W, wavelength 920 nm instead of 795 nm, h = 6.62) and gives 5.5589 × 10^20, which does not match its printed answer 2. With the question's data, n = 50 × 795 × 10^-9 / (6.63 × 10^-34 × 3 × 10^8) ≈ 2.0 × 10^20, so the printed answer 2 is kept.")
+    r"\(n = \frac{50 \times 795 \times 10^{-9}}{6.63 \times 10^{-34} \times 3 \times 10^8} = 1.998 \times 10^{20} \approx 2 \times 10^{20}\)"),
+  key="Verified on review (printed key: 2)",
+  note="The printed working uses other data (120 J/s, 920 nm, h = 6.62) and gets 5.56 x 10^20. With the question's data n = Pλ/(hc) = 50 x 795 x 10^-9/(6.63 x 10^-34 x 3 x 10^8) = 2.0 x 10^20, so x = 2, the printed key; the working has been corrected.")
 
 paper.save()

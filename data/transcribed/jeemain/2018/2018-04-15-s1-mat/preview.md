@@ -1,6 +1,6 @@
 # 15 Apr 2018 Shift 1 · Maths
 
-30 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2018/2018-04-15-s1/careerpoint_que_1733380671.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2018/2018-04-15-s1/careerpoint_que_1733380671.pdf`
 
 
 ---
@@ -119,9 +119,9 @@ $\therefore \int f(x)\,dx = -12\log_e|1 - x| - 3x + c$
 
 ---
 
-## Q65 · Complex Numbers and Quadratic Equations · NEEDS_REVIEW · PDF page 22
+## Q65 · Complex Numbers and Quadratic Equations · OK · PDF page 22
 
-If $\lambda \in R$ is such that the sum of the cubes of the roots of the equation, $x^2 + (2 - \lambda)x + (10 - \lambda) = 10$ is minimum, then the magnitude of the difference of the roots of this equation is
+If $\lambda \in R$ is such that the sum of the cubes of the roots of the equation, $x^2 + (2 - \lambda)x + (10 - \lambda) = 0$ is minimum, then the magnitude of the difference of the roots of this equation is
 
 - **(A)** 20
 - **(B)** $2\sqrt{5}$ ✅
@@ -130,7 +130,7 @@ If $\lambda \in R$ is such that the sum of the cubes of the roots of the equatio
 
 **Answer:** B
 
-> ⚠️ The question as printed ends with '= 10' instead of '= 0'. The solution works with the equation x^2 + (2 - λ)x + (10 - λ) = 0 and reaches option (B); with '= 10' as printed there is no minimum, so the printed '= 10' looks like a misprint.
+> ⚠️ Restored the misprint: the source prints the equation ending '= 10', for which the sum of cubes has no minimum; it now ends '= 0', as the solution uses. Then alpha^3 + beta^3 = (lambda - 2)(lambda^2 - lambda - 26) has its minimum at lambda = 4, where the discriminant lambda^2 - 36 = -20, so |alpha - beta| = 2 sqrt5, option 2.
 
 **Solution:**
 
@@ -227,18 +227,18 @@ $\Rightarrow \dfrac{d^2y}{dx^2} = -34$
 
 ---
 
-## Q68 · Conic Sections · NEEDS_REVIEW · PDF page 22
+## Q68 · Conic Sections · OK · PDF page 22
 
 A circle passes through the points $(2, 3)$ and $(4, 5)$. If its centre lies on the line, $y - 4x + 3 = 0$, then its radius is equal to
 
 - **(A)** $\sqrt{5}$
 - **(B)** 1
-- **(C)** $\sqrt{2}$ ✅
-- **(D)** 2
+- **(C)** $\sqrt{2}$
+- **(D)** 2 ✅
 
-**Answer:** C
+**Answer:** D
 
-> ⚠️ The printed solution takes the midpoint (3, 4) of the chord as the centre, which is wrong (it also ignores the condition that the centre lies on y - 4x + 3 = 0). The centre is the intersection of x + y = 7 and y = 4x - 3, i.e. (2, 5), and the radius is 2 (option D). The key's answer (3) is kept as printed.
+> ⚠️ The printed solution took the midpoint (3, 4) of the chord as the centre and got sqrt2 (the key, option 3). The centre is where the perpendicular bisector x + y = 7 meets y - 4x + 3 = 0, i.e. (2, 5), so the radius is 2, option 4; the last two steps of the solution were corrected.
 
 **Solution:**
 
@@ -250,9 +250,9 @@ Equation of the perpendicular line passing through the midpoint $(3, 4)$ is
 
 $x + y - 7 = 0$ $\quad\ldots(2)$
 
-Lines (1) and (2) intersect at the center of the circle. So, the center of the circle is $(3, 4)$
+The centre lies on (2) and on $y - 4x + 3 = 0$. Solving $x + y = 7$ and $y = 4x - 3$: $5x = 10$, so the centre is $(2, 5)$
 
-Therefore, the radius is $\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} = \sqrt{(2 - 3)^2 + (3 - 4)^2} = \sqrt{2}$ units
+Therefore, the radius is $\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} = \sqrt{(2 - 2)^2 + (3 - 5)^2} = 2$ units
 
 
 ---
@@ -435,7 +435,7 @@ $75\lambda - 25 = 75 \Rightarrow \lambda = \frac{4}{3}$
 
 ---
 
-## Q74 · Binomial Theorem · NEEDS_REVIEW · PDF page 24
+## Q74 · Binomial Theorem · BONUS · PDF page 24
 
 If n is the degree of the polynomial.
 
@@ -443,14 +443,14 @@ $\left[\dfrac{1}{\sqrt{5x^3 + 1} - \sqrt{5x^3 - 1}}\right]^8 + \left[\dfrac{1}{\
 
 and m is the coefficient of $x^n$ in it, then the ordered pair $(n, m)$ is equal to
 
-- **(A)** $(12, (20)^4)$
-- **(B)** $(8, 5(10)^4)$
-- **(C)** $(24, (10)^8)$
+- **(A)** $(12, (20)^4)$ ✅
+- **(B)** $(8, 5(10)^4)$ ✅
+- **(C)** $(24, (10)^8)$ ✅
 - **(D)** $(12, 8(10)^4)$ ✅
 
-**Answer:** D
+**Answer:** A, B, C, D
 
-> ⚠️ Doubtful answer. The printed working drops the factor 1/2^8 when taking the coefficient of x^12 (and the last two steps do not follow from each other). With the factor, the coefficient is 5^4 = 625, so (12, 625), which is not among the options. The key's option (D) is kept as printed.
+> ⚠️ Rationalising gives ((a + b)^8 + (a - b)^8)/2^8 with a = sqrt(5x^3 + 1), b = sqrt(5x^3 - 1), a polynomial of degree 12 whose x^12 coefficient is 2 x 2^7 x 5^4 / 2^8 = 625, so (n, m) = (12, 625), which is not an option. The printed working reached 8(10)^4 by dropping the factors 2 and 1/2^8; the solution was corrected.
 
 **Solution:**
 
@@ -462,17 +462,17 @@ $= \left[\dfrac{\sqrt{5x^3 + 1} + \sqrt{5x^3 - 1}}{(5x^3 + 1) - (5x^3 - 1)}\righ
 
 $= \dfrac{1}{2^8}\left[\left(\sqrt{5x^3 + 1} + \sqrt{5x^3 - 1}\right)^8 + \left(\sqrt{5x^3 + 1} - \sqrt{5x^3 - 1}\right)^8\right]$
 
-$= \dfrac{1}{2^8}\left[{}^8C_0\left(\sqrt{5x^3 + 1}\right)^8 + {}^8C_2\left(\sqrt{5x^3 + 1}\right)^6\left(\sqrt{5x^3 - 1}\right)^2 + {}^8C_4\left(\sqrt{5x^3 + 1}\right)^4\left(\sqrt{5x^3 - 1}\right)^4 + {}^8C_6\left(\sqrt{5x^3 + 1}\right)^2\left(\sqrt{5x^3 - 1}\right)^6 + {}^8C_8\left(\sqrt{5x^3 - 1}\right)^8\right]$
+$= \dfrac{2}{2^8}\left[{}^8C_0\left(\sqrt{5x^3 + 1}\right)^8 + {}^8C_2\left(\sqrt{5x^3 + 1}\right)^6\left(\sqrt{5x^3 - 1}\right)^2 + {}^8C_4\left(\sqrt{5x^3 + 1}\right)^4\left(\sqrt{5x^3 - 1}\right)^4 + {}^8C_6\left(\sqrt{5x^3 + 1}\right)^2\left(\sqrt{5x^3 - 1}\right)^6 + {}^8C_8\left(\sqrt{5x^3 - 1}\right)^8\right]$
 
-$= \dfrac{1}{2^8}\left[{}^8C_0(5x^3 + 1)^4 + {}^8C_2(5x^3 + 1)^3(5x^3 - 1) + {}^8C_4(5x^3 + 1)^2(5x^3 - 1)^2 + {}^8C_6(5x^3 + 1)(5x^3 - 1)^3 + {}^8C_8(5x^3 - 1)^4\right]$
+$= \dfrac{2}{2^8}\left[{}^8C_0(5x^3 + 1)^4 + {}^8C_2(5x^3 + 1)^3(5x^3 - 1) + {}^8C_4(5x^3 + 1)^2(5x^3 - 1)^2 + {}^8C_6(5x^3 + 1)(5x^3 - 1)^3 + {}^8C_8(5x^3 - 1)^4\right]$
 
 So, the degree of polynomial is 12,
 
-Now, coefficient of $x^{12} = \left[{}^8C_0 5^4 + {}^8C_2 5^4 + {}^8C_4 5^4 + {}^8C_6 5^4 + {}^8C_8 5^4\right]$
+Now, coefficient of $x^{12} = \dfrac{2}{2^8}\left[{}^8C_0 5^4 + {}^8C_2 5^4 + {}^8C_4 5^4 + {}^8C_6 5^4 + {}^8C_8 5^4\right]$
 
-$= 5^4 \times \frac{2^8}{2} = 5^4 \times 2^4 \times \frac{2^2}{2}$
+$= \dfrac{2}{2^8} \times 5^4 \times 2^7 = 5^4 = 625$
 
-$= 10^4 \times 2^3 = 8(10)^4$
+So $(n, m) = (12, 625)$, which is not among the options.
 
 
 ---
@@ -635,9 +635,9 @@ $= \pi \cdot 2\sqrt{2}\,\sqrt{4^2 + 8} = 8\sqrt{3}\,\pi\ \text{cm}^2$
 
 ---
 
-## Q79 · Trigonometric Functions · NEEDS_REVIEW · PDF page 25
+## Q79 · Trigonometric Functions · OK · PDF page 25
 
-If $\tan A$ and $\tan B$ are the roots of the quadratic equation, $3x^2 - 10x - 25 = 10$ then the value of $3\sin^2(A + B) - 10\sin(A + B)\cdot\cos(A + B) - 25\cos^2(A + B)$ is
+If $\tan A$ and $\tan B$ are the roots of the quadratic equation, $3x^2 - 10x - 25 = 0$ then the value of $3\sin^2(A + B) - 10\sin(A + B)\cdot\cos(A + B) - 25\cos^2(A + B)$ is
 
 - **(A)** 25
 - **(B)** $-25$ ✅
@@ -646,7 +646,7 @@ If $\tan A$ and $\tan B$ are the roots of the quadratic equation, $3x^2 - 10x - 
 
 **Answer:** B
 
-> ⚠️ The question as printed ends with '= 10' instead of '= 0'. The solution uses 3x^2 - 10x - 25 = 0 and gets -25 (option B); with '= 10' as printed the value would not match any option, so the printed '= 10' looks like a misprint.
+> ⚠️ Restored the misprint: the source prints the equation as 3x^2 - 10x - 25 = 10; it now reads = 0, as the solution uses (with = 10 the value is not an option). Then tan(A + B) = 5/14, cos^2(A + B) = 196/221 and the expression equals -25, option 2.
 
 **Solution:**
 

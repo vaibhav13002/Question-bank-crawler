@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2019-04-10-s2-che-q10": "The solution's closing line lists O2 < N2 < H2 as I, II, III, but its own values (400/32 = 12.5 is larger than 300/28 = 10.7) give N2 < O2 < H2, which is the printed answer, option 4.",
-  "jeemain-2019-04-10-s2-che-q11": "The key is option 2 (ruby has Cr3+ in corundum, not beryl, so (2) is the incorrect statement), but the printed solution says option 4 is incorrect, which contradicts the key.",
+  "jeemain-2019-04-10-s2-che-q11": "The printed solution claimed option 4 is incorrect, contradicting its own key. Ruby is Cr3+ in corundum (Al2O3), not beryl, so (2) is the incorrect statement, while both aqua ions in (4) have 4 unpaired electrons; the solution was replaced with this reasoning.",
   "jeemain-2019-04-10-s2-che-q17": "In the printed working the Lyman term is written as 1/2 - 1/infinity; it should be 1/1 - 1/infinity (n = 1) to give the ratio 9/1, so it is typed as 1/1.",
   "jeemain-2019-04-10-s2-che-q26": "The printed working for the t2g/eg filling of the two complexes is garbled; the electron counts are written to match the CFSE values and the key."
  },

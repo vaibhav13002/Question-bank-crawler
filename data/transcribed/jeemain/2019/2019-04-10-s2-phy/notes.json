@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2019-04-10-s2-phy-q2": "The question gives the mass as 4 micro-gram (4e-9 kg), for which the source's own working gives about 6e4 m/s (not an option). The source's answer, option 3 (2.0e3 m/s), holds only if the mass is 4e-6 kg, as its last line says. Answer kept as printed.",
+  "jeemain-2019-04-10-s2-phy-q2": "The source prints the mass as 4 micro-gram, which gives v of about 6.3e4 m/s (no option); its own working notes that 4e-6 kg gives option 3. Restored the mass to 4 mg (4e-6 kg) and finished the working with that value: (1/2)mv^2 = 8 J gives v = 2.0e3 m/s, option 3.",
   "jeemain-2019-04-10-s2-phy-q5": "The source's working prints '-Rt/L - ln(5)' where it means '-Rt/L = -ln(5)'; typed as the intended equation.",
   "jeemain-2019-04-10-s2-phy-q8": "The first line of the source's working prints the relation with a factor 2 instead of 1/2; its values P1 = P0/2 and P2 = 7P0/8 follow the question's 1/2, and the answer is unaffected.",
   "jeemain-2019-04-10-s2-phy-q9": "The source's working prints 'A1V2 = A2V2' and 'rho(V1^2 - V2^2)/2 = rho g h'; typed with the evident intended subscripts and sign order (the answer is unaffected).",

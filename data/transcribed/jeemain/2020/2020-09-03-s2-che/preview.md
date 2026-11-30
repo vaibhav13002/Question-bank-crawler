@@ -1,6 +1,6 @@
 # 3 Sep 2020 Shift 2 · Chemistry
 
-25 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-03-s2/resonance_Chemistry-v1.pdf`
+25 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-03-s2/resonance_Chemistry-v1.pdf`
 
 
 ---
@@ -170,7 +170,7 @@ Consider the hypothetical situation where the azimuthal quantum number, $l$, tak
 
 **Answer:** D
 
-> ⚠️ Resonance's answer is option (3), but it notes that NTA's answer is (4); NTA's answer is used here. Resonance's solution supports option (3) (Z = 8 is the first noble gas) and says Z = 13 does not have a half-filled configuration, so it contradicts the NTA answer. The solution's own numbering (1)-(4) also does not match the order of the options.
+> ⚠️ Checked on review: the current answer (4) is wrong. With l = 0 to n+1 the filling order is 1s 1p 2s 1d 2p 3s, so Z = 13 is 1s2 1p6 2s2 1d3 (a d subshell half-fills at 5). Z = 8 (1s2 1p6) is the first noble gas, option (3), Resonance's key; but Z = 9 (1s2 1p6 2s1) is then the first alkali metal by the same analogy (Li after He), so option (2) is also defensible. Human: check the final NTA key for 3 Sep 2020 Shift 2 Q8; set ['C'] if it is (3), ['B', 'C'] if both were accepted. The solution's numbering (1)-(4) does not follow the option order.
 
 **Solution:**
 
@@ -284,7 +284,7 @@ Identify the correct option from below:
 
 **Answer:** B
 
-> ⚠️ The answer key is option (2), (a) and (b) true, but the solution says B is more soluble than A, which would make statement (c) true as well. The solution does not address statement (a).
+> ⚠️ Checked on review: all three statements look true. (B) has intermolecular H-bonding, so it is more crystalline (m.p. 214 vs 159 C) and higher boiling, and it H-bonds with water more readily (solubility about 5 g/L vs 2.2 g/L for salicylic acid), while (A) is held by intramolecular H-bonding. No option lists (a), (b) and (c) together. Human: check the final NTA key; if it stays (2), keep (2), otherwise mark the question BONUS.
 
 **Solution:**
 
@@ -493,16 +493,16 @@ The major product in the following reaction is:
 
 ---
 
-## Q21 · Electrochemistry · NEEDS_REVIEW · PDF page 13
+## Q21 · Electrochemistry · OK · PDF page 13
 
 An acidic solution of dichromate is electrolyzed for 8 minutes using 2A current. As per the following equation $\mathrm{Cr_2O_7^{2-} + 14H^+ + 6e^- \to 2Cr^{3+} + 7H_2O}$
 
-The amount of $\mathrm{Cr^{3+}}$ obtained was 0.104 g. The efficiency of the process (in%) is (Take : F = 960000 C, At. mass of chromium = 52)
+The amount of $\mathrm{Cr^{3+}}$ obtained was 0.104 g. The efficiency of the process (in%) is (Take : F = 96000 C, At. mass of chromium = 52)
 
 
 **Answer:** 60 (± 0)
 
-> ⚠️ The question prints F = 960000 C, but the solution uses F = 96000 C (960 C / 96000 = 0.01 F), which is what gives the answer 60. The working also prints 600/96000 where 960/96000 is meant (0.173 g is correct).
+> ⚠️ The question printed F = 960000 C, a misprint for 96000 C (the value the solution uses), and the working printed 600/96000 for 960/96000; both are corrected. 960 C = 0.01 F gives 0.01/3 mol = 0.173 g of Cr3+, so efficiency = 0.104/0.173 = 60% (60 also with F = 96500).
 
 **Solution:**
 
@@ -512,7 +512,7 @@ $\frac{960}{96000} = 0.01$ F
 
 $\mathrm{Cr_2O_7^{2-} + 14H^+ + 6e^- \longrightarrow 2Cr^{3+} + 7H_2O}$: 0.01 F gives $\frac{1}{3} \times 0.01$ mole of $\mathrm{Cr^{3+}}$
 
-Theoritical mass of $\mathrm{Cr^{3+}} = \frac{1}{3} \times \frac{600}{96000} \times 52 = 0.173$ g
+Theoritical mass of $\mathrm{Cr^{3+}} = \frac{1}{3} \times \frac{960}{96000} \times 52 = 0.173$ g
 
 So, efficiency $= \frac{w_{actual}}{w_{Theoritical}} \times 100 = \frac{0.104}{0.173} \times 100 = 60\%$
 
@@ -585,14 +585,14 @@ $V_{NaOH} = 10$ mL
 
 ---
 
-## Q25 · Some Basic Concepts of Chemistry · NEEDS_REVIEW · PDF page 14
+## Q25 · Some Basic Concepts of Chemistry · OK · PDF page 14
 
-0.023 $\times 10^{22}$ molecules are present in 10g of a substance 'x'. The molarity of a solution containing 5 g of substance 'x' in 2 L solution is\_\_\_\_\_\_\_\_\_ $\times 10^{-3}$.
+6.022 $\times 10^{22}$ molecules are present in 10g of a substance 'x'. The molarity of a solution containing 5 g of substance 'x' in 2 L solution is\_\_\_\_\_\_\_\_\_ $\times 10^{-3}$.
 
 
 **Answer:** 25 (± 0)
 
-> ⚠️ The question prints 0.023 x 10^22 molecules, but the solution uses 6.022 x 10^22 molecules (0.1 mole), which gives molar mass 100 g and the answer 25. With 0.023 x 10^22 the answer would not be 25.
+> ⚠️ The question printed 0.023 x 10^22 molecules, with the leading 6 lost; it is restored to 6.022 x 10^22, the value the solution uses. That is 0.1 mol in 10 g, so M = 100 g/mol and 5 g in 2 L is 0.025 M = 25 x 10^-3.
 
 **Solution:**
 

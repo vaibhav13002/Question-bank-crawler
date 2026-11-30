@@ -1,11 +1,11 @@
 {
  "notes": {
   "jeemain-2020-09-02-s1-phy-q6": "Option (1) is printed as \"2.87\" with no unit; kept as printed.",
-  "jeemain-2020-09-02-s1-phy-q7": "Resonance's answer is (2), 5/2 V and 8 V, but its own working gives the minimum amplitude as 2 V, which is not 5/2 V and matches no option.",
-  "jeemain-2020-09-02-s1-phy-q11": "The question gives the parabola as y = Cx^2, but Resonance's working starts from y = 4cx^2 and reaches option (4). With y = Cx^2 as printed, the same working would give option (1), so the question and its answer disagree.",
+  "jeemain-2020-09-02-s1-phy-q7": "Check NTA's final answer key for 2 Sep 2020 Shift 1 Physics. Reading 'minimum and maximum amplitudes' as the envelope, Amax = 5(1 + 0.6) = 8 V and Amin = 5(1 − 0.6) = 2 V, which matches no option (Resonance's own working also gets 2 V, yet prints (2), 5/2 V and 8 V); reading it as the spectral components, the side bands are μAc/2 = 1.5 V and the carrier 5 V, which is option (4). If NTA's final key is (4), set D; if NTA dropped the question, mark BONUS; option (2) is not right either way.",
+  "jeemain-2020-09-02-s1-phy-q11": "The PDF prints the parabola as y = Cx² (with a gap where a character is missing), but Resonance's working uses y = 4Cx², which is the original paper's wording; restored to y = 4Cx². Then mω²a cosθ = mg sinθ with tanθ = 8Ca gives ω = 2√(2gC), option (4).",
   "jeemain-2020-09-02-s1-phy-q14": "The working leaves out the factor 10^6 of MeV and ends with the unit W instead of MW; kept as printed. The answer (2), 60 MW, is the option that matches.",
-  "jeemain-2020-09-02-s1-phy-q20": "NTA's answer is (1), inverted, real and magnified, but Resonance's own answer is (3), inverted, real and unmagnified, and its ray diagram shows an image smaller than the object.",
-  "jeemain-2020-09-02-s1-phy-q21": "NTA's answer is 36, but Resonance's own working gives 4 and says so in a note at the end of the solution.",
+  "jeemain-2020-09-02-s1-phy-q20": "By the scale, the sphere's diameter spans 16 cm, so the concave mirror has R = 8 cm and f = 4 cm, and the object is at about 10 cm, beyond C; 1/v = 1/4 − 1/10 gives v ≈ 6.7 cm and m ≈ −0.67, an inverted, real, diminished image, option (3), as in Resonance's ray diagram.",
+  "jeemain-2020-09-02-s1-phy-q21": "The energy lost when the charge is shared is ½ × (5 × 2.5/7.5) μF × (220 V)² = 0.0403 J, so X = 4, as Resonance finds; NTA's quoted 36 does not fit. One wrong step in the printed working (1210/3 × 10⁻⁴ J written again as 1210/3 × 10⁻³ J) is corrected, and the closing remark about the official answer 36 is dropped.",
   "jeemain-2020-09-02-s1-phy-q23": "The working is printed in this loose form (\"ΔV = 5/2 nR\" with R written as 3, then a different number string); kept as printed. The final answer 46 kJ is as printed."
  },
  "pages": {

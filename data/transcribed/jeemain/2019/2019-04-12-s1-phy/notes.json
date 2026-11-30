@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2019-04-12-s1-phy-q9": "The solution's first formula is printed as NA = 0.61 lambda / d; the next line correctly uses d = 0.61 lambda / NA. The answer is unaffected.",
-  "jeemain-2019-04-12-s1-phy-q13": "Options (2) and (4) are printed identically in the source (both read: 0, -p/(4 pi eps0 d^3)). The source's answer is option 2; a student choosing option 4 would be marked wrong for the same content.",
+  "jeemain-2019-04-12-s1-phy-q13": "Options (2) and (4) are printed identically in the source; option (4) was restored to 0, p/(4 pi eps0 d^3), mirroring options (1) and (3), which differ only in the sign of the field. On the y-axis (the equatorial line) V = 0 and E = -p/(4 pi eps0 d^3), so option (2).",
   "jeemain-2019-04-12-s1-phy-q19": "The source's own working gives 6.28 kg and says it is closest to 9 kg; none of the options is exactly 6.28 kg.",
   "jeemain-2019-04-12-s1-phy-q26": "The solution's line L_f = (50 M_2 + 5 M_1)/M_1 has a sign slip: the preceding line gives 50 M_2 - 5 M_1. The final line, 50 M_2 / M_1 - 5, is correct and matches option (1)."
  },

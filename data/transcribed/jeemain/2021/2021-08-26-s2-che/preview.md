@@ -567,7 +567,7 @@ Ans. 50
 
 ---
 
-## Q24 · Chemical Kinetics · NEEDS_REVIEW · PDF page 11
+## Q24 · Chemical Kinetics · BONUS · PDF page 11
 
 The reaction rate for the reaction
 
@@ -580,15 +580,13 @@ $\dfrac{-d[\mathrm{PtCl_4^{2-}}]}{dt} = 4.8 \times 10^{-5}[\mathrm{PtCl_4^{2-}}]
 where square brackets are used to denote molar concentration. The equilibrium constant $\mathrm{K_C}$ = \_\_\_\_\_\_\_\_\_\_. (Nearest integer)
 
 
-**Answer:** 50 (± 0)
+**Answer:** 0.02 (± 0)
 
-> ⚠️ The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 4). The source prints "Ans. (50)" and, in its solution, "NTA ans. is 50, but Reso ans. is 2 x 10^-2"; its working gives K\_f/K\_b = 2 x 10^-2, not 50. NTA's answer, 50, is used. The source also writes the last term of the rate law with "Cr-" instead of Cl-.
+> ⚠️ The source numbers Section B again from 1 to 10, repeating the numbers of Section A. Here they are numbered 21-30 (printed Section B number 4). For the reaction as written Kc = k\_f/k\_b = 4.8 x 10^-5 / 2.4 x 10^-3 = 0.02, which rounds to 0 as the nearest integer; NTA's 50 is k\_b/k\_f, the constant of the reverse reaction. No integer answer fits the question as set, so it is a bonus (0.02 kept as the value). The source's "Cr-" for Cl- in the rate law is corrected.
 
 **Solution:**
 
 $\mathrm{K_C} = \dfrac{K_f}{K_b} = \dfrac{4.8 \times 10^{-5}}{2.4 \times 10^{-3}} = 2 \times 10^{-2}$
-
-<strong>Note :</strong> NTA ans. is 50, but Reso ans. is $2 \times 10^{-2}$.
 
 
 ---

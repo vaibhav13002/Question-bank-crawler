@@ -1,9 +1,9 @@
 {
  "notes": {
   "jeemain-2020-09-06-s1-mat-q4": "The source marks the answer as Bonus; its own working gives a limit of 0, which matches none of the options. Recorded as BONUS with all four options accepted.",
-  "jeemain-2020-09-06-s1-mat-q12": "Options (2) and (3) are printed with the same right-hand side, \\(x + \\frac{1}{2}\\), although the printed solution gives \\(y^2 \\le 2x + 1 = 2\\left(x + \\frac{1}{2}\\right)\\) and marks (3). A factor 2 appears to be missing from option (3) in the source. Kept as printed.",
-  "jeemain-2020-09-06-s1-mat-q13": "The printed answer is option (2), but option (2) is printed with \\(\\sqrt{1 + x^2} + 1\\) in both the numerator and the denominator of the logarithm, whereas the printed solution ends with \\(\\frac{\\sqrt{1 + x^2} + 1}{\\sqrt{1 + x^2} - 1}\\). The options as printed contain a source error; kept as printed.",
-  "jeemain-2020-09-06-s1-mat-q24": "The printed answer is 28, but the printed solution gives m = 7 and n = 4, so m - n = 3 (28 is the value of mn). Answer kept as printed."
+  "jeemain-2020-09-06-s1-mat-q12": "Option (3) was printed as y^2 <= (x + 1/2), the same region as option (2), with the factor 2 before the bracket lost; it is restored to y^2 <= 2(x + 1/2). Squaring sqrt(x^2 + y^2) <= x + 1 gives y^2 <= 2x + 1 = 2(x + 1/2), option (3).",
+  "jeemain-2020-09-06-s1-mat-q13": "Option (2) was printed with sqrt(1 + x^2) + 1 in both numerator and denominator of the log; the denominator is restored to sqrt(1 + x^2) - 1, as the solution ends. Separating variables, sqrt(1 + y^2) = -sqrt(1 + x^2) + (1/2) ln[(t + 1)/(t - 1)] + C with t = sqrt(1 + x^2), which is option (2).",
+  "jeemain-2020-09-06-s1-mat-q24": "2^n (2^(m-n) - 1) = 112 = 2^4 x 7 forces n = 4 and m - n = 3 (m = 7). The printed 28 is mn, not m - n; the answer is 3 and a final line m - n = 3 is added to the solution."
  },
  "pages": {
   "jeemain-2020-09-06-s1-mat-q1": 3,

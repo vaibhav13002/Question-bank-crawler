@@ -1,6 +1,6 @@
 # 26 Feb 2021 Shift 2 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-26-s2/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-26-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -317,18 +317,18 @@ Considering the above reaction, the major product among the following is :
 
 ---
 
-## Q15 · Practical Chemistry · NEEDS_REVIEW · PDF page 7
+## Q15 · Practical Chemistry · OK · PDF page 7
 
 Ceric ammonium nitrate and $\mathrm{CHCl_3}$/alc. KOH and used for the identification functional groups present in $\ldots$ and $\ldots$ Respectively.
 
 - **(A)** amine, alcohol
-- **(B)** alcohol, phenol ✅
-- **(C)** alcohol, amine
+- **(B)** alcohol, phenol
+- **(C)** alcohol, amine ✅
 - **(D)** amine, phenol
 
-**Answer:** B
+**Answer:** C
 
-> ⚠️ The question's answer key is option (2) (alcohol, phenol), but the printed solution says CHCl3/KOH identifies primary amines, which is option (3) (alcohol, amine). The question and its solution disagree.
+> ⚠️ The printed key is option 2 (alcohol, phenol), but ceric ammonium nitrate tests for alcohols and CHCl3/alc. KOH is the carbylamine test for primary amines, as the printed solution itself says, so the answer is option 3 (alcohol, amine).
 
 **Solution:**
 

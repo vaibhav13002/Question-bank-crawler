@@ -64,7 +64,7 @@ q(4, "Alternating Current",
   p(r"In the given circuit the AC source has \(\omega = 100\ \mathrm{rad\ s^{-1}}\). Considering the inductor and capacitor to be ideal, what will be the current I flowing through the circuit ?",
     img(4, 5, (430, 225, 760, 455), "an AC source of 200 V driving two parallel branches: a 100 microfarad capacitor in series with a 100 ohm resistor, and a 0.50 henry inductor in series with a 50 ohm resistor; the total current I leaves the source")),
   opts("0.94 A", "5.9 A", "4.24 A", "6 A"),
-  ["C"],
+  ["A", "B", "C", "D"],
   p(r"\(Z_C = \sqrt{\left(\frac{1}{\omega C}\right)^2 + R^2}\)",
     r"\(= \sqrt{\left(\frac{1}{100 \times 100 \times 10^{-6}}\right)^2 + 100^2}\)",
     r"\(= \sqrt{100^2 + 100^2} = 100\sqrt{2}\)",
@@ -75,9 +75,9 @@ q(4, "Alternating Current",
     r"\(\cos\phi_2 = \frac{50}{50\sqrt{2}} = \frac{1}{\sqrt{2}},\ \phi_2 = 45^\circ\)",
     img(4, 6, (170, 250, 370, 435), "a phasor diagram: the source voltage drawn horizontally, the capacitor branch current I_C at 45 degrees above it and the inductor branch current I_L at 45 degrees below it"),
     r"\(I = \sqrt{I_C^2 + I_L^2};\quad I = \sqrt{8 + 2};\quad I = \sqrt{10}\ \mathrm{A}\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="NTA's answer is (3), but Resonance's own answer is Bonus: its working gives I = sqrt(10) A (about 3.16 A), which matches none of the options.")
+  status="BONUS",
+  key="NTA key: option 3; Resonance: Bonus",
+  note="The two branch currents are sqrt(2) A (leading by 45 degrees) and 2 sqrt(2) A (lagging by 45 degrees), 90 degrees apart, so I = sqrt(2 + 8) = sqrt(10) = 3.16 A, which is none of the options. NTA's 4.24 A (3 sqrt(2)) adds the branch currents as if in phase, so the question is a bonus.")
 
 at(6)
 

@@ -1,6 +1,6 @@
 # 16 Apr 2018 Shift 1 · Physics
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2018/2018-04-16-s1/careerpoint_que_1733380698.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2018/2018-04-16-s1/careerpoint_que_1733380698.pdf`
 
 
 ---
@@ -367,9 +367,9 @@ $I_s = \frac{0.9 \times 2300 \times 5}{230} = 45\text{A}$
 
 ---
 
-## Q14 · Units and Measurement · NEEDS_REVIEW · PDF page 3
+## Q14 · Units and Measurement · OK · PDF page 3
 
-The percentage errors in quantities P, Q, R and S are 0.5 %, 1%, 3% and 1.5 % respectively in the measurement of a physical quantity $A = \frac{P^3Q^2}{\sqrt{RS}}$. The maximum percentage error in the value of A will be -
+The percentage errors in quantities P, Q, R and S are 0.5 %, 1%, 3% and 1.5 % respectively in the measurement of a physical quantity $A = \frac{P^3Q^2}{\sqrt{R}\,S}$. The maximum percentage error in the value of A will be -
 
 - **(A)** 8.5 %
 - **(B)** 6.0 %
@@ -378,7 +378,7 @@ The percentage errors in quantities P, Q, R and S are 0.5 %, 1%, 3% and 1.5 % re
 
 **Answer:** D
 
-> ⚠️ The question's A has $\sqrt{S}$ in the denominator, so S's error should count with weight 1/2 (giving 5.75 %), but the source's solution uses weight 1 for S and gets 6.5 %, its keyed answer.
+> ⚠️ The source prints A = P^3Q^2/sqrt(RS), which gives 1.5 + 2 + 1.5 + 0.75 = 5.75 % (no option); the solution counts S with power 1, i.e. A = P^3Q^2/(sqrt(R) S). Restored the formula to that reading, which gives 6.5 %, option 4.
 
 **Solution:**
 
@@ -731,18 +731,18 @@ $f' = \frac{kq_Aq_B}{r^2} = \frac{k \times \frac{q}{2} \times \frac{3q}{4}}{r^2}
 
 ---
 
-## Q27 · Ray Optics and Optical Instruments · NEEDS_REVIEW · PDF page 4
+## Q27 · Ray Optics and Optical Instruments · OK · PDF page 4
 
 A ray of light is incident at an angle of $60^\circ$ on one face of a prism $30^\circ$. The emergent ray of light makes an angle of $30^\circ$ with incident ray. The angle made by the emergent ray with second face of prism will be -
 
 - **(A)** $30^\circ$
-- **(B)** $90^\circ$
-- **(C)** $0^\circ$ ✅
+- **(B)** $90^\circ$ ✅
+- **(C)** $0^\circ$
 - **(D)** $45^\circ$
 
-**Answer:** C
+**Answer:** B
 
-> ⚠️ The source's solution finds that the emergent ray is perpendicular to the second face and says it makes 90 degrees with the face, but its answer key gives option (3), 0 degrees (the angle of emergence). The printed key is kept; the intended answer may be option (2), 90 degrees.
+> ⚠️ The key gives 0 degrees, which is the angle of emergence (measured from the normal), but the question asks for the angle with the second face. With e = delta + A - i = 0 the ray leaves along the normal, i.e. at 90 degrees to the face, option 2, as the printed solution itself concludes.
 
 **Solution:**
 

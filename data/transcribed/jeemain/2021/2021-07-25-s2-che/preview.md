@@ -1,11 +1,11 @@
 # 25 Jul 2021 Shift 2 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-25-s2/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-25-s2/resonance_Chemistry.pdf`
 
 
 ---
 
-## Q1 · Surface Chemistry · NEEDS_REVIEW · PDF page 2
+## Q1 · Surface Chemistry · OK · PDF page 2
 
 Match List I with List II
 
@@ -31,14 +31,14 @@ Match List I with List II
 
 Choose the most appropriate answer from the option given below:
 
-- **(A)** (a) - (iv), (b) - (iii), (c) - (i), (d) - (iii) ✅
+- **(A)** (a) - (iv), (b) - (iii), (c) - (i), (d) - (ii) ✅
 - **(B)** (a) - (iv), (b) - (i), (c) - (iii), (d) - (ii)
 - **(C)** (a) - (iv), (b) - (iii), (c) - (ii), (d) - (i)
 - **(D)** (a) - (iii), (b) - (iv), (c) - (i), (d) - (ii)
 
 **Answer:** A
 
-> ⚠️ Option 1 as printed reads "(d) - (iii)", the same as pumice stone (b), although the source's table gives cloud as an aerosol of liquid in gas, (ii). The source key is option 1, and its table gives cheese (iv), pumice stone (iii), hair cream (i), cloud (ii). Please check against NTA's final key.
+> ⚠️ Option 1 is misprinted in the source as "(d) - (iii)" (the same as pumice stone); it is restored here to "(d) - (ii)". Cheese is a gel (iv), pumice stone a solid sol (iii), hair cream an emulsion (i) and cloud an aerosol of liquid in gas (ii), which is option 1, the printed key.
 
 **Solution:**
 

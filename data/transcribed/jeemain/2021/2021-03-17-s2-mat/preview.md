@@ -1,6 +1,6 @@
 # 17 Mar 2021 Shift 2 · Maths
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-17-s2/resonance_Mathematics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-17-s2/resonance_Mathematics.pdf`
 
 
 ---
@@ -651,14 +651,14 @@ If the Boolean expression $(p \wedge q) \circledast (p \otimes q)$ is a tautolog
 
 ---
 
-## Q21 · Binomial Theorem · NEEDS_REVIEW · PDF page 14
+## Q21 · Binomial Theorem · OK · PDF page 14
 
 Let the coefficients of third, fourth and fifth terms in the expansion of $\left(x + \frac{a}{x^2}\right)^n$, $x \ne 0$, be in the ratio 12:8:3. Then the term independent of $x$ in the expansion, is equal to \_\_\_\_\_\_.
 
 
-**Answer:** 3 (± 0)
+**Answer:** 3.75 (± 0.25)
 
-> ⚠️ The PDF prints the numerical answer as 3, which is the position of the term ($T_3$) and not its value. With $n = 6$ and $a = \frac{1}{2}$ (from the given ratio 12:8:3), the term independent of $x$ is ${}^6C_2a^2 = \frac{15}{4}$. The printed key is kept; the answer needs checking against the NTA key.
+> ⚠️ The printed answer 3 is the position of the term (T3), not its value. The ratio gives n = 6 and a = 1/2, so the term independent of x is 6C2 a^2 = 15/4 = 3.75; it is stored as 3.75 with tolerance 0.25 so that the rounded entry 4 is also accepted. Lines finding a and the value were added to the working.
 
 **Solution:**
 
@@ -685,6 +685,10 @@ now general term of expansion is $T_{r+1} = {}^6C_r\,x^{6 - 3r}a^r$
 $6 - 3r = 0 \Rightarrow r = 2$
 
 $T_3$ is term independent of $x$
+
+With $n = 6$: $\frac{{}^6C_3\,a^3}{{}^6C_2\,a^2} = \frac{4a}{3} = \frac{8}{12} \Rightarrow a = \frac{1}{2}$
+
+$T_3 = {}^6C_2\,a^2 = 15 \times \frac{1}{4} = \frac{15}{4} = 3.75$
 
 
 ---

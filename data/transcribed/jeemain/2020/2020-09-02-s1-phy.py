@@ -76,7 +76,7 @@ q(7, "Electromagnetic Waves",
     "From Equation (1) &minus; (2)",
     r"\(A_{min} = 2\)"),
   status="NEEDS_REVIEW",
-  note="Resonance's answer is (2), 5/2 V and 8 V, but its own working gives the minimum amplitude as 2 V, which is not 5/2 V and matches no option.")
+  note="Check NTA's final answer key for 2 Sep 2020 Shift 1 Physics. Reading 'minimum and maximum amplitudes' as the envelope, Amax = 5(1 + 0.6) = 8 V and Amin = 5(1 − 0.6) = 2 V, which matches no option (Resonance's own working also gets 2 V, yet prints (2), 5/2 V and 8 V); reading it as the spectral components, the side bands are μAc/2 = 1.5 V and the carrier 5 V, which is option (4). If NTA's final key is (4), set D; if NTA dropped the question, mark BONUS; option (2) is not right either way.")
 
 q(8, "Gravitation",
   p(r"The mass density of a spherical galaxy varies as \(\frac{K}{r}\) over a large distance 'r' from its center. In that region, a small star is in a circular orbit of radius R. Then the period of revolution, T depends on R as :"),
@@ -116,7 +116,7 @@ q(10, "System of Particles and Rotational Motion",
 at(7)
 
 q(11, "Laws of Motion",
-  p(r"A bead of mass m stays at point P (a, b) on a wire bent in the shape of a parabola \(y = Cx^2\) and rotating with angular speed \(\omega\) (see figure). The value of \(\omega\) is (neglect friction)",
+  p(r"A bead of mass m stays at point P (a, b) on a wire bent in the shape of a parabola \(y = 4Cx^2\) and rotating with angular speed \(\omega\) (see figure). The value of \(\omega\) is (neglect friction)",
     img(11, 7, (500, 490, 720, 665), "a parabola y = Cx squared opening upward in the xy-plane, rotating about the y axis with angular speed omega; a bead sits at point P(a, b) with dashed lines to the axes")),
   opts(r"\(\sqrt{2gC}\)", r"\(\sqrt{\frac{2gC}{ab}}\)", r"\(\sqrt{\frac{2g}{C}}\)", r"\(2\sqrt{2gC}\)"),
   ["D"],
@@ -127,8 +127,8 @@ q(11, "Laws of Motion",
     r"\(\tan\theta = \frac{dy}{dx} = 8xC\)",
     r"\((\tan\theta)_{a,b} = 8aC\)",
     r"\(\omega = \sqrt{\frac{g \times 8ac}{a}} = 2\sqrt{2gc}\)"),
-  status="NEEDS_REVIEW",
-  note="The question gives the parabola as y = Cx^2, but Resonance's working starts from y = 4cx^2 and reaches option (4). With y = Cx^2 as printed, the same working would give option (1), so the question and its answer disagree.")
+  key='Verified on review (Resonance: option (4))',
+  note="The PDF prints the parabola as y = Cx² (with a gap where a character is missing), but Resonance's working uses y = 4Cx², which is the original paper's wording; restored to y = 4Cx². Then mω²a cosθ = mg sinθ with tanθ = 8Ca gives ω = 2√(2gC), option (4).")
 
 at(8)
 
@@ -223,31 +223,28 @@ q(20, "Ray Optics and Optical Instruments",
   p("A spherical mirror is obtained as shown in the figure from a hollow glass sphere. if an object is positioned infront of the mirror, what will be the nature and magnification of the image of the object? (Figure drawn as schematic and not to scale)",
     img(20, 11, (350, 310, 720, 530), "a hollow glass sphere drawn dashed, silvered on its right-hand side, with a scale in cm along the axis marked 4, 8, 12, 16 and 20 leftward from the mirror; an upright object arrow stands at about 10 cm from the mirror")),
   opts("Inverted, real and magnified", "Erect, virtual and unmagnified", "Inverted, real and unmagnified", "Erect, virtual and magnified"),
-  ["A"],
+  ["C"],
   p(img(20, 11, (210, 625, 530, 770), "ray diagram for the mirror with the object O, centre C, focus F and pole P; a real inverted image of height h2 smaller than the object height hi is formed between C and F"),
     r"\(h_2 \lt h_i\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 3)",
-  note="NTA's answer is (1), inverted, real and magnified, but Resonance's own answer is (3), inverted, real and unmagnified, and its ray diagram shows an image smaller than the object.")
+  key="Verified on review (Resonance: option (3); NTA's key as quoted by Resonance: option (1))",
+  note="By the scale, the sphere's diameter spans 16 cm, so the concave mirror has R = 8 cm and f = 4 cm, and the object is at about 10 cm, beyond C; 1/v = 1/4 − 1/10 gives v ≈ 6.7 cm and m ≈ −0.67, an inverted, real, diminished image, option (3), as in Resonance's ray diagram.")
 
 q(21, "Electrostatic Potential and Capacitance",
   p(r"A 5\(\mu\)F capacitor is charged fully by a 220 V supply. It is then disconnected from the supply and is connected in series to another uncharged 2.5 \(\mu\)F capacitor. If the energy change during the charge redistribution is \(\frac{X}{100}\) J then value of X to the nearest integer is :"),
   [],
-  {"value": 36, "tolerance": 0},
+  {"value": 4, "tolerance": 0},
   p(r"\(C_1 = 5\mu\)F &nbsp;&nbsp; \(V_1 = 220\) Volt",
     r"\(C_2 = 2.5\ \mu\)F &nbsp;&nbsp; \(V_2 = 0\)",
     r"Heat loss; \(\Delta H = U_i - U_f = \frac{1}{2}\frac{C_1C_2}{C_1 + C_2}(v_1 - v_2)^2\)",
     r"\(= \frac{1}{2} \times \frac{5 \times 2.5}{(5 + 2.5)}(220 - 0)^2\ \mu\)J",
     r"\(= \frac{5}{2 \times 3} \times 22 \times 22 \times 100 \times 10^{-6}\) J",
     r"\(= \frac{5 \times 11 \times 22}{3} \times 10^{-4}\) J \(= \frac{55 \times 22}{3} \times 10^{-4}\) J",
-    r"\(= \frac{1210}{3} \times 10^{-4}\) J \(= \frac{1210}{3} \times 10^{-3}\) J \(= 4 \times 10^{-2}\) J",
+    r"\(= \frac{1210}{3} \times 10^{-4}\) J \(\approx 403 \times 10^{-4}\) J \(\approx 4 \times 10^{-2}\) J",
     "According to questions",
     r"\(\frac{x}{100} = 4 \times 10^{-2}\)",
-    "So, x = 4",
-    "Note : But given answer by JEE Main x = 36"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 4)",
-  note="NTA's answer is 36, but Resonance's own working gives 4 and says so in a note at the end of the solution.")
+    "So, x = 4"),
+  key="Verified on review (Resonance: 4; NTA's answer as quoted by Resonance: 36)",
+  note="The energy lost when the charge is shared is ½ × (5 × 2.5/7.5) μF × (220 V)² = 0.0403 J, so X = 4, as Resonance finds; NTA's quoted 36 does not fit. One wrong step in the printed working (1210/3 × 10⁻⁴ J written again as 1210/3 × 10⁻³ J) is corrected, and the closing remark about the official answer 36 is dropped.")
 
 at(12)
 

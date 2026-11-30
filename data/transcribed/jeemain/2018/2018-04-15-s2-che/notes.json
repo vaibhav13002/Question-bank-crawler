@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2018-04-15-s2-che-q34": "The printed working drops a minus sign: with \\(\\Delta G^o = +2300\\) cal/mol, \\(\\Delta G^o = -RT\\ln K\\) gives \\(\\ln K = -2.3\\), i.e. K (the vapour pressure) = 0.1 atm, option (D). The source's answer key says (3) = 10 atm; kept as printed."
+  "jeemain-2018-04-15-s2-che-q34": "The printed working dropped a minus sign: Delta G = +2300 cal/mol = -RT ln K gives ln K = -2.3, so K = p(S) = 0.1 atm, option 4, not 10 atm (the key, option 3). The solution's last three lines were corrected."
  },
  "pages": {
   "jeemain-2018-04-15-s2-che-q31": 5,

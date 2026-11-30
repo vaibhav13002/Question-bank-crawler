@@ -1,6 +1,6 @@
 # 9 Jan 2020 Shift 2 · Physics
 
-25 questions, 5 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-01-09-s2/careerpoint_que_1733310706.pdf`
+25 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-01-09-s2/careerpoint_que_1733310706.pdf`
 
 
 ---
@@ -141,18 +141,18 @@ $i = \frac{9}{30} = 0.3$ A
 
 ---
 
-## Q6 · Kinetic Theory · NEEDS_REVIEW · PDF page 3
+## Q6 · Kinetic Theory · BONUS · PDF page 3
 
 Two gases-argon (atomic radius 0.07 nm, atomic weight 40) and xenon (atomic radius 0.1 nm, atomic weight 140) have the same number density and are at the same temperature. The ratio of their respective mean free times is closest to -
 
-- **(A)** 2.3
-- **(B)** 4.67
-- **(C)** 1.83
+- **(A)** 2.3 ✅
+- **(B)** 4.67 ✅
+- **(C)** 1.83 ✅
 - **(D)** 3.67 ✅
 
-**Answer:** D
+**Answer:** A, B, C, D
 
-> ⚠️ Career Point's answer is [3] 1.83, but it also quotes the NTA answer key as option (4) 3.67. NTA's answer, option D, is entered. The working gives 1.089, which Career Point calls 'closest to 1.83'.
+> ⚠️ With τ = 1/(√2 nπd²v̅) and v̅ ∝ 1/√M, τ ∝ √M/d², so τ\_Ar/τ\_Xe = √(40/140) × (0.10/0.07)² ≈ 1.09 (and τ\_Xe/τ\_Ar ≈ 0.92), as Career Point's own working finds; neither is close to any option (2.3, 4.67, 1.83, 3.67), so all options are accepted.
 
 **Solution:**
 
@@ -587,14 +587,14 @@ $\lambda = \frac{15 \times 500}{10} = 750$ nm
 
 ---
 
-## Q22 · Thermodynamics · NEEDS_REVIEW · PDF page 10
+## Q22 · Thermodynamics · OK · PDF page 10
 
 Starting at temperature 300 K, one mole of an ideal diatomic gas $(\gamma = 1.4)$ is first compressed adiabatically from volume $V_1$ to $V_2 = \frac{V_1}{16}$. It is then allowed to expand isobarically to volume $2V_2$. If all the processes are the quasi-static then the final temperature of the gas (in $^\circ$K) is (to the nearest integer) ............. .
 
 
-**Answer:** 1818 (± 0)
+**Answer:** 1819 (± 1)
 
-> ⚠️ Career Point's answer is [1819], but it also quotes the NTA answer as 1818. NTA's answer, 1818, is entered. The working ends at 1819 K (600 x 16^0.4 is about 1818.9).
+> ⚠️ T2 = 300 × 16^0.4 = 909.4 K after the adiabatic compression, and doubling the volume at constant pressure doubles T, so T = 1818.9 K, which is 1819 to the nearest integer as in Career Point's working; the tolerance of 1 also accepts NTA's 1818.
 
 **Solution:**
 
@@ -641,16 +641,16 @@ $\Rightarrow [\ell = 40\ \text{cm}]$
 
 ---
 
-## Q24 · Semiconductor Electronics: Materials, Devices and Simple Circuits · NEEDS_REVIEW · PDF page 11
+## Q24 · Semiconductor Electronics: Materials, Devices and Simple Circuits · OK · PDF page 11
 
 The circuit shown below is working as a 8V dc regulated voltage source. When 12 V is used as input, the power dissipated (in mW) in each diode is : (considering both zener diodes are identical) ................. .
 
 <img src="images/jeemain-2020-01-09-s2-phy-q24/1.png" alt="a circuit with input Vin = 12 V: a 200 ohm resistor in series, then a 200 ohm resistor going down to the output V0 = 8 V, with two identical zener diodes in series from the output node to the return line">
 
 
-**Answer:** 12 (± 0)
+**Answer:** 40 (± 0)
 
-> ⚠️ Career Point's answer is [40.00], but it also quotes the NTA answer as 12.00. NTA's answer, 12, is entered. Career Point's working (total current 10^-2 A times 4 V) gives 40 mW.
+> ⚠️ In the printed circuit the two 200 Ω resistors are in series between the 12 V input and the 8 V output with no load, so I = (12 − 8)/400 = 10 mA flows through the two identical zeners, each holding 4 V; each dissipates 4 × 0.01 = 40 mW, as in Career Point's working. NTA's quoted 12 does not fit this circuit.
 
 **Solution:**
 
@@ -661,16 +661,16 @@ $P = 4 \times 10^{-2} = 40$ mW
 
 ---
 
-## Q25 · Electric Charges and Fields · NEEDS_REVIEW · PDF page 12
+## Q25 · Electric Charges and Fields · OK · PDF page 12
 
 An electric field $\vec{E} = 4x\hat{i} - (y^2 + 1)\hat{j}$ N/C passes through the box shown in figure. The flux of the electric field through surfaces ABCD and BCGF are marked as $\phi_I$ and $\phi_{II}$ respectively. The difference between $(\phi_I - \phi_{II})$ is (in $\text{Nm}^2/\text{C}$) .................. .
 
 <img src="images/jeemain-2020-01-09-s2-phy-q25/1.png" alt="a rectangular box in x, y, z axes with corners A(0,0,2), B(3,0,2), C(3,2,2), D(0,2,2), E(0,0,0), F(3,0,0), G(3,2,0), H(0,2,0)">
 
 
-**Answer:** 48 (± 0)
+**Answer:** -48 (± 0)
 
-> ⚠️ Career Point's answer is [-48] (its working gives phi\_I - phi\_II = 0 - 48 = -48), but it also quotes the NTA answer as 48. NTA's answer, 48, is entered.
+> ⚠️ ABCD is the face z = 2, where E has no z-component, so φ\_I = 0; BCGF is the face x = 3 (area 4 m², outward normal +x), so φ\_II = 4 × 3 × 4 = 48; φ\_I − φ\_II = −48, as in Career Point's working, not NTA's quoted 48.
 
 **Solution:**
 

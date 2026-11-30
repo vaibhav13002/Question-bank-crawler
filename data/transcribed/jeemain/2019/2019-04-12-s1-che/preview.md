@@ -1,6 +1,6 @@
 # 12 Apr 2019 Shift 1 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-12-s1/careerpoint_que_1733380871.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-12-s1/careerpoint_que_1733380871.pdf`
 
 
 ---
@@ -515,9 +515,9 @@ In this case, this leads to square planar complex
 
 ---
 
-## Q25 · Some Basic Concepts of Chemistry · NEEDS_REVIEW · PDF page 28
+## Q25 · Some Basic Concepts of Chemistry · OK · PDF page 28
 
-5 moles of $\mathrm{AB_2}$ weigh $125 \times 10^{-5}$ kg and 10 moles of $\mathrm{A_2B_2}$ weigh $300 \times 10^{-3}$ kg. The molar mass of A ($M_A$) and molar mass of B ($M_B$) in kg mol$^{-1}$ are:
+5 moles of $\mathrm{AB_2}$ weigh $125 \times 10^{-3}$ kg and 10 moles of $\mathrm{A_2B_2}$ weigh $300 \times 10^{-3}$ kg. The molar mass of A ($M_A$) and molar mass of B ($M_B$) in kg mol$^{-1}$ are:
 
 - **(A)** $M_A = 10 \times 10^{-3}$ and $M_B = 5 \times 10^{-3}$
 - **(B)** $M_A = 25 \times 10^{-3}$ and $M_B = 50 \times 10^{-3}$
@@ -526,7 +526,7 @@ In this case, this leads to square planar complex
 
 **Answer:** C
 
-> ⚠️ The question prints the mass of 5 moles of AB2 as 125 x 10^-5 kg, but the solution (and the given answer) use 125 g, that is 125 x 10^-3 kg. With the printed value no option fits.
+> ⚠️ The source prints the mass of 5 moles of AB2 as 125 x 10^-5 kg, for which no option fits; restored it to 125 x 10^-3 kg, the value the solution uses. Then M\_A + 2M\_B = 25 g and 2M\_A + 2M\_B = 30 g give M\_A = 5 g/mol and M\_B = 10 g/mol, option 3.
 
 **Solution:**
 
@@ -547,7 +547,7 @@ $M_B = 10$ g/mol $= 10 \times 10^{-3}$ kg/mol
 
 ---
 
-## Q26 · Organic Chemistry: Some Basic Principles and Techniques · NEEDS_REVIEW · PDF page 29
+## Q26 · Organic Chemistry: Some Basic Principles and Techniques · OK · PDF page 29
 
 The increasing order of the $\mathrm{pK_b}$ of the following compound is:
 
@@ -560,13 +560,15 @@ The increasing order of the $\mathrm{pK_b}$ of the following compound is:
 
 **Answer:** C
 
-> ⚠️ The solution gives the order A < C < D < B, which does not match the answer key (option 3) for the pKb order, and its effects (A: -M, C: -I) look swapped (F is -I, NO2 is -M). Answer kept as printed.
+> ⚠️ The printed solution gave A < C < D < B with the effects of F and NO2 swapped, contradicting its key. Electron-donating OCH3 and CH3 raise the basicity (lower pKb) and electron-withdrawing F and NO2 lower it, so pKb increases B < D < A < C, option 3; the solution was corrected to this.
 
 **Solution:**
 
-A $\lt$ C $\lt$ D $\lt$ B
+Electron-donating groups on the ring make the N more basic (lower $\mathrm{pK_b}$); electron-withdrawing groups make it less basic (higher $\mathrm{pK_b}$).
 
-with effects marked under them: A: $-M$, C: $-I$, D: $+M$, B: $+M$
+B: $-\mathrm{OCH_3}$ ($+M$); D: $-\mathrm{CH_3}$ ($+I$, hyperconjugation); A: $-\mathrm{F}$ ($-I$); C: $-\mathrm{NO_2}$ ($-M$, $-I$)
+
+Increasing order of $\mathrm{pK_b}$: B $\lt$ D $\lt$ A $\lt$ C
 
 
 ---

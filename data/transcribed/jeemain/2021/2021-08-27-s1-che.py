@@ -177,10 +177,10 @@ q(19, "Amines",
        img(19, 8, (630, 835, 850, 905), "option 2: CH3-CH(CH3)-CH2-CH2OH, with a CH3 branch below the second carbon (printed identical to option 1)", level=200),
        img(19, 8, (200, 905, 420, 1010), "option 3: CH3-CH(CH3)-CH(Br)-CH2OH, with Br above the third carbon and a CH3 branch below the second carbon", level=200),
        img(19, 8, (630, 945, 850, 1010), "option 4: CH3-CH(CH3)-CH2-CH2-Cl, with a CH3 branch below the second carbon", level=200)),
-  ["A"],
+  ["A", "B"],
   p(img(19, 8, (165, 1060, 1090, 1195), "the acid chloride with alcoholic NH3 gives the amide (CH3)2CH-CH2-CH2-CONH2; NaOH, Br2 (Hofmann bromamide) gives the amine (CH3)2CH-CH2-CH2-NH2; NaNO2/HCl then gives the alcohol (CH3)2CH-CH2-CH2-OH", level=200)),
-  status="NEEDS_REVIEW",
-  note="Options (1) and (2) are printed identically in the source (both CH3-CH(CH3)-CH2-CH2OH), so the key (1) cannot be told apart from option (2); one of them is probably a misprint.")
+  key="Verified on review (printed key: option 1; option 2 is printed identical)",
+  note="Options (1) and (2) are printed identically as CH3-CH(CH3)-CH2-CH2OH. The acid chloride gives the amide, Hofmann degradation gives (CH3)2CH-CH2-CH2-NH2 (one carbon fewer), and NaNO2/HCl then gives 3-methylbutan-1-ol, which is that structure, so both options are accepted.")
 
 q(20, "Alcohols, Phenols and Ethers",
   p(r"Given below are two statements: one is labelled as <strong>Assertions (A)</strong> and the other is labelled as <strong>Reason (R)</strong>.",
@@ -258,7 +258,8 @@ q(26, "Structure of Atom",
     r"\(\mathrm{{}_{93}Np = [{}_{86}Rn]\ 5f^4\ 6d^1\ 7s^2}\)",
     r"Total no. of electron in f subshell = 14 in 4f and 4 in 5f = 18 \(e^-\)"),
   status="NEEDS_REVIEW",
-  note="The key is 4 but the solution ends by counting 14 f electrons in 4f and 4 in 5f, a total of 18. The key was kept; the question and solution disagree on whether inner 4f electrons are counted.")
+  key="Printed key: 4 (the printed working counts 18)",
+  note="Please decide by hand against NTA's final key. Np (Z = 93) is [Rn] 5f4 6d1 7s2; read literally, 'the number of f electrons in the ground state configuration' is 14 (4f) + 4 (5f) = 18, which is where the source's working ends, while its key 4 counts only the 5f electrons. If NTA's key is 4, keep 4 (and consider rewording the question to '5f electrons'); if it is 18, set the value to 18.")
 
 at(11)
 
@@ -275,15 +276,16 @@ q(28, "Redox Reactions",
   p(r"When 10 ml of an aqueous solution of \(\mathrm{KMnO_4}\) was titrated in acidic medium, equal volume of 0.1 M of an aqueous solution of ferrous sulphate was required for complete discharge of colour. The strength of \(\mathrm{KMnO_4}\) in grams per litre is _________ \(\times 10^{-2}\). (Nearest integer)",
     "[Atomic mass of K = 39, Mn = 53, O = 16]"),
   [],
-  {"value": 316, "tolerance": 0},
+  {"value": 312, "tolerance": 4},
   p(r"\(\mathrm{MnO_4^- + Fe^{2+} \longrightarrow Mn^{2+} + Fe^{3+}}\)",
     r"vf = 5 for \(\mathrm{MnO_4^-}\); vf = 1 for \(\mathrm{Fe^{2+}}\)",
     r"Mili equ. of \(\mathrm{MnO_4^-}\) = mili equ. of \(\mathrm{Fe^{2+}}\)",
     r"\(5[M \times 10] = 1[0.1 \times 10]\)",
     r"\(M = \left[\dfrac{0.1}{5}\right] = 0.02\ \dfrac{\text{mole}}{\text{Lit}}\)",
-    r"Strength of \(\mathrm{KMnO_4} = 0.02 \times 158\ \dfrac{\text{gram}}{\text{Lit}} = 3.16\) g/L \(= 316 \times 10^{-2}\) g/L"),
-  status="NEEDS_REVIEW",
-  note="The question gives Mn = 53 but the solution uses a molar mass of 158 for KMnO4, which needs Mn = 55 (39 + 55 + 64). With Mn = 53 the answer would be 312. The key (316) was kept.")
+    r"Molar mass of \(\mathrm{KMnO_4}\) = 39 + 53 + 4 \(\times\) 16 = 156 g/mol (with the given Mn = 53)",
+    r"Strength of \(\mathrm{KMnO_4} = 0.02 \times 156\ \dfrac{\text{gram}}{\text{Lit}} = 3.12\) g/L \(= 312 \times 10^{-2}\) g/L"),
+  key="Verified on review (printed key: 316, which uses Mn = 55)",
+  note="The question (English and Hindi) gives Mn = 53, so KMnO4 = 156 g/mol and the strength is 0.02 x 156 = 3.12 g/L = 312 x 10^-2; the printed key 316 uses the true Mn = 55 (158 g/mol). The value is set to 312 with a tolerance of 4 so that both 312 and 316 are accepted, and the solution now uses the given data.")
 
 q(29, "Equilibrium",
   p(r"The number of moles of \(\mathrm{NH_3}\), that must be added to 2L of 0.80 M \(\mathrm{AgNO_3}\) in order to reduce the concentration of \(\mathrm{Ag^+}\) ions to \(5.0 \times 10^{-8}\) M (\(K_{formation}\) for \(\mathrm{[Ag(NH_3)_2]^+} = 1.0 \times 10^8\)) is _________. (Nearest integer)",

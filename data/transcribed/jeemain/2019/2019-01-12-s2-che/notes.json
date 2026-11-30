@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2019-01-12-s2-che-q11": "Equation (ii) is misprinted in the question: it shows the product as CO2, but it should be CO (the solution says so). With the printed data no option is correct. The answer key (option 2, x = y + z) is for the corrected equation. The printed solution ends with the incomplete sentence 'Therefore, this question should be' (probably 'bonus' or 'dropped').",
+  "jeemain-2019-01-12-s2-che-q11": "Equation (ii) was printed as C + 1/2 O2 -> CO2, which is unbalanced; it is restored to C + 1/2 O2 -> CO, as the solution uses. Then (i) = (ii) + (iii) by Hess's law, so x = y + z, option 2. The solution's unfinished closing remark about the misprint ('Therefore, this question should be') is dropped.",
   "jeemain-2019-01-12-s2-che-q19": "The solution computes 11.2 and rounds it to the nearest option, 11.35 (option 3), which is the answer key."
  },
  "pages": {

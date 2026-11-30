@@ -1,6 +1,6 @@
 # 6 Sep 2020 Shift 2 · Physics
 
-25 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-06-s2/resonance_Physics.pdf`
+25 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-06-s2/resonance_Physics.pdf`
 
 
 ---
@@ -341,7 +341,7 @@ $= \frac{6.63 \times 10^{-34}}{\sqrt{3 \times 4.64 \times 10^{-26} \times 1.38 \
 
 ---
 
-## Q13 · Laws of Motion · NEEDS_REVIEW · PDF page 9
+## Q13 · Laws of Motion · OK · PDF page 9
 
 A particle moving in the xy-plane experiences a velocity dependent force $\vec{F} = k(v_y\hat{i} + v_x\hat{j})$, where $v_x$ and $v_y$ are the x and y components of its velocity $\vec{v}$. If $\vec{a}$ is the acceleration of the particle, then which of the following statements is true for the particle ?
 
@@ -352,17 +352,19 @@ A particle moving in the xy-plane experiences a velocity dependent force $\vec{F
 
 **Answer:** B
 
-> ⚠️ The printed force is F = k(v\_y i + v\_x j), which is not k v as the working says (it is k times the velocity reflected about the line y = x). The working's conclusion that a is parallel to v does not follow, but the key's answer (2) is kept.
+> ⚠️ The printed working treated F as k v (parallel to v), which it is not. Correct working: v x a = (k/m)(vx^2 - vy^2) k-hat and d/dt(vx^2 - vy^2) = 0, so v x a is constant, option (2), the printed key; the solution is replaced with this working.
 
 **Solution:**
 
-$\vec{F} = k\vec{v}$
+$\vec{a} = \frac{k}{m}(v_y\hat{i} + v_x\hat{j})$, so $\frac{dv_x}{dt} = \frac{k}{m}v_y$ and $\frac{dv_y}{dt} = \frac{k}{m}v_x$
 
-$\Rightarrow \vec{F} \parallel \vec{v}$
+$\vec{v} \times \vec{a} = (v_x a_y - v_y a_x)\hat{k} = \frac{k}{m}(v_x^2 - v_y^2)\hat{k}$
 
-$\Rightarrow \vec{a} \parallel \vec{v}$
+$\frac{d}{dt}(v_x^2 - v_y^2) = 2v_x\frac{k}{m}v_y - 2v_y\frac{k}{m}v_x = 0$
 
-$\Rightarrow \vec{v} \times \vec{a} = 0$ always
+$\Rightarrow \vec{v} \times \vec{a}$ is constant in time
+
+($\vec{v} \cdot \vec{a} = \frac{2k}{m}v_xv_y$ and the kinetic energy both change, and $\vec{F}$ is not perpendicular to $\vec{v}$, so it is not a magnetic force.)
 
 
 ---

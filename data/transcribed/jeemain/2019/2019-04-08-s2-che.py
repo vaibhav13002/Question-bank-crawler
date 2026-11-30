@@ -39,9 +39,9 @@ q(2, "Thermodynamics",
 at(13)
 
 q(3, COORD,
-  p(r"The calculated spin-only magnetic moments (BM) of the anionic and cationic species of \(\mathrm{[Fe(H_2O)_6]_2}\) and \(\mathrm{[Fe(CN)_6]}\), respectively, are"),
+  p(r"The calculated spin-only magnetic moments (BM) of the anionic and cationic species of \(\mathrm{[Fe(H_2O)_6]_2[Fe(CN)_6]}\), respectively, are"),
   opts("2.84 and 5.92", "0 and 5.92", "0 and 4.9", "4.9 and 0"),
-  ["D"],
+  ["C"],
   p(r"Compound is \(\mathrm{[Fe(H_2O)_6]_2\,[Fe(CN)_6]}\)",
     r"Cation is \(\mathrm{[Fe(H_2O)_6]^{+2}}\)",
     r"Anion is \(\mathrm{[Fe(CN)_6]^{-4}}\)",
@@ -53,8 +53,8 @@ q(3, COORD,
     img(3, 13, (364, 535, 500, 600),
         "Crystal field splitting for a strong field ligand: eg orbitals empty above, and all three t2g orbitals filled with paired electrons below"),
     r"No unpaired \(e^-\), \(\mu = 0\)"),
-  status="NEEDS_REVIEW",
-  note="The question asks for the anionic and cationic species 'respectively', which would give 0 and 4.9 (option C), but the printed answer is option D (4.9 and 0), which is cation then anion as in the solution. The question wording and the key do not agree.")
+  key="Verified on review (printed key: option 4)",
+  note="The source printed 'of [Fe(H2O)6]2 and [Fe(CN)6]'; the stray 'and' is removed, since the species belong to the one salt [Fe(H2O)6]2[Fe(CN)6], as the solution says. The anion [Fe(CN)6]4- (low-spin d6) has μ = 0 and the cation [Fe(H2O)6]2+ (high-spin d6, 4 unpaired) has μ = 4.9 BM, so 'anionic and cationic, respectively' is 0 and 4.9, option 3; the printed key (4.9 and 0) has them in cation-anion order.")
 
 q(4, COORD,
   p("The compound that inhibits the growth of tumors is -"),

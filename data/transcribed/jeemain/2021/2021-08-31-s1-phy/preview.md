@@ -1,6 +1,6 @@
 # 31 Aug 2021 Shift 1 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-08-31-s1/resonance_Physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-08-31-s1/resonance_Physics.pdf`
 
 
 ---
@@ -719,16 +719,16 @@ Two $6\ \Omega$ in parallel: $R_{AB} = 3\ \Omega$
 
 ---
 
-## Q28 · Electrostatic Potential and Capacitance · NEEDS_REVIEW · PDF page 15
+## Q28 · Electrostatic Potential and Capacitance · OK · PDF page 15
 
 A capacitor of 50 $\mu$F is connected in a circuit as shown in figure. The charge on the upper plate of the capacitor is \_\_\_\_$\mu$C.
 
 <img src="images/jeemain-2021-08-31-s1-phy-q28/1.png" alt="a 6 V battery in series with three 2 kilo-ohm resistors, with a 50 microfarad capacitor connected across the lowest resistor, and the bottom of the circuit earthed">
 
 
-**Answer:** 10 (± 0)
+**Answer:** 100 (± 0)
 
-> ⚠️ The PDF numbers the numerical-value questions 1 to 10 again after the single-choice questions 1 to 20; they are numbered 21 to 30 here. The printed answer is 10, but the printed working gives 100 µC.
+> ⚠️ The PDF numbers the numerical-value questions 1 to 10 again after the single-choice questions 1 to 20; they are numbered 21 to 30 here. The printed key 10 is a slip: in steady state no current flows into the capacitor, i = 6/6000 = 1 mA, and the capacitor is across the lowest 2 kilo-ohm resistor, so V = 2 V and q = 50 x 2 = 100 microcoulomb (upper plate positive), as the printed working shows.
 
 **Solution:**
 

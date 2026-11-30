@@ -1,8 +1,8 @@
 {
  "notes": {
-  "jeemain-2018-04-08-che-q36": "The printed answer is [1], but the printed reasoning (fewer particles give a higher freezing point) points to option (4), [Co(H2O)3Cl3].3H2O, which gives no ions. Option (1) gives the most particles, so the lowest freezing point.",
+  "jeemain-2018-04-08-che-q36": "The printed key is option 1, but its own reasoning (fewer particles, higher freezing point) points to option 4: [Co(H2O)3Cl3].3H2O gives 1 particle while option 1 gives 4 ions (the lowest freezing point). Answer set to option 4 and a concluding line added to the solution.",
   "jeemain-2018-04-08-che-q43": "The source accepts both options (2) and (4) as correct.",
-  "jeemain-2018-04-08-che-q50": "The printed answer is [4], statements (II) and (IV), but the printed solution concludes that the cis isomer gives two isomers and the trans isomer gives one, which is statements (I) and (III), option (2)."
+  "jeemain-2018-04-08-che-q50": "The printed key is option 4, but its own solution shows that the cis isomer gives two products (fac and mer) and the trans isomer only one (mer), which is statements (I) and (III), option 2."
  },
  "pages": {
   "jeemain-2018-04-08-che-q31": 24,

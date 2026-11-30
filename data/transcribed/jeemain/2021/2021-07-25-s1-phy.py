@@ -278,14 +278,15 @@ q(24, "System of Particles and Rotational Motion",
   note=NUM + " The working drops a factor t in the cross product (it should read 50αβt² − 100αβt(t − 5), which gives the same t = 10 s) and the question prints 'a and b' for α and β; the answer is unaffected.")
 
 q(25, "Electromagnetic Induction",
-  p(r"An inductor of 10mH is connected to a 20V battery through a resistor of 10 k\(\Omega\) and a switch. After a long time, when maximum current is set up in the circuit, the current is switched off. The current in the circuit after 1 ms is \(\frac{x}{100}\) mA. Then x is equal to ____. (Take \(e^{-1} = 0.37\))"),
+  p(r"An inductor of 10mH is connected to a 20V battery through a resistor of 10 k\(\Omega\) and a switch. After a long time, when maximum current is set up in the circuit, the current is switched off. The current in the circuit after 1 \(\mu\)s is \(\frac{x}{100}\) mA. Then x is equal to ____. (Take \(e^{-1} = 0.37\))"),
   [], {"value": 74, "tolerance": 0},
-  p(r"\(i_0 = \frac{20}{10} = 2\) A",
+  p(r"\(i_0 = \frac{20}{10\times 10^{3}} = 2\) mA",
     r"\(i = i_0 e^{-Rt/L}\)",
-    r"\(= 2 \times e^{-\frac{10\times 10^{-3}}{10\times 10^{-3}}} = \frac{2}{e} = 0.74\) A",
+    r"\(\frac{Rt}{L} = \frac{10\times 10^{3} \times 10^{-6}}{10\times 10^{-3}} = 1\)",
+    r"\(i = 2 \times e^{-1} = 2 \times 0.37 = 0.74\) mA \(= \frac{74}{100}\) mA",
     r"\(x = 74\)"),
-  status="NEEDS_REVIEW",
-  note=NUM + " The question as printed (R = 10 k\\(\\Omega\\), t = 1 ms) gives a current of about 0, but the working uses R = 10 \\(\\Omega\\) and takes Rt/L = 1, and gives 74 (with the units of A, not mA). The question and its working do not agree; the key 74 is kept.")
+  key="Verified on review (printed key: 74)",
+  note=NUM + " The source prints the time as 1 ms, which with R = 10 kOhm and L = 10 mH (time constant 1 microsecond) would leave almost no current; it was restored to 1 microsecond, the time constant. Then i = 2 mA x e^-1 = 0.74 mA = 74/100 mA, x = 74. The working, which used R = 10 ohm and amperes, was corrected.")
 
 at(12)
 

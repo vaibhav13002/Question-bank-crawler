@@ -1,6 +1,6 @@
 # 12 Apr 2019 Shift 1 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-12-s1/careerpoint_que_1733380871.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-12-s1/careerpoint_que_1733380871.pdf`
 
 
 ---
@@ -385,18 +385,18 @@ $= mg\ell(1 + \theta_0^2)$
 
 ---
 
-## Q13 · Electric Charges and Fields · NEEDS_REVIEW · PDF page 9
+## Q13 · Electric Charges and Fields · OK · PDF page 9
 
 A point dipole $\vec{p} = -p_0\hat{x}$ is kept at the origin. The potential and electric field due to this dipole on the y-axis at a distance d are, respectively: (Take V= 0 at infinity)
 
 - **(A)** $\frac{|\vec{p}|}{4\pi\epsilon_0 d^2}, \frac{-\vec{p}}{4\pi\epsilon_0 d^3}$
 - **(B)** $0, \frac{-\vec{p}}{4\pi\epsilon_0 d^3}$ ✅
 - **(C)** $\frac{|\vec{p}|}{4\pi\epsilon_0 d^2}, \frac{\vec{p}}{4\pi\epsilon_0 d^3}$
-- **(D)** $0, \frac{-\vec{p}}{4\pi\epsilon_0 d^3}$
+- **(D)** $0, \frac{\vec{p}}{4\pi\epsilon_0 d^3}$
 
 **Answer:** B
 
-> ⚠️ Options (2) and (4) are printed identically in the source (both read: 0, -p/(4 pi eps0 d^3)). The source's answer is option 2; a student choosing option 4 would be marked wrong for the same content.
+> ⚠️ Options (2) and (4) are printed identically in the source; option (4) was restored to 0, p/(4 pi eps0 d^3), mirroring options (1) and (3), which differ only in the sign of the field. On the y-axis (the equatorial line) V = 0 and E = -p/(4 pi eps0 d^3), so option (2).
 
 **Solution:**
 

@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeemain-2021-03-18-s2-che-q23": "The source prints \"NTA answer is (1), Reso answer is (19)\". NTA's key (1) is kept; the solution given works out 19.",
-  "jeemain-2021-03-18-s2-che-q27": "The question gives a boiling point of 100.25°C (elevation 0.25 K), but the solution works with an elevation of 0.52 K, which does not match the data as printed. The key (100) follows the solution."
+  "jeemain-2021-03-18-s2-che-q23": "NTA gives 1 (the lone pair on Xe only), Resonance 19. The question asks for the lone pairs in compound A = XeF6: 1 on Xe plus 3 on each of the 6 F atoms = 19. The hydrolysis equation in the working was balanced (2H2O, 4HF).",
+  "jeemain-2021-03-18-s2-che-q27": "The source prints the boiling point as 100.25 &deg;C, which would need i = 0.24 and an impossible association of 152%; it was restored to 100.52 &deg;C, the elevation the working uses. Then i = 0.52/(0.52 x 2) = 1/2 and 1 - beta/2 = 1/2 gives 100% association."
  },
  "pages": {
   "jeemain-2021-03-18-s2-che-q1": 2,

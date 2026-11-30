@@ -351,21 +351,21 @@ q(25, "Inverse Trigonometric Functions",
 q(26, "Probability",
   p(r"A bag contains 30 white balls and 10 red balls. 16 balls are drawn one by one randomly from the bag with replacement. If X be the number of white balls drawn, then \(\left(\frac{\text{mean of X}}{\text{standard deviation of X}}\right)\) is equal to :"),
   opts("4", r"\(3\sqrt{2}\)", r"\(\frac{4\sqrt{3}}{3}\)", r"\(4\sqrt{3}\)"),
-  ["B"],
+  ["D"],
   p(r"P(probability of getting white ball) \(= \frac{30}{40}\)",
     r"\(q = \frac{1}{4}\), \(n = 16\)",
     r"mean \(= np = 16 \times \frac{3}{4} = 12\)",
     r"(S.D) \(= \sqrt{npq} = \sqrt{3}\)",
     r"\(\frac{\text{Mean of x}}{\text{(standerd deviation of x)}} = \frac{12}{\sqrt{3}} = 4\sqrt{3}\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is [2] (\\(3\\sqrt{2}\\)), but the printed solution works out \\(\\frac{12}{\\sqrt{3}} = 4\\sqrt{3}\\), which is option 4. The solution is correct (mean 12, S.D. \\(\\sqrt{3}\\)), so the printed answer key looks wrong. Kept as printed.")
+  key="Verified on review (printed key: option 2)",
+  note="X is binomial with n = 16, p = 3/4: mean 12, standard deviation sqrt(16 × 3/4 × 1/4) = √3, so the ratio is 12/√3 = 4√3, option 4, as the printed working ends; the printed key (option 2) is wrong.")
 
 at(36)
 
 q(27, "Trigonometric Functions",
   p(r"Given \(\frac{b + c}{11} = \frac{c + a}{12} = \frac{a + b}{13}\) for a \(\Delta\)ABC with usual notation. If \(\frac{\cos A}{\alpha} = \frac{\cos B}{\beta} = \frac{\cos C}{\gamma}\), then the ordered triad \((\alpha, \beta, \gamma)\) has a value"),
   opts(r"\((19, 7, 25)\)", r"\((7, 19, 25)\)", r"\((5, 12, 13)\)", r"\((3, 4, 5)\)"),
-  ["A"],
+  ["B"],
   p(r"\(b + c = 11k\)",
     r"\(a + c = 12k\)",
     r"\(a + b = 13k\)",
@@ -380,8 +380,8 @@ q(27, "Trigonometric Functions",
     r"\(\alpha : \beta : \gamma\)",
     r"\(\frac{1}{5\lambda} : \frac{19}{35\lambda} : \frac{5}{7\lambda}\)",
     r"\(7 : 19 : 25\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is [1] (19, 7, 25), but the printed solution ends with \\(\\alpha : \\beta : \\gamma = 7 : 19 : 25\\), which is option 2 (7, 19, 25). The working checks out, so the printed answer key looks wrong. Kept as printed.")
+  key="Verified on review (printed key: option 1)",
+  note="a : b : c = 7 : 6 : 5 gives cos A = 1/5 = 7/35, cos B = 19/35, cos C = 5/7 = 25/35, so (α, β, γ) = (7, 19, 25), option 2, as the printed working ends; the printed key (option 1) is wrong.")
 
 q(28, "Conic Sections",
   p(r"A circle cuts a chord of length 4a on the x-axis and passes through a point on the y-axis, distant 2b from the origin. Then the locus of the centre of this circle, is :"),

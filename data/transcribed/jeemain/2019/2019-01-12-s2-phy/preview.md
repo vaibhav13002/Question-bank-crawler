@@ -1,6 +1,6 @@
 # 12 Jan 2019 Shift 2 · Physics
 
-30 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-12-s2/careerpoint_que_1733380784.pdf`
+30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-12-s2/careerpoint_que_1733380784.pdf`
 
 
 ---
@@ -670,7 +670,7 @@ A soap bubble, blown by a mechanical pump at the mouth of a tube, increases in v
 
 **Answer:** C
 
-> ⚠️ The source gives answer 3 (P against 1/t) with no working. For a bubble whose volume grows at a constant rate, r is proportional to t^(1/3) and P = P0 + 4T/r, so P is linear in 1/r, i.e. in t^(-1/3); none of the printed axes (log t, 1/t^3, 1/t, t) is exactly that. The axis labels may be misprinted (option 2 may be meant as 1/t^(1/3)). Answer recorded as printed.
+> ⚠️ Check the option 2 axis label against the original NTA paper. Volume grows as t, so r ∝ t^(1/3) and P = P0 + 4T/r = P0 + k t^(-1/3): a straight line with positive intercept only against 1/t^(1/3). If option 2's axis is really 1/t^(1/3) (printed here as 1/t^3), the answer is option 2; if it is 1/t^3 as printed, no option is right (bonus). The printed key, option 3 (1/t), is wrong either way. Best answer: option 2 (currently recorded: option 3, the printed key, given without working).
 
 **Solution:**
 
@@ -801,7 +801,7 @@ Further it can not be simplified.
 
 ---
 
-## Q27 · Ray Optics and Optical Instruments · NEEDS_REVIEW · PDF page 16
+## Q27 · Ray Optics and Optical Instruments · OK · PDF page 16
 
 Formation of real image using a biconvex lens is shown below :
 
@@ -816,25 +816,21 @@ If the whole set up is immersed in water without disturbing the object and the s
 
 **Answer:** A
 
-> ⚠️ The answer (image disappears) agrees with the conclusion, but the printed working is garbled and inconsistent: it uses mu = 4/3 for the lens in air and 3/2 in water (the refractive indices of glass and water look swapped), gives f' = 4R, then 4.2f/3 and 8f/3, and an unreadable line '3.2 1/7.2'. Typed as printed, leaving out the unreadable line.
+> ⚠️ For a glass lens (μ = 3/2), f = R in air and f' = 4R = 4f in water. The object, between f and 2f, is then inside the focal length, so the image is virtual and nothing forms on the screen: option 1. The printed working used μ = 4/3 for air and reached f' = 8f/3; those lines are corrected to f = R and f' = 4f.
 
 **Solution:**
 
 In water: $\frac{1}{f'} = \left(\frac{\mu_1}{\mu_2} - 1\right)\left[\frac{2}{R}\right]$
 
-In air: $\frac{1}{f} = (\mu - 1)\left[\frac{2}{R}\right]$, $\frac{1}{f} = \left(\frac{4}{3} - 1\right)\left(\frac{2}{R}\right)$, $f = \frac{3R}{2}$
+In air: $\frac{1}{f} = (\mu - 1)\left[\frac{2}{R}\right]$, $\frac{1}{f} = \left(\frac{3}{2} - 1\right)\left(\frac{2}{R}\right)$, $f = R$
 
 $f' = \frac{\mu_2R}{2(\mu_1 - \mu_2)}$
 
 $f' = \frac{\frac{4}{3}R}{2\left[\frac{3}{2} - \frac{4}{3}\right]}$
 
-$f' = 4R$
+$f' = 4R = 4f \gt 2f$
 
-$f' = \frac{4 \cdot 2f}{3}$
-
-$f' = \frac{8}{3}f \gt 2$
-
-Therefore object will lie between f' and optical centre.
+The object lies between f and 2f, so in water it lies between the optical centre and f'.
 
 $\therefore$ image is virtual and would not be obtained on screen.
 

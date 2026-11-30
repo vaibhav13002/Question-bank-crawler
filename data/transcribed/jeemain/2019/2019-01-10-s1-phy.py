@@ -121,18 +121,19 @@ q(10, "Mechanical Properties of Fluids",
 q(11, "Magnetism and Matter",
   p(r"A magnet of total magnetic moment \(10^{-2}\hat{i}\ \text{A-m}^2\) is placed in a time varying magnetic field, \(B\hat{i}\ (\cos\omega t)\) where B = 1 Tesla and \(\omega = 0.125\) rad/s. The work done for reversing the direction of the magnetic moment at t = 1 second, is -"),
   opts("0.014 J", "0.028 J", "0.01 J", "0.007 J"),
-  ["A"],
+  ["A", "B", "C", "D"],
   p(r"\(M = 10^{-2}\hat{i}\)",
     r"\(B = 1\cos(0.125t)\,\hat{i}\)",
     r"at t = 1 sec",
     r"\(B = \cos(0.125)\,\hat{i}\)",
     r"\(= \cos\left(\frac{125}{1000}\right)\hat{i} = \cos\left(\frac{1}{8}\right)\hat{i}\)",
-    r"\(= 1\)",
+    r"\(\approx 0.992\)",
     r"\(W_{ext} = [-MB\cos 180^\circ - (-MB\cos 0^\circ)]\)",
     r"\(= MB + MB = 2MB\)",
-    r"\(= 2 \times 10^{-2} \times \cos\left(\frac{1}{8}\right) = 0.019\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is option (1) 0.014 J, but the printed solution ends with 0.019 J, which matches no option.")
+    r"\(= 2 \times 10^{-2} \times \cos\left(\frac{1}{8}\right) \approx 0.0198\) J"),
+  status="BONUS",
+  key="Bonus on review (printed key: option 1)",
+  note="W = 2MB cos(ωt) = 2 × 0.01 × cos(0.125 rad) = 0.0198 J, which matches no option (0.014 J would need cos(ωt) = 0.707). The printed working's line cos(1/8) = 1 is corrected to 0.992; all options accepted.")
 
 at(6)
 
@@ -140,7 +141,7 @@ q(12, "Electrostatic Potential and Capacitance",
   p(r"Two electric dipoles, A, B with respective dipole moments \(\vec{d}_A = -4qa\hat{i}\) and \(\vec{d}_B = -2qa\hat{i}\) are placed on the x-axis with a separation R, as shown in the figure. The distance from A at which both of them produce the same potential is -",
     img(12, 6, (490, 565, 780, 630), "points A and B on the x-axis separated by a distance R, with the x-axis pointing to the right")),
   opts(r"\(\frac{\sqrt{2}R}{\sqrt{2} + 1}\)", r"\(\frac{R}{\sqrt{2} + 1}\)", r"\(\frac{\sqrt{2}R}{\sqrt{2} - 1}\)", r"\(\frac{R}{\sqrt{2} - 1}\)"),
-  ["A"],
+  ["C"],
   p(img(12, 6, (185, 725, 530, 775), "dipole A of moment 4qa and dipole B of moment 2qa on the x-axis, both pointing in the negative x direction"),
     "On the x axis in left of A potential due to A and B is positive. But potential due to A is higher than that of B, between A &amp; B sign of potential due to A &amp; B is opposite. So potential can be same only in right of B on x axis.",
     img(12, 6, (185, 855, 530, 935), "dipoles 4qa at A and 2qa at B pointing left, separated by R, with a point P at distance x to the right of B"),
@@ -150,9 +151,8 @@ q(12, "Electrostatic Potential and Capacitance",
     r"\(x = \frac{R}{\sqrt{2} - 1}\)",
     r"distance from A \(= R + \frac{R}{\sqrt{2} - 1} \Rightarrow \frac{\sqrt{2}R}{\sqrt{2} - 1}\)",
     "NTA has given the answer (1) but answer should be (3)."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Career Point (Career Point's own answer: option 3)",
-  note="Career Point's own solution gives option (3), \\(\\frac{\\sqrt{2}R}{\\sqrt{2}-1}\\), and says NTA gave option (1). The printed Ans. is [3]; NTA's answer (1) is used here, as the workflow requires.")
+  key="Verified on review (NTA answer as quoted by Career Point: option 1; Career Point: option 3)",
+  note="On the axis the potentials of A and B have opposite signs between them and cannot be equal to the left of A, so the point lies beyond B: 4/x^2 = 2/(x - R)^2 gives x = √2R/(√2 - 1), option 3. NTA's option 1 is the point between A and B where the potentials are equal in size but opposite in sign.")
 
 at(7)
 
@@ -283,8 +283,8 @@ q(22, "System of Particles and Rotational Motion",
     r"\(F \times R = \left(\frac{1}{2}MR^2 + MR^2\right)\alpha\)",
     r"\(\alpha = \frac{2F}{3mR}\)",
     "<b>Note :</b> In this question value of force and its point of application is not given so its answer can not be given. We are giving its answer by assuming that F is applied at centre of cylinder."),
-  status="NEEDS_REVIEW",
-  note="The question does not say where the force F is applied; Career Point's answer assumes it acts at the centre of the cylinder.")
+  key="Verified on review (printed key: option 2)",
+  note="The question does not say where F acts; a roller is pulled by its axle, so F acts at the centre. Torque about the contact point: FR = (3/2)MR^2 α, so α = 2F/(3MR), option 2.")
 
 at(12)
 

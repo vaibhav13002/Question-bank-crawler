@@ -1,11 +1,11 @@
 # 8 Jan 2020 Shift 1 · Physics
 
-25 questions, 17 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-01-08-s1/vedantu_jee-main-2020-question-paper-8-january-morning.pdf`
+25 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-01-08-s1/vedantu_jee-main-2020-question-paper-8-january-morning.pdf`
 
 
 ---
 
-## Q1 · System of Particles and Rotational Motion · NEEDS_REVIEW · PDF page 1
+## Q1 · System of Particles and Rotational Motion · OK · PDF page 1
 
 Consider a uniform rod of mass $M = 4m$ and length $l$ pivoted about its centre. A mass $m$ moving with velocity $v$ making angle $\theta = \frac{\pi}{4}$ to the rod's long axis collides with one end of the rod and sticks to it. The angular speed of the rod - mass system just after the collision is:
 
@@ -16,7 +16,7 @@ Consider a uniform rod of mass $M = 4m$ and length $l$ pivoted about its centre.
 
 **Answer:** B
 
-> ⚠️ The printed answer key gives option (a), but the printed solution (and the working) gives option (b); the key letters in this paper often do not match the options as printed. Transcribed with the solution's answer.
+> ⚠️ The printed key gives (a), but conserving angular momentum about the pivot, m(v/√2)(l/2) = (4ml²/12 + ml²/4)ω = (7ml²/12)ω, gives ω = 3√2v/(7l), option (b), as in the printed solution.
 
 **Solution:**
 
@@ -79,7 +79,7 @@ So, 0.71 mT
 
 ---
 
-## Q4 · Electric Charges and Fields · NEEDS_REVIEW · PDF page 2
+## Q4 · Electric Charges and Fields · OK · PDF page 2
 
 In finding the electric field using Gauss law the formula $|\vec{E}| = \frac{Q_{in}}{\varepsilon_0 |A|}$ is applicable. In the formula $\epsilon_0$ is permittivity of free space, A is the area of Gaussian surface and qenc is charge enclosed by the Gaussian surface. This equation can be used in which of the following situation?
 
@@ -90,7 +90,7 @@ In finding the electric field using Gauss law the formula $|\vec{E}| = \frac{Q_{
 
 **Answer:** C
 
-> ⚠️ The printed answer key gives option (a), but the printed solution says the magnitude of the field must be constant and the surface equipotential, which is option (c). Transcribed with (c). In the options the symbol for the field is missing in the PDF; read as the magnitude of E.
+> ⚠️ The printed key gives (a), but |E| = Q/(ε0 A) needs the field to be normal to the surface everywhere (an equipotential surface) and of constant magnitude on it, which is option (c), as the printed solution says. The field symbol missing from options (b) and (c) in the PDF is read as |E|.
 
 **Solution:**
 
@@ -129,7 +129,7 @@ $C_{eq} = \frac{C_1 C_2}{C_1 + C_2} = 1.6\ \mu\text{F}$
 
 ---
 
-## Q6 · Gravitation · NEEDS_REVIEW · PDF page 2
+## Q6 · Gravitation · OK · PDF page 2
 
 Consider two solid spheres of radii $R_1 = 1$ m, $R_2 = 2$ m and masses $M_1$ and $M_2$, respectively. The gravitational field due to sphere 1 and 2 are shown. The value of $M_1/M_2$ is
 
@@ -142,7 +142,7 @@ Consider two solid spheres of radii $R_1 = 1$ m, $R_2 = 2$ m and masses $M_1$ an
 
 **Answer:** D
 
-> ⚠️ The printed answer key gives option (b), but the printed solution (and the working) gives option (d); the key letters in this paper often do not match the options as printed. Transcribed with the solution's answer.
+> ⚠️ The printed key gives (b), but the field peaks at the surface: GM1/1² = 2 and GM2/2² = 3, so M1/M2 = 2/12 = 1/6, option (d), as in the printed solution.
 
 **Solution:**
 
@@ -179,7 +179,7 @@ $\frac{\rho_{4^\circ c}}{\rho_{0^\circ c}} = \frac{80}{79} = 1.01$
 
 ---
 
-## Q8 · Ray Optics and Optical Instruments · NEEDS_REVIEW · PDF page 3
+## Q8 · Ray Optics and Optical Instruments · OK · PDF page 3
 
 The magnifying power of a telescope with tube length 60 cm is 5. What is the focal length of its eye piece?
 
@@ -190,7 +190,7 @@ The magnifying power of a telescope with tube length 60 cm is 5. What is the foc
 
 **Answer:** C
 
-> ⚠️ The printed answer key gives option (b), but the printed solution (and the working) gives option (c); the key letters in this paper often do not match the options as printed. Transcribed with the solution's answer.
+> ⚠️ The printed key gives (b), but for normal adjustment f0 + fe = 60 cm and f0/fe = 5 give fe = 10 cm, option (c), as in the printed solution.
 
 **Solution:**
 
@@ -205,7 +205,7 @@ $f_e = 10$
 
 ---
 
-## Q9 · Laws of Motion · NEEDS_REVIEW · PDF page 3
+## Q9 · Laws of Motion · OK · PDF page 3
 
 A particle of mass m is fixed to one end of a light spring having force constant k and unstretched length $l$. The other ends is fixed. The system is given an angular speed $\omega$ about the fixed end of the spring such that it rotates in a circle in gravity free space. Then the stretch in the spring is
 
@@ -216,7 +216,7 @@ A particle of mass m is fixed to one end of a light spring having force constant
 
 **Answer:** C
 
-> ⚠️ The printed answer key gives option (d), but the printed solution (and the working) gives option (c); the key letters in this paper often do not match the options as printed. Transcribed with the solution's answer. Option (d) as printed has $\omega m$ instead of $m\omega^2$.
+> ⚠️ The printed key gives (d), but kx = mω²(l + x) gives x = mlω²/(k − mω²), option (c), as in the printed solution. Option (d) as printed has ωm instead of mω².
 
 **Solution:**
 
@@ -255,7 +255,7 @@ $N \propto \frac{1}{\sin^4\left(\frac{\theta}{2}\right)}$
 
 ---
 
-## Q11 · Semiconductor Electronics: Materials, Devices and Simple Circuits · NEEDS_REVIEW · PDF page 4
+## Q11 · Semiconductor Electronics: Materials, Devices and Simple Circuits · OK · PDF page 4
 
 Boolean relation at the output stage-Y for the following circuit is
 
@@ -268,7 +268,7 @@ Boolean relation at the output stage-Y for the following circuit is
 
 **Answer:** B
 
-> ⚠️ The printed answer key gives option (d), but the printed solution (and the working) gives option (b); the key letters in this paper often do not match the options as printed. Transcribed with the solution's answer.
+> ⚠️ The printed key gives (d), but the two diodes form an OR gate driving a transistor inverter, so Y = NOT(A + B) = Ā·B̄, option (b), as in the printed solution.
 
 **Solution:**
 
@@ -327,7 +327,7 @@ $c = 30^\circ$
 
 ---
 
-## Q14 · Mechanical Properties of Fluids · NEEDS_REVIEW · PDF page 5
+## Q14 · Mechanical Properties of Fluids · OK · PDF page 5
 
 Consider a solid sphere of radius R and mass density $\rho(r) = \rho_0\left(1 - \frac{r^2}{R^2}\right),\ 0 \lt r \leq R$. The minimum density of a liquid in which it will float is
 
@@ -338,7 +338,7 @@ Consider a solid sphere of radius R and mass density $\rho(r) = \rho_0\left(1 - 
 
 **Answer:** D
 
-> ⚠️ The printed answer key gives option (a), but the printed solution (and the working) gives option (d); the key letters in this paper often do not match the options as printed. Transcribed with the solution's answer.
+> ⚠️ The printed key gives (a), but the sphere just floats when the liquid density equals its average density, ∫ρ0(1 − r²/R²)4πr²dr / (4πR³/3) = 2ρ0/5, option (d), as in the printed solution.
 
 **Solution:**
 
@@ -351,7 +351,7 @@ $\int_0^R \rho_0 4\pi\left(r^2 - \frac{r^4}{R^2}\right)dr = \rho_0 4\pi\left(\fr
 
 ---
 
-## Q15 · Electric Charges and Fields · NEEDS_REVIEW · PDF page 5
+## Q15 · Electric Charges and Fields · OK · PDF page 5
 
 Three charged particles A, B and C with charges $-4q$, $2q$ and $-2q$ are present on the circumference of a circle of radius d. The charged particles A, C and centre O of the circle formed an equilateral triangle as shown in figure. Electric field at O along x-direction is:
 
@@ -364,7 +364,7 @@ Three charged particles A, B and C with charges $-4q$, $2q$ and $-2q$ are presen
 
 **Answer:** A
 
-> ⚠️ The printed answer key gives option (c), but the printed solution (and the working) gives option (a); the key letters in this paper often do not match the options as printed. Transcribed with the solution's answer.
+> ⚠️ The printed key gives (c). With A (−4q) at 30°, C (−2q) at −30° and B (2q) at 150° (diametrically opposite C), the x-components at O add to (4 + 2 + 2)kq/d² × cos 30° = √3q/(πε0d²) and the y-components cancel, option (a), as in the printed solution.
 
 **Solution:**
 
@@ -373,18 +373,18 @@ $E_{net} = \frac{4kq}{d^2} \times 2\cos 30^\circ = \frac{q\sqrt{3}}{\pi\varepsil
 
 ---
 
-## Q16 · Units and Measurement · NEEDS_REVIEW · PDF page 5
+## Q16 · Units and Measurement · BONUS · PDF page 5
 
 The dimension of stopping potential $V_0$ in photoelectric effect in units of Planck's constant 'h', speed of light 'c' and Gravitational constant 'G' and ampere A is
 
 - **(A)** $h^{-2/3}c^{-1/3}G^{4/3}A^{-1}$ ✅
-- **(B)** $h^{2/3}G^{5/3}c^{1/3}A^{-1}$
-- **(C)** $h^{1/3}G^{2/3}c^{1/3}A^{-1}$
-- **(D)** $h^{2/3}G^{3/2}c^{1/3}A^{-1}$
+- **(B)** $h^{2/3}G^{5/3}c^{1/3}A^{-1}$ ✅
+- **(C)** $h^{1/3}G^{2/3}c^{1/3}A^{-1}$ ✅
+- **(D)** $h^{2/3}G^{3/2}c^{1/3}A^{-1}$ ✅
 
-**Answer:** A
+**Answer:** A, B, C, D
 
-> ⚠️ The printed answer key gives option (a). The printed solution ends with $V = K h^0 I^{-1} G^{-1} c^5$, which matches none of the four options, so the answer could not be confirmed.
+> ⚠️ Solving [V] = ML²T⁻³A⁻¹ = [h]^a[c]^b[G]^g A^−1 gives a = 0, g = −1, b = 5, i.e. V = c⁵G⁻¹A⁻¹, as the printed solution also finds; none of the four options has these dimensions (option (a), the printed key, has mass dimension −2), so all options are accepted.
 
 **Solution:**
 
@@ -413,7 +413,7 @@ $V = K(h)^0 (I)^{-1}(G)^{-1}(C)^5$
 
 ---
 
-## Q17 · Current Electricity · NEEDS_REVIEW · PDF page 6
+## Q17 · Current Electricity · OK · PDF page 6
 
 The length of a potentiometer wire is 1200 cm and it carries a current of 60 mA. For a cell of emf 5 V and internal resistance of $20\ \Omega$, the null point on it is found to be at 1000 cm. The resistance of whole wire is
 
@@ -424,7 +424,7 @@ The length of a potentiometer wire is 1200 cm and it carries a current of 60 mA.
 
 **Answer:** C
 
-> ⚠️ The printed answer key gives option (d), but the printed solution (and the working) gives option (c); the key letters in this paper often do not match the options as printed. Transcribed with the solution's answer.
+> ⚠️ The printed key gives (d), but at the null point no current flows through the cell, so the gradient is 5 V/1000 cm, the wire drop is 6 V and R = 6/0.06 = 100 Ω, option (c), as in the printed solution.
 
 **Solution:**
 
@@ -439,7 +439,7 @@ $R_P = \frac{V_P}{I} = \frac{6}{60 \times 10^{-3}} = 100\ \Omega$
 
 ---
 
-## Q18 · Thermodynamics · NEEDS_REVIEW · PDF page 6
+## Q18 · Thermodynamics · OK · PDF page 6
 
 The thermodynamic cycle xyzx is shown on a V-T diagram.
 
@@ -454,7 +454,7 @@ The P-V diagram that best describes this cycle is : (Diagrams are schematic and 
 
 **Answer:** A
 
-> ⚠️ No solution is printed for this question. The printed answer key gives option (b), but reading the V-T diagram (x to y is a straight line through the origin, so constant pressure; y to z is constant volume with falling temperature; z to x is isothermal compression) gives the cycle of option (a). Transcribed with (a).
+> ⚠️ No solution is printed and the printed key gives (b). On the V-T diagram x to y lies on a line through the origin (isobaric expansion), y to z is at constant volume with falling temperature (pressure falls), and z to x is isothermal compression; only option (a) shows this cycle.
 
 **Solution:**
 
@@ -485,7 +485,7 @@ $\vec{r}_{cm} = \frac{3}{4}\hat{i} + \frac{7}{4}\hat{j}$
 
 ---
 
-## Q20 · Kinetic Theory · NEEDS_REVIEW · PDF page 7
+## Q20 · Kinetic Theory · OK · PDF page 7
 
 The plot that depicts the behaviour of the mean free time ($\tau$) (time between two successive collisions for the molecules of an ideal gas, as a function of temperature (T), qualitatively, is : (Graphs are schematic and not drawn to scale)
 
@@ -496,7 +496,7 @@ The plot that depicts the behaviour of the mean free time ($\tau$) (time between
 
 **Answer:** D
 
-> ⚠️ The printed answer key gives option (c), but the printed solution (and the working) gives option (d); the key letters in this paper often do not match the options as printed. Transcribed with the solution's answer. Options (a), (b) and (c) are three near-identical rising lines, so by the printed pictures only (d) can be the decreasing plot.
+> ⚠️ The printed key gives (c), but for a fixed number density the mean free path is constant and τ = λ/v̅ ∝ 1/√T, which decreases with T; options (a), (b) and (c) are printed as identical rising lines, so only (d), the falling plot, can be right, as in the printed solution.
 
 **Solution:**
 
@@ -507,14 +507,14 @@ $\tau \propto \frac{1}{\sqrt{T}}$
 
 ---
 
-## Q21 · Work, Energy and Power · NEEDS_REVIEW · PDF page 8
+## Q21 · Work, Energy and Power · OK · PDF page 8
 
-A body A, mass $m = 0.1$ kg has an initial velocity of $3\hat{i}\ \text{ms}^{-1}$. It collides elastically with another body, B of the same mass which has an initial velocity of $5\hat{i}\ \text{ms}^{-1}$. The energy of B after collision is written as $x/10$ J. The value of x is \_\_\_\_\_\_\_\_\_\_\_\_
+A body A, mass $m = 0.1$ kg has an initial velocity of $3\hat{i}\ \text{ms}^{-1}$. It collides elastically with another body, B of the same mass which has an initial velocity of $5\hat{j}\ \text{ms}^{-1}$. After collision, A moves with a velocity $\vec{v} = 4(\hat{i} + \hat{j})$. The energy of B after collision is written as $x/10$ J. The value of x is \_\_\_\_\_\_\_\_\_\_\_\_
 
 
 **Answer:** 1 (± 0)
 
-> ⚠️ The printed solution gives x = 1, but its working is not sound: for equal masses colliding elastically along the same line the velocities are exchanged, so B would move at 3 m/s with energy 0.45 J (x = 4.5). The printed answer key lists 60 for Q21, which is the value for Q24; the key's entries for Q21 to Q24 do not match the solutions. Transcribed with the solution's answer.
+> ⚠️ The PDF drops part of the question: B's velocity is printed as 5î and the sentence giving A's velocity after the collision is missing, though the printed solution (34 = 32 + v²) uses both. Restored from the original paper: B's initial velocity 5ĵ and the sentence 'After collision, A moves with a velocity 4(î + ĵ)'. Energy conservation then gives v\_B² = 34 − 32 = 2, so KE\_B = 0.1 J and x = 1; the key's 60 is Q24's value.
 
 **Solution:**
 
@@ -529,14 +529,14 @@ $x = 1$
 
 ---
 
-## Q22 · Motion in a Plane · NEEDS_REVIEW · PDF page 8
+## Q22 · Motion in a Plane · OK · PDF page 8
 
 A particle is moving along the x-axis with its coordinates with time 't' given by $x(t) = 10 + 8t - 3t^2$. Another particle is moving along the y-axis with its coordinate as a function of time given by $y(t) = 5 - 8t^3$. At $t = 1$ s, the speed of the second particle measured in the frame of the first particle is given as $\sqrt{v}$. The v (in m/s) is \_\_\_\_\_\_\_
 
 
 **Answer:** 580 (± 0)
 
-> ⚠️ The printed answer key lists 106 for Q22; the printed solution (and the working) gives 580, which is the key's entry for Q23. The key's entries for Q21 to Q24 do not match the solutions. Transcribed with the solution's answer.
+> ⚠️ The key's entries for Q21 to Q24 are shifted. At t = 1 s, v1 = 2î and v2 = −24ĵ m/s, so the relative speed squared is 4 + 576 = 580, as in the printed solution.
 
 **Solution:**
 
@@ -555,14 +555,14 @@ $v = 580$
 
 ---
 
-## Q23 · Waves · NEEDS_REVIEW · PDF page 8
+## Q23 · Waves · OK · PDF page 8
 
 A one metre long (both ends open) organ pipe is kept in a gas that has double the density of air at STP. Assuming the speed of sound in air at STP is 300 m/s, the frequency difference between the fundamental and second harmonic of this pipe is \_\_\_\_\_\_\_\_\_\_Hz.
 
 
-**Answer:** 106 (± 0.1)
+**Answer:** 106 (± 0.5)
 
-> ⚠️ The printed answer key lists 580 for Q23; the printed solution gives 106.05 Hz (the key's entry for Q22). The key's entries for Q21 to Q24 do not match the solutions. Transcribed with the solution's answer.
+> ⚠️ The key's entries for Q21 to Q24 are shifted. In the gas the speed of sound is 300/√2 m/s, and for a pipe open at both ends f2 − f1 = v/2L = 106.07 Hz; the tolerance is widened to ±0.5 so that 106 and the printed 106.05 are both accepted.
 
 **Solution:**
 
@@ -581,14 +581,14 @@ $= 106.05\ \text{Hz}$ (If $\sqrt{2} = 1.414$)
 
 ---
 
-## Q24 · Ray Optics and Optical Instruments · NEEDS_REVIEW · PDF page 8
+## Q24 · Ray Optics and Optical Instruments · OK · PDF page 8
 
 A point object air is in front of the curved surface of a plano-convex lens. The radius of curvature of the curved surface is 30 cm and the refractive index of the lens material is 1.5, then the focal length of the lens (in cm) is \_\_\_\_\_\_\_\_\_\_
 
 
 **Answer:** 60 (± 0)
 
-> ⚠️ The printed answer key lists 1 for Q24; the printed solution gives 60 cm (the key's entry for Q21). The key's entries for Q21 to Q24 do not match the solutions. Transcribed with the solution's answer.
+> ⚠️ The key's entries for Q21 to Q24 are shifted. For a plano-convex lens 1/f = (1.5 − 1)/30, so f = 60 cm, as in the printed solution.
 
 **Solution:**
 

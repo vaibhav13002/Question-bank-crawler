@@ -75,9 +75,8 @@ q(5, "Conic Sections",
     r"\(m^2 = \frac{2b + c - 4a}{2a - b} \gt 0\)",
     r"\(= \frac{c}{2a - b} - 2 \gt 0\)",
     r"Only option \((1)\), \((1, 1, 3)\) satisfy it"),
-  status="NEEDS_REVIEW",
-  key="Career Point answer key (prints \"[1] or [1, 2, 3, 4]\"; recorded as option 1)",
-  note="The source prints the answer as \"[1] or [1, 2, 3, 4]\": for m = 0 (the x-axis is a common normal) all four options work, while for m ≠ 0 only option 1 does. Recorded as option A; the key is in doubt.")
+  key="Verified on review (printed key: \"[1] or [1, 2, 3, 4]\")",
+  note="The x-axis is a common normal for every option, so the question must mean a common normal other than the x-axis: m^2 = (2b + c - 4a)/(2a - b) > 0 holds only for (1, 1, 3) (values 1, -2, -2, -5). Option 1 is a valid choice under either reading.")
 
 at(32)
 

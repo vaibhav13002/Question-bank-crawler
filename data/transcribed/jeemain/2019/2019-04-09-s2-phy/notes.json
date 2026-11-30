@@ -2,7 +2,7 @@
  "notes": {
   "jeemain-2019-04-09-s2-phy-q9": "The solution's last line reads '+Vc' as printed; by its own formula the current at t = 0 is negative, which matches option (2).",
   "jeemain-2019-04-09-s2-phy-q14": "The solution prints 4264 where 200 + 4184 = 4384; the order of magnitude, and so the answer, is unchanged.",
-  "jeemain-2019-04-09-s2-phy-q21": "Career Point's own answer is (1) 37.03 cm^2; it quotes NTA's answer as (4).",
+  "jeemain-2019-04-09-s2-phy-q21": "Option 4 (37.030 cm^2, NTA as quoted) is wrong under any rule: it has more digits than the data. Decide between option 2 (37.0 cm^2: 5.29 has 3 significant figures and 7 is an exact count, so the product keeps 3 significant figures; the usual textbook answer) and option 1 (37.03 cm^2: adding seven 5.29s keeps two decimal places, Career Point's view). Best answer: option 2; check NTA's final key.",
   "jeemain-2019-04-09-s2-phy-q26": "The printed working has a few slips in the exponents and signs of the expansion; the final result 9Kqd^2/D^4 and the answer (3) are consistent."
  },
  "pages": {

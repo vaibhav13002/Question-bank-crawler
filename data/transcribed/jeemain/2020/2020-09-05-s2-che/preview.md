@@ -1,6 +1,6 @@
 # 5 Sep 2020 Shift 2 · Chemistry
 
-25 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-05-s2/resonance_Chemistry.pdf`
+25 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-05-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -161,22 +161,24 @@ Synthetic drugs, brompheniramine (Dimetapp) act as antihistamines.
 
 ---
 
-## Q8 · Thermodynamics · NEEDS_REVIEW · PDF page 6
+## Q8 · Thermodynamics · OK · PDF page 6
 
 Lattice enthalpy and enthalpy of solution of NaCl are 788 kJ $\mathrm{mol^{-1}}$ and 4 kJ $\mathrm{mol^{-1}}$, respectively. The hydration enthalpy of NaCl is :
 
-- **(A)** $-784$ kJ $\mathrm{mol^{-1}}$
+- **(A)** $-784$ kJ $\mathrm{mol^{-1}}$ ✅
 - **(B)** $-780$ kJ $\mathrm{mol^{-1}}$
 - **(C)** 780 kJ $\mathrm{mol^{-1}}$
-- **(D)** 784 kJ $\mathrm{mol^{-1}}$ ✅
+- **(D)** 784 kJ $\mathrm{mol^{-1}}$
 
-**Answer:** D
+**Answer:** A
 
-> ⚠️ The source gives option 4 (784 kJ/mol) and says only that incorrect terminology is used in the question. With the usual sign convention the hydration enthalpy is 4 - 788 = -784 kJ/mol (option 1), so the key is doubtful.
+> ⚠️ Dissolution = breaking the lattice (+788) followed by hydration, so the hydration enthalpy is 4 - 788 = -784 kJ/mol, option (1); hydration is always exothermic, so +784 (the printed key) cannot be right. A line with this working is added to the solution.
 
 **Solution:**
 
 Incorrect terminology is used in the question.
+
+$\Delta_{sol}H = \Delta_{lattice}H + \Delta_{hyd}H \Rightarrow \Delta_{hyd}H = 4 - 788 = -784$ kJ $\mathrm{mol^{-1}}$
 
 
 ---
@@ -320,7 +322,7 @@ Among the following compounds, geometrical isomerism is exhibited by :
 
 **Answer:** A
 
-> ⚠️ The source gives option 1 but adds "{Answer should be 1 and 3 both}" next to its answer.
+> ⚠️ Checked on review: two options qualify, so a single key cannot be settled. (1) shows E/Z isomerism about the exocyclic C=CHCl because the two ring sides differ (one leads to C-CH3). (3) has no E/Z isomer about the double bond for trans-3,5-dimethyl, but it does show ring cis/trans isomerism (CH3 and H on C3 and C5), which the printed solution's own criterion counts; (2) and (4) show none. Human: check the final NTA key for 5 Sep 2020 Shift 2 Q15; set ['A', 'C'] if both were accepted, otherwise ['A'].
 
 **Solution:**
 
@@ -445,14 +447,14 @@ The increasing order of boiling points of the following compounds is :
 
 ---
 
-## Q21 · Redox Reactions · NEEDS_REVIEW · PDF page 11
+## Q21 · Redox Reactions · OK · PDF page 11
 
 The volume, in mL, of 0.02 M $\mathrm{K_2Cr_2O_7}$ solution required to react with 0.288 g of ferrous oxalate in acidic medium is &hellip;&hellip;&hellip;. (Molar mass of Fe = 56 g $\mathrm{mol^{-1}}$)
 
 
 **Answer:** 50 (± 0)
 
-> ⚠️ The source prints 100 as its answer and adds "{NTA answer is 50}". Its working has an arithmetic slip: 0.288/144 x 3 x 1000 = 6, not 2 x 6 = 12, which would give 50 mL.
+> ⚠️ FeC2O4 (144 g/mol) has n-factor 3, so 0.288 g is 0.002 x 3 x 1000 = 6 meq, and V x 0.02 x 6 = 6 gives 50 mL. Resonance's working slipped to 2 x 6 = 12 (giving 100); that line and the result are corrected to 6 and 50 mL.
 
 **Solution:**
 
@@ -460,9 +462,9 @@ milliequivalent of $\mathrm{K_2Cr_2O_7}$ = milliequivalent of $\mathrm{FeC_2O_4}
 
 $V_{ml} \times 0.02 \times 6 = \frac{0.288}{144} \times 3 \times 1000$
 
-$V_{ml} \times 0.02 \times 6 = 2 \times 6$
+$V_{ml} \times 0.02 \times 6 = 6$
 
-$V_{ml} = 100$ ml
+$V_{ml} = 50$ ml
 
 
 ---

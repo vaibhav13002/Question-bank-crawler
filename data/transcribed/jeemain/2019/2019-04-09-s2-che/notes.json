@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeemain-2019-04-09-s2-che-q9": "The printed answer is option 4, quoted as NTA's official answer, but the working gives C > D > B > A, which is option 1: (A) < (B) < (D) < (C). The solution also says 'rate of SN2' in its last line.",
-  "jeemain-2019-04-09-s2-che-q24": "The question as printed ends 'at T.' and the four gases follow with no question sentence (the source is memory based). The working (Z = 1 + Pb/RT, Z proportional to b, Xe has the largest b) suggests it asked which gas has the highest compressibility factor, but that is not printed."
+  "jeemain-2019-04-09-s2-che-q9": "The benzylic chlorides react fastest, p-methoxybenzyl (C) ahead of benzyl (D). Of the primary chlorides, isobutyl (A) ionises faster than ethyl (B), since its cation is better stabilised and can shift to a tertiary cation, so the order is (B) < (A) < (D) < (C), option 4 (NTA's key). The printed working's boxed C > D > B > A has A and B swapped (corrected in a text line), and its 'SN2' is corrected to SN1.",
+  "jeemain-2019-04-09-s2-che-q24": "The source omits the question sentence after 'at T.'; restored from the paper as 'Here, b is the van der Waals constant. Which gas will exhibit steepest increase in the plot of Z (compression factor) vs P ?', which the working answers. Z = 1 + Pb/RT, so the slope is b/RT, greatest for Xe (largest atoms, largest b): option 3."
  },
  "pages": {
   "jeemain-2019-04-09-s2-che-q1": 12,

@@ -144,10 +144,10 @@ q(14, "Hydrocarbons",
 q(15, "Practical Chemistry",
   p(r"Ceric ammonium nitrate and \(\mathrm{CHCl_3}\)/alc. KOH and used for the identification functional groups present in \(\ldots\) and \(\ldots\) Respectively."),
   opts("amine, alcohol", "alcohol, phenol", "alcohol, amine", "amine, phenol"),
-  ["B"],
+  ["C"],
   p(r"Alcohols give positive test with Ceric ammonium nitrate &amp; 1\(^\circ\) amines give positive test with \(\mathrm{CHCl_3}\) + KOH i.e. carbylamine test."),
-  status="NEEDS_REVIEW",
-  note="The question's answer key is option (2) (alcohol, phenol), but the printed solution says CHCl3/KOH identifies primary amines, which is option (3) (alcohol, amine). The question and its solution disagree.")
+  key="Verified on review (printed key: option 2)",
+  note="The printed key is option 2 (alcohol, phenol), but ceric ammonium nitrate tests for alcohols and CHCl3/alc. KOH is the carbylamine test for primary amines, as the printed solution itself says, so the answer is option 3 (alcohol, amine).")
 
 q(16, "General Principles and Processes of Isolation of Elements",
   p("Match <strong>List-I</strong> with <strong>List-II</strong>.",

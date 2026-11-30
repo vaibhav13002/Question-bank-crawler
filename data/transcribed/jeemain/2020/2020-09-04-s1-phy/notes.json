@@ -3,9 +3,9 @@
   "jeemain-2020-09-04-s1-phy-q4": "The printed working stops at the average power, 4.95 x 10^-4 W. Multiplying by the period of one revolution, 2π/31.4 = 0.2 s, gives about 1.0 x 10^-4 J, option (1).",
   "jeemain-2020-09-04-s1-phy-q13": "The working says the answer is graph (A), which is the first graph (option 1 in the question). The printed answer key says (4), the graph whose shape matches the sketch in the working, so the labelling in the solution is inconsistent with the key.",
   "jeemain-2020-09-04-s1-phy-q15": "The printed working has a muddled arithmetic line (the factors as written do not multiply to 6/5) and its labels large/small and i1, i2 are not matched to wires A and B. The answer 6 : 5 is as printed.",
-  "jeemain-2020-09-04-s1-phy-q22": "The source prints 'NTA answer is 5 and Reso answer is 6.25'. The working gives 6.25 cm, and adds that the question does not say the answer should be an integer, so 6.25 is the better answer.",
-  "jeemain-2020-09-04-s1-phy-q24": "The source prints 'NTA answer is 266 and Reso answer is 266.67 ≈ 267'. The working gives 266.67 and adds that the question does not say the answer should be an integer, so 266.67 is the better answer.",
-  "jeemain-2020-09-04-s1-phy-q25": "The source prints 'NTA answer is 10553 and Reso answer is 10553.14'. The working gives 10553.14 and adds that the question does not say the answer should be an integer, so 10553.14 is the better answer. The working uses 304 Å where the question says 305 Å."
+  "jeemain-2020-09-04-s1-phy-q22": "Checked on review: the answer depends on the approximation used, so it cannot be settled from the paper. M = (L/f0)(1 + D/fe) with the image at 25 cm gives 6.25 (Resonance); M = (L/f0)(D/fe) (normal-adjustment formula) gives 5 (NTA); exact lens equations with tube length 20 cm = v0 + ue give fe = 475/106 = 4.48. Human: check the final NTA key for 4 Sep 2020 Shift 1 Q22 (whether 6.25 was also accepted) and set the value or a range to match.",
+  "jeemain-2020-09-04-s1-phy-q24": "Energy conservation gives T = (0.1 x 200 + 0.05 x 400)/0.15 = 800/3 = 266.67 K. The two keys differ only in rounding, so the value is 266.67 with tolerance 0.67, accepting 266 and 267.",
+  "jeemain-2020-09-04-s1-phy-q25": "The question printed 305 Å, but the working and both keys use 304 Å (10553 follows only from 304), so the text is restored to 304 Å. Lyman difference = 1/(3R) = 304 Å and Paschen difference = 81/(7R), giving 304 x 243/7 = 10553.14 Å; tolerance 0.5 accepts 10553."
  },
  "pages": {
   "jeemain-2020-09-04-s1-phy-q1": 3,

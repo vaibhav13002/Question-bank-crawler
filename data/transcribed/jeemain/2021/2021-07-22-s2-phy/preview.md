@@ -1,6 +1,6 @@
 # 22 Jul 2021 Shift 2 · Physics
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-22-s2/resonance_Physics-v1.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-22-s2/resonance_Physics-v1.pdf`
 
 
 ---
@@ -131,9 +131,9 @@ As $I\uparrow,\ V\downarrow$
 
 ---
 
-## Q7 · Kinetic Theory · NEEDS_REVIEW · PDF page 4
+## Q7 · Kinetic Theory · OK · PDF page 4
 
-What will be the average value for a monoatomic gas in thermal equilibrium at temperature T?
+What will be the average value of energy for a monoatomic gas in thermal equilibrium at temperature T?
 
 - **(A)** $\frac{1}{2}k_BT$
 - **(B)** $\frac{3}{2}k_BT$ ✅
@@ -142,11 +142,11 @@ What will be the average value for a monoatomic gas in thermal equilibrium at te
 
 **Answer:** B
 
-> ⚠️ The question as printed does not say which quantity is averaged (the source's wording appears to have dropped it, presumably the average kinetic energy per atom); the answer (2) 3/2 k\_B T is consistent with that reading.
+> ⚠️ The source dropped the quantity being averaged ("average value for a monoatomic gas"); "of energy" was restored. Naming the gas as monoatomic only matters for the energy per molecule, which is 3 x (1/2)k\_B T = (3/2)k\_B T, option 2, the printed key. A one-line solution was added.
 
 **Solution:**
 
-*No solution in the source.*
+A monoatomic gas molecule has 3 (translational) degrees of freedom, each with average energy $\frac{1}{2}k_BT$, so its average energy is $\frac{3}{2}k_BT$.
 
 
 ---
@@ -201,9 +201,9 @@ Band gap = 2 eV
 
 ---
 
-## Q10 · Current Electricity · NEEDS_REVIEW · PDF page 5
+## Q10 · Current Electricity · OK · PDF page 5
 
-A copper (Cu) rod of length 25 cm and cross-sectional area 3 mm<sup>2</sup> is joined with a similar Aluminium (Al) rod as shown in figure. Find the resistance of the combination between the ends A and B. (Take Resistivity of Copper = $1.7 \times 10^{-8}\ \Omega$m)
+A copper (Cu) rod of length 25 cm and cross-sectional area 3 mm<sup>2</sup> is joined with a similar Aluminium (Al) rod as shown in figure. Find the resistance of the combination between the ends A and B. (Take Resistivity of Copper = $1.7 \times 10^{-8}\ \Omega$m, Resistivity of Aluminium = $2.6 \times 10^{-8}\ \Omega$m)
 
 <img src="images/jeemain-2021-07-22-s2-phy-q10/1.png" alt="a copper rod (Cu) and an aluminium rod (Al) drawn one above the other, both joined to the terminal A on the left and to the terminal B on the right, so that they are in parallel">
 
@@ -214,7 +214,7 @@ A copper (Cu) rod of length 25 cm and cross-sectional area 3 mm<sup>2</sup> is j
 
 **Answer:** A
 
-> ⚠️ The question gives only the resistivity of copper, but the solution uses 2.6 x 10^-8 ohm m for aluminium, which is not stated in the question (data missing); the answer (1) follows with that value.
+> ⚠️ The source gives only copper's resistivity; aluminium's, 2.6 x 10^-8 ohm m (the value the working uses), was added to the question. Then R = (l/A) rho1 rho2/(rho1 + rho2) = 0.857 milliohm, option 1; any realistic value for aluminium (2.6 to 2.8 x 10^-8) gives about 0.86 to 0.88 milliohm, so no other option is possible.
 
 **Solution:**
 
@@ -627,22 +627,22 @@ $\theta = \cos^{-1}\left(\frac{1}{\sqrt{3}}\right)$
 
 ---
 
-## Q26 · Electric Charges and Fields · NEEDS_REVIEW · PDF page 13
+## Q26 · Electric Charges and Fields · OK · PDF page 13
 
 The total charge enclosed in an incremental volume of $2\times 10^{-9}$ m<sup>3</sup> located at the origin is \_\_\_\_\_\_ nC, if electric flux density of its field is found as $D = e^{-x}\sin y\,\hat{i} - e^{-x}\cos y\,\hat{j} + 2z\,\hat{k}$ C/m<sup>2</sup>.
 
 
 **Answer:** 4 (± 0)
 
-> ⚠️ The printed answer is '4 ε₀', which is not a number in nC, and the working applies the divergence to E instead of D. With the flux density D given, div D = rho = 2 C/m^3, so Q = 2 x 2e-9 C = 4 nC; the answer is recorded as 4.
+> ⚠️ Resonance's working took the divergence of E instead of the given flux density D and printed '4 epsilon0'. Since div D = rho = 2 C/m^3, Q = 2 x 2 x 10^-9 C = 4 nC; the working was corrected to use D.
 
 **Solution:**
 
-$\vec{\nabla}\cdot\vec{E} = \frac{\rho}{\varepsilon_0}$
+$\vec{\nabla}\cdot\vec{D} = \rho$
 
-$\frac{\delta E}{\delta x} + \frac{\delta E}{\delta y} + \frac{\delta E}{\delta z} = \frac{\rho}{\varepsilon_0}$
+$\frac{\partial D_x}{\partial x} + \frac{\partial D_y}{\partial y} + \frac{\partial D_z}{\partial z} = -e^{-x}\sin y + e^{-x}\sin y + 2 = \rho$
 
-$\rho = 2\varepsilon_0 \Rightarrow Q = 4\varepsilon_0$
+$\rho = 2$ C/m<sup>3</sup> $\Rightarrow Q = \rho\,\Delta V = 2 \times 2\times 10^{-9} = 4\times 10^{-9}$ C $= 4$ nC
 
 
 ---

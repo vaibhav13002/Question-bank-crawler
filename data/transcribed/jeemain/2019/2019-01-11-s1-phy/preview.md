@@ -1,6 +1,6 @@
 # 11 Jan 2019 Shift 1 · Physics
 
-30 questions, 5 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-11-s1/careerpoint_que_1733380757.pdf`
+30 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-11-s1/careerpoint_que_1733380757.pdf`
 
 
 ---
@@ -131,20 +131,20 @@ Ratio $\Rightarrow \frac{I'}{4I} = \frac{3.41}{4} = 0.85$
 
 ---
 
-## Q6 · Electrostatic Potential and Capacitance · NEEDS_REVIEW · PDF page 3
+## Q6 · Electrostatic Potential and Capacitance · OK · PDF page 3
 
 In the figure shown below, the charge on the left plate of the 10 $\mu$F capacitor is $-30\ \mu$C. The charge on the right plate of the 6 $\mu$F capacitor is :
 
 <img src="images/jeemain-2019-01-11-s1-phy-q6/1.png" alt="a 10 microfarad capacitor in series with a parallel combination of a 6 microfarad capacitor (upper branch) and a 4 microfarad capacitor (lower branch), which is in series with a 2 microfarad capacitor">
 
 - **(A)** $+12\ \mu$C
-- **(B)** $+18\ \mu$C
-- **(C)** $-18\ \mu$C ✅
+- **(B)** $+18\ \mu$C ✅
+- **(C)** $-18\ \mu$C
 - **(D)** $-12\ \mu$C
 
-**Answer:** C
+**Answer:** B
 
-> ⚠️ Career Point's own working gives q = +18 microcoulomb (option 2) and its answer line says [2], but it states NTA's answer is option (3). NTA's answer (option 3) is recorded.
+> ⚠️ The 10 uF capacitor's right plate carries +30 uC, so the left plates of the 6 uF and 4 uF capacitors share -30 uC in the ratio 6 : 4, i.e. -18 uC on the 6 uF left plate and +18 uC on its right plate, option 2 (NTA's -18 uC is the left plate).
 
 **Solution:**
 
@@ -277,18 +277,18 @@ so $r = a_0\frac{n^2}{z} \Rightarrow 16a_0$
 
 ---
 
-## Q11 · Electromagnetic Waves · NEEDS_REVIEW · PDF page 5
+## Q11 · Electromagnetic Waves · BONUS · PDF page 5
 
 An amplitude modulated signal is given by $V(t) = 10[1 + 0.3\cos(2.2 \times 10^4 t)]\sin(5.5 \times 10^5 t)$. Here t is in seconds. The sideband frequencies (in kHz) are, [Given $\pi = 22/7$]
 
-- **(A)** 892.5 and 857.5
+- **(A)** 892.5 and 857.5 ✅
 - **(B)** 89.25 and 85.75 ✅
-- **(C)** 1785 and 1715
-- **(D)** 178.5 and 171.5
+- **(C)** 1785 and 1715 ✅
+- **(D)** 178.5 and 171.5 ✅
 
-**Answer:** B
+**Answer:** A, B, C, D
 
-> ⚠️ The answer key says option 2 (89.25 and 85.75 kHz), but the printed solution works out the sideband frequencies as 91 kHz and 84 kHz, which match no option. The solution also uses 572 x 10^3 for f2 where 528 x 10^3 is meant. Typed as printed.
+> ⚠️ Sideband angular frequencies are 5.5 × 10^5 ± 2.2 × 10^4 = 5.72 × 10^5 and 5.28 × 10^5 rad/s, i.e. 91 kHz and 84 kHz with π = 22/7, which match no option (option 2 adds only half the 3.5 kHz modulating frequency to the 87.5 kHz carrier). The working's f2 numerator 572 is corrected to 528; all options accepted.
 
 **Solution:**
 
@@ -302,7 +302,7 @@ $f_1 = \frac{572 \times 10^3}{2\pi} = 91$ KHz
 
 $\omega_L - \omega_C = 528 \times 10^3 = 2\pi f_2$
 
-$f_2 = \frac{572 \times 10^3}{2\pi} = 84$ KHz
+$f_2 = \frac{528 \times 10^3}{2\pi} = 84$ KHz
 
 
 ---

@@ -1,6 +1,6 @@
 # 2015 · Maths
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2015/undated/careerpoint_que_1733380618.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2015/undated/careerpoint_que_1733380618.pdf`
 
 
 ---
@@ -581,7 +581,7 @@ $= \frac{15}{32} - \frac{3}{16} = \frac{9}{32}$
 
 ---
 
-## Q77 · Differential Equations · NEEDS_REVIEW · PDF page 32
+## Q77 · Differential Equations · OK · PDF page 32
 
 Let y(x) be the solution of the differential equation :
 
@@ -596,7 +596,7 @@ Then y(e) is equal to :
 
 **Answer:** C
 
-> ⚠️ The source marks the answer with an asterisk and says the condition x >= 1 is wrong (the equation is divided by x log x, so x cannot be 1), so the question is logically flawed; kept as printed (answer 3).
+> ⚠️ The source calls the question flawed because the equation is divided by x log x, which vanishes at x = 1. But putting x = 1 in the equation itself forces y(1) = 0, which fixes C = 2 in y log x = 2(x log x - x) + C, so y(e) = 2 uniquely, option 3.
 
 **Solution:**
 
@@ -939,7 +939,7 @@ $\therefore \sin\theta = \frac{2\sqrt{2}}{3}$
 
 ---
 
-## Q86 · Probability · NEEDS_REVIEW · PDF page 36
+## Q86 · Probability · OK · PDF page 36
 
 If 12 identical balls are to be placed in 3 identical boxes, then the probability that one of the boxes contains exactly 3 balls is :
 
@@ -950,7 +950,7 @@ If 12 identical balls are to be placed in 3 identical boxes, then the probabilit
 
 **Answer:** A
 
-> ⚠️ The source marks the answer with an asterisk and calls the question conceptually flawed (identical balls and boxes, but the answer treats them as different and fixes one particular box); kept as printed (answer option 1).
+> ⚠️ The source calls the question conceptually flawed (identical balls and boxes). Read as intended, each ball goes independently into one of the 3 boxes and a given box must hold exactly 3 balls: 12C3 x 2^9 / 3^12 = (55/3)(2/3)^11, option 1, the official answer; no other option fits any reading.
 
 **Solution:**
 

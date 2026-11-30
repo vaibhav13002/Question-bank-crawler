@@ -1,6 +1,6 @@
 # 4 Sep 2020 Shift 2 · Physics
 
-25 questions, 5 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-04-s2/resonance_Physics-v1.pdf`
+25 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-04-s2/resonance_Physics-v1.pdf`
 
 
 ---
@@ -73,18 +73,18 @@ $h_{max} = \frac{1}{2k}\ln\left(\frac{g + kv_0^2}{g}\right)$
 
 ---
 
-## Q4 · Electrostatic Potential and Capacitance · NEEDS_REVIEW · PDF page 4
+## Q4 · Electrostatic Potential and Capacitance · OK · PDF page 4
 
 A capacitor C is fully charged with voltage $V_0$. After disconnecting the voltage source, it is connected in parallel with another uncharged capacitor of capacitance C/2. The energy loss in the process after the charge is distributed between the two capacitors is :
 
-- **(A)** $\frac{1}{6}CV_0^2$
+- **(A)** $\frac{1}{6}CV_0^2$ ✅
 - **(B)** $\frac{1}{2}CV_0^2$
-- **(C)** $\frac{1}{4}CV_0^2$ ✅
+- **(C)** $\frac{1}{4}CV_0^2$
 - **(D)** $\frac{1}{3}CV_0^2$
 
-**Answer:** C
+**Answer:** A
 
-> ⚠️ Resonance prints 'Correction answer is (1) but IIT gives (3)'. The key here is option (3), as given by the exam body, but the solution works out $\frac{1}{6}CV_0^2$, which is option (1).
+> ⚠️ Energy loss = C1C2 V0^2 / (2(C1 + C2)) = (C x C/2) V0^2 / (3C) = CV0^2/6, option (1); NTA's option (3) does not follow. Resonance's answer and working are right.
 
 **Solution:**
 
@@ -227,7 +227,7 @@ $W = 5250$ J
 
 ---
 
-## Q10 · Thermodynamics · NEEDS_REVIEW · PDF page 7
+## Q10 · Thermodynamics · OK · PDF page 7
 
 Match the thermodynamics processes taking place in a system with the correct conditions. In the table : DQ is the heat supplied, DW is the work done and DU is change in internal energy of the system.
 
@@ -237,9 +237,9 @@ Match the following
 
 (II) Isothermal &nbsp;&nbsp; (B) $\Delta Q = 0$
 
-(III) Isobaric &nbsp;&nbsp; (C) $\Delta U \neq 0,\ \Delta W \neq 0,\ \Delta Q \neq 0$
+(III) Isochoric &nbsp;&nbsp; (C) $\Delta U \neq 0,\ \Delta W \neq 0,\ \Delta Q \neq 0$
 
-(IV) Isochoric &nbsp;&nbsp; (D) $\Delta U = 0$
+(IV) Isobaric &nbsp;&nbsp; (D) $\Delta U = 0$
 
 - **(A)** I $\to$ A, II $\to$ A, III $\to$ B, IV $\to$ C
 - **(B)** I $\to$ B, II $\to$ D, III $\to$ A, IV $\to$ C ✅
@@ -248,7 +248,7 @@ Match the following
 
 **Answer:** B
 
-> ⚠️ The key (2) pairs isobaric with $\Delta W = 0$ and isochoric with the general case, which is the wrong way round physically (isochoric has $\Delta W = 0$); the solution also says 'In Isochoric $\Delta W \neq 0$'. Kept as printed. Option (4) prints 'IV $\to$ Cs', read as 'IV $\to$ C'.
+> ⚠️ The source printed (III) Isobaric and (IV) Isochoric, a swap: with those labels no option is right, and the key (2) needs III = Isochoric (W = 0) and IV = Isobaric (all of U, W, Q nonzero), so the two labels are restored to that order and the solution's 'In Isochoric W != 0' is corrected to W = 0. Option (4) prints 'IV -> Cs', read as 'IV -> C'.
 
 **Solution:**
 
@@ -256,7 +256,7 @@ In Adiabatic $\Delta Q = 0$
 
 In Isothermal $\Delta U = 0$
 
-In Isochoric $\Delta W \neq 0$
+In Isochoric $\Delta W = 0$
 
 
 ---
@@ -359,20 +359,20 @@ Putting the value we get $M = 0.75$ A/m
 
 ---
 
-## Q15 · Current Electricity · NEEDS_REVIEW · PDF page 8
+## Q15 · Current Electricity · OK · PDF page 8
 
 The value of current $i_1$ flowing from A to C in the circuit diagram is :
 
 <img src="images/jeemain-2020-09-04-s2-phy-q15/1.png" alt="an 8 V battery across the points A and C of a bridge: A to B 2 ohm, B to C 2 ohm, A to D 2 ohm, D to C 2 ohm, B to D through two 5 ohm resistors in series, and A to C through two 4 ohm resistors in series, the current i1 flowing in the 4 ohm resistor from A">
 
 - **(A)** 5A
-- **(B)** 0.75 A ✅
+- **(B)** 0.75 A
 - **(C)** 2.25 A
-- **(D)** 1 A
+- **(D)** 1 A ✅
 
-**Answer:** B
+**Answer:** D
 
-> ⚠️ The key is (2), but the solution works out the current in the 4 ohm branch as 1 A, which is option (4). The options 2 to 4 are printed with the unit 'A/m' (copied from the previous question); written here as A. Kept as printed otherwise.
+> ⚠️ The printed key (2) and the 'A/m' units of options 2 to 4 are carried over from Q14 (whose answer is (2) 0.75 A/m). The bridge is balanced (2, 2, 2, 2 ohm), so B, D and the midpoint of the 4 ohm path are all at 4 V and the 5 ohm resistors carry no current; i1 = 8/(4 + 4) = 1 A, option (4), as the printed solution itself finds.
 
 **Solution:**
 
@@ -527,14 +527,14 @@ $V_B - V_D = 2$
 
 ---
 
-## Q22 · Ray Optics and Optical Instruments · NEEDS_REVIEW · PDF page 12
+## Q22 · Ray Optics and Optical Instruments · OK · PDF page 12
 
 The distance between an object and a screen is 100 cm. A lens can produce real image of the object on the screen for two different positions between the screen and the object. The distance between these two positions is 40 cm. If the power of the lens is close to $\left(\frac{N}{100}\right)$D where N is an integer, the value of N is ..........
 
 
-**Answer:** 5 (± 0)
+**Answer:** 476 (± 0)
 
-> ⚠️ Resonance prints 'Ans. 476.19' and 'Note: NTA Answer is 5'. The key here is NTA's 5; the solution works out 476.19.
+> ⚠️ By the displacement method f = (100^2 - 40^2)/400 = 21 cm, so P = 100/21 D = 4.76 D = N/100 and the integer N is 476. NTA's 5 is the power in dioptres, not N.
 
 **Solution:**
 
@@ -601,14 +601,14 @@ $= \frac{1}{2}\times 8\times 5 = 20$ m
 
 ---
 
-## Q25 · Wave Optics · NEEDS_REVIEW · PDF page 13
+## Q25 · Wave Optics · OK · PDF page 13
 
 Orange light of wavelength $6000 \times 10^{-10}$ m illuminates a single slit of width $0.6 \times 10^{-4}$ m. the maximum possible number of diffraction minima produced on both sides of the central maximum is :....
 
 
-**Answer:** 200 (± 0)
+**Answer:** 198 (± 0)
 
-> ⚠️ The working finds $n \lt 100$ (strict) but then counts 100 minima on each side to reach 200; with a strict inequality the count would be 99 + 99 = 198 (n = 100 gives $\theta = 90^\circ$). The key 200 is kept as printed.
+> ⚠️ a/lambda = 100, and the n = 100 minimum would be at theta = 90 degrees, which cannot be formed, so n runs 1 to 99 on each side: 198 minima. The printed working gets n < 100 but then counts 100 per side for 200; its last line is corrected to 99 + 99 = 198.
 
 **Solution:**
 
@@ -626,4 +626,4 @@ $n \lt \frac{0.6\times 10^{-4}}{6000\times 10^{-10}}$
 
 $n \lt 100$
 
-The total number of maxima of both side at central maxima = 100 + 100 = 200
+So n = 1, 2, ..., 99 on each side, and the total number of minima on both sides of the central maximum = 99 + 99 = 198

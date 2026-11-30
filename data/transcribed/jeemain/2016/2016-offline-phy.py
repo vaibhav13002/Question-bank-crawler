@@ -394,9 +394,10 @@ q(28, "Ray Optics and Optical Instruments",
     r"\(\mu = \frac{\sin\left(\frac{74^\circ + \delta_m}{2}\right)}{\sin 37^\circ}\)",
     r"\(\mu = \frac{5}{3}\sin\left(37^\circ + \frac{\delta_m}{2}\right)\)",
     r"\(\mu \lt \frac{5}{3}\sin 57^\circ \lt \frac{5}{3}\sin 60^\circ\)",
-    r"\(\mu \lt \frac{5}{2\sqrt{3}} \Rightarrow \mu \lt 1.44\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is option 1 (1.5), but the solution ends with mu < 1.44, which contradicts it (and no option below 1.44 is given). Key kept as printed.")
+    r"\(\mu \lt \frac{5}{2\sqrt{3}} \Rightarrow \mu \lt 1.44\)",
+    "So the maximum possible value is just under 1.44 (about 1.4), and of the options 1.5 is the closest to it."),
+  key="Verified on review (Career Point key: option 1)",
+  note="The solution's bound mu < 1.44 looked like it contradicted the answer, but the question asks which option is closest to the maximum possible value: with A = 74 degrees and delta_m < 40 degrees, mu < sin 57 / sin 37 = 1.39, and 1.5 is the closest option. A concluding line was added.")
 
 at(19)
 

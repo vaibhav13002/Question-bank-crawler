@@ -1,6 +1,6 @@
 # 2017 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2017/undated/careerpoint_que_1733380639.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2017/undated/careerpoint_que_1733380639.pdf`
 
 
 ---
@@ -259,7 +259,7 @@ $= 6.9$
 
 ---
 
-## Q41 · The s-Block Elements · NEEDS_REVIEW · PDF page 21
+## Q41 · The s-Block Elements · OK · PDF page 21
 
 Both lithium and magnesium display several similar properties due to the diagonal relationship; however, the one which is incorrect, is :
 
@@ -270,11 +270,13 @@ Both lithium and magnesium display several similar properties due to the diagona
 
 **Answer:** C
 
-> ⚠️ Career Point gives option 3 as the answer but its own solution says it is only the best possible option and the question should be bonus.
+> ⚠️ Career Point gives option 3 but calls it only the best possible option. Statement (3) is genuinely the incorrect one: Mg forms a basic carbonate (MgCO3.Mg(OH)2) while Li forms only Li2CO3; both form nitrides, both nitrates give NO2 and O2, and both bicarbonates exist in solution. A line saying so was added to the solution.
 
 **Solution:**
 
 It is the best possible option but, it should be bonus because $\mathrm{Li_2CO_3}$ is less basic and $\mathrm{MgCO_3}$ is basic
+
+Magnesium forms a basic carbonate, $\mathrm{MgCO_3 \cdot Mg(OH)_2}$, while lithium forms only the simple carbonate $\mathrm{Li_2CO_3}$; the other three statements hold for both, so (3) is the incorrect one.
 
 
 ---

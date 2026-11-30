@@ -1,6 +1,6 @@
 # 8 Jan 2020 Shift 1 · Chemistry
 
-25 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-01-08-s1/vedantu_jee-main-2020-question-paper-8-january-morning.pdf`
+25 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-01-08-s1/vedantu_jee-main-2020-question-paper-8-january-morning.pdf`
 
 
 ---
@@ -13,12 +13,12 @@ The stoichiometry and solubility product of a salt with the solubility curve giv
 
 - **(A)** $\mathrm{X_2Y}$, $2 \times 10^{-9}\ \mathrm{M^3}$
 - **(B)** $\mathrm{XY}$, $2 \times 10^{-6}\ \mathrm{M^3}$
-- **(C)** $\mathrm{XY_2}$, $4 \times 10^{-9}\ \mathrm{M^3}$
-- **(D)** $\mathrm{XY_2}$, $1 \times 10^{-9}\ \mathrm{M^3}$ ✅
+- **(C)** $\mathrm{XY_2}$, $4 \times 10^{-9}\ \mathrm{M^3}$ ✅
+- **(D)** $\mathrm{XY_2}$, $1 \times 10^{-9}\ \mathrm{M^3}$
 
-**Answer:** D
+**Answer:** C
 
-> ⚠️ The printed key is option D (1 x 10^-9 M^3), but the printed working gives K\_sp = 4 x 10^-9 M^3, which is option C.
+> ⚠️ Check against NTA's final answer key for 8 Jan 2020 Shift 1 (this question) and set the answer to it. The printed key is (d), the printed working gives (c) (XY2, Ksp = [X][Y]² = 1e-3 × (2e-3)² = 4e-9 M³, from the point where [Y] = 2[X]), and (c) is entered as the best answer. It is left flagged because the drawn curve is ambiguous: it passes near both (1, 2) and (2, 1) mM, which fits [X][Y] = constant (an XY salt, option (b) apart from its M³ unit) better than XY2, and option (a), X2Y with [X]²[Y] = 2e-9 M³, also fits the point (1, 2).
 
 **Solution:**
 
@@ -476,7 +476,7 @@ The magnitude of work done by a gas that undergoes a reversible expansion along 
 
 **Answer:** 48 (± 0)
 
-> ⚠️ The printed answer key gives 1.52 for Q46 and 48.00 for Q49, but the printed working for this question (Vedantu's solution 49) gives 48 J, which matches the figure. 48 is used here. Vedantu's printed solutions for Q36, Q37, Q45, Q46 and Q49 are out of order; the working that matches this question was used.
+> ⚠️ Check the figure and NTA's final key. The printed working (48 J) takes the area of the trapezium above the horizontal axis, but that axis is drawn at P = 2 Pa (the axes meet at (2, 2)). Measured down to P = 0, the work along ABC is 8 × (8 − 2) + (8 + 2)/2 × (12 − 8) = 48 + 20 = 68 J. Keep 48 if NTA's key gives 48 (the intended reading treats the axes as P = 0); otherwise set 68 or mark BONUS. The printed key's 1.52 for this number belongs to neither question.
 
 **Solution:**
 
@@ -545,7 +545,7 @@ Therefore, $\dfrac{1}{56} \times 277.85 = 4.97$
 
 ---
 
-## Q49 · Electrochemistry · NEEDS_REVIEW · PDF page 14
+## Q49 · Electrochemistry · OK · PDF page 14
 
 What would be the electrode potential for the given half-cell reaction at pH = 5
 
@@ -554,7 +554,7 @@ $2\mathrm{H_2O} \rightarrow \mathrm{O_2} + 4\mathrm{H^+} + 4e^-$, $E^{\mathrm{re
 
 **Answer:** -0.93 (± 0.01)
 
-> ⚠️ The printed answer key gives 48.00 for Q49 (and 1.52 for Q46), which fits neither question. The printed working for this question (Vedantu's solution 46) gives -0.93 V, used here. Vedantu's printed solutions for Q36, Q37, Q45, Q46 and Q49 are out of order; the working that matches this question was used.
+> ⚠️ The printed key's 48.00 is Q46's value. For the oxidation 2H2O → O2 + 4H+ + 4e⁻, E = −1.23 − (0.0591/4) log[H+]⁴ = −1.23 + 0.0591 × 5 = −0.93 V, as in the printed working (Vedantu's solution 46).
 
 **Solution:**
 

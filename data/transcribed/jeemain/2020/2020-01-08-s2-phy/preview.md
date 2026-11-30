@@ -1,6 +1,6 @@
 # 8 Jan 2020 Shift 2 · Physics
 
-25 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-01-08-s2/careerpoint_que_1733310683.pdf`
+25 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-01-08-s2/careerpoint_que_1733310683.pdf`
 
 
 ---
@@ -295,18 +295,18 @@ $= \frac{\epsilon_0 a^2}{d}\left[1 - \frac{\alpha a}{2d}\right]$
 
 ---
 
-## Q11 · Dual Nature of Radiation and Matter · NEEDS_REVIEW · PDF page 6
+## Q11 · Dual Nature of Radiation and Matter · OK · PDF page 6
 
 An electron (mass m) with initial velocity $\vec{v} = v_0\hat{i} + v_0\hat{j}$ is in an electric field $\vec{E} = -E_0\hat{k}$. If $\lambda_0$ is initial de-Broglie wavelength of electron, its de-Broglie wave length at time t is given by :
 
-- **(A)** $\frac{\lambda_0\sqrt{2}}{\sqrt{1 + \frac{e^2E^2t^2}{m^2v_0^2}}}$ ✅
-- **(B)** $\frac{\lambda_0}{\sqrt{1 + \frac{e^2E^2t^2}{2m^2v_0^2}}}$
+- **(A)** $\frac{\lambda_0\sqrt{2}}{\sqrt{1 + \frac{e^2E^2t^2}{m^2v_0^2}}}$
+- **(B)** $\frac{\lambda_0}{\sqrt{1 + \frac{e^2E^2t^2}{2m^2v_0^2}}}$ ✅
 - **(C)** $\frac{\lambda_0}{\sqrt{1 + \frac{e^2E_0^2t^2}{m^2v_0^2}}}$
 - **(D)** $\frac{\lambda_0}{\sqrt{2 + \frac{e^2E^2t^2}{m^2v_0^2}}}$
 
-**Answer:** A
+**Answer:** B
 
-> ⚠️ The printed answer is option (1), but the printed solution ends with $\lambda_0/\sqrt{1 + e^2E_0^2t^2/(2m^2v_0^2)}$, which is the form of option (2). Options (1), (2) and (4) print E without the subscript 0.
+> ⚠️ Career Point prints answer (1), but the speed at time t is √(2v0² + e²E0²t²/m²), so λ = λ0/√(1 + e²E0²t²/(2m²v0²)), option (2), as its own working ends (option (1) gives √2λ0 at t = 0). Options (1), (2) and (4) print E without the subscript 0.
 
 **Solution:**
 
@@ -359,18 +359,18 @@ $= \frac{1}{4}$
 
 ---
 
-## Q13 · Experimental Skills · NEEDS_REVIEW · PDF page 8
+## Q13 · Experimental Skills · OK · PDF page 8
 
 A simple pendulum is being used to determine the value of gravitational acceleration g at a certain place. The length of the pendulum is 25.0 cm and a stop watch with 1 s resolution measures the time taken for 40 oscillations to be 50 s. The accuracy in g is :
 
-- **(A)** $5.40\ \%$ ✅
+- **(A)** $5.40\ \%$
 - **(B)** $2.40\ \%$
 - **(C)** $3.40\ \%$
-- **(D)** $4.40\ \%$
+- **(D)** $4.40\ \%$ ✅
 
-**Answer:** A
+**Answer:** D
 
-> ⚠️ Career Point prints [4] (4.40 %) as its answer, matching its own working, and quotes NTA's answer key as (1) 5.40 %. NTA's key is used here. The stop watch resolution is printed as '1 resolution' (unit missing).
+> ⚠️ NTA's key is quoted as (1) 5.40 %, but Δg/g = ΔL/L + 2Δt/t = 0.1/25.0 + 2 × 1/50 = 0.004 + 0.04 = 4.40 %, option (4), as in Career Point's answer and working. The stop watch resolution is printed as '1 resolution' (read as 1 s).
 
 **Solution:**
 

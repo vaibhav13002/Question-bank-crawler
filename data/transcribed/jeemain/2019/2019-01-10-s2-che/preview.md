@@ -1,6 +1,6 @@
 # 10 Jan 2019 Shift 2 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-10-s2/careerpoint_que_1733380749.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-10-s2/careerpoint_que_1733380749.pdf`
 
 
 ---
@@ -345,11 +345,11 @@ Electronic configuration of element having atomic number 71 is [Xe] $4f^{14}6s^2
 
 ---
 
-## Q18 · Alcohols, Phenols and Ethers · NEEDS_REVIEW · PDF page 22
+## Q18 · Alcohols, Phenols and Ethers · OK · PDF page 22
 
 The major product of the following reaction
 
-<img src="images/jeemain-2019-01-10-s2-che-q18/1.png" alt="Reactant: a benzene ring with CH3 and OH on adjacent carbons and an O2N group on the carbon para to the CH3 position, with reagents (i) aq. NaOH, (ii) CH3I">
+<img src="images/jeemain-2019-01-10-s2-che-q18/1.png" alt="Reactant: o-cresol, a benzene ring with CH3 and OH on adjacent carbons, with reagents (i) aq. NaOH, (ii) CH3I">
 
 - **(A)** <img src="images/jeemain-2019-01-10-s2-che-q18/2.png" alt="Benzene ring with CH3 and OCH3 on adjacent carbons"> ✅
 - **(B)** <img src="images/jeemain-2019-01-10-s2-che-q18/3.png" alt="Benzene ring with OH, a CH3 on the adjacent carbon and a second CH3 on the carbon para to the OH">
@@ -358,7 +358,7 @@ The major product of the following reaction
 
 **Answer:** A
 
-> ⚠️ The question figure shows an O2N group on the ring, but none of the options (or the solution) contains a nitro group; the figure appears to be a source error. The answer (option 1) is the one printed.
+> ⚠️ The source figure has a stray, unbonded 'O2N' label beside the ring that no option or the solution carries; the figure is re-cropped to leave it out. o-Cresol with NaOH then CH3I undergoes Williamson O-methylation to 2-methylanisole, option 1 (options 2 to 4 are ring-methylated phenols).
 
 **Solution:**
 

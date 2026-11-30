@@ -2,7 +2,7 @@
  "notes": {
   "jeemain-2020-09-04-s2-mat-q3": "The printed option (4) has y where the working gives x (the working leads to x - (1/2)(log_e(y + 3x))^2 = C), and option (3) has log_e x; the answer key is option (4).",
   "jeemain-2020-09-04-s2-mat-q15": "The working ends with k = 4, but k^2 = 16 gives k = +4 or -4 and only -4 is among the options; the answer key is option (2), -4.",
-  "jeemain-2020-09-04-s2-mat-q20": "The question as printed stops after the three equations: the condition (the system has infinitely many solutions, which the working uses as D = 0 and D_3 = 0) is missing from the question text."
+  "jeemain-2020-09-04-s2-mat-q20": "The printed question stops after the three equations; the missing condition 'has infinitely many solutions, then :' is restored, as the working (D = 0, D3 = 0) and key require. D = 2 lambda - 9 = 0 and D3 = 2 mu - 10 = 0 give lambda = 9/2, mu = 5, so 2 lambda + mu = 14."
  },
  "pages": {
   "jeemain-2020-09-04-s2-mat-q1": 3,

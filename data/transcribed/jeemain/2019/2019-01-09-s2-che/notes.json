@@ -1,10 +1,10 @@
 {
  "notes": {
-  "jeemain-2019-01-09-s2-che-q6": "The question prints 4.45 g, but the solution (and the options) work with 445 g (445/890 = 0.5 mol). The mass is probably a misprint for 445 g; kept as printed.",
+  "jeemain-2019-01-09-s2-che-q6": "The question printed 4.45 g, a misprint for 445 g (the solution and all options use 445 g); restored to 445 g. M = 890 g/mol, so 0.5 mol gives 0.5 × 55 = 27.5 mol of water = 495 g, option 3.",
   "jeemain-2019-01-09-s2-che-q18": "In the printed solution the structures are listed in the wrong order: (2) is shown as pyridine and (3) as the cation, but in the question (2) is the cation and (3) is pyridine. The answer (2) is consistent with the question; the solution text is transcribed as printed.",
-  "jeemain-2019-01-09-s2-che-q21": "Career Point prints answer 1 and says NTA's answer 3 is incorrect. NTA's answer (option 3) is used here.",
-  "jeemain-2019-01-09-s2-che-q24": "Career Point prints answer 3 (Cu), arguing that Zn is not a transition element, but says NTA gave option 1 (Zn). NTA's answer (option 1) is used here.",
-  "jeemain-2019-01-09-s2-che-q29": "The printed option (1) is drawn unclearly (a ring with O and NH and a CH(CH3) group), while the solution's product is 3-methylisoindolin-1-one (a five-membered lactam). The printed answer 1 is kept; the figure is unclear and should be checked against the source."
+  "jeemain-2019-01-09-s2-che-q21": "Decide between option 1 and option 3 against NTA's final key. Option 1 (C=O para to OH) follows from direct C-acylation of o-cresol para to OH, then ring closure para to CH3, as Career Point argues; option 3 (C=O ortho to OH) follows if the acylation goes ortho, as in a high-temperature Fries rearrangement. Both options are drawn consistently with o-cresol. Best answer: option 1 on directing effects, but NTA kept 3 (used here); check NTA's final key and pick.",
+  "jeemain-2019-01-09-s2-che-q24": "Enthalpies of atomization: Zn 126, Cu 339, Fe 416, V 515 kJ/mol. The intended answer is clearly Zn (NTA's key, option 1), but strictly Zn is not a transition element, which makes Cu (option 3) the answer, as Career Point argues. Decide whether to keep option 1 (NTA), or accept both 1 and 3.",
+  "jeemain-2019-01-09-s2-che-q29": "Benzylic bromination gives ArCH(Br)CH3, and the amide anion closes a five-membered ring onto that carbon, giving 3-methylisoindolin-1-one. Option 1 is the only option with a five-membered ring carrying the methyl group (its carbonyl is drawn as a ring O in the source); options 2, 3 and 4 lack the methyl, the carbonyl or the right ring size."
  },
  "pages": {
   "jeemain-2019-01-09-s2-che-q1": 16,

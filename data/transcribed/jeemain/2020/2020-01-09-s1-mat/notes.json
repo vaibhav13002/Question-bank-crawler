@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2020-01-09-s1-mat-q2": "The printed answer is option (4), and the working even says that \\(3x + 4y - 6 = 0\\) is a tangent (distance from the centre (5, 4) equals the radius 5). Checking all four lines: (1), (2) and (4) are at distance 5 from the centre, but (3) \\(4x + 3y - 8 = 0\\) is at distance 24/5, so the line that is not a tangent is option (3). The answer key is kept as printed.",
+  "jeemain-2020-01-09-s1-mat-q2": "Career Point prints answer (4), though its own working shows 3x + 4y − 6 = 0 is a tangent. The circle has centre (5, 4) and radius 5; lines (1), (2) and (4) are at distance 5 from the centre, but 4x + 3y − 8 = 0 is at distance 24/5, so the line that is not a tangent is option (3).",
   "jeemain-2020-01-09-s1-mat-q15": "The working labels the mean as \\(\\lambda\\) and the variance as \\(\\mu\\), the reverse of the question; both equal 3, so the answer is unaffected."
  },
  "pages": {

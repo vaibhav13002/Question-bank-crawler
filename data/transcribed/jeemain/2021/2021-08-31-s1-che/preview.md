@@ -1,6 +1,6 @@
 # 31 Aug 2021 Shift 1 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-08-31-s1/resonance_Chemistry.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-08-31-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -390,7 +390,7 @@ The major product formed in the following reactions is:
 
 **Answer:** C
 
-> ⚠️ The structure printed in the question shows an O (not OH) on a carbon that also carries CH3, CH2CH3 and CH3, which does not match the starting alcohol used in the solution (3,3-dimethylbutan-2-ol, drawn with CH3, H and OH). The question figure is kept as printed; the key (option 3) follows the solution.
+> ⚠️ Please check the reactant against the original NTA paper. The question figure (English and Hindi) shows CH3-C(O)(CH3)-CH2-CH3, i.e. 2-methylbutan-2-ol with OH printed as O, which on dehydration gives 2-methylbut-2-ene, option 4; the printed solution instead starts from 3,3-dimethylbutan-2-ol, which after a methyl shift gives 2,3-dimethylbut-2-ene, option 3 (the key). If the original reactant is 3,3-dimethylbutan-2-ol, redraw the question figure and keep option 3; if it is 2-methylbutan-2-ol, change the answer to option 4 and the solution.
 
 **Solution:**
 
@@ -523,7 +523,7 @@ Except F all other halogens form $\mathrm{XO_3^-}$ ion like $\mathrm{ClO_3^-}$, 
 
 ---
 
-## Q25 · Amines · NEEDS_REVIEW · PDF page 10
+## Q25 · Amines · OK · PDF page 10
 
 The total number of reagents from those given below, that can convert nitrobenzene into aniline is \_\_\_\_\_\_\_. (integer answer)
 
@@ -542,11 +542,11 @@ VI. $\mathrm{H_2}$ $-$ Raney Nickel
 
 **Answer:** 5 (± 0)
 
-> ⚠️ Printed as Section B question 5. The printed answer is 5, but the solution names only four reagents (Sn-HCl, Fe-HCl, H2/Pd, H2/Raney Ni); Zn-HCl (IV) would make five, which is what the key counts.
+> ⚠️ Printed as Section B question 5. The printed solution lists only four reagents, but Zn-HCl (IV) also reduces nitrobenzene to aniline, so the count is 5 (I, III, IV, V, VI), the printed key; Zn-HCl has been added to the solution.
 
 **Solution:**
 
-Nitrobenzene is converted into aniline by Sn + HCl, Fe + HCl, H2/Pd, H2/Raney Ni.
+Nitrobenzene is converted into aniline by Sn + HCl, Fe + HCl, Zn + HCl, H2/Pd and H2/Raney Ni: 5 reagents. Sn - NH4OH (no acid) is not used for this reduction.
 
 
 ---

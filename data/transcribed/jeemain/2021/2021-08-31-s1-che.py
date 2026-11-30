@@ -183,7 +183,8 @@ q(18, "Alcohols, Phenols and Ethers",
   ["C"],
   p(img(18, 8, (170, 400, 880, 690), "mechanism: 3,3-dimethylbutan-2-ol is protonated at OH by H+, loses water to give a secondary carbocation, a methyl shift gives the tertiary carbocation, and loss of H+ gives 2,3-dimethylbut-2-ene", level=215)),
   status="NEEDS_REVIEW",
-  note="The structure printed in the question shows an O (not OH) on a carbon that also carries CH3, CH2CH3 and CH3, which does not match the starting alcohol used in the solution (3,3-dimethylbutan-2-ol, drawn with CH3, H and OH). The question figure is kept as printed; the key (option 3) follows the solution.")
+  key="Printed key: option 3 (follows the solution's starting alcohol)",
+  note="Please check the reactant against the original NTA paper. The question figure (English and Hindi) shows CH3-C(O)(CH3)-CH2-CH3, i.e. 2-methylbutan-2-ol with OH printed as O, which on dehydration gives 2-methylbut-2-ene, option 4; the printed solution instead starts from 3,3-dimethylbutan-2-ol, which after a methyl shift gives 2,3-dimethylbut-2-ene, option 3 (the key). If the original reactant is 3,3-dimethylbutan-2-ol, redraw the question figure and keep option 3; if it is 2-methylbutan-2-ol, change the answer to option 4 and the solution.")
 
 at(8)
 
@@ -244,9 +245,9 @@ q(25, "Amines",
     r"I. Sn \(-\) HCl", r"II. Sn \(-\) \(\mathrm{NH_4OH}\)", r"III. Fe \(-\) HCl", r"IV. Zn \(-\) HCl", r"V. \(\mathrm{H_2}\) \(-\) Pd", r"VI. \(\mathrm{H_2}\) \(-\) Raney Nickel"),
   [],
   {"value": 5, "tolerance": 0},
-  p("Nitrobenzene is converted into aniline by Sn + HCl, Fe + HCl, H2/Pd, H2/Raney Ni."),
-  status="NEEDS_REVIEW",
-  note="Printed as Section B question 5. The printed answer is 5, but the solution names only four reagents (Sn-HCl, Fe-HCl, H2/Pd, H2/Raney Ni); Zn-HCl (IV) would make five, which is what the key counts.")
+  p("Nitrobenzene is converted into aniline by Sn + HCl, Fe + HCl, Zn + HCl, H2/Pd and H2/Raney Ni: 5 reagents. Sn - NH4OH (no acid) is not used for this reduction."),
+  key="Verified on review (printed key: 5)",
+  note="Printed as Section B question 5. The printed solution lists only four reagents, but Zn-HCl (IV) also reduces nitrobenzene to aniline, so the count is 5 (I, III, IV, V, VI), the printed key; Zn-HCl has been added to the solution.")
 
 at(11)
 

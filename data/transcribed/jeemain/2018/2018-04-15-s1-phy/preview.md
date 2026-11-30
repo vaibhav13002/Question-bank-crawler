@@ -1,6 +1,6 @@
 # 15 Apr 2018 Shift 1 · Physics
 
-30 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2018/2018-04-15-s1/careerpoint_que_1733380671.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2018/2018-04-15-s1/careerpoint_que_1733380671.pdf`
 
 
 ---
@@ -27,18 +27,18 @@ $\frac{\Delta v}{v} = \frac{3}{2}\alpha$
 
 ---
 
-## Q2 · Mechanical Properties of Fluids · NEEDS_REVIEW · PDF page 1
+## Q2 · Mechanical Properties of Fluids · BONUS · PDF page 1
 
 A thin uniform tube is bent into a circle of radius r in the vertical plane. Equal volumes of two immiscible liquids, whose densities are $\rho_1$ and $\rho_2$ ($\rho_1 \gt \rho_2$) fill half the circle. The angle $\theta$ between the radius vector passing through the common interface and the vertical is
 
 - **(A)** $\theta = \tan^{-1}\left[\frac{\pi}{2}\left(\frac{\rho_1 - \rho_2}{\rho_1 + \rho_2}\right)\right]$ ✅
-- **(B)** $\theta = \tan^{-1}\frac{\pi}{2}\left(\frac{\rho_1 - \rho_2}{\rho_1 + \rho_2}\right)$
-- **(C)** $\theta = \tan^{-1}\pi\left(\frac{\rho_1}{\rho_2}\right)$
-- **(D)** $\theta = \tan^{-1}\frac{\pi}{2}\left(\frac{\rho_2}{\rho_1}\right)$
+- **(B)** $\theta = \tan^{-1}\frac{\pi}{2}\left(\frac{\rho_1 - \rho_2}{\rho_1 + \rho_2}\right)$ ✅
+- **(C)** $\theta = \tan^{-1}\pi\left(\frac{\rho_1}{\rho_2}\right)$ ✅
+- **(D)** $\theta = \tan^{-1}\frac{\pi}{2}\left(\frac{\rho_2}{\rho_1}\right)$ ✅
 
-**Answer:** A
+**Answer:** A, B, C, D
 
-> ⚠️ Options (A) and (B) print the same expression (only the outer brackets differ), and the printed solution ends with tan^-1((rho1 - rho2)/(rho1 + rho2)) with no factor pi/2, then says 'closest answer is (1)'. The answer key (option 1) is kept but the question is doubtful.
+> ⚠️ Balancing pressures at the interface gives tan(theta) = (rho1 - rho2)/(rho1 + rho2), with no factor pi/2; options (A) and (B) both carry pi/2 (they print the same expression) and (C), (D) have a different form, so no option is correct. The printed solution reaches the same result and only called (1) 'closest'; its last line was changed to say no option matches.
 
 **Solution:**
 
@@ -54,7 +54,7 @@ $\Rightarrow \rho_1 - \rho_1\tan\theta = \rho_2 + \rho_2\tan\theta$
 
 $\Rightarrow (\rho_1 + \rho_2)\tan\theta = \rho_1 - \rho_2$
 
-$\therefore \theta = \tan^{-1}\left(\frac{\rho_1 - \rho_2}{\rho_1 + \rho_2}\right)$, so closest answer is (1)
+$\therefore \theta = \tan^{-1}\left(\frac{\rho_1 - \rho_2}{\rho_1 + \rho_2}\right)$, which is not among the options (they all carry a factor $\pi$)
 
 
 ---
@@ -121,20 +121,20 @@ $\therefore I = \sqrt{3} \times 10^{-1}$ A $= 0.17$ A
 
 ---
 
-## Q5 · Current Electricity · NEEDS_REVIEW · PDF page 2
+## Q5 · Current Electricity · OK · PDF page 2
 
 In the given circuit all resistances are of value R ohm each. The equivalent resistance between A and B is:
 
 <img src="images/jeemain-2018-04-15-s1-phy-q5/1.png" alt="a network of resistors, each R: A and B are connected through a resistor each to a mesh of resistors with diagonal wires, four resistors forming a triangle on top, and further resistors on the right-hand side">
 
-- **(A)** 2 R
-- **(B)** $\frac{5R}{2}$ ✅
+- **(A)** 2 R ✅
+- **(B)** $\frac{5R}{2}$
 - **(C)** $\frac{5R}{3}$
 - **(D)** 3 R
 
-**Answer:** B
+**Answer:** A
 
-> ⚠️ The printed solution only redraws the circuit and marks a part of it as R\_eq = 2R (which would give a total different from 5R/2); it never reaches the final value. The answer key (option 2, 5R/2) is kept but cannot be verified from the solution.
+> ⚠️ The answer table gives option 2 (5R/2) while the printed solution is headed [1]. The resistors from A and B both end on one node (the points marked C, joined by plain wires), and the remaining resistors hang off that node and carry no current, so R\_AB = R + R = 2R, option 1; the conclusion was added to the solution.
 
 **Solution:**
 
@@ -143,6 +143,10 @@ $R_{series} = R_1 + R_2 + \ldots + R_n$
 $\frac{1}{R_{parallel}} = \frac{1}{R_1} + \frac{1}{R_2} + \ldots + \frac{1}{R_n}$
 
 <img src="images/jeemain-2018-04-15-s1-phy-q5/2.png" alt="the circuit redrawn with its nodes labelled C: after the shorted wires are merged, A is connected through R to a node C and B through R to the same node C, the part between them being marked R\_eq = 2R">
+
+All the points marked C are joined by plain wires, so they are one node; the rest of the network is connected only to this node and carries no current.
+
+$R_{AB} = R + R = 2R$
 
 
 ---
@@ -307,26 +311,26 @@ $E_f - E_i = \frac{GMm}{R}\left(\frac{-2}{3} + \frac{1}{3}\right) = -\frac{GMm}{
 
 ---
 
-## Q12 · Wave Optics · NEEDS_REVIEW · PDF page 3
+## Q12 · Wave Optics · OK · PDF page 3
 
 Light of wavelength 550 nm falls normally on a slit of width $22.0 \times 10^{-5}$ cm. The angular position of the second minima from the central maximum will be (in radians)
 
-- **(A)** $\frac{\pi}{8}$ ✅
+- **(A)** $\frac{\pi}{8}$
 - **(B)** $\frac{\pi}{12}$
 - **(C)** $\frac{\pi}{4}$
-- **(D)** $\frac{\pi}{6}$
+- **(D)** $\frac{\pi}{6}$ ✅
 
-**Answer:** A
+**Answer:** D
 
-> ⚠️ The question asks for the second minimum, for which a sin(theta) = 2 lambda gives sin(theta) = 0.5, theta = pi/6 (option D). The printed solution instead uses the formula for the second maximum (3 lambda / 2a) and gets about pi/8. The answer key (option 1) is kept as printed.
+> ⚠️ The key (option 1, pi/8) comes from a solution that used the second-maximum formula 3 lambda/2a. For the second minimum a sin(theta) = 2 lambda gives sin(theta) = 1100 nm / 2200 nm = 1/2, theta = pi/6, option 4; the solution was corrected.
 
 **Solution:**
 
-If angular position of 2nd maximum from central maxima is $\theta$ then
+If angular position of 2nd minimum from central maxima is $\theta$ then
 
-$\sin\theta = \frac{(2n - 1)\lambda}{2a} = \frac{3\lambda}{2a} = \frac{3 \times 550 \times 10^{-9}}{2 \times 22 \times 10^{-7}}$
+$a\sin\theta = n\lambda \Rightarrow \sin\theta = \frac{2\lambda}{a} = \frac{2 \times 550 \times 10^{-9}}{22 \times 10^{-7}} = \frac{1}{2}$
 
-$\therefore \theta = \frac{\pi}{8}$ rad
+$\therefore \theta = \frac{\pi}{6}$ rad
 
 
 ---
@@ -725,22 +729,28 @@ Therefore, energy required to ionize helium atom = (54.4 + 24.73) eV = 79.12 eV
 
 ---
 
-## Q27 · Electromagnetic Waves · NEEDS_REVIEW · PDF page 5
+## Q27 · Electromagnetic Waves · OK · PDF page 5
 
 A monochromatic beam of light has a frequency $\nu = \frac{3}{2\pi} \times 10^{12}$ Hz and is propagating along the direction $\frac{\hat{i} + \hat{j}}{\sqrt{2}}$. It is polarized along the $\hat{k}$ direction. The acceptable form for the magnetic field is:
 
-- **(A)** $\frac{E_0}{C}\left(\frac{\hat{i} - \hat{j}}{\sqrt{2}}\right)\cos\left[10^4\left(\frac{\hat{i} - \hat{j}}{\sqrt{2}}\right)\cdot\vec{r} - (3 \times 10^{12})t\right]$ ✅
-- **(B)** $\frac{E_0}{C}\left(\frac{\hat{i} - \hat{j}}{\sqrt{2}}\right)\cos\left[10^4\left(\frac{\hat{i} + \hat{j}}{\sqrt{2}}\right)\cdot\vec{r} - (3 \times 10^{12})t\right]$
+- **(A)** $\frac{E_0}{C}\left(\frac{\hat{i} - \hat{j}}{\sqrt{2}}\right)\cos\left[10^4\left(\frac{\hat{i} - \hat{j}}{\sqrt{2}}\right)\cdot\vec{r} - (3 \times 10^{12})t\right]$
+- **(B)** $\frac{E_0}{C}\left(\frac{\hat{i} - \hat{j}}{\sqrt{2}}\right)\cos\left[10^4\left(\frac{\hat{i} + \hat{j}}{\sqrt{2}}\right)\cdot\vec{r} - (3 \times 10^{12})t\right]$ ✅
 - **(C)** $\frac{E_0}{C}\vec{k}\cos\left[10^4\left(\frac{\hat{i} + \hat{j}}{\sqrt{2}}\right)\cdot\vec{r} + (3 \times 10^{12})t\right]$
 - **(D)** $\frac{E_0}{C}\frac{(\hat{i} + \hat{j} + \vec{k})}{\sqrt{3}}\cos\left[10^4\left(\frac{\hat{i} + \hat{j}}{\sqrt{2}}\right)\cdot\vec{r} + (3 \times 10^{12})t\right]$
 
-**Answer:** A
+**Answer:** B
 
-> ⚠️ No solution is printed. The key gives option (1), but its wave vector direction (i - j)/sqrt2 is not the stated propagation direction (i + j)/sqrt2; option (B) has the right propagation direction and a magnetic field along (i - j)/sqrt2 perpendicular to both the propagation direction and k. The answer key (option 1) is kept as printed.
+> ⚠️ No solution is printed and the key gives option 1, whose phase uses (i - j)/sqrt2 instead of the propagation direction. With k = omega/c = 10^4 along (i + j)/sqrt2 and B along (i + j)/sqrt2 x k = (i - j)/sqrt2, the field is option 2; a short solution was added.
 
 **Solution:**
 
-*No solution in the source.*
+$\omega = 2\pi\nu = 3 \times 10^{12}\ \text{s}^{-1}$ and $k = \frac{\omega}{c} = \frac{3 \times 10^{12}}{3 \times 10^8} = 10^4\ \text{m}^{-1}$
+
+For a wave travelling along $\hat{n} = \frac{\hat{i} + \hat{j}}{\sqrt{2}}$ the phase is $k\,\hat{n}\cdot\vec{r} - \omega t$.
+
+$\vec{B}$ is along $\hat{n} \times \hat{E} = \frac{\hat{i} + \hat{j}}{\sqrt{2}} \times \hat{k} = \frac{\hat{i} - \hat{j}}{\sqrt{2}}$, with magnitude $\frac{E_0}{c}$.
+
+$\therefore \vec{B} = \frac{E_0}{c}\left(\frac{\hat{i} - \hat{j}}{\sqrt{2}}\right)\cos\left[10^4\left(\frac{\hat{i} + \hat{j}}{\sqrt{2}}\right)\cdot\vec{r} - (3 \times 10^{12})t\right]$
 
 
 ---

@@ -1,6 +1,6 @@
 # 9 Jan 2019 Shift 1 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-09-s1/careerpoint_que_1733380722.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-09-s1/careerpoint_que_1733380722.pdf`
 
 
 ---
@@ -235,18 +235,18 @@ Quartz is used as a piezoelectric material (fact).
 
 ---
 
-## Q11 · States of Matter · NEEDS_REVIEW · PDF page 21
+## Q11 · States of Matter · OK · PDF page 21
 
 0.5 moles of gas A and x moles of gas B exert a pressure of 200 Pa in a container of volume 10 m$^3$ at 1000 K. Given R is the gas constant in $\mathrm{JK^{-1}mol^{-1}}$, x is -
 
 - **(A)** $\dfrac{2R}{4-R}$
-- **(B)** $\dfrac{4+R}{2R}$ ✅
-- **(C)** $\dfrac{4-R}{2R}$
+- **(B)** $\dfrac{4+R}{2R}$
+- **(C)** $\dfrac{4-R}{2R}$ ✅
 - **(D)** $\dfrac{2R}{4+R}$
 
-**Answer:** B
+**Answer:** C
 
-> ⚠️ Career Point says the correct answer is option (3), x = (4 - R)/(2R), and that NTA's answer, option (2), is wrong. NTA's answer is recorded here.
+> ⚠️ PV = nRT gives 2000 = (0.5 + x) x 1000 R, so x = 2/R - 1/2 = (4 - R)/(2R), option (3). NTA's option (2) has the sign of R wrong.
 
 **Solution:**
 
@@ -263,18 +263,18 @@ Answer should be 3 but NTA has given answer 2. Which is not correct.
 
 ---
 
-## Q12 · Structure of Atom · NEEDS_REVIEW · PDF page 21
+## Q12 · Structure of Atom · OK · PDF page 21
 
 For emission line of atomic hydrogen from $n_i = 8$ to $n_f = n$, the plot of wave number ($\bar{\nu}$) against $\left(\dfrac{1}{n^2}\right)$ will be (The Rydberg constant, $R_H$ is wave number unit)
 
-- **(A)** Linear with slope $-R_H$ ✅
-- **(B)** Linear with slope $R_H$
+- **(A)** Linear with slope $-R_H$
+- **(B)** Linear with slope $R_H$ ✅
 - **(C)** Non linear
 - **(D)** Linear with intercept $-R_H$
 
-**Answer:** A
+**Answer:** B
 
-> ⚠️ Career Point says the correct answer is option (2), linear with slope R\_H, and that NTA's answer, option (1), is wrong. NTA's answer is recorded here.
+> ⚠️ For emission from n = 8 down to n, wave number = R\_H(1/n^2 - 1/64), a straight line in 1/n^2 with slope +R\_H (intercept -R\_H/64), option (2). NTA's option (1) has the wrong sign of the slope.
 
 **Solution:**
 

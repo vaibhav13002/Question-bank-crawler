@@ -70,7 +70,7 @@ q(5, "Semiconductor Electronics: Materials, Devices and Simple Circuits",
 q(6, "Kinetic Theory",
   p("Two gases-argon (atomic radius 0.07 nm, atomic weight 40) and xenon (atomic radius 0.1 nm, atomic weight 140) have the same number density and are at the same temperature. The ratio of their respective mean free times is closest to -"),
   opts("2.3", "4.67", "1.83", "3.67"),
-  ["D"],
+  ["A", "B", "C", "D"],
   p(r"Mean free time \(= \frac{1}{\sqrt{2}\, n\pi V_{avg} d^2}\)",
     r"Where, \(V_{arg} = \sqrt{\frac{8RT}{\pi M}}\)",
     r"\(T \propto \frac{1}{V_{avg} d^2}\)",
@@ -80,9 +80,9 @@ q(6, "Kinetic Theory",
     r"\(= 0.534 \times 2.04 = 1.089\)",
     r"\(= 1.089\)",
     "Closest to 1.83"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Career Point (Career Point's own answer: option 3)",
-  note="Career Point's answer is [3] 1.83, but it also quotes the NTA answer key as option (4) 3.67. NTA's answer, option D, is entered. The working gives 1.089, which Career Point calls 'closest to 1.83'.")
+  status="BONUS",
+  key="Bonus on review (Career Point: option (3); NTA's key as quoted by Career Point: option (4))",
+  note="With τ = 1/(√2 nπd²v̅) and v̅ ∝ 1/√M, τ ∝ √M/d², so τ_Ar/τ_Xe = √(40/140) × (0.10/0.07)² ≈ 1.09 (and τ_Xe/τ_Ar ≈ 0.92), as Career Point's own working finds; neither is close to any option (2.3, 4.67, 1.83, 3.67), so all options are accepted.")
 
 at(4)
 
@@ -271,7 +271,7 @@ q(21, "Wave Optics",
 q(22, "Thermodynamics",
   p(r"Starting at temperature 300 K, one mole of an ideal diatomic gas \((\gamma = 1.4)\) is first compressed adiabatically from volume \(V_1\) to \(V_2 = \frac{V_1}{16}\). It is then allowed to expand isobarically to volume \(2V_2\). If all the processes are the quasi-static then the final temperature of the gas (in \(^\circ\)K) is (to the nearest integer) ............. ."),
   [],
-  {"value": 1818, "tolerance": 0},
+  {"value": 1819, "tolerance": 1},
   p(r"\(T_1V_1^{\gamma-1} = T_2V_2^{\gamma-1}\)",
     r"\(T_2 = 300\left(\frac{V_1}{V_2}\right)^{\gamma-1}\)",
     r"\(= 300\,(16)^{0.4}\)",
@@ -279,9 +279,8 @@ q(22, "Thermodynamics",
     r"\(= 2T_2\)",
     r"\(= 600 \times (16)^{0.4}\)",
     r"\(= 1819\) K"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Career Point (Career Point's own answer: 1819)",
-  note="Career Point's answer is [1819], but it also quotes the NTA answer as 1818. NTA's answer, 1818, is entered. The working ends at 1819 K (600 x 16^0.4 is about 1818.9).")
+  key="Verified on review (Career Point: 1819; NTA's answer as quoted by Career Point: 1818)",
+  note="T2 = 300 × 16^0.4 = 909.4 K after the adiabatic compression, and doubling the volume at constant pressure doubles T, so T = 1818.9 K, which is 1819 to the nearest integer as in Career Point's working; the tolerance of 1 also accepts NTA's 1818.")
 
 at(11)
 
@@ -301,12 +300,11 @@ q(24, "Semiconductor Electronics: Materials, Devices and Simple Circuits",
   p(r"The circuit shown below is working as a 8V dc regulated voltage source. When 12 V is used as input, the power dissipated (in mW) in each diode is : (considering both zener diodes are identical) ................. .",
     img(24, 11, (480, 1105, 745, 1310), "a circuit with input Vin = 12 V: a 200 ohm resistor in series, then a 200 ohm resistor going down to the output V0 = 8 V, with two identical zener diodes in series from the output node to the return line")),
   [],
-  {"value": 12, "tolerance": 0},
+  {"value": 40, "tolerance": 0},
   p(r"\(I = \frac{12 - 8}{200 + 200} = 10^{-2}\) A",
     r"\(P = 4 \times 10^{-2} = 40\) mW"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Career Point (Career Point's own answer: 40.00)",
-  note="Career Point's answer is [40.00], but it also quotes the NTA answer as 12.00. NTA's answer, 12, is entered. Career Point's working (total current 10^-2 A times 4 V) gives 40 mW.")
+  key="Verified on review (Career Point: 40; NTA's answer as quoted by Career Point: 12)",
+  note="In the printed circuit the two 200 Ω resistors are in series between the 12 V input and the 8 V output with no load, so I = (12 − 8)/400 = 10 mA flows through the two identical zeners, each holding 4 V; each dissipates 4 × 0.01 = 40 mW, as in Career Point's working. NTA's quoted 12 does not fit this circuit.")
 
 at(12)
 
@@ -314,13 +312,12 @@ q(25, "Electric Charges and Fields",
   p(r"An electric field \(\vec{E} = 4x\hat{i} - (y^2 + 1)\hat{j}\) N/C passes through the box shown in figure. The flux of the electric field through surfaces ABCD and BCGF are marked as \(\phi_I\) and \(\phi_{II}\) respectively. The difference between \((\phi_I - \phi_{II})\) is (in \(\text{Nm}^2/\text{C}\)) .................. .",
     img(25, 12, (355, 220, 860, 490), "a rectangular box in x, y, z axes with corners A(0,0,2), B(3,0,2), C(3,2,2), D(0,2,2), E(0,0,0), F(3,0,0), G(3,2,0), H(0,2,0)")),
   [],
-  {"value": 48, "tolerance": 0},
+  {"value": -48, "tolerance": 0},
   p(r"\(\vec{E} = 4x\hat{i} - (y^2 + 1)\hat{j}\)",
     r"\(\phi_1 = \int\vec{E}\cdot d\vec{A} = 0\)",
     r"\(\phi_2 = \int\vec{E}\cdot d\vec{A} = \vec{E}\cdot\vec{A} = 16x = 16 \times 3 = 48\)",
     r"\(\phi_I - \phi_{II} = 0 - 48 = -48\ \frac{\text{N-m}^2}{\text{c}^2}\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Career Point (Career Point's own answer: -48)",
-  note="Career Point's answer is [-48] (its working gives phi_I - phi_II = 0 - 48 = -48), but it also quotes the NTA answer as 48. NTA's answer, 48, is entered.")
+  key="Verified on review (Career Point: -48; NTA's answer as quoted by Career Point: 48)",
+  note="ABCD is the face z = 2, where E has no z-component, so φ_I = 0; BCGF is the face x = 3 (area 4 m², outward normal +x), so φ_II = 4 × 3 × 4 = 48; φ_I − φ_II = −48, as in Career Point's working, not NTA's quoted 48.")
 
 paper.save()

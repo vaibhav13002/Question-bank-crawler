@@ -1,6 +1,6 @@
 # 6 Sep 2020 Shift 1 · Physics
 
-25 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-06-s1/resonance_Physics-v1.pdf`
+25 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-06-s1/resonance_Physics-v1.pdf`
 
 
 ---
@@ -157,18 +157,18 @@ The quality factor of LCR circuit is given by $Q = \frac{\omega L}{R} = \frac{1}
 
 ---
 
-## Q7 · Ray Optics and Optical Instruments · NEEDS_REVIEW · PDF page 6
+## Q7 · Ray Optics and Optical Instruments · OK · PDF page 6
 
 A point like object is placed at distance of 1 m in front of a convex lens of focal length 0.5 m. A plane mirror is placed at a distance of 2 m behind the lens. The position and nature of the image formed by the system is :
 
-- **(A)** 2.6 m from the mirror, real
+- **(A)** 2.6 m from the mirror, real ✅
 - **(B)** 1 m from the mirror, virtual
 - **(C)** 1 m from the mirror, real
-- **(D)** 2.6 m from the mirror, virtual ✅
+- **(D)** 2.6 m from the mirror, virtual
 
-**Answer:** D
+**Answer:** A
 
-> ⚠️ The solution itself says the final image is real, but the printed answer is option (4), '2.6 m from the mirror, virtual'. The distance (2.6 m) is agreed; the nature (real or virtual) is in doubt.
+> ⚠️ The lens images the object 1 m behind it, the mirror puts I2 1 m behind the mirror (3 m from the lens), and the returning rays converge through the lens to v = 0.6 m on the object side: 2.6 m from the mirror, formed by converging rays, so real, option (1). The printed key (4) says virtual; the printed solution itself says real.
 
 **Solution:**
 
@@ -304,7 +304,7 @@ Identify the correct output signal Y in the given combination of gates (as shown
 
 **Answer:** D
 
-> ⚠️ The output graph drawn in the solution (a pulse from 0 to 10 and another from 15 to 20) does not match option (4) as drawn, which is the printed answer. The input waveforms are small and hard to read, so the answer could not be checked.
+> ⚠️ Checked on review: the gate is a NAND fed by NOT A and NOT B, so Y = A + B (OR), as the solution's truth table says. From the inputs (B high 0 to about 7.5, 10 to 15 and from about 19; A high about 5 to 7.5, 12.5 to 15, 17.5 to 19.5) Y should be high from 0 to 7.5, low 7.5 to 10, high 10 to 15, low 15 to 17.5 and high after. Only option (2) starts high with two dips, but its time marks do not line up; option (4), the printed key, is the complement (A NOR B) and fits only if the output bubble is ignored. The solution's own graph matches neither. Human: check the final NTA key for 6 Sep 2020 Shift 1 Q12; likely answer (2) or bonus.
 
 **Solution:**
 

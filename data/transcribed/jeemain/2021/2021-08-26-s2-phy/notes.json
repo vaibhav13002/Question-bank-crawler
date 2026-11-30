@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2021-08-26-s2-phy-q3": "The question says 'masses 3 kg' but the figure (and the working) have a 3 kg and a 5 kg block. The working is typed as printed (it writes the stress as 10^-2 where the question has 10^2, with the radius taken in cm).",
-  "jeemain-2021-08-26-s2-phy-q4": "NTA's answer is (3), but Resonance's own answer is Bonus: its working gives I = sqrt(10) A (about 3.16 A), which matches none of the options.",
+  "jeemain-2021-08-26-s2-phy-q4": "The two branch currents are sqrt(2) A (leading by 45 degrees) and 2 sqrt(2) A (lagging by 45 degrees), 90 degrees apart, so I = sqrt(2 + 8) = sqrt(10) = 3.16 A, which is none of the options. NTA's 4.24 A (3 sqrt(2)) adds the branch currents as if in phase, so the question is a bonus.",
   "jeemain-2021-08-26-s2-phy-q6": "The first line of the working prints M l^2 for the parallel-axis term; it should be M (l/2)^2, as the next expression (l^2/4) shows. The answer is not affected.",
   "jeemain-2021-08-26-s2-phy-q10": "The working stops after setting up the rate equation and does not reach the graph; it is typed as printed.",
   "jeemain-2021-08-26-s2-phy-q16": "The question lists the set as 2, 4 and 8 ohm, but the options (and the working) also use a 6 ohm resistor; typed as printed.",

@@ -19,7 +19,7 @@ q(1, "Probability",
 q(2, "Conic Sections",
   p(r"A circle touches the y-axis at the point (0, 4) and passes through the point (2, 0). Which of the following lines is not a tangent to this circle?"),
   opts(r"\(3x - 4y - 24 = 0\)", r"\(4x - 3y + 17 = 0\)", r"\(4x + 3y - 8 = 0\)", r"\(3x + 4y - 6 = 0\)"),
-  ["D"],
+  ["C"],
   p(r"Let the centre of circle is \((h, 4)\) and \(r = h\)",
     img(2, 21, (185, 1030, 560, 1290), "circle touching the y-axis at (0, 4) with centre (h, 4) and passing through (2, 0) on the x-axis; dashed lines from the centre to the y-axis and down to the x-axis"),
     r"\(\therefore\) equation of circle \((x - h)^2 + (y - 4)^2 = h^2\)",
@@ -29,8 +29,8 @@ q(2, "Conic Sections",
     r"\(\therefore\) centre (5, 4) and \(r = 5\).",
     r"By option \(3x + 4y - 6 = 0\) is a tangent to the circle (\(\because p = r\))",
     r"\(p = \left|\frac{15 + 16 - 6}{\sqrt{9 + 16}}\right| = 5\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is option (4), and the working even says that \\(3x + 4y - 6 = 0\\) is a tangent (distance from the centre (5, 4) equals the radius 5). Checking all four lines: (1), (2) and (4) are at distance 5 from the centre, but (3) \\(4x + 3y - 8 = 0\\) is at distance 24/5, so the line that is not a tangent is option (3). The answer key is kept as printed.")
+  key='Verified on review (Career Point: option (4))',
+  note='Career Point prints answer (4), though its own working shows 3x + 4y − 6 = 0 is a tangent. The circle has centre (5, 4) and radius 5; lines (1), (2) and (4) are at distance 5 from the centre, but 4x + 3y − 8 = 0 is at distance 24/5, so the line that is not a tangent is option (3).')
 
 at(22)
 

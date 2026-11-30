@@ -280,8 +280,8 @@ q(77, "Differential Equations",
     r"from equation (2) at \(x = 1\), \(y = 0\), we get \(C = 2\)",
     r"again at \(x = e\), \(y\log e = 2(e\log e - e) + 2\)",
     r"\(y = 2\)"),
-  status="NEEDS_REVIEW", key="Career Point answer key: [3*], marked with an asterisk",
-  note="The source marks the answer with an asterisk and says the condition x >= 1 is wrong (the equation is divided by x log x, so x cannot be 1), so the question is logically flawed; kept as printed (answer 3).")
+  key="Verified on review (Career Point key: option 3, marked with an asterisk)",
+  note="The source calls the question flawed because the equation is divided by x log x, which vanishes at x = 1. But putting x = 1 in the equation itself forces y(1) = 0, which fixes C = 2 in y log x = 2(x log x - x) + C, so y(e) = 2 uniquely, option 3.")
 
 at(33)
 
@@ -435,8 +435,8 @@ q(86, "Probability",
     r"\(= \frac{\frac{12 \times 11 \times 10}{6} \times (2)^9}{(3)^{12}}\)",
     r"\(= \frac{55 \times (2)^{11}}{(3)^{12}}\)",
     r"\(= \frac{55}{3}\left(\frac{2}{3}\right)^{11}\)"),
-  status="NEEDS_REVIEW", key="Career Point answer key: [1*], marked with an asterisk",
-  note="The source marks the answer with an asterisk and calls the question conceptually flawed (identical balls and boxes, but the answer treats them as different and fixes one particular box); kept as printed (answer option 1).")
+  key="Verified on review (Career Point key: option 1, marked with an asterisk)",
+  note="The source calls the question conceptually flawed (identical balls and boxes). Read as intended, each ball goes independently into one of the 3 boxes and a given box must hold exactly 3 balls: 12C3 x 2^9 / 3^12 = (55/3)(2/3)^11, option 1, the official answer; no other option fits any reading.")
 
 at(37)
 

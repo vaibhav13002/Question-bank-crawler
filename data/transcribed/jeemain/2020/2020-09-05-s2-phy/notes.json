@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2020-09-05-s2-phy-q3": "The printed working has a slip (h is missing from the step before the result), but the result and answer (2) are correct.",
-  "jeemain-2020-09-05-s2-phy-q10": "The printed answer is (4), 90/11 microcoulomb, but the printed working ends with the charge on the 5 microfarad capacitor equal to 180/11 microcoulomb, which is option (3). The question contradicts its solution.",
+  "jeemain-2020-09-05-s2-phy-q10": "Both cells put the outer corners at 6 V above O, so at the middle node 2(x - 6) + 4(x - 6) + 5x = 0 gives x = 36/11 V and q = 5 x 36/11 = 180/11 microcoulomb, option (3), as the printed working itself finds. The printed answer (4) does not follow (opposite cell polarities would give 60/11, not an option either).",
   "jeemain-2020-09-05-s2-phy-q12": "The printed working equates the square root of 2gh to an expression that is the square of the first one (a slip in the printed working); the answer (4) is correct.",
   "jeemain-2020-09-05-s2-phy-q18": "The printed working has the moments of inertia the wrong way round (it gives the square root of 3/4); the correct ratio is 2/√3, which is the printed answer (4).",
   "jeemain-2020-09-05-s2-phy-q25": "The printed working leaves out the particle's own moment of inertia (0.1 x 1^2) in the final angular momentum, so the printed working does not give 20; the printed answer is 20 and is used."

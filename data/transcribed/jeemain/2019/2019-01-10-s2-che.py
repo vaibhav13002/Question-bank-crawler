@@ -175,8 +175,8 @@ q(17, "Structure of Atom",
 
 q(18, PHENOL,
   p("The major product of the following reaction",
-    img(18, 22, (180, 500, 500, 645),
-        "Reactant: a benzene ring with CH3 and OH on adjacent carbons and an O2N group on the carbon para to the CH3 position, with reagents (i) aq. NaOH, (ii) CH3I")),
+    img(18, 22, (235, 500, 500, 645),
+        "Reactant: o-cresol, a benzene ring with CH3 and OH on adjacent carbons, with reagents (i) aq. NaOH, (ii) CH3I")),
   opts(img(18, 22, (215, 655, 375, 790), "Benzene ring with CH3 and OCH3 on adjacent carbons"),
        img(18, 22, (725, 640, 900, 800), "Benzene ring with OH, a CH3 on the adjacent carbon and a second CH3 on the carbon para to the OH"),
        img(18, 22, (215, 795, 340, 990), "Benzene ring with CH3 and OH on adjacent carbons and a second CH3 on the ring para to the first CH3"),
@@ -184,8 +184,8 @@ q(18, PHENOL,
   ["A"],
   p(img(18, 22, (180, 1065, 530, 1390),
         "Scheme: o-cresol with aq. NaOH (acid-base) gives the phenoxide; with CH3-I by nucleophilic substitution (Williamson synthesis) it gives 2-methylanisole, CH3 and OCH3 on adjacent ring carbons")),
-  status="NEEDS_REVIEW",
-  note="The question figure shows an O2N group on the ring, but none of the options (or the solution) contains a nitro group; the figure appears to be a source error. The answer (option 1) is the one printed.")
+  key="Verified on review (printed key: option 1)",
+  note="The source figure has a stray, unbonded 'O2N' label beside the ring that no option or the solution carries; the figure is re-cropped to leave it out. o-Cresol with NaOH then CH3I undergoes Williamson O-methylation to 2-methylanisole, option 1 (options 2 to 4 are ring-methylated phenols).")
 
 at(23)
 

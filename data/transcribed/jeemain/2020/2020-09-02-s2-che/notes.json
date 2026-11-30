@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2020-09-02-s2-che-q7": "Resonance prints \"Reso Answer 4 Given NTA Answer 2\". NTA's answer, option 2, is used. Resonance's own working (dipole-dipole is 1/r^3, option 4) differs from NTA's (1/r^2).",
+  "jeemain-2020-09-02-s2-che-q7": "Ion-ion energy varies as 1/r, dipole-dipole (stationary dipoles) as 1/r³ and London dispersion as 1/r⁶, which is option (4), as in Resonance's working; 1/r² (NTA's quoted option (2)) is the ion-dipole dependence.",
   "jeemain-2020-09-02-s2-che-q23": "The source's working writes the reaction as C2H5OH + O2 -> 2O2 + 3H2O and uses Delta n_g = +1 (1 x 2 x 300). The reaction is C2H5OH + 3O2 -> 2CO2 + 3H2O, so Delta n_g = -1; the working is written with the corrected values and the answer, -326400, is the same as printed."
  },
  "pages": {

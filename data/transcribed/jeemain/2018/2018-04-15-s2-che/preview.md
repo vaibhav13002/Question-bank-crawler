@@ -1,6 +1,6 @@
 # 15 Apr 2018 Shift 2 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2018/2018-04-15-s2/careerpoint_que_1733380685.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2018/2018-04-15-s2/careerpoint_que_1733380685.pdf`
 
 
 ---
@@ -75,7 +75,7 @@ $x = -\dfrac{1}{2}$
 
 ---
 
-## Q34 · Thermodynamics · NEEDS_REVIEW · PDF page 6
+## Q34 · Thermodynamics · OK · PDF page 6
 
 $\Delta_f G^o$ at 500 K for substance 'S' in liquid state and gaseous state are + 100.7 kcal $\mathrm{mol^{-1}}$ and + 103 kcal $\mathrm{mol^{-1}}$, respectively. Vapour pressure of liquid 'S' at 500 K is approximately equal to -
 
@@ -83,12 +83,12 @@ $\Delta_f G^o$ at 500 K for substance 'S' in liquid state and gaseous state are 
 
 - **(A)** 100 atm
 - **(B)** 1 atm
-- **(C)** 10 atm ✅
-- **(D)** 0.1 atm
+- **(C)** 10 atm
+- **(D)** 0.1 atm ✅
 
-**Answer:** C
+**Answer:** D
 
-> ⚠️ The printed working drops a minus sign: with $\Delta G^o = +2300$ cal/mol, $\Delta G^o = -RT\ln K$ gives $\ln K = -2.3$, i.e. K (the vapour pressure) = 0.1 atm, option (D). The source's answer key says (3) = 10 atm; kept as printed.
+> ⚠️ The printed working dropped a minus sign: Delta G = +2300 cal/mol = -RT ln K gives ln K = -2.3, so K = p(S) = 0.1 atm, option 4, not 10 atm (the key, option 3). The solution's last three lines were corrected.
 
 **Solution:**
 
@@ -100,11 +100,11 @@ $\Delta G^o_{r\times n} = -RT\ln K$
 
 $2300$ cal/mol $= -2$ cal $\mathrm{K^{-1}}$ $\times$ 500 K $\times \ln K$
 
-$\ln K = 2.3$
+$\ln K = -2.3$
 
-$K = 10$ atm = Vapour pressure of liquid 'S'
+$K = e^{-2.3} \approx 0.1$ atm = Vapour pressure of liquid 'S'
 
-$\therefore$ Vapour pressure of liquid 'S' at 500 K is approximately equal to 10 atm.
+$\therefore$ Vapour pressure of liquid 'S' at 500 K is approximately equal to 0.1 atm.
 
 
 ---

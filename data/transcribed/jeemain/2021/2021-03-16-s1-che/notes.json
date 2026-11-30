@@ -1,9 +1,9 @@
 {
  "notes": {
   "jeemain-2021-03-16-s1-che-q13": "The source prints \"(NTA New answer given option (1))\" after the answer, i.e. NTA's updated key is option 1.",
-  "jeemain-2021-03-16-s1-che-q24": "The question asks for the value in units of \\(\\times 10^{-1}\\), but the solution works out \\(K_2 = 10 \\times 10^{-5}\\ \\mathrm{s^{-1}}\\) (= \\(10^{-4}\\ \\mathrm{s^{-1}}\\)) and gives the answer 10. The printed unit \\(10^{-1}\\) does not match the working (the original question probably reads \\(\\times 10^{-5}\\)). The printed question and answer are kept.",
+  "jeemain-2021-03-16-s1-che-q24": "The source prints the unit as \"x 10^-1\", which cannot give 10; it was restored to \"x 10^-5 s^-1\". Ea/(2.303R) = 600 and (1/300 - 1/200) = -1/600, so K2 = 10^-4 = 10 x 10^-5 s^-1, answer 10.",
   "jeemain-2021-03-16-s1-che-q25": "The question says \"10.0 molar\" but the solution treats the concentration as molality (m = 10).",
-  "jeemain-2021-03-16-s1-che-q29": "The question calls the 6.50 value a \"molar\" solution and asks for the molarity, but the solution treats 6.50 as the molality (it finds the molarity 9 from the molality 6.50). As printed the question is inconsistent with its own answer (the original most likely says 6.50 molal)."
+  "jeemain-2021-03-16-s1-che-q29": "The source says \"6.50 molar\" while asking for the molarity; this was restored to \"6.50 molal\", which the printed working uses. From 6.50 = 1000M/(1890 - 56M), M = 12285/1364 = 9.01, so 9."
  },
  "pages": {
   "jeemain-2021-03-16-s1-che-q1": 2,

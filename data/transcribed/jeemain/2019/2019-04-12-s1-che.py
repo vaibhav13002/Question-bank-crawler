@@ -254,7 +254,7 @@ q(24, COORD,
         "Energy diagram for a square planar complex, energy increasing upwards. From the top: d(x2-y2), d(xy), d(z2), and the lowest level a degenerate pair d(xz), d(yz)")))
 
 q(25, "Some Basic Concepts of Chemistry",
-  p(r"5 moles of \(\mathrm{AB_2}\) weigh \(125 \times 10^{-5}\) kg and 10 moles of \(\mathrm{A_2B_2}\) weigh \(300 \times 10^{-3}\) kg. The molar mass of A (\(M_A\)) and molar mass of B (\(M_B\)) in kg mol\(^{-1}\) are:"),
+  p(r"5 moles of \(\mathrm{AB_2}\) weigh \(125 \times 10^{-3}\) kg and 10 moles of \(\mathrm{A_2B_2}\) weigh \(300 \times 10^{-3}\) kg. The molar mass of A (\(M_A\)) and molar mass of B (\(M_B\)) in kg mol\(^{-1}\) are:"),
   opts(r"\(M_A = 10 \times 10^{-3}\) and \(M_B = 5 \times 10^{-3}\)",
        r"\(M_A = 25 \times 10^{-3}\) and \(M_B = 50 \times 10^{-3}\)",
        r"\(M_A = 5 \times 10^{-3}\) and \(M_B = 10 \times 10^{-3}\)",
@@ -267,8 +267,8 @@ q(25, "Some Basic Concepts of Chemistry",
     "Solving (1) & (2) ;",
     r"\(M_A = 5\) g/mol \(= 5 \times 10^{-3}\) kg/mol",
     r"\(M_B = 10\) g/mol \(= 10 \times 10^{-3}\) kg/mol"),
-  status="NEEDS_REVIEW",
-  note="The question prints the mass of 5 moles of AB2 as 125 x 10^-5 kg, but the solution (and the given answer) use 125 g, that is 125 x 10^-3 kg. With the printed value no option fits.")
+  key="Verified on review (Career Point key: option 3)",
+  note="The source prints the mass of 5 moles of AB2 as 125 x 10^-5 kg, for which no option fits; restored it to 125 x 10^-3 kg, the value the solution uses. Then M_A + 2M_B = 25 g and 2M_A + 2M_B = 30 g give M_A = 5 g/mol and M_B = 10 g/mol, option 3.")
 
 at(29)
 
@@ -279,10 +279,11 @@ q(26, GOC,
   opts(r"(C) \(\lt\) (A) \(\lt\) (D) \(\lt\) (B)", r"(B) \(\lt\) (D) \(\lt\) (C) \(\lt\) (A)",
        r"(B) \(\lt\) (D) \(\lt\) (A) \(\lt\) (C)", r"(A) \(\lt\) (C) \(\lt\) (D) \(\lt\) (B)"),
   ["C"],
-  p(r"A \(\lt\) C \(\lt\) D \(\lt\) B",
-    r"with effects marked under them: A: \(-M\), C: \(-I\), D: \(+M\), B: \(+M\)"),
-  status="NEEDS_REVIEW",
-  note="The solution gives the order A < C < D < B, which does not match the answer key (option 3) for the pKb order, and its effects (A: -M, C: -I) look swapped (F is -I, NO2 is -M). Answer kept as printed.")
+  p(r"Electron-donating groups on the ring make the N more basic (lower \(\mathrm{pK_b}\)); electron-withdrawing groups make it less basic (higher \(\mathrm{pK_b}\)).",
+    r"B: \(-\mathrm{OCH_3}\) (\(+M\)); D: \(-\mathrm{CH_3}\) (\(+I\), hyperconjugation); A: \(-\mathrm{F}\) (\(-I\)); C: \(-\mathrm{NO_2}\) (\(-M\), \(-I\))",
+    r"Increasing order of \(\mathrm{pK_b}\): B \(\lt\) D \(\lt\) A \(\lt\) C"),
+  key="Verified on review (Career Point key: option 3)",
+  note="The printed solution gave A < C < D < B with the effects of F and NO2 swapped, contradicting its key. Electron-donating OCH3 and CH3 raise the basicity (lower pKb) and electron-withdrawing F and NO2 lower it, so pKb increases B < D < A < C, option 3; the solution was corrected to this.")
 
 q(27, "Redox Reactions",
   p("An example of a disproportionation reaction is :"),

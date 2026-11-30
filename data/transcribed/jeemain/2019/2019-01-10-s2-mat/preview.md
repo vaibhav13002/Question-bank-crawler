@@ -1,6 +1,6 @@
 # 10 Jan 2019 Shift 2 · Maths
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-10-s2/careerpoint_que_1733380749.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-10-s2/careerpoint_que_1733380749.pdf`
 
 
 ---
@@ -677,9 +677,9 @@ $\therefore$ Curve $x^2 + y^2 - 2x = 0$
 
 ---
 
-## Q23 · Continuity and Differentiability · NEEDS_REVIEW · PDF page 38
+## Q23 · Continuity and Differentiability · OK · PDF page 38
 
-Let $f : (-1, 1) \to R$ be a function defined by $f(x) = \max\left\{|x|, -\sqrt{1 - x^2}\right\}$. If K be the set of all points at which f is not differentiable, then K has exactly -
+Let $f : (-1, 1) \to R$ be a function defined by $f(x) = \max\left\{-|x|, -\sqrt{1 - x^2}\right\}$. If K be the set of all points at which f is not differentiable, then K has exactly -
 
 - **(A)** one element
 - **(B)** three elements ✅
@@ -688,7 +688,7 @@ Let $f : (-1, 1) \to R$ be a function defined by $f(x) = \max\left\{|x|, -\sqrt{
 
 **Answer:** B
 
-> ⚠️ The question as printed takes the maximum of |x| and -sqrt(1 - x^2). Since |x| is never below -sqrt(1 - x^2), that maximum is |x|, which is not differentiable only at 0 (one element). The solution instead graphs y = -|x| with y = -sqrt(1 - x^2) and finds three points (0 and the two points where the line meets the arc), giving the printed answer [2]. The question text and its solution disagree.
+> ⚠️ The source prints max{-|x|, -sqrt(1 - x^2)}; the minus before |x| had been lost in typing and is restored. f = -|x| for |x| ≤ 1/√2 and -sqrt(1 - x^2) beyond, with corners at x = 0 and x = ±1/√2 (slopes -1 and +1 meet there), so K has three elements, option 2.
 
 **Solution:**
 

@@ -123,27 +123,25 @@ q(10, "The Solid State",
 q(11, "States of Matter",
   p(r"0.5 moles of gas A and x moles of gas B exert a pressure of 200 Pa in a container of volume 10 m\(^3\) at 1000 K. Given R is the gas constant in \(\mathrm{JK^{-1}mol^{-1}}\), x is -"),
   opts(r"\(\dfrac{2R}{4-R}\)", r"\(\dfrac{4+R}{2R}\)", r"\(\dfrac{4-R}{2R}\)", r"\(\dfrac{2R}{4+R}\)"),
-  ["B"],
+  ["C"],
   p(r"\(PV = nRT\)",
     r"\(200 \times 10 = (0.5 + x) R \times 1000\)",
     r"\(0.5 + x = \dfrac{2}{R}\)",
     r"\(x = \dfrac{4-R}{2R}\)",
     "Answer should be 3 but NTA has given answer 2. Which is not correct."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Career Point (Career Point's own answer: option 3)",
-  note="Career Point says the correct answer is option (3), x = (4 - R)/(2R), and that NTA's answer, option (2), is wrong. NTA's answer is recorded here.")
+  key="Verified on review (NTA key: option 2, Career Point: option 3)",
+  note="PV = nRT gives 2000 = (0.5 + x) x 1000 R, so x = 2/R - 1/2 = (4 - R)/(2R), option (3). NTA's option (2) has the sign of R wrong.")
 
 q(12, "Structure of Atom",
   p(r"For emission line of atomic hydrogen from \(n_i = 8\) to \(n_f = n\), the plot of wave number (\(\bar{\nu}\)) against \(\left(\dfrac{1}{n^2}\right)\) will be (The Rydberg constant, \(R_H\) is wave number unit)"),
   opts(r"Linear with slope \(-R_H\)", r"Linear with slope \(R_H\)", "Non linear", r"Linear with intercept \(-R_H\)"),
-  ["A"],
+  ["B"],
   p(r"\(\dfrac{1}{\lambda} = R_H \left(\dfrac{1}{n_1^2} - \dfrac{1}{n_2^2}\right)\)",
     r"\(\bar{\nu} = R_H \left(\dfrac{1}{n^2} - \dfrac{1}{8^2}\right)\)",
     r"\(\therefore\) Slope of the curve (\(\bar{\nu}\) vs \(\dfrac{1}{n^2}\)) is \(+R_H\)",
     "Answer should be 2 but NTA has given answer 1. Which is not correct."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Career Point (Career Point's own answer: option 2)",
-  note="Career Point says the correct answer is option (2), linear with slope R_H, and that NTA's answer, option (1), is wrong. NTA's answer is recorded here.")
+  key="Verified on review (NTA key: option 1, Career Point: option 2)",
+  note="For emission from n = 8 down to n, wave number = R_H(1/n^2 - 1/64), a straight line in 1/n^2 with slope +R_H (intercept -R_H/64), option (2). NTA's option (1) has the wrong sign of the slope.")
 
 q(13, "Polymers",
   p("Major product of the following reaction is :",

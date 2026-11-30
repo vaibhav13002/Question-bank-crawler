@@ -45,9 +45,10 @@ q(2, HC,
         "Newman projection of ethane. Front carbon at the centre with bonds to H (upper left), H' (upper right) and H (straight down); back carbon on the circle with H and H (upper left), H (right, 29 degrees from H' as marked by an arc) and H'' (lower left)")),
   opts(r"\(120^\circ\)", r"\(58^\circ\)", r"\(151^\circ\)", r"\(149^\circ\)"),
   ["D"],
-  p(r"H\(\prime\)&ndash;C&ndash;C&ndash;H\(\prime\prime\) = \(120^\circ\)"),
-  status="NEEDS_REVIEW",
-  note="The printed solution says 120 degrees, which does not match the answer key (option 4, 149 degrees). Working from the figure (back carbon rotated by 29 degrees from the staggered position) gives 149 degrees, agreeing with the key, so the printed working looks wrong.")
+  p(r"The back-carbon H next to H\(\prime\) is \(29^\circ\) from it, and H\(\prime\prime\) is a further \(120^\circ\) round from that H.",
+    r"H\(\prime\)&ndash;C&ndash;C&ndash;H\(\prime\prime\) = \(29^\circ + 120^\circ = 149^\circ\)"),
+  key="Verified on review (Career Point key: option 4)",
+  note="The printed solution said 120 degrees, contradicting its key. In the figure the back-carbon H next to H' is 29 degrees from it and H'' is 120 degrees further round, so the dihedral angle is 29 + 120 = 149 degrees, option 4; the solution was corrected.")
 
 q(3, HAL,
   p("An 'Assertion' and a 'Reason' are given below. Choose the correct answer from the following options :",
@@ -234,9 +235,10 @@ q(20, HC,
            "Ph-CH2-CH2-CH(OH)-CH3 zigzag: 4-phenylbutan-2-ol")),
   ["A"],
   p(img(20, 23, (140, 910, 1110, 995),
-        "Ph-CHCl-CH2-CH2-CH3 (Cl on the carbon attached to Ph, as drawn) with EtOK/EtOH gives X, Ph-CH=CH-CH2-CH3; X with (1) Hg(OAc)2/H2O then (2) NaBH4 gives Y, Ph-CH(OH)-CH2-CH2-CH3")),
-  status="NEEDS_REVIEW",
-  note="The question names 2-chloro-1-phenylbutane (PhCH2CHClCH2CH3), but the printed solution draws the chloride on the carbon attached to Ph (PhCHClCH2CH2CH3). Both give the conjugated alkene PhCH=CHCH2CH3 with EtOK, and then the printed key, option 1 (1-phenylbutan-1-ol), so the answer is unchanged. Flagged for the mismatch between the question and its solution.")
+        "Ph-CHCl-CH2-CH2-CH3 (Cl on the carbon attached to Ph, as drawn) with EtOK/EtOH gives X, Ph-CH=CH-CH2-CH3; X with (1) Hg(OAc)2/H2O then (2) NaBH4 gives Y, Ph-CH(OH)-CH2-CH2-CH3"),
+    r"(The named chloride is \(\mathrm{PhCH_2CHClCH_2CH_3}\); the drawing puts Cl on the benzylic carbon. Either way EtOK/EtOH gives the conjugated alkene \(\mathrm{PhCH{=}CHCH_2CH_3}\), and oxymercuration&ndash;demercuration puts OH on the benzylic carbon.)"),
+  key="Verified on review (Career Point key: option 1)",
+  note="The printed solution draws the chloride with Cl on the benzylic carbon instead of PhCH2CHClCH2CH3 as named; both eliminate to the conjugated alkene PhCH=CHCH2CH3, and Markovnikov hydration (OH on the benzylic carbon) gives 1-phenylbutan-1-ol, option 1. A line noting this was added to the solution.")
 
 q(21, SOLN,
   p(r"A solution is prepared by dissolving 0.6 g of urea (molar mass = 60 g \(\mathrm{mol^{-1}}\)) and 1.8 g of glucose (molar mass = 180 g \(\mathrm{mol^{-1}}\)) in 100 mL of water at 27&deg;C. The osmotic pressure of the solution is :",

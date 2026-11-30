@@ -1,6 +1,6 @@
 # 2 Sep 2020 Shift 1 · Physics
 
-25 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-02-s1/resonance_Physics-v1.pdf`
+25 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-02-s1/resonance_Physics-v1.pdf`
 
 
 ---
@@ -156,7 +156,7 @@ An amplitude modulated waves is represented by expression $v_m = 5(1 + 0.6\cos 6
 
 **Answer:** B
 
-> ⚠️ Resonance's answer is (2), 5/2 V and 8 V, but its own working gives the minimum amplitude as 2 V, which is not 5/2 V and matches no option.
+> ⚠️ Check NTA's final answer key for 2 Sep 2020 Shift 1 Physics. Reading 'minimum and maximum amplitudes' as the envelope, Amax = 5(1 + 0.6) = 8 V and Amin = 5(1 − 0.6) = 2 V, which matches no option (Resonance's own working also gets 2 V, yet prints (2), 5/2 V and 8 V); reading it as the spectral components, the side bands are μAc/2 = 1.5 V and the carrier 5 V, which is option (4). If NTA's final key is (4), set D; if NTA dropped the question, mark BONUS; option (2) is not right either way.
 
 **Solution:**
 
@@ -265,9 +265,9 @@ $F > mg\frac{\sqrt{R^2 - (R - a)^2}}{R} \Rightarrow Mg\sqrt{1 - \left(\frac{R - 
 
 ---
 
-## Q11 · Laws of Motion · NEEDS_REVIEW · PDF page 7
+## Q11 · Laws of Motion · OK · PDF page 7
 
-A bead of mass m stays at point P (a, b) on a wire bent in the shape of a parabola $y = Cx^2$ and rotating with angular speed $\omega$ (see figure). The value of $\omega$ is (neglect friction)
+A bead of mass m stays at point P (a, b) on a wire bent in the shape of a parabola $y = 4Cx^2$ and rotating with angular speed $\omega$ (see figure). The value of $\omega$ is (neglect friction)
 
 <img src="images/jeemain-2020-09-02-s1-phy-q11/1.png" alt="a parabola y = Cx squared opening upward in the xy-plane, rotating about the y axis with angular speed omega; a bead sits at point P(a, b) with dashed lines to the axes">
 
@@ -278,7 +278,7 @@ A bead of mass m stays at point P (a, b) on a wire bent in the shape of a parabo
 
 **Answer:** D
 
-> ⚠️ The question gives the parabola as y = Cx^2, but Resonance's working starts from y = 4cx^2 and reaches option (4). With y = Cx^2 as printed, the same working would give option (1), so the question and its answer disagree.
+> ⚠️ The PDF prints the parabola as y = Cx² (with a gap where a character is missing), but Resonance's working uses y = 4Cx², which is the original paper's wording; restored to y = 4Cx². Then mω²a cosθ = mg sinθ with tanθ = 8Ca gives ω = 2√(2gC), option (4).
 
 **Solution:**
 
@@ -509,20 +509,20 @@ $\rho_T = 5.65 \times 10^{-8}$
 
 ---
 
-## Q20 · Ray Optics and Optical Instruments · NEEDS_REVIEW · PDF page 11
+## Q20 · Ray Optics and Optical Instruments · OK · PDF page 11
 
 A spherical mirror is obtained as shown in the figure from a hollow glass sphere. if an object is positioned infront of the mirror, what will be the nature and magnification of the image of the object? (Figure drawn as schematic and not to scale)
 
 <img src="images/jeemain-2020-09-02-s1-phy-q20/1.png" alt="a hollow glass sphere drawn dashed, silvered on its right-hand side, with a scale in cm along the axis marked 4, 8, 12, 16 and 20 leftward from the mirror; an upright object arrow stands at about 10 cm from the mirror">
 
-- **(A)** Inverted, real and magnified ✅
+- **(A)** Inverted, real and magnified
 - **(B)** Erect, virtual and unmagnified
-- **(C)** Inverted, real and unmagnified
+- **(C)** Inverted, real and unmagnified ✅
 - **(D)** Erect, virtual and magnified
 
-**Answer:** A
+**Answer:** C
 
-> ⚠️ NTA's answer is (1), inverted, real and magnified, but Resonance's own answer is (3), inverted, real and unmagnified, and its ray diagram shows an image smaller than the object.
+> ⚠️ By the scale, the sphere's diameter spans 16 cm, so the concave mirror has R = 8 cm and f = 4 cm, and the object is at about 10 cm, beyond C; 1/v = 1/4 − 1/10 gives v ≈ 6.7 cm and m ≈ −0.67, an inverted, real, diminished image, option (3), as in Resonance's ray diagram.
 
 **Solution:**
 
@@ -533,14 +533,14 @@ $h_2 \lt h_i$
 
 ---
 
-## Q21 · Electrostatic Potential and Capacitance · NEEDS_REVIEW · PDF page 11
+## Q21 · Electrostatic Potential and Capacitance · OK · PDF page 11
 
 A 5$\mu$F capacitor is charged fully by a 220 V supply. It is then disconnected from the supply and is connected in series to another uncharged 2.5 $\mu$F capacitor. If the energy change during the charge redistribution is $\frac{X}{100}$ J then value of X to the nearest integer is :
 
 
-**Answer:** 36 (± 0)
+**Answer:** 4 (± 0)
 
-> ⚠️ NTA's answer is 36, but Resonance's own working gives 4 and says so in a note at the end of the solution.
+> ⚠️ The energy lost when the charge is shared is ½ × (5 × 2.5/7.5) μF × (220 V)² = 0.0403 J, so X = 4, as Resonance finds; NTA's quoted 36 does not fit. One wrong step in the printed working (1210/3 × 10⁻⁴ J written again as 1210/3 × 10⁻³ J) is corrected, and the closing remark about the official answer 36 is dropped.
 
 **Solution:**
 
@@ -556,15 +556,13 @@ $= \frac{5}{2 \times 3} \times 22 \times 22 \times 100 \times 10^{-6}$ J
 
 $= \frac{5 \times 11 \times 22}{3} \times 10^{-4}$ J $= \frac{55 \times 22}{3} \times 10^{-4}$ J
 
-$= \frac{1210}{3} \times 10^{-4}$ J $= \frac{1210}{3} \times 10^{-3}$ J $= 4 \times 10^{-2}$ J
+$= \frac{1210}{3} \times 10^{-4}$ J $\approx 403 \times 10^{-4}$ J $\approx 4 \times 10^{-2}$ J
 
 According to questions
 
 $\frac{x}{100} = 4 \times 10^{-2}$
 
 So, x = 4
-
-Note : But given answer by JEE Main x = 36
 
 
 ---

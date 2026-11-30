@@ -1,6 +1,6 @@
 # 31 Aug 2021 Shift 2 · Chemistry
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-08-31-s2/resonance_Chemistry.pdf`
+30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-08-31-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -184,7 +184,7 @@ The major product of the following reaction is:
 
 **Answer:** D
 
-> ⚠️ The source's answer is option 4, an enol-type ring with OH on a double-bond carbon, and its solution draws the same product. Dehydrohalogenation of 1-chloro-2-methylcyclopentane with alcoholic NaOH would give an alkene such as 1-methylcyclopentene (option 3), so the figure or the key looks wrong in the source.
+> ⚠️ Please check options 3 and 4 against the original NTA paper. With alcoholic NaOH, 1-chloro-2-methylcyclopentane undergoes dehydrohalogenation, whose Saytzeff product is 1-methylcyclopentene (option 3); the source's option 4 and its solution show an enol (OH on a ring double-bond carbon), which cannot be the product. If the original option 4 is 3-methylcyclopentene, the key 4 would need stereochemistry not shown here; otherwise the answer should be option 3.
 
 **Solution:**
 
@@ -333,18 +333,18 @@ The compound which is not formed as a product in the reaction is a:
 
 ---
 
-## Q14 · Redox Reactions · NEEDS_REVIEW · PDF page 7
+## Q14 · Redox Reactions · BONUS · PDF page 7
 
 In which one of the following sets all species show disproportionation reaction?
 
-- **(A)** $\mathrm{ClO_2^-}$, $\mathrm{MnO_4^-}$ and $\mathrm{Cr_2O_7^{2-}}$
+- **(A)** $\mathrm{ClO_2^-}$, $\mathrm{MnO_4^-}$ and $\mathrm{Cr_2O_7^{2-}}$ ✅
 - **(B)** $\mathrm{MnO_4^-}$, $\mathrm{ClO_2^-}$ and $\mathrm{Mn^{3+}}$ ✅
-- **(C)** $\mathrm{ClO_4^-}$, $\mathrm{MnO_4^-}$ and $\mathrm{ClO_2^-}$
-- **(D)** $\mathrm{Cr_2O_7^{2-}}$, $\mathrm{MnO_4^-}$, $\mathrm{ClO_2^-}$ and $\mathrm{Cl_2}$
+- **(C)** $\mathrm{ClO_4^-}$, $\mathrm{MnO_4^-}$ and $\mathrm{ClO_2^-}$ ✅
+- **(D)** $\mathrm{Cr_2O_7^{2-}}$, $\mathrm{MnO_4^-}$, $\mathrm{ClO_2^-}$ and $\mathrm{Cl_2}$ ✅
 
-**Answer:** B
+**Answer:** A, B, C, D
 
-> ⚠️ Resonance prints "Ans. (2) (Bonus)" and notes that NTA's answer is (2) while Resonance's own answer is Bonus, because MnO4- does not disproportionate (and it is in option 2).
+> ⚠️ MnO4- has Mn in its highest oxidation state (+7) and cannot disproportionate, yet it is in every option (as are Cr2O7^2- and ClO4- in some), so no option has all species disproportionating; the question is a bonus.
 
 **Solution:**
 
@@ -481,16 +481,16 @@ So magnetic moment $\mu = \sqrt{n(n+2)}$ B.M. $= \sqrt{1(1+2)} = \sqrt{3} = 1.73
 
 ---
 
-## Q21 · Some Basic Concepts of Chemistry · NEEDS_REVIEW · PDF page 10
+## Q21 · Some Basic Concepts of Chemistry · OK · PDF page 10
 
 Sodium oxide reacts with water to produce sodium hydroxide. 200 g of sodium oxide is dissolved in 500 mL of water. Neglecting the change in volume, the concentration of the resulting NaOH solution is \_\_\_\_\_\_\_ $\times 10^{-1}$ M. (Nearest integer)
 
 [Atomic mass: Na = 23.0, O = 16.0, H = 1.0]
 
 
-**Answer:** 13 (± 0)
+**Answer:** 129 (± 0)
 
-> ⚠️ The question asks for the value in units of 10^-1 M, but the source's working gives 12.9 M, which is 129 x 10^-1 M, and its answer 13 is in M. The source's answer 13 is kept.
+> ⚠️ The question asks for the answer in units of 10^-1 M. 200/62 mol Na2O gives 400/62 mol NaOH in 0.5 L, 12.9 M = 129 x 10^-1 M, so the answer is 129; the printed 13 is the value in M. The last line of the solution has been corrected.
 
 **Solution:**
 
@@ -498,7 +498,7 @@ $\mathrm{Na_2O + H_2O \rightarrow 2NaOH}$
 
 According to reaction $\dfrac{200}{62}$ mole of $\mathrm{Na_2O}$ gives $\dfrac{400}{62}$ mole of NaOH
 
-So molarity of NaOH solution is $= \dfrac{n_{\text{NaOH}}}{V_{ml}} \times 1000 = \dfrac{400}{62} \times \dfrac{1000}{500} = \dfrac{800}{62} = 12.9\ \mathrm{M} \approx 13\ \mathrm{M}$
+So molarity of NaOH solution is $= \dfrac{n_{\text{NaOH}}}{V_{ml}} \times 1000 = \dfrac{400}{62} \times \dfrac{1000}{500} = \dfrac{800}{62} = 12.9\ \mathrm{M} = 129 \times 10^{-1}\ \mathrm{M}$
 
 
 ---

@@ -1,6 +1,6 @@
 # 2013 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2013/undated/careerpoint_que_1733380595.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2013/undated/careerpoint_que_1733380595.pdf`
 
 
 ---
@@ -491,7 +491,7 @@ III &gt; I &gt; II &gt; IV
 
 ---
 
-## Q82 · Organic Chemistry: Some Basic Principles and Techniques · NEEDS_REVIEW · PDF page 38
+## Q82 · Organic Chemistry: Some Basic Principles and Techniques · OK · PDF page 38
 
 The order of stability of the following carbocations :
 
@@ -500,13 +500,13 @@ The order of stability of the following carbocations :
 is -
 
 - **(A)** I $\gt$ II $\gt$ III
-- **(B)** III $\gt$ I $\gt$ II
-- **(C)** III $\gt$ II $\gt$ I ✅
+- **(B)** III $\gt$ I $\gt$ II ✅
+- **(C)** III $\gt$ II $\gt$ I
 - **(D)** II $\gt$ III $\gt$ I
 
-**Answer:** C
+**Answer:** B
 
-> ⚠️ The printed answer is [3] (III > II > I), but the printed solution gives III > I > II, which is option (2). Answer kept as printed.
+> ⚠️ The printed key is option 3 (III > II > I) but its own solution gives III > I > II: the benzyl cation (III) is delocalised over the ring, the allyl cation (I) over one double bond and the propyl cation (II) not at all, so option 2.
 
 **Solution:**
 

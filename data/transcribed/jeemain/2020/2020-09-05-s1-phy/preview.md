@@ -299,20 +299,20 @@ $U = \frac{3}{2}KT$ $\therefore$ $N = \frac{3PV}{2U} = 3.99 \times 10^{18}$.
 
 ---
 
-## Q12 · Thermodynamics · NEEDS_REVIEW · PDF page 8
+## Q12 · Thermodynamics · BONUS · PDF page 8
 
 Three different processes that can occur in an ideal monoatomic gas are shown in the P vs V diagram. The paths are labelled as A $\rightarrow$ B, A $\rightarrow$ C and A $\rightarrow$ D. The change in internal energies during these process are taken as $E_{AB}$, $E_{AC}$ and $E_{AD}$ and the work done as $W_{AB}$, $W_{AC}$ and $W_{AD}$. The correct relation between these parameters are:
 
 <img src="images/jeemain-2020-09-05-s1-phy-q12/1.png" alt="a P versus V diagram with two isotherms, T1 above T2 (T1 greater than T2); from point A on the lower isotherm T2, three paths go to B (along a path to the right), C (vertically up) and D (curving up to the higher isotherm T1)">
 
-- **(A)** $E_{AB} > E_{AC} > E_{AD}$, $W_{AB} \lt W_{AC} \lt W_{AD}$
+- **(A)** $E_{AB} > E_{AC} > E_{AD}$, $W_{AB} \lt W_{AC} \lt W_{AD}$ ✅
 - **(B)** $E_{AB} = E_{AC} = E_{AD}$, $W_{AB} > 0$, $W_{AC} = 0$, $W_{AD} > 0$ ✅
-- **(C)** $E_{AB} \lt E_{AC} \lt E_{AD}$, $W_{AB} > 0$, $W_{AC} > W_{AD}$
-- **(D)** $E_{AB} = E_{AC} \lt E_{AD}$, $W_{AB} > 0$, $W_{AC} = 0$, $W_{AD} \lt 0$
+- **(C)** $E_{AB} \lt E_{AC} \lt E_{AD}$, $W_{AB} > 0$, $W_{AC} > W_{AD}$ ✅
+- **(D)** $E_{AB} = E_{AC} \lt E_{AD}$, $W_{AB} > 0$, $W_{AC} = 0$, $W_{AD} \lt 0$ ✅
 
-**Answer:** B
+**Answer:** A, B, C, D
 
-> ⚠️ Resonance's own note says that in option (2) the work W\_AD is negative (the gas is compressed along A to D), yet option (2) says W\_AD > 0; the source nevertheless gives (2) as the correct option, the NTA answer.
+> ⚠️ B, C and D all lie on the isotherm T1 and A on T2, so E\_AB = E\_AC = E\_AD, W\_AB > 0 (expansion), W\_AC = 0 (isochoric) and W\_AD < 0 (D is at smaller volume). Option (2) says W\_AD > 0 and option (4) says E\_AC < E\_AD, so no option is fully correct; Resonance's own note says the same about option (2).
 
 **Solution:**
 

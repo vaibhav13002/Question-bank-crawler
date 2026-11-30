@@ -4,8 +4,8 @@
   "jeemain-2019-04-08-s1-mat-q16": "The printed solution writes the first slope factor as (−y/2); the slope at (1, 2) is −4·1/2, which is what is typed here.",
   "jeemain-2019-04-08-s1-mat-q20": "The printed solution writes the third ratio of the line as 3/1 = λ; it is z/1 = λ.",
   "jeemain-2019-04-08-s1-mat-q21": "In the printed solution the last step of the decreasing case reads x > 1 where x < 1 is meant.",
-  "jeemain-2019-04-08-s1-mat-q25": "The question prints the bound as y ≤ x² + 3, but the solution and figure use y ≤ x² + 3x (the answer 59/6 only works for x² + 3x). Printed as in the source.",
-  "jeemain-2019-04-08-s1-mat-q26": "The argument of β = tan⁻¹ is missing in the printed question; the solution takes β = tan⁻¹(1/3). Printed as in the source."
+  "jeemain-2019-04-08-s1-mat-q25": "The question printed y ≤ x^2 + 3, a misprint for y ≤ x^2 + 3x (the solution and figure use it, and x^2 + 3 would give 34/3, no option); restored. The curve meets y = 4 at x = 1, so the area is 1/3 + 3/2 + 2 × 4 = 59/6, option 4.",
+  "jeemain-2019-04-08-s1-mat-q26": "The argument of β = tan^-1 was missing in the source; restored as 1/3, the value the solution uses. Then α - β = tan^-1(4/3) - tan^-1(1/3) = tan^-1(9/13) = sin^-1(9/√250) = sin^-1(9/(5√10)), option 2."
  },
  "pages": {
   "jeemain-2019-04-08-s1-mat-q1": 21,

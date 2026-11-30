@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2020-09-05-s2-mat-q25": "The printed answer 49 looks wrong: the coefficient of x^4 in (1 + x + x^2 + x^3)^6 is 120 (= C(9,4) - 6 from (1 - x^4)^6 (1 - x)^(-6)). The printed solution is a copy of the working for Q19 and does not solve this question."
+  "jeemain-2020-09-05-s2-mat-q25": "The printed answer 49 and its working belong to another question (a log sum equal to 460). The coefficient of x^4 in (1 - x^4)^6 (1 - x)^-6 is C(9,5) - 6 = 120 (also checked by direct count), so the answer is 120 and the solution is replaced with this working."
  },
  "pages": {
   "jeemain-2020-09-05-s2-mat-q1": 3,

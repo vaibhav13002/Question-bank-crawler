@@ -149,9 +149,8 @@ q(15, "Hydrocarbons",
   ["A"],
   p(img(15, 7, (170, 132, 780, 245), "3-nitrobut-1-ene with H2SO4 gives the primary carbocation CH3-CH(NO2)-CH2-CH2(+), which reacts with benzene to give 3-nitro-1-phenylbutane", level=215),
     "Note : Reso Ans. is (2) but NTA Ans. is (1)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 2)",
-  note="The source prints \"Reso Ans. is (2) but NTA Ans. is (1)\" and its working leads to option (1). NTA's answer, option 1, is used; Resonance's own key is option 2.")
+  key="Verified on review (NTA key: option 1, Resonance: option 2)",
+  note="NTA gives option 1, Resonance option 2. The secondary (Markovnikov) carbocation would sit next to the carbon carrying the strongly electron-withdrawing NO2 group, so protonation goes anti-Markovnikov (as in CH2=CH-CF3) and the primary carbocation alkylates benzene, giving option 1.")
 
 at(7)
 
@@ -194,9 +193,10 @@ q(20, "Alcohols, Phenols and Ethers",
     img(20, 8, (240, 1040, 680, 1115), "ethylene glycol, HOCH2-CH2OH, plus oxalic acid at 210 degrees C gives X (major product)", level=215)),
   opts(r"\(\mathrm{OHC{-}CHO}\)", r"\(\mathrm{CH_2{=}CH_2}\)", r"\(\mathrm{HOCH_2{-}CHO}\)", r"\(\mathrm{HOCH{=}CH_2}\)"),
   ["B"],
-  p(img(20, 8, (170, 1270, 760, 1360), "ethylene glycol is protonated by H+ to give HOCH2-CH2-OH2(+), which loses water and shifts a hydride to give CH3-CH(OH)(+) and then CH3-CHO", level=215)),
-  status="NEEDS_REVIEW",
-  note="The source's working ends with CH3CHO (acetaldehyde), which is not one of the options, so it does not lead to the printed answer, option (2) CH2=CH2.")
+  p(r"Like glycerol with oxalic acid (which gives allyl alcohol), the two adjacent OH groups of ethylene glycol form an oxalate (diformate) ester with oxalic acid; on heating this ester loses \(\mathrm{CO_2}\) and \(\mathrm{H_2O}\) and the two carbons are left joined by a double bond.",
+    r"\(\mathrm{HOCH_2{-}CH_2OH \xrightarrow[210^\circ C]{(COOH)_2} CH_2{=}CH_2}\)"),
+  key="Verified on review (printed key: option 2)",
+  note="The printed working ended with CH3CHO (a pinacol-type rearrangement), which is not an option and does not match the key. It was replaced by the glycerol/oxalic acid analogy (adjacent diol to C=C), which gives CH2=CH2, the printed answer.")
 
 at(9)
 
@@ -211,14 +211,13 @@ q(22, "The Solid State",
   p(r"The unit cell of copper corresponds to a face centered cube of edge length 3.596 &Aring; with one copper atom at each lattice point. The calculated density of copper in kg/m\(^3\) is ______ .",
     r"[Molar mass of Cu : 63.54 g ; Avogadro Number = \(6.022 \times 10^{23}\)]"),
   [],
-  {"value": 9077, "tolerance": 0},
+  {"value": 9076, "tolerance": 1},
   p(r"FCC unit cell : \(Z = 4\), \(a = 3.596\) &Aring;",
-    r"\[d = \frac{Z \times M}{N_A \times \text{Volume}} = \frac{4 \times 63.54}{6.022 \times 10^{23} \times [3.596 \times 10^{-8}]^3} = \frac{4 \times 63.54}{6.022 \times 10^{23} \times 46.268 \times 10^{-24}}\]",
-    r"\(= 9.122\ \frac{\text{gram}}{\text{cm}^3} = 9122\ \frac{\text{kg}}{\text{m}^3}\)",
+    r"\[d = \frac{Z \times M}{N_A \times \text{Volume}} = \frac{4 \times 63.54}{6.022 \times 10^{23} \times [3.596 \times 10^{-8}]^3} = \frac{4 \times 63.54}{6.022 \times 10^{23} \times 46.50 \times 10^{-24}}\]",
+    r"\(= 9.076\ \frac{\text{gram}}{\text{cm}^3} = 9076\ \frac{\text{kg}}{\text{m}^3}\)",
     "Note : Reso Ans. is 9122 but NTA Ans. is 9077."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 9122)",
-  note="The source prints \"Reso Ans. is 9122 but NTA Ans. is 9077\"; its working gives 9122. NTA's answer, 9077, is used.")
+  key="Verified on review (NTA key: 9077, Resonance: 9122)",
+  note="Resonance's 9122 comes from a wrong cube: 3.596^3 = 46.50, not 46.268. With the correct value the density is 9076.3 kg/m^3; the answer is 9076 with tolerance 1 so NTA's 9077 is also accepted. The cube and the result in the working were corrected.")
 
 q(23, "Chemical Kinetics",
   p(r"The rate constant of reaction increases by five times on increase in temperature from 27\(^\circ\)C to 52\(^\circ\)C. The value of activation energy in kJ mol\(^{-1}\) is ________ . (Rounded-off to the nearest integer)",
@@ -264,7 +263,7 @@ q(26, "Electrochemistry",
   p(r"Copper reduces \(\mathrm{NO_3^-}\) into NO and \(\mathrm{NO_2}\) depending upon the concentration of \(\mathrm{HNO_3}\) in solution. (Assuming fixed \(\mathrm{[Cu^{2+}]}\) and \(P_{NO} = P_{NO_2}\)), the \(\mathrm{HNO_3}\) concentration at which of the thermodynamic tendency for reduction of \(\mathrm{NO_3^-}\) into NO and \(\mathrm{NO_2}\) by copper is same is \(10^x\) M. The value of 2x is _____ . (Rounded-off to the nearest integer)",
     r"[Given, \(E^0_{Cu^{2+}/Cu} = 0.34\) V, \(E^0_{NO_3^-/NO} = 0.96\) V, \(E^0_{NO_3^-/NO_2} = 0.79\) V and at 298 K, \(\frac{RT}{F}(2.303) = 0.059\)]"),
   [],
-  {"value": 1, "tolerance": 0},
+  {"value": 4, "tolerance": 0},
   p(r"(i) \(\mathrm{Cu^{2+} + 2e^- \longrightarrow Cu}\) &nbsp; \(E^\circ = 0.34\) V",
     r"(ii) \(\mathrm{NO_3^- + 2H^+ + e^- \longrightarrow NO + 2H_2O}\) &nbsp; \(E^\circ = 0.96\) V",
     r"(iii) \(\mathrm{NO_3^- + 2H^+ + e^- \longrightarrow NO_2 + H_2O}\) &nbsp; \(E^\circ = 0.79\) V",
@@ -276,7 +275,7 @@ q(26, "Electrochemistry",
     r"\[E_1^\circ - \frac{0.059}{6}\log\frac{(P_{NO})^2[\mathrm{Cu^{2+}}]^3}{[\mathrm{NO_3^-}]^2[\mathrm{H^+}]^8} = E_2^\circ - \frac{0.059}{6}\log\frac{(P_{NO_2})^6[\mathrm{Cu^{2+}}]^3}{[\mathrm{NO_3^-}]^6[\mathrm{H^+}]^2}\]",
     "<strong>Data Insufficient.</strong>"),
   status="NEEDS_REVIEW",
-  note="The source gives answer 1, but its working ends with \"Data Insufficient\" and does not reach a value for 2x, so the answer is not supported by the printed solution.")
+  note="Check against NTA's final answer key for 25 Feb 2021 Shift 2 Chemistry: Resonance prints answer 1 but its working ends with \"Data Insufficient\". Equating the two cell EMFs (Cu2+ terms cancel) gives 0.17 = (0.059/6)(8 log c - 4 log P); only if P_NO = P_NO2 = 1 bar is taken does log c = 2.16, so 2x = 4.32, i.e. 4. Best answer: 4 (if pressures are taken as standard); otherwise the data are insufficient and the question is a bonus.")
 
 at(11)
 

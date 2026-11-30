@@ -1,6 +1,6 @@
 # 10 Jan 2019 Shift 1 · Maths
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-10-s1/careerpoint_que_1733380740.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-10-s1/careerpoint_que_1733380740.pdf`
 
 
 ---
@@ -125,7 +125,7 @@ $r = \sqrt{16 + 25 - 16} = 5$
 
 ---
 
-## Q5 · Conic Sections · NEEDS_REVIEW · PDF page 31
+## Q5 · Conic Sections · OK · PDF page 31
 
 If the parabolas $y^2 = 4b(x - c)$ and $y^2 = 8ax$ have a common normal, then which one of the following is a valid choice for the ordered triad $(a, b, c)$ ?
 
@@ -136,7 +136,7 @@ If the parabolas $y^2 = 4b(x - c)$ and $y^2 = 8ax$ have a common normal, then wh
 
 **Answer:** A
 
-> ⚠️ The source prints the answer as "[1] or [1, 2, 3, 4]": for m = 0 (the x-axis is a common normal) all four options work, while for m ≠ 0 only option 1 does. Recorded as option A; the key is in doubt.
+> ⚠️ The x-axis is a common normal for every option, so the question must mean a common normal other than the x-axis: m^2 = (2b + c - 4a)/(2a - b) > 0 holds only for (1, 1, 3) (values 1, -2, -2, -5). Option 1 is a valid choice under either reading.
 
 **Solution:**
 

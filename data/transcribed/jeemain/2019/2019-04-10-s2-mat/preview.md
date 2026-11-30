@@ -201,18 +201,18 @@ $\therefore (\mu + \lambda)_{\max} = 13$
 
 ---
 
-## Q7 · Continuity and Differentiability · NEEDS_REVIEW · PDF page 25
+## Q7 · Continuity and Differentiability · BONUS · PDF page 25
 
 Let $f(x) = \log_e(\sin x),\ (0 \lt x \lt \pi)$ and $g(x) = \sin^{-1}(e^{-x}),\ (x \ge 0)$. If $\alpha$ is a positive real number such that $a = (f\circ g)'(\alpha)$ and $b = (f\circ g)(\alpha)$, then :
 
-- **(A)** $a\alpha^2 + b\alpha - a = -2\alpha^2$
-- **(B)** $a\alpha^2 + b\alpha + a = 0$
-- **(C)** $a\alpha^2 - b\alpha - a = 0$
+- **(A)** $a\alpha^2 + b\alpha - a = -2\alpha^2$ ✅
+- **(B)** $a\alpha^2 + b\alpha + a = 0$ ✅
+- **(C)** $a\alpha^2 - b\alpha - a = 0$ ✅
 - **(D)** $a\alpha^2 + b\alpha - a = 1$ ✅
 
-**Answer:** D
+**Answer:** A, B, C, D
 
-> ⚠️ With a = -1 and b = -alpha (as in the printed solution), option D gives a alpha^2 + b alpha - a = 1 - 2 alpha^2, not 1, and no option holds exactly (option C gives 1). The printed answer is D; the options may be misprinted in the source.
+> ⚠️ With a = -1 and b = -alpha, a alpha^2 + b alpha - a = 1 - 2 alpha^2, a alpha^2 + b alpha + a = -2 alpha^2 - 1 and a alpha^2 - b alpha - a = 1, so none of the four printed options holds for a positive alpha (option 4 needs alpha = 0). The true relation a alpha^2 - b alpha - a = 1 is not among the options as printed; a line saying so was added to the solution.
 
 **Solution:**
 
@@ -225,6 +225,8 @@ $\therefore b = -\alpha$
 $a = -1$
 
 Now check from options
+
+$a\alpha^2 + b\alpha - a = 1 - 2\alpha^2$, $a\alpha^2 + b\alpha + a = -2\alpha^2 - 1$ and $a\alpha^2 - b\alpha - a = 1$, so none of the options holds for $\alpha \gt 0$
 
 
 ---

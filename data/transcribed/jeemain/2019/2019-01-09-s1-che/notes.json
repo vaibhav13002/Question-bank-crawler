@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeemain-2019-01-09-s1-che-q11": "Career Point says the correct answer is option (3), x = (4 - R)/(2R), and that NTA's answer, option (2), is wrong. NTA's answer is recorded here.",
-  "jeemain-2019-01-09-s1-che-q12": "Career Point says the correct answer is option (2), linear with slope R_H, and that NTA's answer, option (1), is wrong. NTA's answer is recorded here."
+  "jeemain-2019-01-09-s1-che-q11": "PV = nRT gives 2000 = (0.5 + x) x 1000 R, so x = 2/R - 1/2 = (4 - R)/(2R), option (3). NTA's option (2) has the sign of R wrong.",
+  "jeemain-2019-01-09-s1-che-q12": "For emission from n = 8 down to n, wave number = R_H(1/n^2 - 1/64), a straight line in 1/n^2 with slope +R_H (intercept -R_H/64), option (2). NTA's option (1) has the wrong sign of the slope."
  },
  "pages": {
   "jeemain-2019-01-09-s1-che-q1": 18,

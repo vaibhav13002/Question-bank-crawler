@@ -14,12 +14,12 @@ q(1, "Surface Chemistry",
     "<strong>List-II (Classification)</strong>", "(i) dispersion of liquid in liquid", "(ii) dispersion of liquid in gas",
     "(iii) dispersion of gas in solid", "(iv) dispersion of liquid in solid",
     "Choose the most appropriate answer from the option given below:"),
-  opts("(a) - (iv), (b) - (iii), (c) - (i), (d) - (iii)", "(a) - (iv), (b) - (i), (c) - (iii), (d) - (ii)",
+  opts("(a) - (iv), (b) - (iii), (c) - (i), (d) - (ii)", "(a) - (iv), (b) - (i), (c) - (iii), (d) - (ii)",
        "(a) - (iv), (b) - (iii), (c) - (ii), (d) - (i)", "(a) - (iii), (b) - (iv), (c) - (i), (d) - (ii)"),
   ["A"],
   p(img(1, 2, (180, 680, 785, 910), "table of colloid types: dispersed phase, dispersion medium, type of colloid and examples; e.g. liquid in solid is a gel (cheese, butter, jellies), liquid in liquid is an emulsion (milk, hair cream), liquid in gas is an aerosol (fog, mist, cloud), gas in solid is a solid sol (pumice stone, foam rubber)", level=215)),
-  note="Option 1 as printed reads \"(d) - (iii)\", the same as pumice stone (b), although the source's table gives cloud as an aerosol of liquid in gas, (ii). The source key is option 1, and its table gives cheese (iv), pumice stone (iii), hair cream (i), cloud (ii). Please check against NTA's final key.",
-  status="NEEDS_REVIEW")
+  key="Verified on review (printed key: option 1)",
+  note='Option 1 is misprinted in the source as "(d) - (iii)" (the same as pumice stone); it is restored here to "(d) - (ii)". Cheese is a gel (iv), pumice stone a solid sol (iii), hair cream an emulsion (i) and cloud an aerosol of liquid in gas (ii), which is option 1, the printed key.')
 
 q(2, "Aldehydes, Ketones and Carboxylic Acids",
   p(img(2, 2, (170, 955, 790, 1050), "bromoacetaldehyde, Br-CH2-CHO, treated with excess EtOH and dry HCl gas gives A (major product), which with tBuO-K+ gives B (major product)", level=215),

@@ -1,6 +1,6 @@
 # 17 Mar 2021 Shift 2 · Physics
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-17-s2/resonance_Physics-v1.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-17-s2/resonance_Physics-v1.pdf`
 
 
 ---
@@ -267,7 +267,7 @@ $t = \frac{14}{25}$
 
 ---
 
-## Q12 · Alternating Current · NEEDS_REVIEW · PDF page 6
+## Q12 · Alternating Current · OK · PDF page 6
 
 Match List &ndash; I with List &ndash; II
 
@@ -300,11 +300,13 @@ Choose the most appropriate answer from the options given below:
 
 **Answer:** B
 
-> ⚠️ The two lists are badly jumbled in the PDF: the text naming the circuits runs into the List II entries, the circuit in (b) is not printed, and (c)'s entry is labelled (i) again with "legs". The lists here are reconstructed in the standard form of this question; the printed answer (2) agrees with it.
+> ⚠️ The lists are jumbled in the PDF (circuit names run into List II, (b)'s circuit is missing and (c)'s entry is labelled (i) again with "legs"); they were reconstructed in the standard form. Resistive: zero, inductive: current lags by pi/2, capacitive: current leads by pi/2, LCR: tan^-1((XC - XL)/R), which is option 2, the printed key. A short solution was added.
 
 **Solution:**
 
-*No solution in the source.*
+Purely resistive: current and voltage in phase, phase difference zero. Purely inductive: current lags voltage by $\pi/2$. Purely capacitive: current leads voltage by $\pi/2$. Series LCR: phase difference $\tan^{-1}\left(\frac{X_C - X_L}{R}\right)$.
+
+So (a) &ndash; (ii), (b) &ndash; (iii), (c) &ndash; (i), (d) &ndash; (iv).
 
 
 ---
@@ -373,18 +375,18 @@ $i$ becomes double
 
 ---
 
-## Q15 · Dual Nature of Radiation and Matter · NEEDS_REVIEW · PDF page 8
+## Q15 · Dual Nature of Radiation and Matter · OK · PDF page 8
 
 Two identical photocathodes receive the light of frequencies $f_1$ and $f_2$ respectively. If the velocities of the photo &ndash; electrons coming out are $v_1$ and $v_2$ respectively then
 
 - **(A)** $v_1^2 + v_2^2 = \frac{2h}{m}[f_1 + f_2]$
 - **(B)** $v_1 + v_2 = \left[\frac{2h}{m}(f_1 + f_2)\right]^{\frac{1}{2}}$
-- **(C)** $v_1^2 + v_2^2 = \frac{2h}{m}[f_1 - f_2]$ ✅
+- **(C)** $v_1^2 - v_2^2 = \frac{2h}{m}[f_1 - f_2]$ ✅
 - **(D)** $v_1 - v_2 = \left[\frac{2h}{m}(f_1 - f_2)\right]^{\frac{1}{2}}$
 
 **Answer:** C
 
-> ⚠️ The printed answer is (3), with a sum of squares $v_1^2 + v_2^2$ on the left, but the working gives the difference $V_2^2 - V_1^2$ (and none of the options is this difference); the sign in option (3) looks misprinted.
+> ⚠️ Option 3 is printed as v1^2 + v2^2 = (2h/m)[f1 - f2], which is impossible; it was restored to v1^2 - v2^2 = (2h/m)[f1 - f2], the relation the working derives (subtracting the two photoelectric equations), and is the printed key.
 
 **Solution:**
 

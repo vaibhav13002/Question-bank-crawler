@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2019-01-09-s2-phy-q2": "The printed answer is option (4), 7.72 eV, but the printed working ends at 7.55 eV, which is not among the options. Answer kept as printed.",
+  "jeemain-2019-01-09-s2-phy-q2": "The higher frequency is f = 10^7 c = 3 x 10^15 Hz, so hf = 6.6e-34 x 3e15 J = 12.375 eV and K = 7.675 eV, closest to 7.72 eV, option (4) (7.73 with h = 6.63e-34). The printed working slipped to 19.6/1.6 = 12.25 (giving 7.55); it is corrected to 19.8/1.6 = 12.375.",
   "jeemain-2019-01-09-s2-phy-q5": "The source marks the answer as Bonus; its solution gets k_eq = k1k2/(k1+k2) + k3k4/(k3+k4), which matches none of the options. Recorded as BONUS with all four options accepted.",
   "jeemain-2019-01-09-s2-phy-q11": "The printed working has typos (\"T1 - T' = T' - T^3\", \"2T' = T1 - T3\"); the intended steps are written out.",
   "jeemain-2019-01-09-s2-phy-q14": "The printed working shows R4 as 50 ohm in the figure while the question gives 500 ohm; the working itself uses 500 ohm (100 + 500) and is kept as printed.",

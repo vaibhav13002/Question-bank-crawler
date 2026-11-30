@@ -1,6 +1,6 @@
 # 2 Sep 2020 Shift 2 · Chemistry
 
-25 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-02-s2/resonance_Chemistry.pdf`
+25 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2020/2020-09-02-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -131,20 +131,20 @@ Test results: iodoform test D negative, C positive; Lucas test D immediate, C af
 
 ---
 
-## Q7 · Chemical Bonding and Molecular Structure · NEEDS_REVIEW · PDF page 5
+## Q7 · Chemical Bonding and Molecular Structure · OK · PDF page 5
 
 Match the type of interaction in column A with the distance dependence of their interaction energy in column B :
 
 <table><tr><th>A</th><th>B</th></tr><tr><td>(i) ion &minus; ion</td><td>(a) $\frac{1}{r}$</td></tr><tr><td>(ii) Dipole &minus; dipole</td><td>(b) $\frac{1}{r^2}$</td></tr><tr><td>(iii) London dispersion</td><td>(c) $\frac{1}{r^3}$</td></tr><tr><td></td><td>(d) $\frac{1}{r^6}$</td></tr></table>
 
 - **(A)** (i) &ndash; (a); (ii) &ndash; (b); (iii) &ndash; (c)
-- **(B)** (i) &ndash; (a); (ii) &ndash; (b); (iii) &ndash; (d) ✅
+- **(B)** (i) &ndash; (a); (ii) &ndash; (b); (iii) &ndash; (d)
 - **(C)** (i) &ndash; (b); (ii) &ndash; (d); (iii) &ndash; (c)
-- **(D)** (i) &ndash; (a); (ii) &ndash; (c); (iii) &ndash; (d)
+- **(D)** (i) &ndash; (a); (ii) &ndash; (c); (iii) &ndash; (d) ✅
 
-**Answer:** B
+**Answer:** D
 
-> ⚠️ Resonance prints "Reso Answer 4 Given NTA Answer 2". NTA's answer, option 2, is used. Resonance's own working (dipole-dipole is 1/r^3, option 4) differs from NTA's (1/r^2).
+> ⚠️ Ion-ion energy varies as 1/r, dipole-dipole (stationary dipoles) as 1/r³ and London dispersion as 1/r⁶, which is option (4), as in Resonance's working; 1/r² (NTA's quoted option (2)) is the ion-dipole dependence.
 
 **Solution:**
 

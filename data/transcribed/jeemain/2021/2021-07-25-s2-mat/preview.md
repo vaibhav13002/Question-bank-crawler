@@ -1,6 +1,6 @@
 # 25 Jul 2021 Shift 2 · Maths
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-25-s2/resonance_Mathematics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-25-s2/resonance_Mathematics.pdf`
 
 
 ---
@@ -521,18 +521,18 @@ so, combined equation of angle bisector is $x^2 + 3xy - y^2 = 0$
 
 ---
 
-## Q18 · Sets · NEEDS_REVIEW · PDF page 11
+## Q18 · Sets · OK · PDF page 11
 
 Consider the statement &quot;The match will be played only if the weather is good and ground is not wet&quot;. Select the correct negation from the following :
 
-- **(A)** The match will be played and weather is not good or ground is wet.
+- **(A)** The match will be played and weather is not good or ground is wet. ✅
 - **(B)** The match will not be played or weather is good and ground is not wet.
 - **(C)** If the match will not be played, then either weather is not good or ground is wet.
-- **(D)** The match will not be played and weather is not good and ground is wet. ✅
+- **(D)** The match will not be played and weather is not good and ground is wet.
 
-**Answer:** D
+**Answer:** A
 
-> ⚠️ The source's answer key says (4), but its own working ends with 'The match will be played and weather is not good or ground is wet', which is option (1). The answer is given here as printed in the key (D); NTA's final key for this question should be checked.
+> ⚠️ The printed key is (4), but 'p only if (q and r)' means p -> (q and r), whose negation is p and (~q or ~r): 'The match will be played and weather is not good or ground is wet', option 1, which is also where the source's own working ends.
 
 **Solution:**
 

@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2019-04-10-s2-mat-q7": "With a = -1 and b = -alpha (as in the printed solution), option D gives a alpha^2 + b alpha - a = 1 - 2 alpha^2, not 1, and no option holds exactly (option C gives 1). The printed answer is D; the options may be misprinted in the source."
+  "jeemain-2019-04-10-s2-mat-q7": "With a = -1 and b = -alpha, a alpha^2 + b alpha - a = 1 - 2 alpha^2, a alpha^2 + b alpha + a = -2 alpha^2 - 1 and a alpha^2 - b alpha - a = 1, so none of the four printed options holds for a positive alpha (option 4 needs alpha = 0). The true relation a alpha^2 - b alpha - a = 1 is not among the options as printed; a line saying so was added to the solution."
  },
  "pages": {
   "jeemain-2019-04-10-s2-mat-q1": 23,

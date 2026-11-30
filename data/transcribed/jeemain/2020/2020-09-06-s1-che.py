@@ -75,9 +75,9 @@ q(7, "Chemical Kinetics",
     r"log Rate = log K + order log[conc]",
     "so slope of graph is order of reaction.",
     "greater the slope greater is order of reaction",
-    r"so order of reaction \(\Rightarrow\) “A \(\lt\) B \(\lt\) C \(\lt\) D”"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is option (1), d > b > a > c, which agrees with the slopes in the graph (D steepest, then B, A, C). The printed solution, however, concludes the order A < B < C < D, which would be d > c > b > a and matches no option.")
+    r"so order of reaction \(\Rightarrow\) “C \(\lt\) A \(\lt\) B \(\lt\) D”, i.e. d \(\gt\) b \(\gt\) a \(\gt\) c"),
+  key="Verified on review (printed key: option 1)",
+  note="The slope of log rate against log conc is the order; in the graph D is steepest, then B, then A, and C is flattest, so d > b > a > c, option (1). The printed solution's last line said A < B < C < D; it is corrected to C < A < B < D.")
 
 q(8, "Equilibrium",
   p("For the reaction",

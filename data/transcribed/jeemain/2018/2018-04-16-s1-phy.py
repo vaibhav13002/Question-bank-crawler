@@ -156,7 +156,7 @@ q(13, "Alternating Current",
     r"\(I_s = \frac{0.9 \times 2300 \times 5}{230} = 45\text{A}\)"))
 
 q(14, "Units and Measurement",
-  p(r"The percentage errors in quantities P, Q, R and S are 0.5 %, 1%, 3% and 1.5 % respectively in the measurement of a physical quantity \(A = \frac{P^3Q^2}{\sqrt{RS}}\). The maximum percentage error in the value of A will be -"),
+  p(r"The percentage errors in quantities P, Q, R and S are 0.5 %, 1%, 3% and 1.5 % respectively in the measurement of a physical quantity \(A = \frac{P^3Q^2}{\sqrt{R}\,S}\). The maximum percentage error in the value of A will be -"),
   opts("8.5 %", "6.0 %", "7.5 %", "6.5 %"),
   ["D"],
   p("Maximum percentage error in A",
@@ -165,8 +165,8 @@ q(14, "Units and Measurement",
     r"\(= 3 \times 0.5 + 2 \times 1 + \frac{1}{2} \times 3 + 1 \times 1.5\)",
     r"\(= 1.5 + 2 + 1.5 + 1.5\)",
     r"\(= 6.5\ \%\)"),
-  note=r"The question's A has \(\sqrt{S}\) in the denominator, so S's error should count with weight 1/2 (giving 5.75 %), but the source's solution uses weight 1 for S and gets 6.5 %, its keyed answer.",
-  status="NEEDS_REVIEW")
+  key="Verified on review (Career Point key: option 4)",
+  note="The source prints A = P^3Q^2/sqrt(RS), which gives 1.5 + 2 + 1.5 + 0.75 = 5.75 % (no option); the solution counts S with power 1, i.e. A = P^3Q^2/(sqrt(R) S). Restored the formula to that reading, which gives 6.5 %, option 4.")
 
 q(15, "Oscillations",
   p(r"An oscillator of mass M is at rest in its equilibrium position in a potential \(V = \frac{1}{2}k(x - X)^2\). A particle of mass m comes from right with speed u and collides completely inelastically with M and sticks to it. This process repeats every time the oscillator crosses its equilibrium position. The amplitude of oscillations after 13 collisions is : (M = 10, m = 5, u = 1, k = 1)"),
@@ -307,15 +307,15 @@ q(26, "Electric Charges and Fields",
 q(27, "Ray Optics and Optical Instruments",
   p(r"A ray of light is incident at an angle of \(60^\circ\) on one face of a prism \(30^\circ\). The emergent ray of light makes an angle of \(30^\circ\) with incident ray. The angle made by the emergent ray with second face of prism will be -"),
   opts(r"\(30^\circ\)", r"\(90^\circ\)", r"\(0^\circ\)", r"\(45^\circ\)"),
-  ["C"],
+  ["B"],
   p(r"Angle of prism, \(A = 30^\circ\), \(i = 60^\circ\), angle of deviation, \(\delta = 30^\circ\) Using formula,",
     r"\(\delta = i + e - A\)",
     r"\(\Rightarrow e = \delta + A - i = 30^\circ + 30^\circ - 60^\circ = 0^\circ\)",
     img(27, 16, (265, 385, 430, 610), "a prism of apex angle 30 degrees; a ray strikes the left face at 60 degrees to the face and the emergent ray leaves the right face along the normal, with the deviation of 30 degrees marked"),
     r"\(\therefore\) Emergent ray will be perpendicular to the face.",
     r"So it will make angle \(90^\circ\) with the face through which it emerges."),
-  note="The source's solution finds that the emergent ray is perpendicular to the second face and says it makes 90 degrees with the face, but its answer key gives option (3), 0 degrees (the angle of emergence). The printed key is kept; the intended answer may be option (2), 90 degrees.",
-  status="NEEDS_REVIEW")
+  key="Verified on review (Career Point key: option 3)",
+  note="The key gives 0 degrees, which is the angle of emergence (measured from the normal), but the question asks for the angle with the second face. With e = delta + A - i = 0 the ray leaves along the normal, i.e. at 90 degrees to the face, option 2, as the printed solution itself concludes.")
 
 q(28, "Thermodynamics",
   p("One mole of an ideal monoatomic gas is taken along the path ABCA as shown in the PV diagram. The maximum temperature attained by the gas along the path BC is given by",

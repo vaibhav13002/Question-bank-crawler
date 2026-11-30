@@ -95,10 +95,10 @@ q(8, "Practical Chemistry",
 q(9, "The p-Block Elements",
   p("Number of Cl=O bonds in chlorous acid, chloric acid and perchloric acid respectively are:"),
   opts("4, 1 and 0", "1, 1 and 3", "3, 1 and 1", "1, 2 and 3"),
-  ["B"],
+  ["D"],
   p(img(9, 5, (170, 165, 845, 605), "table of compounds, structures and total Cl=O bonds: perchloric acid HClO4, H-O-Cl(=O)(=O)=O, 3; chloric acid HClO3, a Cl with one lone pair bearing one O-H and two Cl=O, 2; chlorous acid HClO2, a Cl with two lone pairs bearing one O-H and one Cl=O, 1 (mu is not 0)", level=215)),
-  note="The printed answer is option (2), \"1, 1 and 3\", but the solution table gives chlorous acid 1, chloric acid 2 and perchloric acid 3 Cl=O bonds, which is option (4), \"1, 2 and 3\". The printed answer (2) is used; it contradicts the working.",
-  status="NEEDS_REVIEW")
+  key="Verified on review (printed key: option 2)",
+  note="The printed key is option (2), but chlorous acid HOClO has 1, chloric acid HOClO2 has 2 and perchloric acid HOClO3 has 3 Cl=O bonds (as the source's own table shows), which is option (4).")
 
 at(5)
 
@@ -237,12 +237,10 @@ q(23, "Coordination Compounds",
   p(r"3 moles of metal complex with formula \(\mathrm{Co(en)_2Cl_3}\) gives 3 moles of silver chloride on treatment with excess of silver nitrate. The secondary valency of Co in the complex is ______ (Round off to the nearest integer)"),
   [],
   {"value": 6, "tolerance": 0},
-  p(r"As complex give 3 moles AgCl precipitate so all 3 chloride ions are in ionisation sphere so complex is \(\mathrm{[Co(en)_2]Cl_3}\)",
-    "Secondary valency of complex = 4.",
-    "Note : NTA answer (6), but Reso answer is (4)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 4)",
-  note=NUM_NOTE % 3 + " The source prints \"NTA answer (6), but Reso answer is (4)\" and its working gives 4 (counting en as one site each). NTA's answer, 6, is used; Resonance's own key is 4.")
+  p(r"3 moles of the complex give 3 moles of AgCl, so each formula unit has only one ionisable chloride: the complex is \(\mathrm{[Co(en)_2Cl_2]Cl}\).",
+    r"Secondary valency (coordination number) of Co = 2 \(\times\) 2 (two bidentate en) + 2 (two Cl) = 6."),
+  key="Verified on review (NTA key: 6, Resonance: 4)",
+  note=NUM_NOTE % 3 + " Resonance's working (answer 4) wrongly treats all three chlorides as ionisable: 3 moles of complex giving 3 moles of AgCl means one ionisable Cl- per unit, [Co(en)2Cl2]Cl, so the secondary valency is 6, NTA's answer. The solution has been corrected accordingly.")
 
 q(24, "Organic Chemistry: Some Basic Principles and Techniques",
   p("The dihedral angle in staggered form of Newman projection of 1,1,1-Trichloro ethane is _____ degree, (Round off to the nearest integer)."),
@@ -256,7 +254,7 @@ q(25, "Chemical Kinetics",
     r"[Use : \(\ln 2 = 0.69\), \(\ln 10 = 2.3\)",
     r"Properties of logarithms : \(\ln x^y = y \ln x\); \(\ln\left(\dfrac{x}{y}\right) = \ln x - \ln y\)]"),
   [],
-  {"value": 752, "tolerance": 0},
+  {"value": 658, "tolerance": 0},
   p(r"\(\mathrm{A \longrightarrow 2B}\)",
     "Initially: 1 mole, 0",
     "After 100 min: (1 – 0.1) mole, 0.2 mole",
@@ -268,8 +266,8 @@ q(25, "Chemical Kinetics",
     r"\(t_{1/2} = 752.3\) min",
     "Note : NTA answer (300), but Reso answer is (752)"),
   status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 752)",
-  note=NUM_NOTE % 5 + " The source prints \"NTA answer (300), but Reso answer is (752)\"; its working gives 752.3. NTA's answer, 300, is used.")
+  key="NTA answer: 300; Resonance: 752; value here is the reviewer's best answer",
+  note=NUM_NOTE % 5 + " Please decide by hand. As printed (A -> 2B, so 0.2 mol B means 0.1 mol A used), k = ln(10/9)/100 and t1/2 = 0.693 x 100/0.10536 = 658 min (655 with ln 2 = 0.69); this needs ln 3, which the question does not give. NTA's 300 comes from treating 0.2 mol of A as used (ln(10/8) = 2.3 - 3 x 0.69 = 0.23, t1/2 = 300), which fits the given data but not the stoichiometry; Resonance's 752 uses log 9 = 0.96 (it is 0.954). Check NTA's final key: if it kept 300, consider marking the question BONUS; the value is set to 658 for now.")
 
 at(11)
 
@@ -290,15 +288,13 @@ q(27, "Some Basic Concepts of Chemistry",
   p(r"\(\mathrm{2SO_2(g) + O_2(g) \rightarrow 2SO_3(g)}\)",
     r"The above reaction is carried out in a vessel starting with partial pressures \(P_{O_2} = 250\) m bar, \(P_{SO_2} = 750\) m bar and \(P_{SO_3} = 0\) bar. When the reaction is complete, the total pressure in the reaction vessel is _____ m bar. (Round off to the nearest integer)."),
   [],
-  {"value": 875, "tolerance": 0},
+  {"value": 750, "tolerance": 0},
   p(r"\(\mathrm{2SO_2(g) + O_2(g) \longrightarrow 2SO_3(g)}\)",
-    r"Initially: \(\mathrm{SO_2}\) 750 bar, \(\mathrm{O_2}\) 250 bar, \(\mathrm{SO_3}\) 0 (LR is \(\mathrm{O_2}\))",
+    r"Initially: \(\mathrm{SO_2}\) 750 m bar, \(\mathrm{O_2}\) 250 m bar, \(\mathrm{SO_3}\) 0 (LR is \(\mathrm{O_2}\))",
     r"Finally: \(750 - 2 \times 250 = 250\), 0, \(2 \times 250 = 500\)",
-    r"\(P_{Total} = 250 + 500 = 750\) bar",
-    "Note : NTA answer (875), but Reso answer is (750)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 750)",
-  note=NUM_NOTE % 7 + " The source prints \"NTA answer (875), but Reso answer is (750)\"; its working gives 750. NTA's answer, 875, is used.")
+    r"\(P_{Total} = 250 + 500 = 750\) m bar"),
+  key="Verified on review (NTA key: 875, Resonance: 750)",
+  note=NUM_NOTE % 7 + " O2 is limiting: 250 m bar O2 uses 500 m bar SO2 and forms 500 m bar SO3, leaving 250 m bar SO2, so the total is 750 m bar (Resonance's answer); NTA's 875 does not follow from the data.")
 
 q(28, "Chemical Bonding and Molecular Structure",
   p(r"The total number of electrons in all bonding molecular orbitals of \(\mathrm{O_2^{2-}}\) is ______ (Round off to the Nearest Integer)."),

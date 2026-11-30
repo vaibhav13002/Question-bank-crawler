@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2019-04-08-s2-che-q3": "The question asks for the anionic and cationic species 'respectively', which would give 0 and 4.9 (option C), but the printed answer is option D (4.9 and 0), which is cation then anion as in the solution. The question wording and the key do not agree.",
+  "jeemain-2019-04-08-s2-che-q3": "The source printed 'of [Fe(H2O)6]2 and [Fe(CN)6]'; the stray 'and' is removed, since the species belong to the one salt [Fe(H2O)6]2[Fe(CN)6], as the solution says. The anion [Fe(CN)6]4- (low-spin d6) has μ = 0 and the cation [Fe(H2O)6]2+ (high-spin d6, 4 unpaired) has μ = 4.9 BM, so 'anionic and cationic, respectively' is 0 and 4.9, option 3; the printed key (4.9 and 0) has them in cation-anion order.",
   "jeemain-2019-04-08-s2-che-q19": "The solution calls this an 'inter molecular' aldol condensation; the ring formation is intramolecular. Printed as in the source.",
   "jeemain-2019-04-08-s2-che-q23": "The solution labels the Fe couples the other way round from the question (it takes Fe2+/Fe as z and Fe3+/Fe as y), but the final expression x + 2y - 3z is the same as with the question's labels.",
   "jeemain-2019-04-08-s2-che-q26": "The source marks this question 'Bonus'. It also prints 'Official answer according to NTA: 1', but its own solution scheme shows the product of option 2.",

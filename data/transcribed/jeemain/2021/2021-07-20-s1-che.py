@@ -190,15 +190,14 @@ SEC_B = "The source restarts the numbering in Section B at 1; this is Section B 
 q(21, "Coordination Compounds",
   p(r"The spin-only magnetic moment value for the complex \(\mathrm{[Co(CN)_6]^{4-}}\) is..........BM.", r"[At. no. of Co = 27]"),
   [],
-  {"value": 2, "tolerance": 0},
+  {"value": 1.73, "tolerance": 0.27},
   p(r"\(\mathrm{[Co(CN)_6]^{4-} \Rightarrow Co^{2+} \Rightarrow 3d^7\,4s^0}\)",
     "So number of unpaired electrons = 1.",
     r"\(\mu = \sqrt{n(n+2)} = \sqrt{3}\)",
     r"\(\mu = 1.73\) BM \(\approx\) 2 BM.",
     "Note : Answer given by NTA (2) but Reso answer should be (1.73). Since nearest integer not mentioned in the question."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 1.73)",
-  note="The source notes: \"Answer given by NTA (2) but Reso answer should be (1.73). Since nearest integer not mentioned in the question.\" NTA's answer, 2, is used. " + SEC_B.format(n=1, m=21))
+  key="Verified on review (NTA key: 2, Resonance: 1.73)",
+  note="Co2+ (3d7) with strong-field CN- has one unpaired electron, so mu = sqrt(3) = 1.73 BM; NTA's 2 is this value rounded. Stored as 1.73 with tolerance 0.27 so that both 1.73 and 2 are accepted. " + SEC_B.format(n=1, m=21))
 
 at(9)
 

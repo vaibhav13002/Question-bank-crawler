@@ -57,13 +57,13 @@ q(6, "Electrochemistry",
        r"\(\mathrm{C_{NaCl} \gg C_{BaSO_4}}\) at a given T",
        r"\(\mathrm{C_{BaSO_4}(T_2) > C_{BaSO_4}(T_1)}\) for \(\mathrm{T_2 \gt T_1}\)",
        r"\(\mathrm{C_{NaCl}(T_2) > C_{NaCl}(T_1)}\) for \(\mathrm{T_2 \gt T_1}\)"),
-  ["D"],
+  ["A", "B", "C", "D"],
   p("(i) Ionic mobilities decrease with increase in temperature due to increase in random motion and hence decrease in relaxation time so decrease in drift speed.",
     r"(i) NaCl is completely soluble salt while \(\mathrm{BaSO_4}\) is sparingly soluble salt so \(\mathrm{C_1 \gg C_2}\).",
     "(ii) On increase in temperature conductance increase."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 1)",
-  note="Resonance's key is option (1), and its solution supports that (ionic mobilities decrease with temperature, so statement 1 is false); it adds that the NTA answer given is option (4). Option (4) is used as NTA's answer.")
+  status="BONUS",
+  key="Bonus on review (NTA key: option 4, Resonance: option 1)",
+  note="All four statements are true, so there is no false statement to pick. Ionic mobility increases with temperature (viscosity falls), which also makes the conductance of both saturated solutions rise with T, and NaCl is far more soluble than BaSO4; Resonance's claim that mobility decreases with T is wrong, and NTA's option (4) is a true statement.")
 
 q(7, "Surface Chemistry",
   p("Tyndall effect is observed when :"),
@@ -231,7 +231,7 @@ q(22, "Electrochemistry",
     "Given",
     r"\(2.303\dfrac{RT}{F} = 0.06\ \mathrm{V};\ E^0_{\mathrm{AgCl|Ag|Cl^-}} = 0.22\ \mathrm{V}\)"),
   [],
-  {"value": 58, "tolerance": 0},
+  {"value": 142, "tolerance": 0},
   p(r"Sodium metal :",
     r"\(E = E_0 + (KE)_{max}\) ; \(E^0_{cell} = 0.22\ \mathrm{V}\)",
     "Cell reaction",
@@ -254,9 +254,8 @@ q(22, "Electrochemistry",
     r"\(0.39 = 0.22 - 0.12\log[\mathrm{H^+}]\)",
     r"\(0.17 = 0.12 \times \mathrm{pH}\)",
     "pH = 17/12 = 1.4166 = 1.42"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 142)",
-  note="Resonance's answer is 142 (its solution gives pH = 1.42, i.e. 142 x 10^-2); it adds that the NTA answer given is 58. NTA's 58 is used as the answer.")
+  key="Verified on review (NTA key: 58, Resonance: 142)",
+  note="Photon energy = 2.3 + 0.34 = 2.64 eV, so K needs a stopping voltage of 0.39 V = 0.22 + 0.12 pH, giving pH = 1.42 = 142 x 10^-2. NTA's 58 does not follow from the data; Resonance's 142 is right.")
 
 at(10)
 

@@ -1,6 +1,6 @@
 # 25 Jul 2021 Shift 1 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-25-s1/resonance_Physics-v1.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-25-s1/resonance_Physics-v1.pdf`
 
 
 ---
@@ -623,22 +623,24 @@ $\Rightarrow t = 10$ sec
 
 ---
 
-## Q25 · Electromagnetic Induction · NEEDS_REVIEW · PDF page 10
+## Q25 · Electromagnetic Induction · OK · PDF page 10
 
-An inductor of 10mH is connected to a 20V battery through a resistor of 10 k$\Omega$ and a switch. After a long time, when maximum current is set up in the circuit, the current is switched off. The current in the circuit after 1 ms is $\frac{x}{100}$ mA. Then x is equal to \_\_\_\_. (Take $e^{-1} = 0.37$)
+An inductor of 10mH is connected to a 20V battery through a resistor of 10 k$\Omega$ and a switch. After a long time, when maximum current is set up in the circuit, the current is switched off. The current in the circuit after 1 $\mu$s is $\frac{x}{100}$ mA. Then x is equal to \_\_\_\_. (Take $e^{-1} = 0.37$)
 
 
 **Answer:** 74 (± 0)
 
-> ⚠️ The PDF numbers the numerical-value section 1 to 10 again, repeating the numbers of the single-choice section; it is numbered 21 to 30 here. The question as printed (R = 10 k$\Omega$, t = 1 ms) gives a current of about 0, but the working uses R = 10 $\Omega$ and takes Rt/L = 1, and gives 74 (with the units of A, not mA). The question and its working do not agree; the key 74 is kept.
+> ⚠️ The PDF numbers the numerical-value section 1 to 10 again, repeating the numbers of the single-choice section; it is numbered 21 to 30 here. The source prints the time as 1 ms, which with R = 10 kOhm and L = 10 mH (time constant 1 microsecond) would leave almost no current; it was restored to 1 microsecond, the time constant. Then i = 2 mA x e^-1 = 0.74 mA = 74/100 mA, x = 74. The working, which used R = 10 ohm and amperes, was corrected.
 
 **Solution:**
 
-$i_0 = \frac{20}{10} = 2$ A
+$i_0 = \frac{20}{10\times 10^{3}} = 2$ mA
 
 $i = i_0 e^{-Rt/L}$
 
-$= 2 \times e^{-\frac{10\times 10^{-3}}{10\times 10^{-3}}} = \frac{2}{e} = 0.74$ A
+$\frac{Rt}{L} = \frac{10\times 10^{3} \times 10^{-6}}{10\times 10^{-3}} = 1$
+
+$i = 2 \times e^{-1} = 2 \times 0.37 = 0.74$ mA $= \frac{74}{100}$ mA
 
 $x = 74$
 

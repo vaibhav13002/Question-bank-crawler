@@ -1,6 +1,6 @@
 # 20 Jul 2021 Shift 1 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-20-s1/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-20-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -437,16 +437,16 @@ Potassium on reaction with excess oxygen give superoxide
 
 ---
 
-## Q21 · Coordination Compounds · NEEDS_REVIEW · PDF page 8
+## Q21 · Coordination Compounds · OK · PDF page 8
 
 The spin-only magnetic moment value for the complex $\mathrm{[Co(CN)_6]^{4-}}$ is..........BM.
 
 [At. no. of Co = 27]
 
 
-**Answer:** 2 (± 0)
+**Answer:** 1.73 (± 0.27)
 
-> ⚠️ The source notes: "Answer given by NTA (2) but Reso answer should be (1.73). Since nearest integer not mentioned in the question." NTA's answer, 2, is used. The source restarts the numbering in Section B at 1; this is Section B question 1, numbered 21 here so that it does not share a number with a Section A question.
+> ⚠️ Co2+ (3d7) with strong-field CN- has one unpaired electron, so mu = sqrt(3) = 1.73 BM; NTA's 2 is this value rounded. Stored as 1.73 with tolerance 0.27 so that both 1.73 and 2 are accepted. The source restarts the numbering in Section B at 1; this is Section B question 1, numbered 21 here so that it does not share a number with a Section A question.
 
 **Solution:**
 

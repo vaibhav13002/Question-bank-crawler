@@ -1,6 +1,6 @@
 # 27 Aug 2021 Shift 1 · Chemistry
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-08-27-s1/resonance_Chemistry.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-08-27-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -415,18 +415,18 @@ Lyophobic colloids: They show tyndall effect.
 
 ---
 
-## Q19 · Amines · NEEDS_REVIEW · PDF page 8
+## Q19 · Amines · OK · PDF page 8
 
 <img src="images/jeemain-2021-08-27-s1-che-q19/1.png" alt="2-methylpentanoyl-type acid chloride, (CH3)2CH-CH2-CH2-C(=O)-Cl, treated with (i) alcoholic NH3, (ii) NaOH, Br2, (iii) NaNO2, HCl, (iv) H2O to give the major product">
 
 - **(A)** <img src="images/jeemain-2021-08-27-s1-che-q19/2.png" alt="option 1: CH3-CH(CH3)-CH2-CH2OH, with a CH3 branch below the second carbon"> ✅
-- **(B)** <img src="images/jeemain-2021-08-27-s1-che-q19/3.png" alt="option 2: CH3-CH(CH3)-CH2-CH2OH, with a CH3 branch below the second carbon (printed identical to option 1)">
+- **(B)** <img src="images/jeemain-2021-08-27-s1-che-q19/3.png" alt="option 2: CH3-CH(CH3)-CH2-CH2OH, with a CH3 branch below the second carbon (printed identical to option 1)"> ✅
 - **(C)** <img src="images/jeemain-2021-08-27-s1-che-q19/4.png" alt="option 3: CH3-CH(CH3)-CH(Br)-CH2OH, with Br above the third carbon and a CH3 branch below the second carbon">
 - **(D)** <img src="images/jeemain-2021-08-27-s1-che-q19/5.png" alt="option 4: CH3-CH(CH3)-CH2-CH2-Cl, with a CH3 branch below the second carbon">
 
-**Answer:** A
+**Answer:** A, B
 
-> ⚠️ Options (1) and (2) are printed identically in the source (both CH3-CH(CH3)-CH2-CH2OH), so the key (1) cannot be told apart from option (2); one of them is probably a misprint.
+> ⚠️ Options (1) and (2) are printed identically as CH3-CH(CH3)-CH2-CH2OH. The acid chloride gives the amide, Hofmann degradation gives (CH3)2CH-CH2-CH2-NH2 (one carbon fewer), and NaNO2/HCl then gives 3-methylbutan-1-ol, which is that structure, so both options are accepted.
 
 **Solution:**
 
@@ -580,7 +580,7 @@ The number of f electrons in the ground state electronic configuration of Np (Z 
 
 **Answer:** 4 (± 0)
 
-> ⚠️ The key is 4 but the solution ends by counting 14 f electrons in 4f and 4 in 5f, a total of 18. The key was kept; the question and solution disagree on whether inner 4f electrons are counted.
+> ⚠️ Please decide by hand against NTA's final key. Np (Z = 93) is [Rn] 5f4 6d1 7s2; read literally, 'the number of f electrons in the ground state configuration' is 14 (4f) + 4 (5f) = 18, which is where the source's working ends, while its key 4 counts only the 5f electrons. If NTA's key is 4, keep 4 (and consider rewording the question to '5f electrons'); if it is 18, set the value to 18.
 
 **Solution:**
 
@@ -613,16 +613,16 @@ $\therefore$ no. of moles of CuO reacted $= \dfrac{45}{2} \times 0.5 = 11.25 = 1
 
 ---
 
-## Q28 · Redox Reactions · NEEDS_REVIEW · PDF page 11
+## Q28 · Redox Reactions · OK · PDF page 11
 
 When 10 ml of an aqueous solution of $\mathrm{KMnO_4}$ was titrated in acidic medium, equal volume of 0.1 M of an aqueous solution of ferrous sulphate was required for complete discharge of colour. The strength of $\mathrm{KMnO_4}$ in grams per litre is \_\_\_\_\_\_\_\_\_ $\times 10^{-2}$. (Nearest integer)
 
 [Atomic mass of K = 39, Mn = 53, O = 16]
 
 
-**Answer:** 316 (± 0)
+**Answer:** 312 (± 4)
 
-> ⚠️ The question gives Mn = 53 but the solution uses a molar mass of 158 for KMnO4, which needs Mn = 55 (39 + 55 + 64). With Mn = 53 the answer would be 312. The key (316) was kept.
+> ⚠️ The question (English and Hindi) gives Mn = 53, so KMnO4 = 156 g/mol and the strength is 0.02 x 156 = 3.12 g/L = 312 x 10^-2; the printed key 316 uses the true Mn = 55 (158 g/mol). The value is set to 312 with a tolerance of 4 so that both 312 and 316 are accepted, and the solution now uses the given data.
 
 **Solution:**
 
@@ -636,7 +636,9 @@ $5[M \times 10] = 1[0.1 \times 10]$
 
 $M = \left[\dfrac{0.1}{5}\right] = 0.02\ \dfrac{\text{mole}}{\text{Lit}}$
 
-Strength of $\mathrm{KMnO_4} = 0.02 \times 158\ \dfrac{\text{gram}}{\text{Lit}} = 3.16$ g/L $= 316 \times 10^{-2}$ g/L
+Molar mass of $\mathrm{KMnO_4}$ = 39 + 53 + 4 $\times$ 16 = 156 g/mol (with the given Mn = 53)
+
+Strength of $\mathrm{KMnO_4} = 0.02 \times 156\ \dfrac{\text{gram}}{\text{Lit}} = 3.12$ g/L $= 312 \times 10^{-2}$ g/L
 
 
 ---

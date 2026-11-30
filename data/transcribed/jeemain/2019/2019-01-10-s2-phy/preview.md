@@ -1,6 +1,6 @@
 # 10 Jan 2019 Shift 2 · Physics
 
-30 questions, 6 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-10-s2/careerpoint_que_1733380749.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-01-10-s2/careerpoint_que_1733380749.pdf`
 
 
 ---
@@ -133,18 +133,18 @@ $= 11.9$ MeV
 
 ---
 
-## Q5 · Dual Nature of Radiation and Matter · NEEDS_REVIEW · PDF page 3
+## Q5 · Dual Nature of Radiation and Matter · OK · PDF page 3
 
 A metal plate of area $1 \times 10^{-4}\ \text{m}^2$ is illuminated by a radiation of intensity 16 mW/m$^2$. The work function of the metal is 5 eV. The energy of the incident photons is 10 eV and only 10% of it produces photo electrons. The number of emitted photoelectrons per second and their maximum energy, respectively, will be -
 
 - **(A)** $10^{14}$ and 10 eV
 - **(B)** $10^{12}$ and 5 eV
-- **(C)** $10^{11}$ and 5 eV
-- **(D)** $10^{10}$ and 5 eV ✅
+- **(C)** $10^{11}$ and 5 eV ✅
+- **(D)** $10^{10}$ and 5 eV
 
-**Answer:** D
+**Answer:** C
 
-> ⚠️ The printed working has an arithmetic slip: the incident power is $16 \times 10^{-3} \times 1 \times 10^{-4} = 1.6 \times 10^{-6}$ W (printed as $16 \times 10^{-7}$, then used as $1.6 \times 10^{-7}$). With $1.6 \times 10^{-6}$ W and 10 eV photons, $\dot{N} = 10^{12}$ per second, and 10% of that gives $10^{11}$ electrons per second, which is option 3, not the printed answer option 4 ($10^{10}$).
+> ⚠️ Incident power is 16 mW/m^2 × 10^-4 m^2 = 1.6 × 10^-6 W, i.e. 10^12 photons of 10 eV per second, and 10% of them give 10^11 electrons per second with KE max = 10 - 5 = 5 eV: option 3. The printed working used 1.6 × 10^-7 W and reached option 4; those lines are corrected.
 
 **Solution:**
 
@@ -152,28 +152,28 @@ Energy incident on plate per second $= IA$
 
 $= 16 \times 10^{-3} \times 1 \times 10^{-4}$
 
-$= 16 \times 10^{-7}$ watt
+$= 16 \times 10^{-7} = 1.6 \times 10^{-6}$ watt
 
 $KE_{max} = hf - \phi$
 
 $= 10 - 5 = 5$ eV
 
-$\frac{\dot{N}hc}{\lambda} = 1.6 \times 10^{-7}$
+$\frac{\dot{N}hc}{\lambda} = 1.6 \times 10^{-6}$
 
-$\dot{N} \times 10 \times 1.6 \times 10^{-19} = 1.6 \times 10^{-7}$
+$\dot{N} \times 10 \times 1.6 \times 10^{-19} = 1.6 \times 10^{-6}$
 
-$\dot{N} \times 10^{-18} = 10^{-7}$
+$\dot{N} \times 10^{-18} = 10^{-6}$
 
-$\dot{N} = 10^{11}$
+$\dot{N} = 10^{12}$
 
 10% of incident photon emit electron
 
-$\therefore$ No of emitted electrons per second $= \dot{N} \times \frac{10}{100} = 10^{10}$.
+$\therefore$ No of emitted electrons per second $= \dot{N} \times \frac{10}{100} = 10^{11}$, with maximum energy 5 eV.
 
 
 ---
 
-## Q6 · Semiconductor Electronics: Materials, Devices and Simple Circuits · NEEDS_REVIEW · PDF page 3
+## Q6 · Semiconductor Electronics: Materials, Devices and Simple Circuits · OK · PDF page 3
 
 For the circuit shown below, the current through the Zener diode is-
 
@@ -181,12 +181,12 @@ For the circuit shown below, the current through the Zener diode is-
 
 - **(A)** 5 mA
 - **(B)** zero
-- **(C)** 14 mA ✅
-- **(D)** 9 mA
+- **(C)** 14 mA
+- **(D)** 9 mA ✅
 
-**Answer:** C
+**Answer:** D
 
-> ⚠️ The printed answer is option 3 (14 mA), but the working ends with the Zener diode current I2 = 9 mA, which is option 4. 14 mA is the total current I through the 5 kilo-ohm resistor.
+> ⚠️ The printed key (14 mA) is the total current through the 5 kilo-ohm resistor; the Zener current is 14 - 5 = 9 mA, as the printed working itself ends, option 4.
 
 **Solution:**
 
@@ -503,18 +503,18 @@ $E = \frac{3}{2}PV = \frac{3}{2} \times 4 \times 10^4 \times \frac{2}{8.4} = 1.5
 
 ---
 
-## Q17 · Electromagnetic Waves · NEEDS_REVIEW · PDF page 8
+## Q17 · Electromagnetic Waves · OK · PDF page 8
 
 The modulation frequency of an AM radio station is 250 kHz, which is 10% of the carrier wave. If another AM station approaches you for license what broadcast frequency will you allot ?
 
-- **(A)** 2900 kHz ✅
+- **(A)** 2900 kHz
 - **(B)** 2750 kHz
 - **(C)** 2250 kHz
-- **(D)** 2000 kHz
+- **(D)** 2000 kHz ✅
 
-**Answer:** A
+**Answer:** D
 
-> ⚠️ Career Point prints its own answer as option 4 (2000 kHz) and says that NTA gave option 1 (2900 kHz). NTA's answer is kept. The printed working also says the carrier frequency is 2500 kHz (250 kHz is 10% of it) and that the new station's sidebands must not overlap the old ones, which gives 2000 kHz; the option 1 value is not derived. The option text 'kz' in option 4 is corrected to 'kHz'.
+> ⚠️ The existing station (carrier 2500 kHz) occupies 2250 to 2750 kHz. A new station with the same 250 kHz modulation needs a band outside that: carrier 2000 kHz (1750 to 2250 kHz) fits, while 2900 kHz (2650 to 3150 kHz) overlaps, so option 4, not NTA's option 1. The working's 'f\_c = 250 kHz' and '250 Hz' slips are corrected to 2500 kHz and 250 kHz; option 4's 'kz' is corrected to 'kHz'.
 
 **Solution:**
 
@@ -524,7 +524,7 @@ $f_c - f_m$ and $f_c + f_m$ are side band frequency
 
 $f_c = 250 \times 10$
 
-= 250 kHz
+= 2500 kHz
 
 Left Side Band = LSB $= f_c - f_m = 2500 - 250$
 
@@ -534,7 +534,7 @@ Right Side Band = RSB $= f_c + f_m = 2500 + 250$
 
 = 2750 kHz
 
-One new signal is of 250 Hz
+One new signal is of 250 kHz
 
 For this carrier wave should be taken in such a way that. LSB, RSB, $f_c$ do not overlap with previous frequencies.
 
@@ -745,20 +745,20 @@ $T_H = T_C$
 
 ---
 
-## Q24 · Current Electricity · NEEDS_REVIEW · PDF page 12
+## Q24 · Current Electricity · OK · PDF page 12
 
 The Wheatstone bridge shown in figure, here, gets balanced when the carbon resistor used as $R_1$ has the colour code (Orange, Red, Brown). The resistors $R_2$ and $R_4$ are $80\,\Omega$ and $40\,\Omega$, respectively. Assuming that the colour code for the carbon resistors gives their accurate values, the colour code for the carbon resistor, used as $R_3$, would be -
 
 <img src="images/jeemain-2019-01-10-s2-phy-q24/1.png" alt="a Wheatstone bridge: R1 top left, R2 top right, R3 bottom left, R4 bottom right, a galvanometer G across the middle, and a battery connected across the left and right corners">
 
-- **(A)** Brown, Blue, Brown
-- **(B)** Grey, Black, Brown ✅
+- **(A)** Brown, Blue, Brown ✅
+- **(B)** Grey, Black, Brown
 - **(C)** Red, Green, Brown
 - **(D)** Brown, Blue, Black
 
-**Answer:** B
+**Answer:** A
 
-> ⚠️ The printed answer is option 2 (Grey, Black, Brown), but the working gives $R_3 = 160\ \Omega$ and ends with 'Brown, Blue and Brown', which is option 1 (160 $\Omega$ = brown 1, blue 6, times 10).
+> ⚠️ Balance gives R3 = R1 R4 / R2 = 320 × 40 / 80 = 160 ohm = brown (1), blue (6), brown (× 10), option 1, as the printed working ends; the printed key (Grey, Black, Brown = 800 ohm) is wrong.
 
 **Solution:**
 
@@ -909,20 +909,20 @@ $T = \frac{2\pi}{\omega} = \frac{2\pi}{3} \times 4 = \frac{8\pi}{3}$ sec
 
 ---
 
-## Q29 · System of Particles and Rotational Motion · NEEDS_REVIEW · PDF page 15
+## Q29 · System of Particles and Rotational Motion · OK · PDF page 15
 
 Two identical spherical balls of mass M and radius R each are stuck on two ends of a rod of length 2R and mass M (see figure). The moment of inertia of the system about the axis passing perpendicularly through the centre of the rod is :
 
 <img src="images/jeemain-2019-01-10-s2-phy-q29/1.png" alt="a rod of length 2R with a sphere of radius R at each end; a vertical dashed axis passes through the centre of the rod">
 
-- **(A)** $\frac{17}{15}MR^2$ ✅
-- **(B)** $\frac{137}{15}MR^2$
+- **(A)** $\frac{17}{15}MR^2$
+- **(B)** $\frac{137}{15}MR^2$ ✅
 - **(C)** $\frac{209}{15}MR^2$
 - **(D)** $\frac{152}{15}MR^2$
 
-**Answer:** A
+**Answer:** B
 
-> ⚠️ The printed answer is option 1 ($\frac{17}{15}MR^2$), but the printed working gives $\frac{137}{15}MR^2$, which is option 2. The working is also what the figure supports (centres of the spheres at distance 2R from the axis, since the rod has length 2R and the spheres have radius R).
+> ⚠️ The rod of length 2R joins the sphere surfaces, so the sphere centres are 2R from the axis: I = 2(2/5 + 4)MR^2 + M(2R)^2/12 = (132 + 5)/15 MR^2 = 137/15 MR^2, option 2, as the printed working gets; the printed key (option 1) is wrong.
 
 **Solution:**
 

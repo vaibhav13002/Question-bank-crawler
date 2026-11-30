@@ -310,7 +310,7 @@ q(22, "Mechanical Properties of Fluids",
   ["C"],
   None,
   status="NEEDS_REVIEW",
-  note="The source gives answer 3 (P against 1/t) with no working. For a bubble whose volume grows at a constant rate, r is proportional to t^(1/3) and P = P0 + 4T/r, so P is linear in 1/r, i.e. in t^(-1/3); none of the printed axes (log t, 1/t^3, 1/t, t) is exactly that. The axis labels may be misprinted (option 2 may be meant as 1/t^(1/3)). Answer recorded as printed.")
+  note="Check the option 2 axis label against the original NTA paper. Volume grows as t, so r ∝ t^(1/3) and P = P0 + 4T/r = P0 + k t^(-1/3): a straight line with positive intercept only against 1/t^(1/3). If option 2's axis is really 1/t^(1/3) (printed here as 1/t^3), the answer is option 2; if it is 1/t^3 as printed, no option is right (bonus). The printed key, option 3 (1/t), is wrong either way. Best answer: option 2 (currently recorded: option 3, the printed key, given without working).")
 
 at(14)
 
@@ -376,16 +376,14 @@ q(27, "Ray Optics and Optical Instruments",
   opts("Image disappears", "Magnified image", "Erect real image", "No change"),
   ["A"],
   p(r"In water: \(\frac{1}{f'} = \left(\frac{\mu_1}{\mu_2} - 1\right)\left[\frac{2}{R}\right]\)",
-    r"In air: \(\frac{1}{f} = (\mu - 1)\left[\frac{2}{R}\right]\), \(\frac{1}{f} = \left(\frac{4}{3} - 1\right)\left(\frac{2}{R}\right)\), \(f = \frac{3R}{2}\)",
+    r"In air: \(\frac{1}{f} = (\mu - 1)\left[\frac{2}{R}\right]\), \(\frac{1}{f} = \left(\frac{3}{2} - 1\right)\left(\frac{2}{R}\right)\), \(f = R\)",
     r"\(f' = \frac{\mu_2R}{2(\mu_1 - \mu_2)}\)",
     r"\(f' = \frac{\frac{4}{3}R}{2\left[\frac{3}{2} - \frac{4}{3}\right]}\)",
-    r"\(f' = 4R\)",
-    r"\(f' = \frac{4 \cdot 2f}{3}\)",
-    r"\(f' = \frac{8}{3}f \gt 2\)",
-    "Therefore object will lie between f' and optical centre.",
+    r"\(f' = 4R = 4f \gt 2f\)",
+    "The object lies between f and 2f, so in water it lies between the optical centre and f'.",
     r"\(\therefore\) image is virtual and would not be obtained on screen."),
-  status="NEEDS_REVIEW",
-  note="The answer (image disappears) agrees with the conclusion, but the printed working is garbled and inconsistent: it uses mu = 4/3 for the lens in air and 3/2 in water (the refractive indices of glass and water look swapped), gives f' = 4R, then 4.2f/3 and 8f/3, and an unreadable line '3.2 1/7.2'. Typed as printed, leaving out the unreadable line.")
+  key="Verified on review (printed key: option 1)",
+  note="For a glass lens (μ = 3/2), f = R in air and f' = 4R = 4f in water. The object, between f and 2f, is then inside the focal length, so the image is virtual and nothing forms on the screen: option 1. The printed working used μ = 4/3 for air and reached f' = 8f/3; those lines are corrected to f = R and f' = 4f.")
 
 at(17)
 

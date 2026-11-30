@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2013-offline-che-q65": "The question prints the product as CH3CH2CH2 (amine group missing); the solution shows the product CH3CH2NH2.",
-  "jeemain-2013-offline-che-q82": "The printed answer is [3] (III > II > I), but the printed solution gives III > I > II, which is option (2). Answer kept as printed.",
+  "jeemain-2013-offline-che-q82": "The printed key is option 3 (III > II > I) but its own solution gives III > I > II: the benzyl cation (III) is delocalised over the ring, the allyl cation (I) over one double bond and the propyl cation (II) not at all, so option 2.",
   "jeemain-2013-offline-che-q88": "The source gives the answer as 'No option correct': all four statements are true, so the question has no correct option."
  },
  "pages": {

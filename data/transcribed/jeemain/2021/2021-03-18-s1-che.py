@@ -34,14 +34,14 @@ q(3, "Hydrogen",
        r"<strong>A</strong> is false but <strong>R</strong> is true",
        r"Both <strong>A</strong> and <strong>R</strong> are true and <strong>R</strong> is NOT the correct explanation of <strong>A</strong>",
        r"<strong>A</strong> is true but <strong>R</strong> is false"),
-  ["B"],
+  ["A", "B", "C", "D"],
   p(r"S-I : For temporary hardness, \(\mathrm{Mg(HCO_3)_2 \xrightarrow{heating} Mg(OH)_2 + 2CO_2}\). Assertion is false. \(\mathrm{MgCO_3}\) has high solubility product than \(\mathrm{Mg(OH)_2}\).",
     r"S-II : \(\mathrm{MgCO_3}\) is more water soluble than \(\mathrm{Mg(OH)_2}\).",
     "From NCERT table 7.9 (Equilibrium chapter)",
     r"\(K_{sp(\mathrm{Mg(OH)_2})} = 1.8 \times 10^{-11}\)", r"\(K_{sp(\mathrm{MgCO_3})} = 3.5 \times 10^{-8}\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="The source prints \"NTA answer is (2), Reso answer is Bonus\". NTA's answer (option 2) is used; Resonance considers the question a bonus.")
+  status="BONUS",
+  key="Bonus on review (NTA key: option 2, Resonance: Bonus)",
+  note="Both statements are false: on boiling, Mg(HCO3)2 gives Mg(OH)2, not MgCO3, and the Ksp of Mg(OH)2 (1.8 x 10^-11) is smaller, not greater, than that of MgCO3 (3.5 x 10^-8), as the printed solution itself shows. No option says both are false, so NTA's option 2 cannot be right; all options are accepted.")
 
 at(3)
 
@@ -140,12 +140,13 @@ q(14, "The p-Block Elements",
   p("NCERT Based."))
 
 q(15, "The Solid State",
-  p("The number of ionisable hydrogen present in the product obtained from a reaction of phosphorus trichloride and phosphonic acid is"),
+  p("In a binary compound, atoms of element A form a hcp structure and those of element M occupy 2/3 of the tetrahedral voids of the hcp structure. The formula of the binary compound is :"),
   opts(r"\(\mathrm{M_4A_3}\)", r"\(\mathrm{MA_3}\)", r"\(\mathrm{M_4A}\)", r"\(\mathrm{M_2A_3}\)"),
   ["A"],
-  p(r"In binary compound atoms of element A form an hcp structure and those of element M occupy 2/3 of the tetrahedral voids of the hcp structure. The formula of binary compound is \(\mathrm{M_4A_3}\)."),
-  status="NEEDS_REVIEW",
-  note="The source prints the stem of question 14 again as question 15 (a copy-paste error), while the options and the solution are about a binary compound of M and A with an hcp lattice. The stem as printed does not match its options; the real question is probably: \"In a binary compound, atoms of element A form an hcp structure and those of element M occupy 2/3 of the tetrahedral voids of the hcp structure. The formula of the binary compound is\".")
+  p(r"In binary compound atoms of element A form an hcp structure and those of element M occupy 2/3 of the tetrahedral voids of the hcp structure. The formula of binary compound is \(\mathrm{M_4A_3}\).",
+    r"If A = N per hcp lattice, tetrahedral voids = 2N, so M = \(\frac{2}{3} \times 2N = \frac{4N}{3}\); M : A = 4 : 3, i.e. \(\mathrm{M_4A_3}\)."),
+  key="Verified on review (printed key: option 1)",
+  note="The source repeated the stem of Q14 (ionisable hydrogens) as Q15; the stem was restored from the printed solution, which states the hcp/tetrahedral-void question its options belong to. M : A = (2/3 x 2) : 1 = 4 : 3, so M4A3, option 1; a line of working was added.")
 
 q(16, "Environmental Chemistry",
   p("The statements that are TRUE:",

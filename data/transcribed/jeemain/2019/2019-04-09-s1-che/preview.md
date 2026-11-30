@@ -1,6 +1,6 @@
 # 9 Apr 2019 Shift 1 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-09-s1/careerpoint_que_1733380835.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-09-s1/careerpoint_que_1733380835.pdf`
 
 
 ---
@@ -455,7 +455,7 @@ Sphalerite = ZnS
 
 ---
 
-## Q20 · Coordination Compounds · NEEDS_REVIEW · PDF page 17
+## Q20 · Coordination Compounds · OK · PDF page 17
 
 The degenerate orbitals of $\mathrm{[Cr(H_2O)_6]^{3+}}$ are :
 
@@ -466,13 +466,13 @@ The degenerate orbitals of $\mathrm{[Cr(H_2O)_6]^{3+}}$ are :
 
 **Answer:** C
 
-> ⚠️ The printed answer is option 3, but the printed solution (sp3d2 hybridization, none of the options correct) contradicts it. In an octahedral complex the d(xz) and d(yz) orbitals are degenerate (t2g), so option 3 may be right.
+> ⚠️ In octahedral [Cr(H2O)6]3+ the t2g set (dxy, dyz, dxz) and the eg set (dx2-y2, dz2) are each degenerate; only option 3 pairs two orbitals of the same set. The printed working's 'none of the options are correct' is replaced by this reasoning.
 
 **Solution:**
 
 $\mathrm{[Cr(H_2O)_6]^{+3}}$ has $sp^3d^2$ hybridization orbitals involved are s, $p_x$, $p_y$, $p_z$, $d_{x^2-y^2}$ and $d_{z^2}$.
 
-None of the options are correct.
+In the octahedral field the d orbitals split into $t_{2g}$ ($d_{xy}, d_{yz}, d_{xz}$) and $e_g$ ($d_{x^2-y^2}, d_{z^2}$); $d_{xz}$ and $d_{yz}$ are both $t_{2g}$, so they are degenerate.
 
 
 ---
@@ -577,20 +577,20 @@ that is, $\mathrm{B \gt C \gt A \gt D}$, so the increasing order is $\mathrm{D \
 
 ---
 
-## Q25 · Thermodynamics · NEEDS_REVIEW · PDF page 19
+## Q25 · Thermodynamics · BONUS · PDF page 19
 
 Among the following, the set of parameters that represents path functions, is :
 
 (A) $q + w$ &nbsp; (B) $q$ &nbsp; (C) $w$ &nbsp; (D) $H - TS$
 
-- **(A)** (A), (B) and (C)
+- **(A)** (A), (B) and (C) ✅
 - **(B)** (A) and (B) ✅
-- **(C)** (A) and (D)
-- **(D)** (B), (C) and (D)
+- **(C)** (A) and (D) ✅
+- **(D)** (B), (C) and (D) ✅
 
-**Answer:** B
+**Answer:** A, B, C, D
 
-> ⚠️ The printed answer is option 2, '(A) and (B)', but the printed solution says (A) is a state function and (B) and (C) are path functions, so the correct set (B) and (C) is not among the printed options. The options and key may be misprinted.
+> ⚠️ q and w are path functions, while q + w = ΔU and H - TS = G are state functions, so the answer is (B) and (C), which none of the printed options gives (the printed key, '(A) and (B)', includes the state function q + w); all options accepted. If the original paper shows an option '(B) and (C)', restore it and use that.
 
 **Solution:**
 

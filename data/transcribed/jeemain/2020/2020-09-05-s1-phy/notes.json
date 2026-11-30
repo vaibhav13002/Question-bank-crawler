@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2020-09-05-s1-phy-q12": "Resonance's own note says that in option (2) the work W_AD is negative (the gas is compressed along A to D), yet option (2) says W_AD > 0; the source nevertheless gives (2) as the correct option, the NTA answer.",
+  "jeemain-2020-09-05-s1-phy-q12": "B, C and D all lie on the isotherm T1 and A on T2, so E_AB = E_AC = E_AD, W_AB > 0 (expansion), W_AC = 0 (isochoric) and W_AD < 0 (D is at smaller volume). Option (2) says W_AD > 0 and option (4) says E_AC < E_AD, so no option is fully correct; Resonance's own note says the same about option (2).",
   "jeemain-2020-09-05-s1-phy-q23": "The source writes the current as (5t^2 - 2t + 3) in the question but 5t^2 + 2t + C in the working; the working's derivative (10t - 2) and the answer 5 follow the question, so the working is typed with the question's signs."
  },
  "pages": {

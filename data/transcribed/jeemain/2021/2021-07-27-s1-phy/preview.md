@@ -1,6 +1,6 @@
 # 27 Jul 2021 Shift 1 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-27-s1/resonance_Physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-07-27-s1/resonance_Physics.pdf`
 
 
 ---
@@ -55,7 +55,7 @@ $\therefore v_d$ increases as area A decreases
 
 ---
 
-## Q3 · Electric Charges and Fields · NEEDS_REVIEW · PDF page 3
+## Q3 · Electric Charges and Fields · OK · PDF page 3
 
 Two identical tennis balls each having mass 'm' and charge 'q' are suspended from a fixed point by threads of length '$\ell$'. What is the equilibrium separation when each thread makes a small angle '$\theta$' with the vertical ?
 
@@ -66,7 +66,7 @@ Two identical tennis balls each having mass 'm' and charge 'q' are suspended fro
 
 **Answer:** B, D
 
-> ⚠️ Options (2) and (4) are printed identically. The answer key gives (2); since (4) is the same expression, both are accepted.
+> ⚠️ Options (2) and (4) are printed as the same expression. Balancing kq^2/x^2 = mg tan(theta) with tan(theta) = x/(2l) gives x = (q^2 l/(2 pi epsilon\_0 m g))^(1/3), which is that expression, so both options are accepted.
 
 **Solution:**
 

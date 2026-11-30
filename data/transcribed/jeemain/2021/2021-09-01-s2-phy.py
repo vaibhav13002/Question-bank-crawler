@@ -173,7 +173,7 @@ q(13, "Electromagnetic Induction",
   p(r"\(I = \frac{30}{3} = 10\) A"))
 
 q(14, "Units and Measurement",
-  p(r"Two resistors \(R_1 = (4\pm 0.4)\ \Omega\) and \(R_2 = (4\pm 0.4)\ \Omega\) are connected in parallel. The equivalent resistance of their parallel combination will be:"),
+  p(r"Two resistors \(R_1 = (4\pm 0.8)\ \Omega\) and \(R_2 = (4\pm 0.4)\ \Omega\) are connected in parallel. The equivalent resistance of their parallel combination will be:"),
   opts(r"\((4\pm 0.3)\ \Omega\)", r"\((2\pm 0.4)\ \Omega\)", r"\((4\pm 0.4)\ \Omega\)", r"\((2\pm 0.3)\ \Omega\)"),
   ["D"],
   p(img(14, 9, (170, 880, 475, 1050), "two resistors in parallel between points A and B, labelled 4 plus or minus 0.8 (upper) and 4 plus or minus 0.4 (lower)"),
@@ -182,8 +182,8 @@ q(14, "Units and Measurement",
     r"\(= (2)^2\left[\frac{0.8}{4^2} + \frac{0.4}{4^2}\right]\)",
     r"\(= [0.2 + 0.1] = 0.3\)",
     r"\(R_{net} = R + \Delta R = 2\pm 0.3\)"),
-  status="NEEDS_REVIEW",
-  note="The working takes the error of the first resistor as 0.8 (also in its figure), but the question gives 0.4 for both; with 0.4 the combined error would be 0.2, not 0.3. The answer key is (4) \\((2\\pm 0.3)\\ \\Omega\\).")
+  key="Verified on review (printed key: option 4)",
+  note="The source prints R1 = (4 ± 0.4) Ω, but its figure and working use R1 = (4 ± 0.8) Ω; with 0.4 for both the error would be 0.2 and no option fits. R1 is restored here to (4 ± 0.8) Ω, which gives ΔR = 2^2 (0.8/16 + 0.4/16) = 0.3, so R = (2 ± 0.3) Ω, option 4.")
 
 at(10)
 
@@ -203,12 +203,13 @@ q(16, "Electromagnetic Induction",
   p(r"A square loop of side 20 cm and resistance 1\(\Omega\) is moved towards right a constant speed \(v_0\). The right arm of the loop is in a uniform magnetic field of 5 T. The field is perpendicular to the plane of the plane of loop and is going into it. The loop is connected to a network of resistor each of value 4 \(\Omega\). What should be the value of \(v_0\) so that a steady current of 2 mA flows in the loop?",
     img(16, 10, (320, 1106, 745, 1290), "a square loop at the right, with its right-hand part inside a region of crosses (field into the page), moving right with speed v0; its left side is joined by two wires to a network at the left of four 4 ohm resistors, two in the upper row either side of a point P and two in the lower row either side of a point Q")),
   opts("1 cm/s", r"\(10^{-2}\) cm/s", r"\(10^2\) m/s", "1 m/s"),
-  ["D"],
-  p(r"\(\frac{B\ell V}{R_{eq}} = 200\ \mathrm{mA}\)",
-    r"\(V = \frac{200\ \mathrm{mA}\times R_{eq}}{B\ell}\)",
-    r"\(= \frac{200\times 10^{-3}\times 5}{5\times(0.2)} = 1\) m/s"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is '1' without brackets, which could be read as option (1) 1 cm/s; the working gives 1 m/s, which is option (4), so (4) is used. The working also uses 200 mA although the question says 2 mA.")
+  ["A"],
+  p(r"The loop is joined to P and Q; between P and Q the network is two paths of \(4 + 4 = 8\ \Omega\) in parallel, i.e. \(4\ \Omega\). So \(R_{eq} = 1 + 4 = 5\ \Omega\).",
+    r"\(\frac{B\ell v_0}{R_{eq}} = 2\ \mathrm{mA}\)",
+    r"\(v_0 = \frac{2\ \mathrm{mA}\times R_{eq}}{B\ell}\)",
+    r"\(= \frac{2\times 10^{-3}\times 5}{5\times(0.2)} = 10^{-2}\) m/s = 1 cm/s"),
+  key="Verified on review (printed key: 1, i.e. option 1)",
+  note="The printed key is '1', i.e. option (1) 1 cm/s, but the printed working uses 200 mA instead of the question's 2 mA and reaches 1 m/s. With 2 mA and R_eq = 1 + (8 || 8) = 5 Ω, v0 = 2 x 10^-3 x 5/(5 x 0.2) = 1 cm/s, option (1); the solution has been corrected.")
 
 at(11)
 
@@ -351,12 +352,12 @@ q(27, "Current Electricity",
 q(28, "Wave Optics",
   p("The width of one of the two slits in a Young's double slit experiment is three times the other slit. If the amplitude of the light coming from a slit is proportional to the slit-width, the ratio of minimum to maximum intensity in the interference pattern is x : 4 where x is_____."),
   [],
-  {"value": 16, "tolerance": 0},
-  p("Slit width is proportional to intensity",
-    r"\(\frac{I_{max}}{I_{min}} = \frac{\left(\sqrt{I_1}+\sqrt{I_2}\right)^2}{\left(\sqrt{I_1}-\sqrt{I_2}\right)^2} = \left[\frac{\sqrt{9I}+\sqrt{I}}{\sqrt{9I}-\sqrt{I}}\right]^2 = \left[\frac{(3+1)\sqrt{I}}{(3-1)\sqrt{I}}\right]^2 = 4 = \frac{x}{4}\)",
-    r"\(x = 16\) Ans."),
-  status="NEEDS_REVIEW",
-  note=NUM_NOTE + " The question asks for the ratio of minimum to maximum intensity as x : 4, which with the intensity ratio of 4 : 1 gives x = 1; the working instead takes I<sub>max</sub>/I<sub>min</sub> = 4 = x/4 and answers x = 16, which is the answer key.")
+  {"value": 1, "tolerance": 0},
+  p(r"Amplitude is proportional to slit width, so the amplitudes are in the ratio \(A_1 : A_2 = 3 : 1\).",
+    r"\(\frac{I_{min}}{I_{max}} = \frac{\left(A_1-A_2\right)^2}{\left(A_1+A_2\right)^2} = \left[\frac{3-1}{3+1}\right]^2 = \frac{1}{4} = \frac{x}{4}\)",
+    r"\(x = 1\) Ans."),
+  key="Verified on review (printed key: 16)",
+  note=NUM_NOTE + " The printed answer 16 comes from treating intensity as proportional to slit width and equating Imax/Imin = 4 to x/4. With amplitudes in the ratio 3 : 1 as stated, Imin : Imax = (3-1)^2 : (3+1)^2 = 1 : 4, so x = 1; the solution has been corrected. (The Hindi version says 'nine times', a translation slip.)")
 
 at(17)
 

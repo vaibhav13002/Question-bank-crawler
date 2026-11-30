@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2019-04-12-s2-mat-q26": "The question as printed says f(x) attains a minimum at beta and never defines alpha. f(x) = 5 - |x - 2| has no minimum; the solution (and the key, option 1) take alpha = 2 as the point where f attains its maximum and beta = -1 as the point where g attains its minimum, so the limit is as x tends to 2. The question statement appears to be misprinted (it should refer to f's maximum at alpha and g's minimum at beta)."
+  "jeemain-2019-04-12-s2-mat-q26": "Restored the misprinted question: the source reads 'If f(x) attains minimum value at beta' and never defines alpha; it now reads 'If f(x) attains maximum value at alpha and g(x) attains minimum value at beta', as the solution uses. Then alpha = 2, beta = -1, and the limit as x tends to 2 is (1)(-1)/(-2) = 1/2."
  },
  "pages": {
   "jeemain-2019-04-12-s2-mat-q1": 26,

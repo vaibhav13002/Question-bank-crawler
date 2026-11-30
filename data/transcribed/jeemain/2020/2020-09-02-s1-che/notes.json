@@ -1,9 +1,9 @@
 {
  "notes": {
   "jeemain-2020-09-02-s1-che-q6": "The solution lists the reactions in a different order from the options (its (1) is Pb(NO3)2, its (3) is (NH4)2Cr2O7), but the answer, Pb(NO3)2, is the option (3) of the question.",
-  "jeemain-2020-09-02-s1-che-q7": "The printed solution is only a scheme showing SN1 with rearrangement to a tertiary carbocation and the alcohol; it does not explain retention of configuration, and the question asks which compound shows retention. The printed answer is option (1).",
+  "jeemain-2020-09-02-s1-che-q7": "Option (1), a primary bromide, is substituted by OH⁻ at the CH2 carbon (SN2); the bond to the stereocentre is never broken, so its configuration is retained. (2) is achiral, (3) inverts (SN2) and (4), a benzylic bromide, racemises (SN1). The printed solution (an SN1 scheme with rearrangement to a tertiary alcohol, which would destroy the stereocentre) was wrong and is replaced by this explanation.",
   "jeemain-2020-09-02-s1-che-q20": "The solution works out the three acetylation counts from the open-chain structure (4, 5 and 6 moles of acetic anhydride) in an oxidation, direct and hydrogenation scheme; the printed answer is option (3), 4, 6 and 5.",
-  "jeemain-2020-09-02-s1-che-q21": "Resonance prints its own answer 48 (from its solution, 3 x 4^2) and adds \"NTA answer is given 6\". NTA's answer, 6, is used as the key; the solution printed here works out to 48."
+  "jeemain-2020-09-02-s1-che-q21": "With log(x/m) = log k + (1/n) log p, slope 2 gives 1/n = 2 and intercept 0.4771 gives k = 3, so x/m = 3 × 4² = 48 at 4 atm, as in Resonance's working; NTA's quoted 6 (3 × 4^(1/2)) uses the slope upside down."
  },
  "pages": {
   "jeemain-2020-09-02-s1-che-q1": 3,

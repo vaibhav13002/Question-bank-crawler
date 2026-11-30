@@ -160,12 +160,13 @@ q(13, "Laws of Motion",
   opts(r"quantity \(\vec{v} \cdot \vec{a}\) is constant in time", r"quantity \(\vec{v} \times \vec{a}\) is constant in time",
        r"\(\vec{F}\) arises due to a magnetic field", "kinetic energy of particle is constant in time"),
   ["B"],
-  p(r"\(\vec{F} = k\vec{v}\)",
-    r"\(\Rightarrow \vec{F} \parallel \vec{v}\)",
-    r"\(\Rightarrow \vec{a} \parallel \vec{v}\)",
-    r"\(\Rightarrow \vec{v} \times \vec{a} = 0\) always"),
-  note="The printed force is F = k(v_y i + v_x j), which is not k v as the working says (it is k times the velocity reflected about the line y = x). The working's conclusion that a is parallel to v does not follow, but the key's answer (2) is kept.",
-  status="NEEDS_REVIEW")
+  p(r"\(\vec{a} = \frac{k}{m}(v_y\hat{i} + v_x\hat{j})\), so \(\frac{dv_x}{dt} = \frac{k}{m}v_y\) and \(\frac{dv_y}{dt} = \frac{k}{m}v_x\)",
+    r"\(\vec{v} \times \vec{a} = (v_x a_y - v_y a_x)\hat{k} = \frac{k}{m}(v_x^2 - v_y^2)\hat{k}\)",
+    r"\(\frac{d}{dt}(v_x^2 - v_y^2) = 2v_x\frac{k}{m}v_y - 2v_y\frac{k}{m}v_x = 0\)",
+    r"\(\Rightarrow \vec{v} \times \vec{a}\) is constant in time",
+    r"(\(\vec{v} \cdot \vec{a} = \frac{2k}{m}v_xv_y\) and the kinetic energy both change, and \(\vec{F}\) is not perpendicular to \(\vec{v}\), so it is not a magnetic force.)"),
+  key="Verified on review (printed key: option 2)",
+  note="The printed working treated F as k v (parallel to v), which it is not. Correct working: v x a = (k/m)(vx^2 - vy^2) k-hat and d/dt(vx^2 - vy^2) = 0, so v x a is constant, option (2), the printed key; the solution is replaced with this working.")
 
 at(10)
 

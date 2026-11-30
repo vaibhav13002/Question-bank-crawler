@@ -1,6 +1,6 @@
 # 10 Apr 2019 Shift 1 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-10-s1/careerpoint_que_1733380852.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-10-s1/careerpoint_que_1733380852.pdf`
 
 
 ---
@@ -265,7 +265,7 @@ in ethene is 2p-2p ouerlapping further 3p-3p, 4p - 4p and soon and the extent of
 
 ---
 
-## Q12 · Chemical Kinetics · NEEDS_REVIEW · PDF page 17
+## Q12 · Chemical Kinetics · OK · PDF page 17
 
 A bacterial infection in an internal wound grows as $N'(t) = N_0\,\exp(t)$, where the time t is in hours. A does of antibiotic, taken orally, needs 1 hour to reach the wound. Once it reaches there, the bacterial population goes down as $\frac{dN}{dt} = -5N^2$. What will be the plot of $\frac{N_0}{N}$ vs. t after 1 hour ?
 
@@ -276,7 +276,7 @@ A bacterial infection in an internal wound grows as $N'(t) = N_0\,\exp(t)$, wher
 
 **Answer:** A
 
-> ⚠️ The printed answer is option 1, but the printed solution and its graph (falls first, then rises) match option 2.
+> ⚠️ After the antibiotic arrives, dN/dt = -5N^2 gives N0/N = N0/N1 + 5N0(t - 1), a straight rising line with positive intercept, option 1 (the printed key). The printed working drew the whole curve from t = 0 (falling, then rising, like option 2); a line deriving the linear plot after 1 hour is added.
 
 **Solution:**
 
@@ -289,6 +289,8 @@ and N'' is increasing through first -order kinetics. So $\frac{N_0}{N}$ in initi
 <img src="images/jeemain-2019-04-10-s1-che-q12/5.png" alt="Graph of N0/N against t(h): a curve that starts on the vertical axis, falls to a minimum, then rises">
 
 But after 1 hour the value of N decrease with a faster rate. So $\frac{N_0}{N}$ will increase.
+
+After 1 hour, $\frac{dN}{dt} = -5N^2$ integrates to $\frac{1}{N} = \frac{1}{N_1} + 5(t - 1)$, so $\frac{N_0}{N} = \frac{N_0}{N_1} + 5N_0(t - 1)$: a straight line with positive slope and positive intercept, as in option 1 (the curve above is the plot from t = 0).
 
 
 ---
@@ -519,7 +521,7 @@ $= 0.017$ mm Hg
 
 ---
 
-## Q20 · Alcohols, Phenols and Ethers · NEEDS_REVIEW · PDF page 21
+## Q20 · Alcohols, Phenols and Ethers · OK · PDF page 21
 
 The major product of the following reaction is :
 
@@ -532,11 +534,13 @@ The major product of the following reaction is :
 
 **Answer:** A
 
-> ⚠️ The printed answer is option 1, but the printed solution ends with the product of option 2 (OH on the ring and I on the side chain).
+> ⚠️ Excess HI cleaves the aryl methyl ether to the phenol, and the benzylic isopropyl ether on the isopropyl side, because a carbocation next to CN is strongly destabilised; the product is m-HO-C6H4-CH(OH)CN, option 1 (the printed key). The printed mechanism forms the alpha-cyano benzylic cation and ends at option 2; a correction line is added after it.
 
 **Solution:**
 
 <img src="images/jeemain-2019-04-10-s1-che-q20/6.png" alt="Mechanism: protonation of the ether oxygens by H+, loss of isopropanol gives the phenol and a benzylic carbocation CH(+)CN, which is attacked by I(-) giving the benzene ring with OH and CH(I)CN">
+
+Correction: the carbocation next to the CN group is strongly destabilised by it, so the benzylic C-O bond does not break. The protonated ether is cleaved on the isopropyl side instead (isopropyl iodide is formed), and the aryl methyl ether gives the phenol and $\mathrm{CH_3I}$. The product is the cyanohydrin with OH on the ring, option 1.
 
 
 ---

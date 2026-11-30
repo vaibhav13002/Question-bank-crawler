@@ -1,6 +1,6 @@
 # 8 Apr 2019 Shift 1 · Maths
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-08-s1/careerpoint_que_1733380819.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2019/2019-04-08-s1/careerpoint_que_1733380819.pdf`
 
 
 ---
@@ -745,9 +745,9 @@ $x_1x_2 = 48$
 
 ---
 
-## Q25 · Application of Integrals · NEEDS_REVIEW · PDF page 31
+## Q25 · Application of Integrals · OK · PDF page 31
 
-The area (in sq. units) of the region $A = \{(x, y) \in R \times R\,|\,0 \le x \le 3,\ 0 \le y \le 4,\ y \le x^2 + 3\}$ is –
+The area (in sq. units) of the region $A = \{(x, y) \in R \times R\,|\,0 \le x \le 3,\ 0 \le y \le 4,\ y \le x^2 + 3x\}$ is –
 
 - **(A)** $8$
 - **(B)** $\frac{53}{6}$
@@ -756,7 +756,7 @@ The area (in sq. units) of the region $A = \{(x, y) \in R \times R\,|\,0 \le x \
 
 **Answer:** D
 
-> ⚠️ The question prints the bound as y ≤ x² + 3, but the solution and figure use y ≤ x² + 3x (the answer 59/6 only works for x² + 3x). Printed as in the source.
+> ⚠️ The question printed y ≤ x^2 + 3, a misprint for y ≤ x^2 + 3x (the solution and figure use it, and x^2 + 3 would give 34/3, no option); restored. The curve meets y = 4 at x = 1, so the area is 1/3 + 3/2 + 2 × 4 = 59/6, option 4.
 
 **Solution:**
 
@@ -777,9 +777,9 @@ $= \dfrac{2 + 9 + 48}{6} = \dfrac{59}{6}$
 
 ---
 
-## Q26 · Inverse Trigonometric Functions · NEEDS_REVIEW · PDF page 32
+## Q26 · Inverse Trigonometric Functions · OK · PDF page 32
 
-If $\alpha = \cos^{-1}\left(\dfrac{3}{5}\right)$, $\beta = \tan^{-1}$, where $0 \lt \alpha, \beta \lt \dfrac{\pi}{2}$, then $\alpha - \beta$ is equal to –
+If $\alpha = \cos^{-1}\left(\dfrac{3}{5}\right)$, $\beta = \tan^{-1}\left(\dfrac{1}{3}\right)$, where $0 \lt \alpha, \beta \lt \dfrac{\pi}{2}$, then $\alpha - \beta$ is equal to –
 
 - **(A)** $\tan^{-1}\left(\frac{9}{5\sqrt{10}}\right)$
 - **(B)** $\sin^{-1}\left(\frac{9}{5\sqrt{10}}\right)$ ✅
@@ -788,7 +788,7 @@ If $\alpha = \cos^{-1}\left(\dfrac{3}{5}\right)$, $\beta = \tan^{-1}$, where $0 
 
 **Answer:** B
 
-> ⚠️ The argument of β = tan⁻¹ is missing in the printed question; the solution takes β = tan⁻¹(1/3). Printed as in the source.
+> ⚠️ The argument of β = tan^-1 was missing in the source; restored as 1/3, the value the solution uses. Then α - β = tan^-1(4/3) - tan^-1(1/3) = tan^-1(9/13) = sin^-1(9/√250) = sin^-1(9/(5√10)), option 2.
 
 **Solution:**
 

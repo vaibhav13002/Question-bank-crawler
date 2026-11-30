@@ -382,7 +382,7 @@ q(25, "Complex Numbers and Quadratic Equations",
     r"\(\Rightarrow n = 40\) and \(\text{Re}(z) = -10\)"))
 
 q(26, "Limits and Derivatives",
-  p(r"Let \(f(x) = 5 - |x - 2|\) and \(g(x) = |x + 1|\), \(x \in R\). If \(f(x)\) attains minimum value at \(\beta\), then \(\displaystyle\lim_{x \to -\alpha\beta} \frac{(x - 1)(x^2 - 5x + 6)}{x^2 - 6x + 8}\) is equal to :"),
+  p(r"Let \(f(x) = 5 - |x - 2|\) and \(g(x) = |x + 1|\), \(x \in R\). If \(f(x)\) attains maximum value at \(\alpha\) and \(g(x)\) attains minimum value at \(\beta\), then \(\displaystyle\lim_{x \to -\alpha\beta} \frac{(x - 1)(x^2 - 5x + 6)}{x^2 - 6x + 8}\) is equal to :"),
   opts(r"\(\frac{1}{2}\)", r"\(-\frac{1}{2}\)", r"\(\frac{3}{2}\)", r"\(-\frac{3}{2}\)"),
   ["A"],
   p(r"\(f(x) = 5 - |x - 2|\)",
@@ -392,8 +392,8 @@ q(26, "Limits and Derivatives",
     r"\(\displaystyle\lim_{x \to -\alpha\beta} \dfrac{(x - 1)(x^2 - 5x + 6)}{x^2 - 6x + 8}\)",
     r"\(= \displaystyle\lim_{x \to 2} \dfrac{(x - 1)(x - 2)(x - 3)}{(x - 2)(x - 4)}\)",
     r"\(= \dfrac{(2 - 1)(2 - 3)}{(2 - 4)} = \dfrac{1}{2}\)"),
-  status="NEEDS_REVIEW",
-  note="The question as printed says f(x) attains a minimum at beta and never defines alpha. f(x) = 5 - |x - 2| has no minimum; the solution (and the key, option 1) take alpha = 2 as the point where f attains its maximum and beta = -1 as the point where g attains its minimum, so the limit is as x tends to 2. The question statement appears to be misprinted (it should refer to f's maximum at alpha and g's minimum at beta).")
+  key="Verified on review (Career Point key: option 1)",
+  note="Restored the misprinted question: the source reads 'If f(x) attains minimum value at beta' and never defines alpha; it now reads 'If f(x) attains maximum value at alpha and g(x) attains minimum value at beta', as the solution uses. Then alpha = 2, beta = -1, and the limit as x tends to 2 is (1)(-1)/(-2) = 1/2.")
 
 at(38)
 

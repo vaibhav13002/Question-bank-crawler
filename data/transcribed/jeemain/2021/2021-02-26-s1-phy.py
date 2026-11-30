@@ -26,11 +26,12 @@ q(2, "Electrostatic Potential and Capacitance",
   p(r"Consider the combination of 2 capacitors \(C_1\) and \(C_2\) with \(C_2 \gt C_1\), when connected in parallel, the equivalent capacitance is \(\frac{15}{4}\) times the equivalent capacitance of the same connected in series.",
     r"Calculate the ratio of capacitors, \(\frac{C_2}{C_1}\)"),
   opts(r"\(\frac{29}{15}\)", r"\(\frac{15}{11}\)", r"\(\frac{15}{4}\)", r"\(\frac{111}{80}\)"),
-  ["D"],
-  None,
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="NTA's answer is (4), but Resonance's own answer is Bonus. The question has no solution: with \\(r = C_2/C_1\\) the condition \\((1+r)^2/r = 15/4\\) gives \\(4r^2 - 7r + 4 = 0\\), which has no real root. No solution is printed.")
+  ["A", "B", "C", "D"],
+  p(r"Let \(r = \frac{C_2}{C_1}\). \(C_p = C_1 + C_2\), \(C_s = \frac{C_1C_2}{C_1 + C_2}\), so \(\frac{C_p}{C_s} = \frac{(1 + r)^2}{r} = \frac{15}{4}\)",
+    r"\(\Rightarrow 4r^2 - 7r + 4 = 0\), whose discriminant \(49 - 64 \lt 0\): no real ratio is possible (in fact \(\frac{C_p}{C_s} \ge 4\) always). None of the options satisfies the condition."),
+  status="BONUS",
+  key="Bonus on review (NTA key: option 4, Resonance: Bonus)",
+  note="With r = C2/C1 the condition (1+r)^2/r = 15/4 gives 4r^2 - 7r + 4 = 0, which has no real root (Cp/Cs is always at least 4), and none of the options fits; NTA's option 4 gives about 4.11. All options are accepted.")
 
 q(3, "Gravitation",
   p("A planet revolving in elliptical orbit has :",
@@ -236,14 +237,13 @@ at(14)
 
 q(21, "Kinetic Theory",
   p(r"A container is divided into two chambers by a partition. The volume of first chamber is 4.5 litre and second chamber is 5.5 litre. The first chamber contain 3.0 moles of gas at pressure 2.0 atm and second chamber contain 4.0 moles of gas at pressure 3.0 atm. After the partition is removed and the mixture attains equilibrium, then, the common equilibrium pressure existing in the mixture is \(x \times 10^{-1}\) atm. Value of x is :"),
-  [], {"value": 25, "tolerance": 0},
+  [], {"value": 25.5, "tolerance": 0.5},
   p("By energy conservation",
     r"\(\frac{f}{2}n_1RT_1 + \frac{f}{2}n_2RT_2 = \frac{f}{2}(n_1 + n_2)RT\)",
     r"\(\frac{f}{2}P_1V_1 + \frac{f}{2}P_2V_2 = \frac{f}{2}P(V_1 + V_2)\) &nbsp;&nbsp; \((PV = nRT)\)",
     r"\(P = \frac{P_1V_1 + P_2V_2}{V_1 + V_2} = \frac{2\times4.5 + 3\times5.5}{10} = 25.5\times10^{-1}\) atm"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 25.5)",
-  note=NUMNOTE.format(n=1, m=21) + " NTA's answer is 25, but Resonance's own answer, and its working, give 25.5.")
+  key="Verified on review (NTA key: 25, Resonance: 25.5)",
+  note=NUMNOTE.format(n=1, m=21) + " NTA gives 25, Resonance 25.5. The total internal energy is conserved, so P = (P1V1 + P2V2)/(V1 + V2) = 25.5/10 = 2.55 atm exactly, i.e. x = 25.5; the answer is stored as 25.5 with tolerance 0.5 so that the integer entries 25 and 26 are also accepted.")
 
 q(22, "Alternating Current",
   p("In a series LCR resonant circuit, the quality factor is measured as 100. If the inductance is increased by two fold and resistance is decreased by two fold, then the quality factor after this change will be ____"),
@@ -304,7 +304,7 @@ at(17)
 q(27, "Laws of Motion",
   p(r"As shown in the figure, a block of mass \(\sqrt{3}\) kg is kept on a horizontal rough surface of coefficient of friction \(\frac{1}{3\sqrt{3}}\). The critical force to be applied on the vertical surface as shown at an angle 60&deg; with horizontal such that it does not move, will be 3x. The value of x will be (g = 10 m/s<sup>2</sup> ; \(\sin 60^\circ = \frac{\sqrt{3}}{2}\) ; \(\cos 60^\circ = \frac{1}{2}\))",
     img(27, 17, (315, 560, 735, 745), "a block of mass root 3 kg on a horizontal rough surface with coefficient of friction 1 over 3 root 3, pushed against a vertical wall on its left side by a force applied at 60 degrees to the horizontal, directed down and to the left")),
-  [], {"value": 10, "tolerance": 0},
+  [], {"value": 3.33, "tolerance": 0.01},
   p(r"\(N = \frac{\sqrt{3}F}{2} + mg\)",
     "for no slipping",
     img(27, 17, (525, 855, 880, 1110), "free-body diagram of the block: normal reaction N upward, the vertical component root 3 F over 2 of the applied force and the weight mg downward, the horizontal component F/2 acting on the block, and friction f on the other side"),
@@ -314,15 +314,15 @@ q(27, "Laws of Motion",
     r"\(\frac{F}{2} \le \frac{F}{6} + \frac{g}{3}\) ; &nbsp; \(\frac{F}{2} - \frac{F}{6} \le \frac{g}{3}\)",
     r"\(\frac{F}{3} \le \frac{g}{3}\)",
     r"\(F \le 10\)",
-    r"so, \(x = \frac{10}{3}\)"),
-  status="NEEDS_REVIEW",
-  note=NUMNOTE.format(n=7, m=27) + " The printed answer is 10, but the question says the critical force is 3x and the working ends 'so, x = 10/3' (F = 10 is the critical force, not x).")
+    r"Critical force \(F = 10\) N \(= 3x\), so, \(x = \frac{10}{3} \approx 3.33\)"),
+  key="Verified on review (printed key: 10, which is the critical force F, not x)",
+  note=NUMNOTE.format(n=7, m=27) + " The printed answer 10 is the critical force F; the question sets F = 3x, so x = 10/3 = 3.33 (stored with tolerance 0.01), as the printed working itself concludes.")
 
 at(18)
 
 q(28, "Waves",
   p(r"The mass per unit length of a uniform wire is 0.135 g/cm, a transverse wave of the form \(y = -0.21\sin(x + 30t)\) is produced in it, where x is in meter and t is in second. Then, the expected value of tension in the wire is \(x \times 10^{-2}\) N. Value of x is .......(Round&ndash;off to the nearest integer)"),
-  [], {"value": 12, "tolerance": 0},
+  [], {"value": 1215, "tolerance": 0},
   p(r"\(\mu = 0.135\) g/cm",
     r"\(\mu = \frac{0.135\times10^{-3}}{10^{-2}}\) kg/m",
     r"\(\mu = 135\times10^{-4}\) kg/m",
@@ -330,9 +330,8 @@ q(28, "Waves",
     r"\(\nu = \sqrt{\frac{T}{\mu}} \Rightarrow T = \mu\nu^2\)",
     r"\(= 135\times10^{-4}\times900\)",
     r"\(T = 1215\times10^{-2}\) N"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 1215)",
-  note=NUMNOTE.format(n=8, m=28) + " NTA's answer is 12, but Resonance's own answer, and its working, give 1215.")
+  key="Verified on review (NTA key: 12, Resonance: 1215)",
+  note=NUMNOTE.format(n=8, m=28) + " NTA gives 12, Resonance 1215. With mu = 0.0135 kg/m and v = omega/k = 30 m/s, T = mu v^2 = 12.15 N = 1215 x 10^-2 N, so x = 1215 (NTA's 12 is the tension in newtons, not x).")
 
 q(29, "Electromagnetic Waves",
   p(r"The maximum and minimum amplitude of an amplitude modulated wave is 16 V and 8V respectively. The modulation index for this amplitude modulated wave is \(x \times 10^{-2}\). The value of x is ......"),

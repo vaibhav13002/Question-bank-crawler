@@ -57,9 +57,9 @@ q(5, "Nuclei",
   p(r"Initial activity = \(A_0 = \lambda N_0\)",
     r"\(= \frac{\ln 2}{T_{1/2}} \times \frac{1.5 \times 10^{-3}}{198} \times 6.023 \times 10^{23}\)",
     r"\(= \frac{\ln 2}{2.7 \times 3600 \times 24} \times \frac{1.5 \times 10^{-3}}{198} \times \frac{6.023 \times 10^{23}}{3.7 \times 10^{10}}\) Ci",
-    r"= 366 Ci"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is (2) 357 Ci, but the working gives 366 Ci, which is not one of the options (357 Ci is the nearest).")
+    r"\(\approx 365\) Ci \(\approx 357\) Ci (nearest option)"),
+  key="Verified on review (printed key: option 2)",
+  note="The exact value is about 365 Ci (366 Ci with N_A = 6.023 x 10^23), which is not printed; 357 Ci, the printed key, is within about 2% and is the only option near it (the next nearest are 252 and 535 Ci), so option 2 is kept. The last line of the working was changed from \"= 366 Ci\" to show this.")
 
 q(6, "Dual Nature of Radiation and Matter",
   p(r"The de-Broglie wavelength associated with an electron and a proton were calculated by accelerating them through same potential of 100 V. What should nearly be the ratio of their wavelengths? (\(m_p\) = 1.00727u \(m_e\)= 0.00055u)"),
@@ -120,17 +120,17 @@ at(7)
 q(11, "Mechanical Properties of Fluids",
   p("What will be the nature of flow of water from a circular tap, when its flow rate increased from 0.18 L/min to 0.48 L/min? The radius of the tap and viscosity of water are 0.5 cm and \\(10^{-3}\\) Pa s, respectively. (Density of water : \\(10^3\\) kg/m<sup>3</sup>)"),
   opts("Remains steady flow", "Unsteady to steady flow", "Steady flow to unsteady flow", "Remains turbulent flow"),
-  ["C"],
-  p(r"\(V = \frac{Q}{\pi r^2} = \frac{0.18 \times 10^{-3}}{\pi (5 \times 10^{-2})^2} = 22.91 \times 10^{-3}\) m/s",
-    r"\(R_e = \frac{\rho V D}{\eta} = \frac{10^3 (22.9 \times 10^{-3}) \times (10 \times 10^{-2})}{10^{-3}}\)",
-    r"\(R_e = 2290\) Laminar",
-    r"when \(Q_2 = 0.48 \times 10^{-3}\) m<sup>3</sup>/s",
-    r"\(V_2 = \frac{0.48 \times 10^{-3}}{\pi (25 \times 10^{-4})} = 61.11 \times 10^{-3}\) m/s",
-    r"\(Re_2 = \frac{\rho V_2 D}{\eta} = \frac{10^3 \times (61.11 \times 10^{-3}) \times (10 \times 10^{-2})}{10^{-3}} = 6111\)",
-    r"\(Re_2 > 4000\)",
-    "so flow is turbulent"),
-  status="NEEDS_REVIEW",
-  note="The answer line is blank in the PDF. The working shows laminar flow (Re = 2290) becoming turbulent (Re = 6111), which best fits option (3), so (3) is entered here; the source does not say which option it intended.")
+  ["A"],
+  p(r"\(Q_1 = 0.18\) L/min \(= \frac{0.18 \times 10^{-3}}{60} = 3 \times 10^{-6}\) m<sup>3</sup>/s, \(r = 0.5 \times 10^{-2}\) m, \(D = 10^{-2}\) m",
+    r"\(V_1 = \frac{Q_1}{\pi r^2} = \frac{3 \times 10^{-6}}{\pi (0.5 \times 10^{-2})^2} = 3.82 \times 10^{-2}\) m/s",
+    r"\(R_{e1} = \frac{\rho V_1 D}{\eta} = \frac{10^3 \times 3.82 \times 10^{-2} \times 10^{-2}}{10^{-3}} \approx 382\) Laminar",
+    r"when \(Q_2 = 0.48\) L/min \(= 8 \times 10^{-6}\) m<sup>3</sup>/s",
+    r"\(V_2 = \frac{8 \times 10^{-6}}{\pi (25 \times 10^{-6})} = 10.19 \times 10^{-2}\) m/s",
+    r"\(R_{e2} = \frac{10^3 \times 10.19 \times 10^{-2} \times 10^{-2}}{10^{-3}} \approx 1019\)",
+    r"\(R_{e2} \lt 2000\)",
+    "so the flow remains steady (laminar)."),
+  key="Verified on review (no printed key)",
+  note="The source leaves the answer blank and its working took the flow rate per second and the radius as 5 cm, getting Re = 2290 and 6111. With 0.18 and 0.48 L/min and r = 0.5 cm, Re = 382 and 1019, both below 2000, so the flow remains steady (option 1); the working was corrected accordingly.")
 
 at(8)
 
@@ -177,7 +177,7 @@ q(15, "Motion in a Plane",
     r"angle with y-axis \(\cos^{-1}\frac{6}{11} = \tan^{-1}\frac{\sqrt{85}}{6}\)",
     "None of the option is matching."),
   status="NEEDS_REVIEW",
-  note="The answer line is blank in the PDF and the working says none of the options matches.")
+  note="Check NTA's final answer key for 16 Mar 2021 Shift 2 Physics. The velocity at t = 2 s is 2i + 6j + 9k (|v| = 11), whose direction matches no option, so as printed the question is a bonus. Only the acceleration a = ti + 3j = 2i + 3j at t = 2 s fits an option: tan^-1(2/3) from the y-axis, option 1. If NTA keyed option 1, use A; if NTA dropped it, mark it BONUS.")
 
 at(10)
 
@@ -354,14 +354,14 @@ at(17)
 q(29, "Thermodynamics",
   p(r"For an ideal heat engine, the temperature of the source is 127&deg;C. In order to have 60% efficiency the temperature of the sink should be______&deg;C. (Round off to the Nearest Integer)"),
   [],
-  {"value": 113, "tolerance": 0},
+  {"value": -113, "tolerance": 0},
   p(r"\(\eta = \left(1 - \frac{T_L}{T_H}\right) = 0.6\)",
     r"\(\frac{T_L}{T_H} = 0.4\)",
     r"\(T_L = 0.4 \times 400\)",
     r"= 160 K",
     r"= &minus;113&deg; C"),
-  status="NEEDS_REVIEW",
-  note=NUM_NOTE.format(n=9) + " The printed answer is 113, but the working gives the sink temperature as &minus;113 &deg;C, so the correct answer is probably &minus;113.")
+  key="Verified on review (printed key: 113)",
+  note=NUM_NOTE.format(n=9) + " The printed answer 113 drops the minus sign: T_L = 0.4 x 400 K = 160 K = -113 &deg;C, as the printed working shows, so the answer is -113.")
 
 at(18)
 

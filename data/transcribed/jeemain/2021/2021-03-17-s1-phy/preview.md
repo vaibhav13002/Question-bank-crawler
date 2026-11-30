@@ -1,6 +1,6 @@
 # 17 Mar 2021 Shift 1 · Physics
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-17-s1/resonance_Physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-03-17-s1/resonance_Physics.pdf`
 
 
 ---
@@ -55,18 +55,18 @@ $mg + F = N$ ; $F = N - mg$ ; $F = \frac{mv^2}{\mu_s R} - mg$
 
 ---
 
-## Q3 · Current Electricity · NEEDS_REVIEW · PDF page 3
+## Q3 · Current Electricity · OK · PDF page 3
 
 A current of 10 A exist in a wire of crossectional area of 5 mm<sup>2</sup> with a drift velocity of $2 \times 10^{-3}$ ms<sup>&minus;1</sup>. The number of free electrons in each cubic meter of the wire is
 
-- **(A)** $625 \times 10^{25}$
-- **(B)** $2 \times 10^{25}$ ✅
+- **(A)** $625 \times 10^{25}$ ✅
+- **(B)** $2 \times 10^{25}$
 - **(C)** $2 \times 10^{6}$
 - **(D)** $\times 10^{23}$
 
-**Answer:** B
+**Answer:** A
 
-> ⚠️ Resonance's answer is option (2), but its own working gives n = 625 x 10^25, which is option (1). Option (4) is printed without a coefficient ("x 10^23").
+> ⚠️ Resonance's key is option 2, but n = I/(eAv\_d) = 10/(1.6 x 10^-19 x 5 x 10^-6 x 2 x 10^-3) = 6.25 x 10^27 = 625 x 10^25, option 1, as its own working shows. Option 4 is printed without a coefficient in the source.
 
 **Solution:**
 
@@ -169,7 +169,7 @@ Energy is given by $E_n = -13.6\,\frac{z^2}{n^2}$ eV
 
 ---
 
-## Q8 · Kinetic Theory · NEEDS_REVIEW · PDF page 5
+## Q8 · Kinetic Theory · OK · PDF page 5
 
 A polyatomic ideal gas has 24 vibrational modes. What is the value of $\gamma$ ?
 
@@ -180,17 +180,19 @@ A polyatomic ideal gas has 24 vibrational modes. What is the value of $\gamma$ ?
 
 **Answer:** B
 
-> ⚠️ Resonance's answer is option (2) 1.03, but its own working gives 1.067, which matches none of the options exactly.
+> ⚠️ The printed working counted each vibrational mode once (f = 30, gamma = 1.067, no option). Each vibrational mode contributes 2 to f, so f = 3 + 3 + 48 = 54 and gamma = 1 + 2/54 = 1.037, option 2; the working was corrected.
 
 **Solution:**
 
 $\gamma = 1 + \frac{2}{f}$
 
-f = 3(rotational) + 3(translational) + 24(vibrational)
+Each vibrational mode contributes 2 degrees of freedom (kinetic and potential energy).
 
-f = 30
+f = 3(rotational) + 3(translational) + $2 \times 24$(vibrational)
 
-$\gamma = 1 + \frac{2}{30} \Rightarrow \frac{16}{15} \Rightarrow 1.067$
+f = 54
+
+$\gamma = 1 + \frac{2}{54} = \frac{28}{27} \approx 1.037 \approx 1.03$
 
 
 ---

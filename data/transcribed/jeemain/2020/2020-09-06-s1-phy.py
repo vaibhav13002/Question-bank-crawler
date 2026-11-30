@@ -76,7 +76,7 @@ q(6, "Alternating Current",
 q(7, "Ray Optics and Optical Instruments",
   p("A point like object is placed at distance of 1 m in front of a convex lens of focal length 0.5 m. A plane mirror is placed at a distance of 2 m behind the lens. The position and nature of the image formed by the system is :"),
   opts("2.6 m from the mirror, real", "1 m from the mirror, virtual", "1 m from the mirror, real", "2.6 m from the mirror, virtual"),
-  ["D"],
+  ["A"],
   p(img(7, 6, (185, 1150, 600, 1395), "an object O 1 m in front of a convex lens, a plane mirror 2 m behind the lens, with the first image I1 formed between them and the virtual image I2 behind the mirror; distances of 1 m are marked"),
     r"For \(I_1\) applying lens formula",
     r"\(\frac{1}{v_1} - \frac{1}{-1} = \frac{1}{0.5}\)",
@@ -89,8 +89,8 @@ q(7, "Ray Optics and Optical Instruments",
     r"\(D = \frac{3}{5} + 3\)",
     r"\(D = 2.6\)",
     "The image will be real (but it is given virtual in answer)"),
-  status="NEEDS_REVIEW",
-  note="The solution itself says the final image is real, but the printed answer is option (4), '2.6 m from the mirror, virtual'. The distance (2.6 m) is agreed; the nature (real or virtual) is in doubt.")
+  key="Verified on review (printed key: option 4)",
+  note="The lens images the object 1 m behind it, the mirror puts I2 1 m behind the mirror (3 m from the lens), and the returning rays converge through the lens to v = 0.6 m on the object side: 2.6 m from the mirror, formed by converging rays, so real, option (1). The printed key (4) says virtual; the printed solution itself says real.")
 
 at(7)
 
@@ -152,7 +152,7 @@ q(12, "Semiconductor Electronics: Materials, Devices and Simple Circuits",
     r"A = 1, B = 1 : Y = 1",
     img(12, 10, (200, 325, 570, 485), "output waveform against time: a pulse from 0 to 10 and another pulse from 15 to 20")),
   status="NEEDS_REVIEW",
-  note="The output graph drawn in the solution (a pulse from 0 to 10 and another from 15 to 20) does not match option (4) as drawn, which is the printed answer. The input waveforms are small and hard to read, so the answer could not be checked.")
+  note="Checked on review: the gate is a NAND fed by NOT A and NOT B, so Y = A + B (OR), as the solution's truth table says. From the inputs (B high 0 to about 7.5, 10 to 15 and from about 19; A high about 5 to 7.5, 12.5 to 15, 17.5 to 19.5) Y should be high from 0 to 7.5, low 7.5 to 10, high 10 to 15, low 15 to 17.5 and high after. Only option (2) starts high with two dips, but its time marks do not line up; option (4), the printed key, is the complement (A NOR B) and fits only if the output bubble is ignored. The solution's own graph matches neither. Human: check the final NTA key for 6 Sep 2020 Shift 1 Q12; likely answer (2) or bonus.")
 
 at(10)
 

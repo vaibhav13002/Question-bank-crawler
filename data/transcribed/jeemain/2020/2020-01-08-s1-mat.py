@@ -330,7 +330,7 @@ q(16, "Inverse Trigonometric Functions",
     r"\(y = \begin{cases} -\tan^{-1}x + c_1, & x > 1 \\ -\tan^{-1}x + c_2, & x \lt -1 \end{cases}\)",
     r"therefore no option is correct"),
   status="NEEDS_REVIEW",
-  note="The printed answer is option (2), but the source's own closing note says a different constant of integration is needed on each of the two intervals, so that no option is correct. Answer kept as printed; the question may deserve BONUS.")
+  note="Check NTA's final answer key and decide between option (2) and BONUS. The question is flawed: f(x) = 2x/(1 + x²) and dy/dx = −1/(1 + x²) on each of x > 1 and x < −1, but y(√3) fixes the constant only on x > 1, so y(−√3) is not determined (the source's own closing note says no option is correct). Taking one constant for both intervals gives y = −tan⁻¹x + π/2 and 5π/6 (option (2), entered); writing y = ½ sin⁻¹ f(x) + C with one C gives −π/6 (option (3)). If NTA kept (2), leave B; if it dropped the question, mark BONUS.")
 
 at(32)
 
@@ -370,13 +370,13 @@ q(18, "Sequences and Series",
 q(19, "Limits and Derivatives",
   p(r"\(\displaystyle\lim_{x \to 0}\left(\frac{3x^2 + 2}{7x^2 + 2}\right)^{1/x^2}\) is equal to -"),
   opts(r"\(\frac{1}{e^2}\)", r"\(e\)", r"\(e^2\)", r"\(\frac{1}{e}\)"),
-  ["D"],
+  ["A"],
   p(r"\(\displaystyle\lim_{x \to 0}\left(\frac{3x^2 + 2}{7x^2 + 2}\right)^{1/x^2}\)",
     r"\(\displaystyle\lim_{x \to 0}\frac{3x^2 + 2}{7x^2 + 2} = 1 \Rightarrow\) this is \(1^\infty\) indeterminate form",
     r"\(\Rightarrow \displaystyle\lim_{x \to 0}\left(\frac{3x^2 + 2}{7x^2 + 2}\right)^{1/x^2} = e^{\displaystyle\lim_{x \to 0}\frac{1}{x^2}\left(\frac{3x^2 + 2}{7x^2 + 2} - 1\right)}\)",
     r"\(= e^{\displaystyle\lim_{x \to 0}\frac{1}{x^2}\left(\frac{-4x^2}{7x^2 + 2}\right)} = e^{-4/2} = e^{-2}\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is option (4), \\(\\frac{1}{e}\\), but the source's own working gives \\(e^{-2}\\), which is option (1) \\(\\frac{1}{e^2}\\) (and the limit is indeed \\(e^{-2}\\)). Printed answer and working kept as they are.")
+  key='Verified on review (Career Point: option (4))',
+  note='Career Point prints answer (4), 1/e, but its own working gives e^(−2): the limit is e^lim[(1/x²)(−4x²/(7x² + 2))] = e^(−4/2) = 1/e², option (1).')
 
 at(34)
 

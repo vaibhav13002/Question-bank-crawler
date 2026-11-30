@@ -11,7 +11,7 @@
   "jeemain-2021-03-18-s2-phy-q27": "The PDF restarts the numerical-value section at 1; it is numbered 21-30 here (printed number 7). The working's second line and its \"3dr/4\" look mistyped; the answer 34 is correct.",
   "jeemain-2021-03-18-s2-phy-q28": "The PDF restarts the numerical-value section at 1; it is numbered 21-30 here (printed number 8).",
   "jeemain-2021-03-18-s2-phy-q29": "The PDF restarts the numerical-value section at 1; it is numbered 21-30 here (printed number 9).",
-  "jeemain-2021-03-18-s2-phy-q30": "The PDF restarts the numerical-value section at 1; it is numbered 21-30 here (printed number 10). The working writes \\(100 \\times x^2\\) for \\(\\frac{1}{2}kx^2\\), which does not match k = 10 N/m (that gives \\(x = \\sqrt{40} \\approx 6.3\\) m compression); the printed answer 6 follows only from the printed working."
+  "jeemain-2021-03-18-s2-phy-q30": "The PDF restarts the numerical-value section at 1; it is numbered 21-30 here (printed number 10). Resonance's working used 100 x^2 instead of 10 x^2 (k = 10 N/m), getting a 2 m compression and a 6 m length. Correctly, 10 x^2 = 400 gives a compression of 6.32 m, so the compressed spring is 8 - 6.32 = 1.68 m long, i.e. 2; the working was corrected."
  },
  "pages": {
   "jeemain-2021-03-18-s2-phy-q1": 2,

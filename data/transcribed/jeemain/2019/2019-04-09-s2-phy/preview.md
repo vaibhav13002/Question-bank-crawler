@@ -566,7 +566,7 @@ The area of a square is $5.29\ \text{cm}^2$. The area of 7 such squares taking i
 
 **Answer:** D
 
-> ⚠️ Career Point's own answer is (1) 37.03 cm^2; it quotes NTA's answer as (4).
+> ⚠️ Option 4 (37.030 cm^2, NTA as quoted) is wrong under any rule: it has more digits than the data. Decide between option 2 (37.0 cm^2: 5.29 has 3 significant figures and 7 is an exact count, so the product keeps 3 significant figures; the usual textbook answer) and option 1 (37.03 cm^2: adding seven 5.29s keeps two decimal places, Career Point's view). Best answer: option 2; check NTA's final key.
 
 **Solution:**
 
