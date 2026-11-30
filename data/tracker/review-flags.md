@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-282 flagged: 261 NEEDS_REVIEW, 0 DROPPED, 21 BONUS
+286 flagged: 264 NEEDS_REVIEW, 0 DROPPED, 22 BONUS
 
-## NEEDS_REVIEW (261)
+## NEEDS_REVIEW (264)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -273,8 +273,11 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 27 Aug 2021 Shift 1 | Chemistry | [19](../transcribed/jeemain/2021/2021-08-27-s1-che/preview.md) | 8 | Amines | Options (1) and (2) are printed identically in the source (both CH3-CH(CH3)-CH2-CH2OH), so the key (1) cannot be told apart from option (2); one of them is probably a misprint. |
 | 27 Aug 2021 Shift 1 | Chemistry | [26](../transcribed/jeemain/2021/2021-08-27-s1-che/preview.md) | 10 | Structure of Atom | The key is 4 but the solution ends by counting 14 f electrons in 4f and 4 in 5f, a total of 18. The key was kept; the question and solution disagree on whether inner 4f electrons are counted. |
 | 27 Aug 2021 Shift 1 | Chemistry | [28](../transcribed/jeemain/2021/2021-08-27-s1-che/preview.md) | 11 | Redox Reactions | The question gives Mn = 53 but the solution uses a molar mass of 158 for KMnO4, which needs Mn = 55 (39 + 55 + 64). With Mn = 53 the answer would be 312. The key (316) was kept. |
+| 31 Aug 2021 Shift 1 | Physics | [28](../transcribed/jeemain/2021/2021-08-31-s1-phy/preview.md) | 15 | Electrostatic Potential and Capacitance | The PDF numbers the numerical-value questions 1 to 10 again after the single-choice questions 1 to 20; they are numbered 21 to 30 here. The printed answer is 10, but the printed working gives 100 µC. |
+| 31 Aug 2021 Shift 1 | Chemistry | [18](../transcribed/jeemain/2021/2021-08-31-s1-che/preview.md) | 7 | Alcohols, Phenols and Ethers | The structure printed in the question shows an O (not OH) on a carbon that also carries CH3, CH2CH3 and CH3, which does not match the starting alcohol used in the solution (3,3-dimethylbutan-2-ol, drawn with CH3, H and OH). The question figure is kept as printed; the key (option 3) follows the solution. |
+| 31 Aug 2021 Shift 1 | Chemistry | [25](../transcribed/jeemain/2021/2021-08-31-s1-che/preview.md) | 10 | Amines | Printed as Section B question 5. The printed answer is 5, but the solution names only four reagents (Sn-HCl, Fe-HCl, H2/Pd, H2/Raney Ni); Zn-HCl (IV) would make five, which is what the key counts. |
 
-## BONUS (21)
+## BONUS (22)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -301,3 +304,4 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 29 Jun 2022 Shift 2 | Maths | [11](../transcribed/jeemain/2022/2022-06-29-s2-mat/preview.md) | 6 | Conic Sections | Both NTA and Resonance give Bonus. No solution is printed. (The circle has radius 1, so \(BC = 2\) and \(AC = \sqrt{2}\), giving area 1, which is not among the options.) |
 | 17 Mar 2021 Shift 2 | Physics | [17](../transcribed/jeemain/2021/2021-03-17-s2-phy/preview.md) | 9 | Oscillations | The PDF gives the answer as "Bonus": the working gives b = 1.16 × 10⁻² kg s⁻¹, which is not among the options. |
 | 26 Aug 2021 Shift 1 | Maths | [6](../transcribed/jeemain/2021/2021-08-26-s1-mat/preview.md) | 4 | Sequences and Series | The PDF gives the answer as "Bonus": the working gives S = 1 - 2^101 / (2^(2^101) - 1), which is not among the options. |
+| 27 Aug 2021 Shift 2 | Maths | [22](../transcribed/jeemain/2021/2021-08-27-s2-mat/preview.md) | 12 | Conic Sections | The source prints the answer as BONUS (the conditions cannot hold together, as its working shows). The numeric answer 0 is a placeholder only. |
