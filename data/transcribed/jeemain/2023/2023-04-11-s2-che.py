@@ -259,11 +259,10 @@ q(85, "Surface Chemistry",
 q(86, "Biomolecules",
   p("Number of compounds from the following which will not produce orange red precipitate with Benedict solution is ____________",
     "Glucose, maltose, sucrose, ribose, 2-deoxyribose, amylose, lactose"),
-  [], {"value": 3, "tolerance": 0},
+  [], {"value": 2, "tolerance": 0},
   p("Sucrose and amylose are non-reducing carbohydrates"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 2)",
-  note="NTA's answer is 3 and Resonance's own answer is 2; the working names only sucrose and amylose as non-reducing, which gives 2. NTA's answer is used.")
+  key="Verified on review (NTA key: 3, Resonance: 2)",
+  note="Glucose, maltose, ribose, 2-deoxyribose and lactose are reducing sugars (2-deoxyribose still has a free aldehyde group) and give the orange-red Cu2O precipitate; only sucrose and amylose do not, so the answer is 2.")
 
 q(87, "Structure of Atom",
   p("The number of correct statement from the following is ________.",
@@ -295,7 +294,7 @@ q(89, "Haloalkanes and Haloarenes",
     r"\(\mathrm{CH_3{-}CH(Cl){-}CH{=}CH_2 \xrightarrow{HCl} CH_3{-}CH(Cl){-}CH_2{-}\overset{\oplus}{C}H_2 \xrightarrow{Cl^-} CH_3{-}CH(Cl){-}CH_2{-}CH_2Cl}\) (R + S)"),
   status="NEEDS_REVIEW",
   key="NTA answer as quoted by Resonance (Resonance's own answer: 5)",
-  note="NTA's answer is 4 and Resonance's own answer is 5; the printed working shows RR, SS, RS from the secondary carbocation and R + S from the primary one, which counts to 5. NTA's answer is used.")
+  note="Check the final NTA key; the count depends on which carbocations are allowed. The Markovnikov secondary cation gives 2,3-dichlorobutane (RR, SS, meso = 3); a hydride shift to the Cl-stabilised cation adds 2,2-dichlorobutane, giving 4 (NTA). Resonance instead adds 1,3-dichlorobutane (R, S) from a primary cation, which is unlikely, giving 5. Best answer: 4.")
 
 q(90, "Equilibrium",
   p(r"4.5 moles each of hydrogen and iodine is heated in a sealed ten litre vessel. At equilibrium, 3 moles of HI were found. The equilibrium constant for \(\mathrm{H_2(g) + I_2(g) \rightleftharpoons 2HI(g)}\) is ____________."),

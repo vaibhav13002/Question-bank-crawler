@@ -1,6 +1,6 @@
 # 30 Jan 2023 Shift 1 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-30-s1/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-30-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -671,16 +671,16 @@ pH = −log(14 × 10<sup>−3</sup>) = 3 − log 14 = 3 − log(2 × 7) = 3 − 
 
 ---
 
-## Q57 · Some Basic Concepts of Chemistry · NEEDS_REVIEW · PDF page 11
+## Q57 · Some Basic Concepts of Chemistry · OK · PDF page 11
 
 Some amount of dichloromethane ($\mathrm{CH_2Cl_2}$) is added to 671.141 mL of chloroform ($\mathrm{CHCl_3}$) to prepare $2.6 \times 10^{-3}$ M solution of $\mathrm{CH_2Cl_2}$ (DCM). The concentration of DCM is \_\_\_\_\_\_ ppm (by mass).
 
 Given : atomic mass : C = 12, H = 1, Cl = 35.5 density of $\mathrm{CHCl_3}$ = 1.49 g cm<sup>–3</sup>
 
 
-**Answer:** 221 (± 0)
+**Answer:** 148 (± 0)
 
-> ⚠️ The source prints NTA's answer as 221 and Resonance's own answer as 148; its working gives 148 ppm. NTA's 221 is used here; check which is right.
+> ⚠️ NTA's 221 is wrong. DCM mass = 2.6 x 10^-3 x 0.671141 x 85 = 0.1483 g, chloroform mass = 671.141 x 1.49 = 1000 g, so DCM = 0.1483/1000 x 10^6 = 148 ppm by mass.
 
 **Solution:**
 

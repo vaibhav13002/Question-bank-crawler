@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeemain-2023-04-11-s1-che-q87": "The source prints NTA's answer 7 and Resonance's own answer 4 (its solution counts 4). NTA's answer 7 is kept; the key needs checking.",
-  "jeemain-2023-04-11-s1-che-q89": "The source prints NTA's answer 4 and Resonance's own answer 'Bonus', because the question does not say whether the 1:2 ratio is by mass or by mole. NTA's answer 4 is kept; the key needs checking."
+  "jeemain-2023-04-11-s1-che-q87": "Check the structure in the official paper and the final NTA key. With the structure as printed (Me on the ring-fusion carbon, OH on the next carbon), the secondary cation undergoes a methyl shift to the tertiary ring-fusion cation, whose neighbours carry 1 + 2 + 1 = 4 alpha-hydrogens, so 4 hyperconjugative structures (Resonance). No reasonable cation here gives NTA's 7. Best answer: 4; change the answer to 4 if the printed structure is confirmed.",
+  "jeemain-2023-04-11-s1-che-q89": "Resonance calls it Bonus because the 1:2 ratio is not said to be by mole or by mass. The natural reading is the mole ratio of the thermite reaction Fe2O3 + 2Al, which gives 860 kJ per 214 g = 4.02 kJ/g, so 4 (a working has been added). By mass it would be about 1.8."
  },
  "pages": {
   "jeemain-2023-04-11-s1-che-q61": 2,

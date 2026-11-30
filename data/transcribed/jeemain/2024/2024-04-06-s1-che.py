@@ -330,9 +330,12 @@ q(58, "Hydrocarbons",
   [],
   {"value": 8, "tolerance": 0},
   p(img(58, 19, (185, 1125, 460, 1410),
-        "Working. Cyclohexene with Br2 gives 1,2-dibromocyclohexane; with HC triple bond C-CH2-O negative Na positive this gives (A), 2-bromocyclohexyl propargyl ether (ring carrying Br and O-CH2-C triple bond CH). Separately 1,2-dibromocyclohexane with alc KOH (3 eq) gives (B), drawn as benzene")),
-  status="NEEDS_REVIEW",
-  note="The printed answer is 8, but the working does not support it: A has one C≡C (4 π electrons) and B is drawn as benzene (6 π electrons), which gives 10. Answer key kept as printed.")
+        "Working. Cyclohexene with Br2 gives 1,2-dibromocyclohexane; with HC triple bond C-CH2-O negative Na positive this gives (A), 2-bromocyclohexyl propargyl ether (ring carrying Br and O-CH2-C triple bond CH). Separately 1,2-dibromocyclohexane with alc KOH (3 eq) gives (B), drawn as benzene"),
+    "A (2-bromocyclohexyl propargyl ether) has one C≡C: 4 π electrons.",
+    "B is cyclohexa-1,3-diene (double dehydrobromination of 1,2-dibromocyclohexane), with two C=C: 4 π electrons.",
+    "Total = 4 + 4 = 8"),
+  key="Verified on review (printed key: 8)",
+  note="The answer 8 is right: A has one C≡C (4 π electrons) and B, from double dehydrobromination with alc. KOH, is cyclohexa-1,3-diene (4 π electrons), not benzene as the solution sketch suggests. Text lines added after the sketch to say so.")
 
 at(20)
 

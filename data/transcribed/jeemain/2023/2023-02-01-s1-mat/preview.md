@@ -1,6 +1,6 @@
 # 1 Feb 2023 Shift 1 · Maths
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-02-01-s1/resonance_Mathematics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-02-01-s1/resonance_Mathematics.pdf`
 
 
 ---
@@ -217,52 +217,34 @@ $= 1072$
 
 ---
 
-## Q67 · Inverse Trigonometric Functions · NEEDS_REVIEW · PDF page 5
+## Q67 · Inverse Trigonometric Functions · OK · PDF page 5
 
 Let S be the set of all solutions of the equation $\cos^{-1}(2x) - 2\cos^{-1}\left(\sqrt{1 - x^2}\right) = \pi$, $x \in \left[-\frac{1}{2}, \frac{1}{2}\right]$. Then $\sum_{x \in S} 2\sin^{-1}(x^2 - 1)$ is equal to
 
-- **(A)** 0
-- **(B)** $\frac{-2\pi}{3}$ ✅
+- **(A)** 0 ✅
+- **(B)** $\frac{-2\pi}{3}$
 - **(C)** $\pi - 2\sin^{-1}\left(\frac{\sqrt{3}}{4}\right)$
 - **(D)** $\pi - \sin^{-1}\left(\frac{\sqrt{3}}{4}\right)$
 
-**Answer:** B
+**Answer:** A
 
-> ⚠️ The printed working takes cosine of both sides, which can introduce extra roots, and does not check the root x = (1 - sqrt(3))/2. For that x (about -0.366), cos^-1(2x) - 2cos^-1(sqrt(1 - x^2)) is about 1.64, not pi, and the left side is at most 2pi/3 on the whole interval, so the equation seems to have no solution (the sum would then be 0, option 1). The answer entered is the printed key (2).
+> ⚠️ The printed working squares away the sign condition and keeps x = (1 - sqrt3)/2, which does not satisfy the equation (left side about 1.64). For x in [-1/2, 1/2] the left side is at most 2pi/3 < pi, so S is empty and the sum is 0, option 1. The working was corrected from the step where the extra root enters.
 
 **Solution:**
 
 Given, $\cos^{-1}(2x) - 2\cos^{-1}\left(\sqrt{1 - x^2}\right) = \pi$, $x \in \left[-\frac{1}{2}, \frac{1}{2}\right]$
 
-$\therefore -2\cos^{-1}\left(\sqrt{1 - x^2}\right) = \pi - \cos^{-1}(2x)$
+Since $\sqrt{1 - x^2} \ge 0$, $2\cos^{-1}\left(\sqrt{1 - x^2}\right) = \cos^{-1}\left(2(1 - x^2) - 1\right) = \cos^{-1}(1 - 2x^2)$
 
-by using $2\cos^{-1}x = \cos^{-1}(2x^2 - 1)$
+$\therefore \cos^{-1}(1 - 2x^2) = \cos^{-1}(2x) - \pi$
 
-$\Rightarrow -\cos^{-1}\left(2\left(\sqrt{1 - x^2}\right)^2 - 1\right) = \pi - \cos^{-1}(2x)$
+Here the left side is $\ge 0$ and the right side is $\le 0$, so both must be 0: $1 - 2x^2 = 1$ and $2x = -1$, i.e. $x = 0$ and $x = -\frac{1}{2}$ together, which is impossible.
 
-$\Rightarrow -\cos^{-1}(2 - 2x^2 - 1) = \pi - \cos^{-1}(2x)$
+(Equivalently, on $\left[-\frac{1}{2}, \frac{1}{2}\right]$ the left side of the given equation is at most $\pi - \frac{\pi}{3} = \frac{2\pi}{3} \lt \pi$.)
 
-$\Rightarrow \cos^{-1}(1 - 2x^2) = -\pi + \cos^{-1}(2x)$
+Squaring away this condition gives $2x^2 - 2x - 1 = 0$, $x = \frac{1 - \sqrt{3}}{2}$, but this root does not satisfy the given equation.
 
-$\Rightarrow 1 - 2x^2 = \cos(-\pi + \cos^{-1}(2x))$
-
-$\Rightarrow 1 - 2x^2 = -2x$
-
-$\Rightarrow 2x^2 - 2x - 1 = 0$
-
-$\Rightarrow x = \frac{-(-2) \pm \sqrt{4 + 4 \cdot 2}}{4}$
-
-$\Rightarrow x = \frac{1}{2} \pm \frac{\sqrt{3}}{2}$
-
-$\therefore x = \frac{1 + \sqrt{3}}{2}, \frac{1 - \sqrt{3}}{2}$
-
-So, $x = \frac{1 - \sqrt{3}}{2} \in \left[-\frac{1}{2}, \frac{1}{2}\right]$
-
-$\therefore S = \left\lbrace x : x = \frac{1 - \sqrt{3}}{2}\right\rbrace$
-
-$\therefore \sum_{x \in S} 2\sin^{-1}(x^2 - 1) = 2\sin^{-1}\left(\left(\frac{1}{2} - \frac{\sqrt{3}}{2}\right)^2 - 1\right) = 2\sin^{-1}\left\lbrace\frac{1}{4} + \frac{3}{4} - \frac{\sqrt{3}}{2} - 1\right\rbrace$
-
-$= 2\sin^{-1}\left\lbrace-\frac{\sqrt{3}}{2}\right\rbrace = 2 \times \left(-\frac{\pi}{3}\right) = \frac{-2\pi}{3}$
+$\therefore S = \phi$ and $\sum_{x \in S} 2\sin^{-1}(x^2 - 1) = 0$
 
 
 ---

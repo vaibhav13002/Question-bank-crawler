@@ -1,6 +1,6 @@
 # 30 Jan 2023 Shift 1 · Physics
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-30-s1/resonance_Physics.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-30-s1/resonance_Physics.pdf`
 
 
 ---
@@ -270,7 +270,7 @@ The figure represents the momentum time (p-t) curve for a particle moving along 
 
 **Answer:** A
 
-> ⚠️ The p-t graph with regions a, b and c is not printed in the source, and the condition after 'If' is garbled ('(t3 – t2)t1', a relation sign is missing), so the question cannot be answered from what is printed. Printed text kept.
+> ⚠️ Still open: the p-t graph with regions a, b and c is not printed in the source, and the condition after 'If' is garbled (probably (t3 - t2) < t1). Get the figure from NTA's official paper and check the printed key, option 1 (c and b): force is the slope of the p-t graph, so the maximum is the steepest region and the minimum the flattest.
 
 **Solution:**
 
@@ -627,14 +627,14 @@ $\Delta f = 30^2 \times \frac{1}{20}\left(\frac{1}{40^2} + \frac{1}{120^2}\right
 
 ---
 
-## Q22 · Experimental Skills · NEEDS_REVIEW · PDF page 9
+## Q22 · Experimental Skills · OK · PDF page 9
 
 In a screw gauge, there are 100 divisions on the circular scale and the main scale moves by 0.5 mm on a complete rotation of the circular scale. The zero of circular scale lies 6 divisions below the line of graduation when two studs are brought in contact with each other. When a wire is placed between the studs, 4 linear scale divisions are clearly visible while 46<sup>th</sup> division the circular scale coincide with the reference line. The diameter of the wire is\_\_\_\_\_\_\_$\times 10^{-2}$ mm.
 
 
-**Answer:** 22 (± 0)
+**Answer:** 220 (± 0)
 
-> ⚠️ The source prints 'NTA Ans. 22 & Reso Ans 220'. NTA's answer 22 is used; Resonance's working gives 220 (2.20 mm).
+> ⚠️ NTA's 22 cannot come from the data. LC = 0.5/100 = 0.005 mm, zero error +6 x 0.005 = +0.03 mm, reading 4 x 0.5 + 46 x 0.005 = 2.23 mm, diameter 2.20 mm = 220 x 10^-2 mm, as Resonance's working shows.
 
 **Solution:**
 
@@ -823,16 +823,16 @@ $P' = \frac{P}{4\pi R^2} \times \pi R^2 = \frac{24}{4} = 6$ W, $F = \frac{2 \tim
 
 ---
 
-## Q30 · Current Electricity · NEEDS_REVIEW · PDF page 14
+## Q30 · Current Electricity · OK · PDF page 14
 
 In the following circuit, the magnitude of current $I_1$, is\_\_\_\_\_\_\_A.
 
 <img src="images/jeemain-2023-01-30-s1-phy-q30/1.png" alt="circuit with 2 ohm, 1 ohm, 1 ohm and 2 ohm resistors, a 5 V cell with a 1 ohm resistor (current I2) and a 2 V cell carrying current I1, with I3 in the top 2 ohm resistor">
 
 
-**Answer:** 1 (± 0)
+**Answer:** 1.5 (± 0)
 
-> ⚠️ The source prints 'NTA Answer 1 & Reso Answer is 1.5A'. NTA's answer 1 is used; Resonance's working gives 1.5 A.
+> ⚠️ NTA's 1 does not fit the circuit. Node analysis (bottom at 0 V) gives x = 0, y = 3 V and I1 = 2 - 0.5 = 1.5 A, and the magnitude stays 1.5 A whichever way the two cells are taken to point.
 
 **Solution:**
 

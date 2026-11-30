@@ -7,14 +7,14 @@ q, img, at = paper.q, paper.img, paper.at
 at(2)
 
 q(1, "Motion in a Plane",
-  p(r"If two vectors \(\vec{P} = \hat{i} + 2m\hat{j} + m\hat{k}\) and \(\vec{Q} = 4\hat{i} + 2\hat{j} + m\hat{k}\) are perpendicular to each other. Then, the value of m will be :"),
+  p(r"If two vectors \(\vec{P} = \hat{i} + 2m\hat{j} + m\hat{k}\) and \(\vec{Q} = 4\hat{i} - 2\hat{j} + m\hat{k}\) are perpendicular to each other. Then, the value of m will be :"),
   opts(r"\(-1\)", "2", "3", "1"),
   ["B"],
   p(r"\(\vec{P}\cdot\vec{Q} = 0\)",
     r"\(\Rightarrow 4 - 4m + m^2 = 0\)",
     r"\(m = 2\)"),
-  status="NEEDS_REVIEW",
-  note="The question prints Q = 4i + 2j + mk, which gives (m + 2)^2 = 0, i.e. m = -2 (not an option). The key (option 2) and the working (4 - 4m + m^2 = 0) correspond to Q = 4i - 2j + mk, so a minus sign appears to be missing in the source.")
+  key="Verified on review (printed key: option 2)",
+  note="Restored Q from 4i + 2j + mk to 4i - 2j + mk, as the working uses: as printed m = -2, not an option. With -2j, P·Q = 4 - 4m + m² = (m - 2)² = 0 gives m = 2.")
 
 q(2, "Kinetic Theory",
   p(r"Let \(\gamma_1\) be the ratio of molar specific heat at constant pressure and molar specific heat at constant volume of a monoatomic gas and \(\gamma_2\) be the similar ratio of diatomic gas. Considering the diatomic gas molecule as a rigid rotator, the ratio, \(\frac{\gamma_1}{\gamma_2}\) is :"),

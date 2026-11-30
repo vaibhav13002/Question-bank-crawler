@@ -1,6 +1,6 @@
 # 25 Jul 2022 Shift 2 · Chemistry
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-25-s2/resonance_Chemistry.pdf`
+30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-25-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -153,14 +153,14 @@ C. The entropy change is positive.
 
 D. The entropy change is negative.
 
-- **(A)** A and D only ✅
+- **(A)** A and D only
 - **(B)** A and C only
-- **(C)** B and C only
+- **(C)** B and C only ✅
 - **(D)** B and D only
 
-**Answer:** A
+**Answer:** C
 
-> ⚠️ The printed answer is option A (A and D), but the printed solution says the entropy change is positive and the enthalpy change is positive, which corresponds to statements B and C (option C). The question contradicts its solution; the key is kept as printed.
+> ⚠️ Answer changed from the printed A to C pending a check. The printed key A (A and D: exothermic, entropy negative) contradicts its own working, which says ΔS > 0 and ΔH > 0 (B and C, option C). ΔS > 0 is certain (micelle formation is entropy-driven), which rules out options A and D; the choice between B ('A and C') and C ('B and C') turns on the sign of ΔH, which is small and is usually taught as positive. To finish: check the NTA final key for 25 Jul 2022 Shift 2 Chemistry Q5; if it is option 3 (B and C), mark this OK, and if it is option 2 (A and C), set the answer to B.
 
 **Solution:**
 
@@ -553,7 +553,7 @@ Volume of $\mathrm{N_2(g)}$ remain unreacted = 46 litre
 
 ---
 
-## Q22 · States of Matter · NEEDS_REVIEW · PDF page 12
+## Q22 · States of Matter · OK · PDF page 12
 
 A sealed flask with a capacity of 2 $\mathrm{dm^3}$ contains 11 g of propane gas. The flask is so weak that it will burst if the pressure becomes 2 MPa. The minimum temperature at which the flask will burst is \_\_\_\_ $^\circ$C. [Nearest integer]
 
@@ -562,7 +562,7 @@ A sealed flask with a capacity of 2 $\mathrm{dm^3}$ contains 11 g of propane gas
 
 **Answer:** 1655 (± 0)
 
-> ⚠️ The question asks for the temperature in degrees Celsius, but the printed working and the answer 1655 are the temperature in kelvin (T = 1654.7 K, which is about 1382 degrees Celsius). The key is kept as printed.
+> ⚠️ The printed working skipped a step: PV/(nR) gives T = 1927.7 K, and 1927.7 - 273 = 1654.7 °C ≈ 1655 °C, so the key 1655 is in degrees Celsius as asked. The missing step has been added.
 
 **Solution:**
 
@@ -576,7 +576,9 @@ $PV = nRT$
 
 $2 \times 10^6\ \dfrac{\mathrm{N}}{\mathrm{m^2}} \times 2 \times 10^{-3}\ \mathrm{m^3} = \dfrac{1}{4}\ \mathrm{mole} \times 8.3\ \dfrac{\mathrm{J}}{\mathrm{mol\,K}} \times T$
 
-$T = 1654.7 \approx 1655$
+$T = \dfrac{4000}{2.075} = 1927.7$ K
+
+$t = 1927.7 - 273 = 1654.7\,^\circ\mathrm{C} \approx 1655\,^\circ\mathrm{C}$
 
 
 ---
@@ -588,7 +590,7 @@ When the excited electron of a H atom from n = 5 drops to the ground state, the 
 
 **Answer:** 10 (± 0)
 
-> ⚠️ The source prints "NTA answer (10), Resonance answer (4)". NTA's answer 10 is kept (the number of lines from all possible transitions in a sample of atoms); the printed working gives 4, for a single atom dropping step by step.
+> ⚠️ Still open (NTA's 10 is kept for now). The question speaks of 'the excited electron of a H atom', i.e. one atom, which can give at most 4 lines (5 → 4 → 3 → 2 → 1); 10 = n(n - 1)/2 is the count for a sample of many atoms. To finish: check the NTA final key for 25 Jul 2022 Shift 2 Chemistry Q23; if it is 10, mark this OK with 10, otherwise set the value to 4 (the best answer for the wording as printed).
 
 **Solution:**
 

@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2024-04-06-s1-che-q55": "The solution uses 199 g/mol for the orange dye (C12H10N2O is 198 g/mol); the answer 20 is unchanged.",
-  "jeemain-2024-04-06-s1-che-q58": "The printed answer is 8, but the working does not support it: A has one C≡C (4 π electrons) and B is drawn as benzene (6 π electrons), which gives 10. Answer key kept as printed."
+  "jeemain-2024-04-06-s1-che-q58": "The answer 8 is right: A has one C≡C (4 π electrons) and B, from double dehydrobromination with alc. KOH, is cyclohexa-1,3-diene (4 π electrons), not benzene as the solution sketch suggests. Text lines added after the sketch to say so."
  },
  "pages": {
   "jeemain-2024-04-06-s1-che-q31": 11,

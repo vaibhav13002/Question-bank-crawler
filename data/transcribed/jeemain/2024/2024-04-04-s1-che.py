@@ -257,8 +257,8 @@ q(51, "Thermodynamics",
     r"\(\Delta H = BE(C{=}C) + BE(H{-}H) - BE(C{-}C) - 2BE(C{-}H)\)",
     r"\(= 615 + 435 - 347 - 2 \times 414\)",
     r"\(= -125\ \text{kJ}\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is 125 but the working ends with -125 kJ (the enthalpy of formation is negative).")
+  key="Verified on review (printed key: 125)",
+  note="The working ends with ΔH = -125 kJ, and the blank in the question already carries the minus sign, so the value to enter is 125. The source's list of bonds omits C=C although it gives four energies; C=C is restored.")
 
 q(52, "Aldehydes, Ketones and Carboxylic Acids",
   p("The number of correct reaction(s) among the following is ________.",

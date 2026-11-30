@@ -316,10 +316,11 @@ q(28, "The d- and f-Block Elements",
 q(29, "Coordination Compounds",
   p(r"Total number of relatively more stable isomer(s) possible for octahedral complex \(\mathrm{[Cu(en)_2(SCN)_2]}\) will be ________."),
   [], {"value": 3, "tolerance": 0},
-  None,
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 6)",
-  note="The source prints \"NTA Answer is 3, Reso Answer is 6\" and gives no solution. NTA's answer, 3, is used.")
+  p(r"\(\mathrm{Cu^{2+}}\) bonds preferably through the N end of the ambidentate thiocyanate, so the more stable isomers are those of \(\mathrm{[Cu(en)_2(NCS)_2]}\).",
+    "Geometrical isomers: trans (optically inactive) and cis (optically active, a pair of enantiomers).",
+    "Total = 1 + 2 = 3"),
+  key="Verified on review (NTA answer as quoted by Resonance: 3; Resonance: 6)",
+  note="NTA (3) and Resonance (6) disagree. 'Relatively more stable' restricts the count to the N-bonded (isothiocyanato) form preferred by Cu2+; it has trans plus a cis enantiomeric pair, 3 isomers. No solution was printed; a short one is added.")
 
 at(15)
 

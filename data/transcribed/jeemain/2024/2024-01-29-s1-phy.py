@@ -126,12 +126,13 @@ q(14, "Thermodynamics",
   p("A thermodynamic system is taken from an original state A to an intermediate state B by a linear process as shown in the figure. It's volume is then reduced to the original value from B to C by an isobaric process. The total work done by the gas from A to B and B to C would be:",
     img(14, 4, (280, 178, 655, 462), "P-V graph: A at (3 m³, 8000 dyne/cm²) joined by a straight line to B at (7 m³, 4000 dyne/cm²), then isobaric B to C at (3 m³, 4000 dyne/cm²), and C up to A")),
   opts("1200 J", "2200 J", "600 J", "33800 J"),
-  [],
+  ["A", "B", "C", "D"],
   p(r"Work done \(= \frac{1}{2}(4)(4000) \times 10^{-1}\) J",
     "= 800 J",
     "No option is matching"),
-  status="NEEDS_REVIEW",
-  note="Career Point gives no answer (None). Area of triangle ABC = ½ × 4 m³ × 4000 dyne/cm² = 8000 × 0.1 = 800 J, not among the options; NTA's final key status for this question not confirmed (likely bonus).")
+  status="BONUS",
+  key="Bonus on review (Career Point: no option correct)",
+  note="No option is correct: W(A to B) = 6000 × 4 × 0.1 = 2400 J and W(B to C) = -4000 × 4 × 0.1 = -1600 J (1 dyne/cm² = 0.1 Pa), so the total is 800 J, which is not among the options.")
 
 q(15, "Ray Optics and Optical Instruments",
   p("A convex mirror of radius of curvature 30 cm forms an image that is half the size of the object. The object distance is-"),

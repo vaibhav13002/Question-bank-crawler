@@ -115,11 +115,10 @@ q(42, "The s-Block Elements",
     "Choose the correct answer from the options given below:"),
   opts("(A) - III, (B) - IV, (C) - II, (D) – I", "(A) - III, (B) - II, (C) - IV, (D) – I",
        "(A) - I, (B) - IV, (C) - II, (D) – III", "(A) - II, (B) - IV, (C) - I, (D) - III"),
-  ["A"],
+  ["D"],
   p(r"Slaked Lime: \(\mathrm{Ca(OH)_2}\)", r"Caustic Soda: NaOH", r"Washing Soda: \(\mathrm{Na_2CO_3.10H_2O}\)", r"Dead Burnt Plaster: \(\mathrm{CaSO_4}\)"),
-  status="NEEDS_REVIEW",
-  key="Resonance prints NTA (1) and Reso (1)",
-  note="The keyed option (1) pairs (A) with (III) and (C) with (II), which contradicts the printed working (slaked lime = Ca(OH)2, caustic soda = NaOH, washing soda = Na2CO3.10H2O, dead burnt plaster = CaSO4). The working leads to option (4): (A)-(II), (B)-(IV), (C)-(I), (D)-(III). The key is recorded as printed.")
+  key='Verified on review (NTA and Resonance: option 1)',
+  note='The printed key (1) contradicts the printed working: slaked lime Ca(OH)2 (II), dead burnt plaster CaSO4 (IV), caustic soda NaOH (I), washing soda Na2CO3.10H2O (III), which is option 4.')
 
 at(6)
 
@@ -213,12 +212,12 @@ q(50, "Hydrocarbons",
     r"D. \(\mathrm{Br_2}\) adds easily to B than A.",
     "Identify the incorrect statements from the options given below:"),
   opts("A, C &amp; D only", "A and B only", "B, C &amp; D only", "B and C only"),
-  ["C"],
+  ["A", "B", "C", "D"],
   p(img(50, 9, (170, 150, 1092, 590), "table comparing (B) trans-but-2-ene (mu = 0) and (A) cis-but-2-ene (mu not 0): dipole moment A > B (cis has a resultant of dipoles while in trans the dipole moments cancel out); boiling point A > B (higher dipole moment gives larger intermolecular force of attraction); solubility in water A > B (more polar molecules are more soluble in water); melting point B > A (more symmetric isomers pack better in the crystal lattice and trans isomers are more symmetric than cis)"),
     "The correct answer should be (C) and (D) only."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="Resonance marks this question Bonus, while NTA's key is option (3). Resonance's working ends 'The correct answer should be (C) and (D) only', which is not among the options, and its comparison table makes statements A, B and C true, which does not fit the question asking for the incorrect statements. The option printed as (3) is recorded as NTA's key.")
+  key='Bonus on review (NTA key as quoted by Resonance: option 3; Resonance: Bonus)',
+  status='BONUS',
+  note='A is cis-but-2-ene, B trans-but-2-ene. Statements A (cis is more soluble) and B (cis has higher b.p., lower m.p.) are true and C is false, so the incorrect set is C (with or without D), which no option gives; all options are accepted.')
 
 at(9)
 
@@ -267,15 +266,15 @@ at(11)
 
 q(55, "Equilibrium",
   p(r"(i) X(g) \(\rightleftharpoons\) Y(g) + Z(g) &nbsp; \(K_{p1}\) = 3",
-    r"(ii) A(g) \(\rightleftharpoons\) 2B(g) &nbsp; \(K_{p2}\) = 3",
+    r"(ii) A(g) \(\rightleftharpoons\) 2B(g) &nbsp; \(K_{p2}\) = 1",
     r"If the degree of dissociation and initial concentration of both the reactants X(g) and A(g) are equal, then the ratio of the total pressure at equilibrium \(\left(\frac{P_1}{P_2}\right)\) is equal to x : 1. The value of x is ______ (Nearest integer)"),
   [], {"value": 12, "tolerance": 0},
   p(r"X(g) \(\rightleftharpoons\) Y(g) + Z(g) &nbsp; \(K_{P_1} = \frac{\alpha^2}{1-\alpha^2} \times P_1 = 3\)",
     r"A(g) \(\rightleftharpoons\) 2B(g) &nbsp; \(K_{P_2} = \frac{4\alpha^2}{1-\alpha^2} \times P_2 = 1\)",
     r"\(\frac{K_{P_1}}{K_{P_2}} = \frac{P_1}{4P_2} = \frac{3}{1}\)",
     r"so \(\left(\frac{P_1}{P_2}\right) = 12\)"),
-  status="NEEDS_REVIEW",
-  note="The question prints Kp2 = 3, but the working (and the key, 12) uses Kp2 = 1. With Kp2 = 3 as printed, P1/(4 P2) = Kp1/Kp2 = 1 and x would be 4. Question left as printed; the key is as printed.")
+  key='Verified on review (NTA and Resonance: 12)',
+  note='The source prints Kp2 = 3; restored to Kp2 = 1, which the working and both keys (12) use (with 3 the answer would be 4). Kp1/Kp2 = P1/(4 P2) = 3, so P1/P2 = 12.')
 
 q(56, "Organic Chemistry: Some Basic Principles and Techniques",
   p("The total number of chiral compounds from the following is ______.",
@@ -344,8 +343,8 @@ q(60, "Organic Chemistry: Some Basic Principles and Techniques",
     r"No reaction with 2,4-DNP \(\Rightarrow\) no carbonyl group",
     r"Therefore only unsaturated phenyl ether is expected in \(\mathrm{C_9H_{10}O}\).",
     img(60, 13, (170, 1012, 1092, 1325), "table of the unsaturated aryl ether isomers of C9H12O after hydrogenation: vinyl anisole (o, m, p: 3), styryl methyl ether, allyl phenyl ether, benzyl vinyl ether, vinyl tolyl ether (o, m, p: 3), alpha-methoxystyrene, isopropenyl phenyl ether, propenyl phenyl ether")),
-  status="NEEDS_REVIEW",
   key="NTA answer as quoted by Resonance (Resonance's own answer: 12)",
-  note="NTA's key is 2 but Resonance's own answer is 12; its working lists 12 isomers (3 + 3 counted for o, m, p positions plus 6 others) without stating how the condition 'identical hydrogenation product' is applied.")
+  status='NEEDS_REVIEW',
+  note="Still open: the conditions are ambiguous and the working is incomplete. Resonance counts 12 aryl ethers but ignores unsaturated alcohols (e.g. cis/trans cinnamyl alcohol), which also fit (i)-(iii); NTA's 2 presumably reads (iv) as 'isomers giving one and the same C9H12O product'. Check NTA's final key and pick the reading it uses; best guess is NTA's 2.")
 
 paper.save()

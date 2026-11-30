@@ -1,6 +1,6 @@
 # 11 Apr 2023 Shift 2 · Maths
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-11-s2/resonance_mathematics.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-11-s2/resonance_mathematics.pdf`
 
 
 ---
@@ -357,11 +357,11 @@ Serial number $= 96 + 6 + 1 = 103$
 
 ---
 
-## Q13 · Differential Equations · NEEDS_REVIEW · PDF page 7
+## Q13 · Differential Equations · OK · PDF page 7
 
 Let $y = y(x)$ be the solution of the differential equation
 
-$\frac{dy}{dx} + \frac{5}{x(x^5 + 1)}y = \frac{(x^2 + 1)^2}{x^7}$, $x > 0$. If $y(1) = 2$, then $y(2)$ is equal to
+$\frac{dy}{dx} + \frac{5}{x(x^5 + 1)}y = \frac{(x^5 + 1)^2}{x^7}$, $x > 0$. If $y(1) = 2$, then $y(2)$ is equal to
 
 - **(A)** $\frac{697}{128}$
 - **(B)** $\frac{693}{128}$ ✅
@@ -370,7 +370,7 @@ $\frac{dy}{dx} + \frac{5}{x(x^5 + 1)}y = \frac{(x^2 + 1)^2}{x^7}$, $x > 0$. If $
 
 **Answer:** B
 
-> ⚠️ The question prints the right-hand side as (x^2 + 1)^2 / x^7, but the working integrates (1 + x^5)^2 / x^7 and only that gives the key 693/128, so the question probably should read (x^5 + 1)^2. Typed as printed.
+> ⚠️ The source printed the right-hand side as (x^2 + 1)^2/x^7; restored to (x^5 + 1)^2/x^7, which the working integrates and which gives the keyed value. With I.F. = x^5/(1 + x^5), y x^5/(1 + x^5) = -1/x + x^4/4 + 7/4, so y(2) = (21/4)(33/32) = 693/128 (option 2).
 
 **Solution:**
 
@@ -599,18 +599,18 @@ $\beta = 11$
 
 ---
 
-## Q20 · Binomial Theorem · NEEDS_REVIEW · PDF page 10
+## Q20 · Binomial Theorem · BONUS · PDF page 10
 
 If the $1011^{\text{th}}$ term from the end in the binominal expansion of $\left(\frac{4x}{5} - \frac{5}{2x}\right)^{2022}$ is 1024 times $1011^{\text{th}}$ term from the beginning, then $|x|$ is equal to
 
 - **(A)** 10 ✅
-- **(B)** 8
-- **(C)** 15
-- **(D)** 12
+- **(B)** 8 ✅
+- **(C)** 15 ✅
+- **(D)** 12 ✅
 
-**Answer:** A
+**Answer:** A, B, C, D
 
-> ⚠️ NTA's answer is option (1) 10; Resonance's answer is Bonus. NTA's key is used here. The printed working ends at |x| = 5/16, which matches none of the options.
+> ⚠️ The 1011th term from the end is T1013, and T1013 = 1024 T1011 gives (625/64)/x^4 = 1024, so |x| = 5/16, which is not an option. NTA's 10 comes from the reverse condition (term from the beginning = 1024 times term from the end), which is not what the question says.
 
 **Solution:**
 

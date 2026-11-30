@@ -17,16 +17,15 @@ at(2)
 q(1, "System of Particles and Rotational Motion",
   p(r"A sphere of radius 'a' and mass 'm' rolls along a horizontal plane with constant speed \(v_0\). It encounters an inclined plane at angle \(\theta\) and climbs upward. Assuming that it rolls without slipping, how far up the sphere will travel?",
     img(1, 2, (450, 543, 740, 702), "a sphere of radius a rolling to the right with speed v0 along a horizontal plane towards an incline of angle theta")),
-  opts(r"\(\frac{10v_0^2}{7g\sin\theta}\)", r"\(\frac{v_0^2}{2g\sin\theta}\)", r"\(\frac{v_0^2}{5g\sin\theta}\)", r"\(\frac{2}{5}\frac{v_0^2}{g\sin\theta}\)"),
+  opts(r"\(\frac{7v_0^2}{10g\sin\theta}\)", r"\(\frac{v_0^2}{2g\sin\theta}\)", r"\(\frac{v_0^2}{5g\sin\theta}\)", r"\(\frac{2}{5}\frac{v_0^2}{g\sin\theta}\)"),
   ["A"],
   p(img(1, 2, (175, 870, 610, 1100), "the sphere of mass m and radius R rolling with speed V0 initially, and finally at rest (v = 0, omega = 0) a distance l up the incline of angle theta, at height h"),
     r"\(K_i + U_i = K_f + U_f\)",
     r"\(\frac{1}{2}mv_0^2\left(1 + \frac{2}{5}\right) = mgh\)",
     r"\(h = \frac{7}{10}\frac{v_0^2}{g}\)",
     r"\(\ell = \frac{h}{\sin\theta} = \frac{7}{10}\frac{v_0^2}{g\sin\theta}\)"),
-  status="NEEDS_REVIEW",
-  key="JEE answer as quoted by Resonance (Resonance's own answer: no option matching)",
-  note="Resonance's answer is 'No option matching (JEE answer is (1))'. Its working gives 7v0^2/(10 g sin(theta)), which is not option (1), 10v0^2/(7 g sin(theta)), so the printed option is the inverse of the working.")
+  key="Verified on review (JEE answer as quoted by Resonance: option 1; Resonance: no option matching)",
+  note="Energy conservation for rolling, (1/2)mv0^2(1 + 2/5) = mgh, gives l = 7v0^2/(10 g sinθ). The source printed option 1 as 10v0^2/(7 g sinθ), the same expression with 7 and 10 swapped; option 1 is restored to 7v0^2/(10 g sinθ), matching NTA's answer (1).")
 
 at(3)
 

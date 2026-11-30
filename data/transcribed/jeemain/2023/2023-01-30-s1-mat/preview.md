@@ -1,6 +1,6 @@
 # 30 Jan 2023 Shift 1 · Maths
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-30-s1/resonance_Mathematics_v1.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-30-s1/resonance_Mathematics_v1.pdf`
 
 
 ---
@@ -331,18 +331,18 @@ $= \frac{1}{2(25) - 3} + \frac{1}{3} = \frac{50}{141}$
 
 ---
 
-## Q71 · Relations and Functions · NEEDS_REVIEW · PDF page 7
+## Q71 · Relations and Functions · OK · PDF page 7
 
 The minimum number of elements that must be added to the relation $R = \lbrace(a, b), (b, c)\rbrace$ on the set $\lbrace a, b, c\rbrace$ so that it becomes symmetric and transitive is :
 
 - **(A)** 3
-- **(B)** 7
+- **(B)** 7 ✅
 - **(C)** 4
-- **(D)** 5 ✅
+- **(D)** 5
 
-**Answer:** D
+**Answer:** B
 
-> ⚠️ The printed answer is (4), which is 5, but the printed solution lists 7 elements to be added (option 2). Kept as printed.
+> ⚠️ The printed key (4) = 5 is wrong; its own working lists 7 pairs. Symmetry adds (b, a), (c, b); transitivity then forces (a, a), (b, b), (c, c), (a, c), (c, a), so all 9 pairs are needed and 7 must be added, option 2.
 
 **Solution:**
 

@@ -128,8 +128,8 @@ q(10, "Laws of Motion",
     "i.e. slope of P &amp; t graph gives force",
     r"for \(F_{max}\) = slope is maximum",
     r"\(F_{min}\) = slop is minimum"),
-  status="NEEDS_REVIEW",
-  note="The p-t graph with regions a, b and c is not printed in the source, and the condition after 'If' is garbled ('(t3 – t2)t1', a relation sign is missing), so the question cannot be answered from what is printed. Printed text kept.")
+  status='NEEDS_REVIEW',
+  note="Still open: the p-t graph with regions a, b and c is not printed in the source, and the condition after 'If' is garbled (probably (t3 - t2) < t1). Get the figure from NTA's official paper and check the printed key, option 1 (c and b): force is the slope of the p-t graph, so the maximum is the steepest region and the minimum the flattest.")
 
 q(11, "Ray Optics and Optical Instruments",
   p("A person has been using spectacles of power-1.0 Dioptre for distant vision and a separate reading glass of power 2.0 Dioptres. What is the least distance of distinct vision for this person:"),
@@ -280,7 +280,7 @@ q(21, "Experimental Skills",
 q(22, "Experimental Skills",
   p(r"In a screw gauge, there are 100 divisions on the circular scale and the main scale moves by 0.5 mm on a complete rotation of the circular scale. The zero of circular scale lies 6 divisions below the line of graduation when two studs are brought in contact with each other. When a wire is placed between the studs, 4 linear scale divisions are clearly visible while 46<sup>th</sup> division the circular scale coincide with the reference line. The diameter of the wire is_______\(\times 10^{-2}\) mm."),
   [],
-  {"value": 22, "tolerance": 0},
+  {"value": 220, "tolerance": 0},
   p(r"L.C = \(\frac{\text{Pitch}}{\text{Number of divsion on circular scale}} = \frac{0.5\ \mathrm{mm}}{100} = 0.005\) mm",
     "Since pitch is 0.5 mm, so there must be 0.5 mm mark on the main scale",
     "The zero of circular scale lies 6 divisions below the line of graduation",
@@ -290,9 +290,8 @@ q(22, "Experimental Skills",
     r"\(= (4 \times 0.5\ \mathrm{mm}) + (46)(0.005\ \mathrm{mm}) = 2.23\) mm",
     r"Actual thickness = Measured thickness – zero error = 2.23 mm – (0.03 mm) = 2.20 mm",
     r"\(= 220 \times 10^{-2}\) mm"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 220)",
-  note="The source prints 'NTA Ans. 22 & Reso Ans 220'. NTA's answer 22 is used; Resonance's working gives 220 (2.20 mm).")
+  key='Verified on review (NTA key as quoted by Resonance: 22; Resonance: 220)',
+  note="NTA's 22 cannot come from the data. LC = 0.5/100 = 0.005 mm, zero error +6 x 0.005 = +0.03 mm, reading 4 x 0.5 + 46 x 0.005 = 2.23 mm, diameter 2.20 mm = 220 x 10^-2 mm, as Resonance's working shows.")
 
 at(10)
 
@@ -381,7 +380,7 @@ q(30, "Current Electricity",
   p(r"In the following circuit, the magnitude of current \(I_1\), is_______A.",
     img(30, 14, (460, 145, 740, 420), "circuit with 2 ohm, 1 ohm, 1 ohm and 2 ohm resistors, a 5 V cell with a 1 ohm resistor (current I2) and a 2 V cell carrying current I1, with I3 in the top 2 ohm resistor")),
   [],
-  {"value": 1, "tolerance": 0},
+  {"value": 1.5, "tolerance": 0},
   p(img(30, 14, (170, 465, 460, 760), "the same circuit with node potentials: y volts on the left side, x volts at the junction B, 2 V at the top right and 0 V at the bottom"),
     "Junction law at A",
     r"\(\frac{y}{2} + \frac{y - 2}{2} + \frac{y - x - 5}{1} = 0\)",
@@ -392,8 +391,7 @@ q(30, "Current Electricity",
     "From (1) &amp; (2)",
     r"\(x = 0,\ y = 3\)",
     r"Now \(I_1 = -\frac{1}{2} + 2 = 1.5\) A"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 1.5 A)",
-  note="The source prints 'NTA Answer 1 & Reso Answer is 1.5A'. NTA's answer 1 is used; Resonance's working gives 1.5 A.")
+  key='Verified on review (NTA key as quoted by Resonance: 1; Resonance: 1.5)',
+  note="NTA's 1 does not fit the circuit. Node analysis (bottom at 0 V) gives x = 0, y = 3 V and I1 = 2 - 0.5 = 1.5 A, and the magnitude stays 1.5 A whichever way the two cells are taken to point.")
 
 paper.save()

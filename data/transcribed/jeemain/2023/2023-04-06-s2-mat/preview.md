@@ -1,6 +1,6 @@
 # 6 Apr 2023 Shift 2 · Maths
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-06-s2/resonance_mathematics-v1.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-06-s2/resonance_mathematics-v1.pdf`
 
 
 ---
@@ -607,7 +607,7 @@ $d^2 = 4 \times 155 = 620$
 
 ---
 
-## Q19 · Complex Numbers and Quadratic Equations · NEEDS_REVIEW · PDF page 10
+## Q19 · Complex Numbers and Quadratic Equations · OK · PDF page 10
 
 Let $a \ne b$ be two non-zero real numbers. Then the number of elements in the set $X = \{z \in C : \text{Re}(az^2 + bz) = a \text{ and } \text{Re}(bz^2 + az) = b\}$ is equal to
 
@@ -618,7 +618,7 @@ Let $a \ne b$ be two non-zero real numbers. Then the number of elements in the s
 
 **Answer:** B
 
-> ⚠️ Resonance prints NTA Ans. (2), i.e. 0, but its own answer is 'Infinite', and its working (case a = -b gives x^2 - y^2 - x = 1, infinitely many solutions) contradicts 0. Answer entered is NTA's (option 2).
+> ⚠️ For a = -b the set is infinite, but that is not an option; for every other pair a ≠ b the set is empty, so the intended answer is 0 (option 2). A closing line saying this has been added to the working.
 
 **Solution:**
 
@@ -647,6 +647,8 @@ so $z \in \phi$.
 Case-II. if $a = -b$
 
 then from (1) $\Rightarrow x^2 - y^2 - x = 1$ has infinite solutions
+
+Infinitely many is not among the options, so the question intends $a \ne -b$; then only Case-I applies and X is empty: the number of elements is 0.
 
 
 ---
@@ -677,22 +679,22 @@ Hence area of $\Delta PQR$ is $= \frac{L^3 r}{L^2 + r^2} = \frac{\frac{125}{64} 
 
 ---
 
-## Q21 · Integrals · NEEDS_REVIEW · PDF page 11
+## Q21 · Integrals · OK · PDF page 11
 
-Let $f(x) = \frac{x}{\left(1 + x^2\right)^{\frac{1}{n}}}, x \in R - \{-1\}, n \in N, n > 2$.
+Let $f(x) = \frac{x}{\left(1 + x^n\right)^{\frac{1}{n}}}, x \in R - \{-1\}, n \in N, n > 2$.
 
 If $f^n(x) = (f \circ f \circ f \ldots$ upto $n$ times$)(x)$, then $\lim_{n \to \infty}\int_0^1 x^{n-2}\left(f^n(x)\right)dx$ is equal to \_\_\_\_\_\_.
 
 
 **Answer:** 0 (± 0)
 
-> ⚠️ The question prints f(x) = x/(1 + x^2)^(1/n), but the working uses f^n(x) = x/(1 + n x^n)^(1/n), which is the composition of f(x) = x/(1 + x^n)^(1/n); the question as printed probably has a typo (x^2 for x^n). Kept as printed; the answer 0 is the same in NTA's and Resonance's lists.
+> ⚠️ The source printed f(x) = x/(1 + x^2)^(1/n); restored to x/(1 + x^n)^(1/n), whose n-fold composition is the x/(1 + nx^n)^(1/n) used in the working (the substitution there is also corrected to 1 + nx^n = t^n). The answer is 0 either way, since 0 ≤ f^n(x) ≤ x on [0, 1] makes the integral at most 1/n.
 
 **Solution:**
 
 $f^n(x) = \frac{x}{\left(1 + nx^n\right)^{\frac{1}{n}}}$
 
-$\lim_{n \to \infty}\int_0^1 x^{n-2}\left(f^n(x)\right)dx = \lim_{n \to \infty}\int_0^1 \frac{x^{n-1}}{\left(1 + nx^n\right)^{\frac{1}{n}}}dx$ $\quad (1 + nx^n = t \Rightarrow n^2 \cdot x^{n-1}dx = nt^{n-1}dt)$
+$\lim_{n \to \infty}\int_0^1 x^{n-2}\left(f^n(x)\right)dx = \lim_{n \to \infty}\int_0^1 \frac{x^{n-1}}{\left(1 + nx^n\right)^{\frac{1}{n}}}dx$ $\quad (1 + nx^n = t^n \Rightarrow n^2 \cdot x^{n-1}dx = nt^{n-1}dt)$
 
 $= \int_1^{(n+1)^{\frac{1}{n}}} \frac{t^{n-1}}{n \cdot t}dt = \left[\frac{t^{n-1}}{n(n-1)}\right]_1^{(n+1)^{\frac{1}{n}}}$ $\quad = \lim_{n \to \infty}\frac{(n+1)^{\frac{n-1}{n}} - 1}{n(n-1)}$
 

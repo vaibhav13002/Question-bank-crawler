@@ -1,6 +1,6 @@
 # 24 Feb 2021 Shift 2 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-24-s2/resonance_Chemistry_v1.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-24-s2/resonance_Chemistry_v1.pdf`
 
 
 ---
@@ -229,7 +229,7 @@ Red Colour of Ruby is due to $\mathrm{Cr^{3+}}$ not due to $\mathrm{Co^{3+}}$
 
 ---
 
-## Q10 · Structure of Atom · NEEDS_REVIEW · PDF page 5
+## Q10 · Structure of Atom · OK · PDF page 5
 
 According to Bohr’s atomic theory :
 
@@ -243,14 +243,14 @@ According to Bohr’s atomic theory :
 
 Choose the most appropriate answer from the options given below :
 
-- **(A)** (A), (C) and (D) only ✅
-- **(B)** (A) and (D) only
+- **(A)** (A), (C) and (D) only
+- **(B)** (A) and (D) only ✅
 - **(C)** (A) only
 - **(D)** (C) only
 
-**Answer:** A
+**Answer:** B
 
-> ⚠️ The source gives NTA's answer as option (1) and its own as option (2). Its working finds that (C) is proportional to Z^2/n^3, which does not match statement (C) as printed (Z^3/n^3), so the working supports option (2), but NTA's key (option 1) is used here.
+> ⚠️ NTA (1) and Resonance (2) disagree. KE ∝ Z^2/n^2 (A true), vn ∝ Z (B false), frequency v/2πr ∝ Z^2/n^3, so (C) as printed with Z^3/n^3 is false, and force ∝ Z^3/n^4 (D true): (A) and (D) only, option 2.
 
 **Solution:**
 

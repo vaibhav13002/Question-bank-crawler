@@ -1,6 +1,6 @@
 # 29 Jan 2023 Shift 1 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-29-s1/resonance_Physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-29-s1/resonance_Physics.pdf`
 
 
 ---
@@ -503,9 +503,9 @@ D–I $L = \frac{Heat}{mass} = \frac{energy}{mass} = \frac{ML^2T^{-2}}{M} = L^2T
 
 ---
 
-## Q20 · Kinetic Theory · NEEDS_REVIEW · PDF page 9
+## Q20 · Kinetic Theory · OK · PDF page 9
 
-A bicycle tyre is filled with air having pressure of 270 kPa at $27^\circ$C. The approximate pressure of the air in the tyre when the temperature increases
+A bicycle tyre is filled with air having pressure of 270 kPa at $27^\circ$C. The approximate pressure of the air in the tyre when the temperature increases to $36^\circ$C is
 
 - **(A)** 262 kPa
 - **(B)** 270 kPa
@@ -514,7 +514,7 @@ A bicycle tyre is filled with air having pressure of 270 kPa at $27^\circ$C. The
 
 **Answer:** D
 
-> ⚠️ The question is cut off after 'when the temperature increases': the final temperature is not printed. The solution uses 36 °C (T2 = 273 + 36 K), which gives 278 kPa. Printed text kept.
+> ⚠️ The question was cut off after 'when the temperature increases'; restored 'to 36 °C is', the temperature the solution uses. At constant volume P2 = 270 × 309/300 ≈ 278 kPa.
 
 **Solution:**
 

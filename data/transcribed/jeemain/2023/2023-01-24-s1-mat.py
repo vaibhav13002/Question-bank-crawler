@@ -46,7 +46,7 @@ q(63, "Probability",
   ["A"],
   p(r"both (S1) and (S2) are true"),
   status="NEEDS_REVIEW",
-  note="The source gives option (1) with the one-line justification 'both (S1) and (S2) are true'. For a general sample space an event of probability 0 (or 1) need not be empty (or the whole space), so the key may be disputed; check against NTA's official key.")
+  note="Check NTA's final key. For a general sample space both statements are false (an event of probability 0 need not be empty, e.g. a single point of a continuous space, or an outcome given probability 0), which is option (4); with the classical definition on a finite space of equally likely outcomes both are true, option (1), as the source keys it. Printed option (1) kept until checked.")
 
 q(64, "Binomial Theorem",
   p(r"The value of \(\sum_{r=0}^{22} {}^{22}C_r\,{}^{23}C_r\) is"),
@@ -273,21 +273,23 @@ at(11)
 q(79, "Relations and Functions",
   p(r"The relation \(R = \lbrace(a, b) : \gcd(a, b) = 1;\ 2a \ne b;\ a, b \in \mathbb{Z}\rbrace\) is:"),
   opts(r"reflexive but not symmetric", r"transitive but not reflexive", r"symmetric but not transitive", r"neither symmetric nor transitive"),
-  ["C"],
+  ["D"],
   p(r"(1) Reflexive",
     r"Let \(a \in \mathbb{Z}\)",
     r"\(aRa \Rightarrow \gcd(a, a) = a\)",
     r"\(\Rightarrow\) R is not reflexive",
     r"(2) Let \(a, b \in \mathbb{Z}\) and \(aRb\)",
     r"So, \(aRb \Rightarrow \gcd(a, b) = 1\)",
-    r"\(\Rightarrow \gcd(b, a) = 1,\ \forall\ a, b \in \mathbb{Z}\) \(\Rightarrow bRa,\ \forall\ a, b \in \mathbb{Z}\) \(\Rightarrow\) R is symmetric relation on \(\mathbb{Z}\)"),
-  status="NEEDS_REVIEW",
-  note="The printed working ignores the condition 2a ≠ b and never examines transitivity. With that condition (2, 1) is in R but (1, 2) is not, so R does not look symmetric, which would make option (4) the answer; the source key is option (3). Check against NTA's official key.")
+    r"But \(2 \cdot 2 \ne 1\) and \(\gcd(2, 1) = 1\), so \((2, 1) \in R\), while \(2 \cdot 1 = 2\), so \((1, 2) \notin R\) \(\Rightarrow\) R is not symmetric",
+    r"(3) \((2, 3) \in R\) and \((3, 2) \in R\), but \(\gcd(2, 2) = 2\), so \((2, 2) \notin R\) \(\Rightarrow\) R is not transitive",
+    "Hence R is neither symmetric nor transitive."),
+  key="Verified on review (Resonance's key: option 3)",
+  note="The source's working ignores the condition 2a ≠ b: (2, 1) is in R but (1, 2) is not, so R is not symmetric, and (2, 3), (3, 2) in R with (2, 2) not in R shows it is not transitive. Answer option (4); the symmetry step of the solution is corrected and the transitivity check added.")
 
 q(80, "Vector Algebra",
   p(r"Let \(\vec{u} = \hat{i} - \hat{j} - 2\hat{k}\), \(\vec{v} = 2\hat{i} + \hat{j} - \hat{k}\), \(\vec{v} \cdot \vec{w} = 2\) and \(\vec{v} \times \vec{w} = \vec{u} + \lambda\vec{v}\). Then \(\vec{u} \cdot \vec{w}\) is equal to"),
   opts("1", "2", r"\(\frac{3}{2}\)", r"\(-\frac{2}{3}\)"),
-  ["C"],
+  ["A"],
   p(r"Given \(\vec{v} \times \vec{w} = \vec{u} + \lambda\vec{v}\)",
     r"\((\vec{v} \times \vec{w}) \cdot \vec{v} = \vec{u} \cdot \vec{v} + \lambda\vec{v} \cdot \vec{v}\)",
     r"\(0 = \vec{u} \cdot \vec{v} + \lambda|\vec{v}|^2\)",
@@ -295,8 +297,8 @@ q(80, "Vector Algebra",
     r"Now, \((\vec{v} \times \vec{w}) \cdot \vec{w} = \vec{u} \cdot \vec{w} + \lambda\vec{v} \cdot \vec{w}\)",
     r"\(\Rightarrow 0 = \vec{u} \cdot \vec{w} + 2\lambda \Rightarrow \vec{u} \cdot \vec{w} = -2\lambda\)",
     r"\(\Rightarrow \vec{u} \cdot \vec{w} = -2\left(-\frac{1}{2}\right) = 1\)"),
-  status="NEEDS_REVIEW",
-  note="The source key is option (3), 3/2, but its own working ends with u·w = 1, which is option (1). Check against NTA's official key.")
+  key="Verified on review (Resonance's key: option 3)",
+  note="The source keys option (3) but its own working, which is correct, gives u·w = -2λ = 1 with λ = -1/2: option (1).")
 
 q(81, "Complex Numbers and Quadratic Equations",
   p(r"Let \(\lambda \in \mathbb{R}\) and let the equation E be \(|x|^2 - 2|x| + |\lambda - 3| = 0\). Then the largest element in the set \(S = \lbrace x + \lambda : x \text{ is an integer solution of E}\rbrace\) is"),

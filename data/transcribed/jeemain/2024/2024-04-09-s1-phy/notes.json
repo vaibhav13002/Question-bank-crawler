@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2024-04-09-s1-phy-q23": "Career Point prints its own answer 15 (its working counts three 4He per reaction) and gives NTA's answer as 5; NTA's 5 is used."
+  "jeemain-2024-04-09-s1-phy-q23": "Q = 0.0078 u × 931.5 = 7.266 MeV per reaction, so the reaction rate is 5.808×10^30 / (7.266×10^6 × 1.6×10^-19) ≈ 5×10^42 s^-1. The question defines one conversion as three 4He to one 12C, so n = 5; Career Point's 15 counts 4He nuclei instead. The last lines of the working are corrected."
  },
  "pages": {
   "jeemain-2024-04-09-s1-phy-q1": 1,

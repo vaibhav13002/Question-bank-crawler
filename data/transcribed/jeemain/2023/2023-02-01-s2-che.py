@@ -56,9 +56,9 @@ q(35, "Equilibrium",
        r"helium will deactivate \(\mathrm{PCl_5}\) and reaction will stop."),
   ["B"],
   p("At constant pressure equilibrium shift where number of moles of gas increases so this reaction goes forward direction."),
-  status="NEEDS_REVIEW",
   key="NTA answer as quoted by Resonance (Resonance's own answer: options 1 and 2)",
-  note="NTA's answer is option 2; Resonance's own answer is options 1 and 2 (1 is correct if the addition is at constant volume). The printed solution assumes constant pressure.")
+  status='NEEDS_REVIEW',
+  note="Still open: the question does not say whether helium is added at constant volume (no effect, option 1) or constant pressure (forward shift, option 2); both readings are standard. Check NTA's final key: if it accepts both, set the answer to options 1 and 2.")
 
 q(36, "Biomolecules",
   p("All structures given below are of vitamin C. Most stable of them is :"),
@@ -120,10 +120,10 @@ q(42, "Haloalkanes and Haloarenes",
        img(42, 5, (600, 395, 850, 580), "graph of rate (y-axis) against [Pyridine] (x-axis): a straight line rising from the origin"),
        img(42, 5, (170, 615, 420, 800), "graph of rate (y-axis) against [OH-] (x-axis): a straight line rising from the origin"),
        img(42, 5, (600, 615, 850, 800), "graph of rate (y-axis) against [(C6H5)3C-Cl] (x-axis): a straight line rising from the origin")),
-  ["C"],
+  ["D"],
   None,
-  status="NEEDS_REVIEW",
-  note="Key (3) is printed by Resonance and NTA, but the reaction is SN1 (tertiary trityl chloride), whose rate is first order in the halide and independent of OH-, which fits graph (4) rather than (3). No solution is printed.")
+  key='Verified on review (NTA and Resonance: option 3)',
+  note='The printed key (3) (rate proportional to [OH-]) is wrong: trityl chloride reacts by SN1, rate = k[(C6H5)3C-Cl], independent of [OH-] and [pyridine], which is graph 4. The source prints the reactant as (C6H5)2C-Cl; corrected to (C6H5)3C-Cl.')
 
 q(43, "The d- and f-Block Elements",
   p("Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).",
@@ -136,8 +136,8 @@ q(43, "The d- and f-Block Elements",
   p(r"In aqueous solution \(\mathrm{Cu^{+1}}\) is unstable and it disproportionate.",
     r"\(\mathrm{2Cu^{+1} \longrightarrow Cu(s) + Cu^{+2}(aq)}\)",
     r"Hydration energy of \(\mathrm{Cu^{2+}}\) is higher than \(\mathrm{Cu^{+1}}\) and this compensate it's ionisation energy."),
-  status="NEEDS_REVIEW",
-  note="Reason (R) as printed says the hydration enthalpy of Cu2+ is 'much less' than that of Cu+, which contradicts the printed solution (it is higher in magnitude). The key (1) follows the solution's reading.")
+  key='Verified on review (NTA and Resonance: option 1)',
+  note="Reason (R) is right as a signed statement: the hydration enthalpy of Cu2+ (about -2100 kJ/mol) is much less (more negative) than that of Cu+ (about -580 kJ/mol), and this is why Cu2+(aq) is more stable, so option 1. The source's assertion 'Cu2+ ... more stable than Cu2+' is a typo for Cu+.")
 
 at(6)
 
@@ -191,8 +191,8 @@ q(48, "Practical Chemistry",
        "Statement I is incorrect but Statement II is correct", "Statement I is incorrect but Statement II is incorrect"),
   ["C"],
   p("Sulphanilic acid has no –COOH group hence no esterification test for carboxyl group. But it has Sulpher, and nitrogen atom hence gives red colour in Lassigne's test for extra element detection."),
-  status="NEEDS_REVIEW",
-  note="Option (4) as printed is identical in sense to option (2) except for its wording ('Statement I is incorrect but Statement II is incorrect' is meant to read both incorrect); the keyed option (3) is unaffected.")
+  key='Verified on review (NTA and Resonance: option 3)',
+  note="Sulphanilic acid has no -COOH (Statement I false) and contains both N and S, giving blood-red Fe(SCN) colour in Lassaigne's test (Statement II true), so option 3. Option 4 is printed as 'Statement I is incorrect but Statement II is incorrect' (meant: I correct, II incorrect); it does not affect the answer.")
 
 q(49, "Surface Chemistry",
   p(r"In figure, a straight line is given for Freundrich Adsorption (y = 3x + 2.505). The value of \(\frac{1}{n}\) and log K are respectively.",
@@ -259,22 +259,22 @@ q(54, "General Principles and Processes of Isolation of Elements",
     r"A. \(\mathrm{CuCO_3}\)  B. \(\mathrm{Cu_2S}\)  C. \(\mathrm{Cu_2O}\)  D. FeO"),
   [], {"value": 3, "tolerance": 0},
   p(r"Copper matte as \(\mathrm{Cu_2S}\) & FeS."),
-  status="NEEDS_REVIEW",
-  note="The key is 3, but the printed solution says copper matte is Cu2S and FeS, which among the listed compounds gives 1 (only Cu2S); the data do not lead to the key.")
+  status='NEEDS_REVIEW',
+  note="Still open: copper matte is Cu2S + FeS (NCERT), which gives 1 from this list (only Cu2S), yet NTA and Resonance both key 3 (presumably counting Cu2S, Cu2O and FeO). Check NTA's final key and the intended textbook definition; by NCERT the answer is 1.")
 
 q(55, "Thermodynamics",
-  p(r"0.3 g of ethane undergoes combustion at 27°C in a bomb calorimeter. The temperature of calorimeter system (including the water) is found to rise by 0.5°C. The heat evolved during (Nearest integer)",
+  p(r"0.3 g of ethane undergoes combustion at 27°C in a bomb calorimeter. The temperature of calorimeter system (including the water) is found to rise by 0.5°C. The heat evolved during the combustion of ethane at constant pressure is ______ kJ mol<sup>-1</sup>. (Nearest integer)",
     r"[Given : The heat capacity of the calorimeter system is 20 kJ K\(^{-1}\), R = 8.3 J K\(^{-1}\) mol\(^{-1}\).",
     "Assume ideal gas behaviour.",
     r"Atomic mass of C and H are 12 and 1 g mol\(^{-1}\) respectively]"),
   [], {"value": 1006, "tolerance": 0},
-  p("Moles of ethane = 0.1",
-    r"Q = C\(\Delta\)T = \(-1000\) kJ/mol",
+  p("Moles of ethane = 0.3/30 = 0.01",
+    r"\(q_V = C\Delta T = 20 \times 0.5 = 10\) kJ for 0.01 mol, so \(\Delta E = -1000\) kJ/mol",
     r"\(\Delta H = \Delta E + \Delta n_g RT\).",
     r"\(\Delta n_g = -5/2\)",
-    r"\(\Delta H = -1006\) kJ/mol."),
-  status="NEEDS_REVIEW",
-  note="The question is cut off after 'The heat evolved during' (the process and the unit are missing); the printed solution gives the combustion enthalpy of ethane in kJ/mol, and the key is its magnitude.")
+    r"\(\Delta H = -1000 + \left(-\frac{5}{2}\right) \times 8.3 \times 300 \times 10^{-3} = -1006\) kJ/mol."),
+  key='Verified on review (NTA and Resonance: 1006)',
+  note="The source cuts the question off after 'The heat evolved during'; completed as 'the combustion of ethane at constant pressure is ___ kJ mol^-1', which is what the working and both keys compute. The working's moles of ethane (0.1) were corrected to 0.01: dE = -1000 kJ/mol, dH = -1000 - 6.2 = -1006 kJ/mol.")
 
 at(10)
 
@@ -299,9 +299,9 @@ q(56, "Electrochemistry",
     r"\(= 13.04 \times 10^{-7}\) S cm\(^{-1}\) \(\Rightarrow 13.04 \times 10^{-5}\) S m\(^{-1}\)",
     r"\(13040 \times 10^{-8}\) S m\(^{-1}\)",
     "= 13040"),
-  status="NEEDS_REVIEW",
   key="NTA answer as quoted by Resonance (Resonance's own answer: 13040)",
-  note="NTA's answer is 14; Resonance's own answer is 13040 (its working is shown).")
+  status='NEEDS_REVIEW',
+  note="Still open: NTA's 14 does not fit the question as printed (x 10^-8 S m^-1). kappa = 6e-3 x 1e-2 + 7e-3 x 1e-2 + 8e-3 x 4.9e-5 = 1.3039e-4 S m^-1 = 13039 x 10^-8 (Resonance's 13040; 13069 if the Ag+ from AgBr is also counted). Check NTA's official paper for the unit (x 10^-5 would give 13) and its final key.")
 
 q(57, "The Solid State",
   p(r"A metal M crystallizes into two lattices :- face centred cubic (fcc) and body centred cubic (bcc) with unit cell edge length of 2.0 and 2.5 Å respectively. The ratio of densities of lattices fcc to bcc for the metal M is ________ . (Nearest integer)"),

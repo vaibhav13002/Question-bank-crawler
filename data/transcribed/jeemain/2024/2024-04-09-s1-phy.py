@@ -272,11 +272,10 @@ q(23, "Nuclei",
     r"\(Q = 7.266\) MeV",
     r"\(\frac{N}{t} = \frac{\text{power}}{Q} = \frac{5.808 \times 10^{30}}{7.266 \times 10^6 \times 1.6 \times 10^{-19}}\)",
     r"\(\frac{N}{t} = 5 \times 10^{42}\)",
-    r"rate of conversion of \(^4\)He into \(^{12}\)C \(= 15 \times 10^{30}\)",
-    "Hence, n = 15"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Career Point (Career Point's own answer: 15)",
-  note="Career Point prints its own answer 15 (its working counts three 4He per reaction) and gives NTA's answer as 5; NTA's 5 is used.")
+    r"Each conversion (three \(^4\)He into one \(^{12}\)C) is one reaction, so the rate of conversion is \(5 \times 10^{42}\ \text{s}^{-1}\)",
+    "Hence, n = 5"),
+  key="Verified on review (NTA's answer as quoted by Career Point: 5; Career Point: 15)",
+  note="Q = 0.0078 u × 931.5 = 7.266 MeV per reaction, so the reaction rate is 5.808×10^30 / (7.266×10^6 × 1.6×10^-19) ≈ 5×10^42 s^-1. The question defines one conversion as three 4He to one 12C, so n = 5; Career Point's 15 counts 4He nuclei instead. The last lines of the working are corrected.")
 
 at(9)
 

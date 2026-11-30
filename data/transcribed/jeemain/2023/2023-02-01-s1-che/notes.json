@@ -1,11 +1,11 @@
 {
  "notes": {
   "jeemain-2023-02-01-s1-che-q31": "Option (4) is printed as [F6F6]3-; it is read as [FeF6]3-, as the other options are all iron complexes.",
-  "jeemain-2023-02-01-s1-che-q42": "The keyed option (1) pairs (A) with (III) and (C) with (II), which contradicts the printed working (slaked lime = Ca(OH)2, caustic soda = NaOH, washing soda = Na2CO3.10H2O, dead burnt plaster = CaSO4). The working leads to option (4): (A)-(II), (B)-(IV), (C)-(I), (D)-(III). The key is recorded as printed.",
-  "jeemain-2023-02-01-s1-che-q50": "Resonance marks this question Bonus, while NTA's key is option (3). Resonance's working ends 'The correct answer should be (C) and (D) only', which is not among the options, and its comparison table makes statements A, B and C true, which does not fit the question asking for the incorrect statements. The option printed as (3) is recorded as NTA's key.",
-  "jeemain-2023-02-01-s1-che-q55": "The question prints Kp2 = 3, but the working (and the key, 12) uses Kp2 = 1. With Kp2 = 3 as printed, P1/(4 P2) = Kp1/Kp2 = 1 and x would be 4. Question left as printed; the key is as printed.",
+  "jeemain-2023-02-01-s1-che-q42": "The printed key (1) contradicts the printed working: slaked lime Ca(OH)2 (II), dead burnt plaster CaSO4 (IV), caustic soda NaOH (I), washing soda Na2CO3.10H2O (III), which is option 4.",
+  "jeemain-2023-02-01-s1-che-q50": "A is cis-but-2-ene, B trans-but-2-ene. Statements A (cis is more soluble) and B (cis has higher b.p., lower m.p.) are true and C is false, so the incorrect set is C (with or without D), which no option gives; all options are accepted.",
+  "jeemain-2023-02-01-s1-che-q55": "The source prints Kp2 = 3; restored to Kp2 = 1, which the working and both keys (12) use (with 3 the answer would be 4). Kp1/Kp2 = P1/(4 P2) = 3, so P1/P2 = 12.",
   "jeemain-2023-02-01-s1-che-q59": "The printed reaction reads 'ΔHº = kJ mol-1' with the symbol X missing; it is written here as X, as the question asks for the value of X.",
-  "jeemain-2023-02-01-s1-che-q60": "NTA's key is 2 but Resonance's own answer is 12; its working lists 12 isomers (3 + 3 counted for o, m, p positions plus 6 others) without stating how the condition 'identical hydrogenation product' is applied."
+  "jeemain-2023-02-01-s1-che-q60": "Still open: the conditions are ambiguous and the working is incomplete. Resonance counts 12 aryl ethers but ignores unsaturated alcohols (e.g. cis/trans cinnamyl alcohol), which also fit (i)-(iii); NTA's 2 presumably reads (iv) as 'isomers giving one and the same C9H12O product'. Check NTA's final key and pick the reading it uses; best guess is NTA's 2."
  },
  "pages": {
   "jeemain-2023-02-01-s1-che-q31": 2,

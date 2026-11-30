@@ -1,12 +1,12 @@
 {
  "notes": {
-  "jeemain-2023-04-12-s1-phy-q37": "NTA's answer is option (2) but the printed working shows both statements true, which is option (1), Resonance's own answer. NTA's answer has been kept.",
+  "jeemain-2023-04-12-s1-phy-q37": "NTA's key gives option (2), but both statements are true: the current in a series LCR circuit rises to a maximum at resonance and then falls as the frequency increases, and the power factor at resonance is R/Z = 1. So the answer is option (1), as Resonance says.",
   "jeemain-2023-04-12-s1-phy-q39": "The printed working ends with a stray line, \"Both assertion and reason are true and the reason is the correct explainer of the assertion\", which belongs to another question and has been left out.",
-  "jeemain-2023-04-12-s1-phy-q40": "NTA's answer is option (3), 4 : 1, but the printed working gives a ratio of 2, which is option (1), Resonance's own answer. NTA's answer has been kept.",
+  "jeemain-2023-04-12-s1-phy-q40": "NTA's key gives 4 : 1, but v = sqrt(2GM/R) gives v_p/v_e = sqrt(16 x 1/4) = 2, so the ratio is 2 : 1 (option 1), as the printed working shows.",
   "jeemain-2023-04-12-s1-phy-q42": "Printed as question 40 (a second question 40 after Q41); renumbered 42 because the numbering 31-60 otherwise has a repeat and no 42.",
   "jeemain-2023-04-12-s1-phy-q44": "The question gives the amplitudes as 15 and 10; the printed working uses 10 and 5. The frequencies, and so the answer, are unaffected.",
   "jeemain-2023-04-12-s1-phy-q45": "The printed working writes spring constant as M^1 T^1 T^-2 / L^1 where it means M L T^-2 / L; the result M T^-2 is correct.",
-  "jeemain-2023-04-12-s1-phy-q49": "NTA's answer is option (2), 1 line; Resonance's own answer is Bonus. NTA's answer has been kept."
+  "jeemain-2023-04-12-s1-phy-q49": "NTA's key gives 1 line and Resonance marks the question Bonus. A 12.5 eV electron can raise a hydrogen atom from n = 1 to n = 3 (12.09 eV) but not to n = 4 (12.75 eV), so 3 lines are emitted (option 4). The source prints no working; a solution has been added."
  },
  "pages": {
   "jeemain-2023-04-12-s1-phy-q31": 2,

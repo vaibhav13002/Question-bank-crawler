@@ -1,6 +1,6 @@
 # 8 Apr 2024 Shift 1 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-08-s1/careerpoint_que_1733315982.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-08-s1/careerpoint_que_1733315982.pdf`
 
 
 ---
@@ -313,11 +313,11 @@ only one $2^\circ$ carbon is present in this compound.
 
 ---
 
-## Q43 · Organic Chemistry: Some Basic Principles and Techniques · NEEDS_REVIEW · PDF page 14
+## Q43 · Organic Chemistry: Some Basic Principles and Techniques · OK · PDF page 14
 
 Which of the following are aromatic ?
 
-<img src="images/jeemain-2024-04-08-s1-che-q43/1.png" alt="Four structures. A: naphthalene (two fused benzene rings). B: styrene, a benzene ring with a vinyl group. C: ten-carbon bicyclic fused ring system with alternating double bonds (cyclodecapentaene-type). D: a large annulene ring with alternating double bonds">
+<img src="images/jeemain-2024-04-08-s1-che-q43/1.png" alt="Four structures. A: a dihydronaphthalene (two fused six-membered rings with four C=C and an sp3 CH2, no complete benzene ring). B: styrene, a benzene ring with a vinyl group. C: ten-carbon bicyclic fused ring system with alternating double bonds (cyclodecapentaene-type). D: a large annulene ring with alternating double bonds">
 
 - **(A)** B and D only ✅
 - **(B)** A and C only
@@ -326,7 +326,7 @@ Which of the following are aromatic ?
 
 **Answer:** A
 
-> ⚠️ The printed answer (B and D only) follows the solution, which labels A as non-aromatic although A is drawn as naphthalene, which is aromatic. Answer key kept as printed.
+> ⚠️ A is drawn with only four C=C and an sp3 CH2 (a dihydronaphthalene with no complete benzene ring), not naphthalene, so it is non-aromatic as the solution says. B (styrene) and D (a planar 4n+2 annulene) are aromatic, C ([10]annulene) is not: B and D only.
 
 **Solution:**
 

@@ -287,9 +287,8 @@ q(23, "Conic Sections",
     r"\(\Rightarrow 8x^2 + 8y^2 + 100x + 200 = 0 \Rightarrow x^2 + y^2 + \frac{25}{2}x + 25 = 0\)",
     r"\(r^2 = \left(\frac{25}{4}\right)^2 - 25 = \frac{225}{16}\)",
     r"\(4r^2 = \frac{225}{4} = 56.25\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is (56), but the printed working gives 4r^2 = 225/4 = 56.25, so 56.25 is entered here. Check against the NTA key.",
-  key="Resonance (provisional, not the NTA final key); printed answer 56 conflicts with its own working, which gives 56.25")
+  note="The printed answer (56) conflicts with its own working. The locus is x^2 + y^2 + (25/2)x + 25 = 0 with centre (-25/4, 0), so r^2 = 625/16 - 25 = 225/16 and 4r^2 = 56.25 exactly.",
+  key="Verified on review (printed answer: 56; printed working: 56.25)")
 
 at(13)
 
@@ -304,7 +303,7 @@ q(24, "Statistics",
     r"\(k_{max} = 11\)"))
 
 q(25, "Conic Sections",
-  p(r"If the area of the triangle formed by the positive x-axis, the normal and the tangent to the circle \((x - 2)^2 + (y - 3)^2 = 25\) at the point \((5, 7)\) is A, then 24A equal to ______."),
+  p(r"If the area of the triangle formed by the x-axis, the normal and the tangent to the circle \((x - 2)^2 + (y - 3)^2 = 25\) at the point \((5, 7)\) is A, then 24A equal to ______."),
   [],
   {"value": 1225, "tolerance": 0},
   p(img(25, 13, (170, 650, 390, 820), "The circle with centre A(2, 3) and the point P(5, 7) on it, with a right-angle mark at P. The normal through A and P meets the x-axis at M, to the left of the origin; the tangent at P meets the x-axis at N, to the right."),
@@ -320,8 +319,8 @@ q(25, "Conic Sections",
     r"\(\Rightarrow N\left(\frac{43}{3}, 0\right)\)",
     r"hence area \((\Delta PMN) = \frac{1}{2} \times MN \times 7\)",
     r"\(\Rightarrow 24A = 1225\)"),
-  status="NEEDS_REVIEW",
-  note="The source prints the answer as '(1225) or BONUS'. The normal meets the x-axis at M(-1/4, 0), on the negative side, so 'positive x-axis' in the question is doubtful. 1225 is entered; decide whether this should be a bonus.")
+  key="Verified on review (source: 1225 or Bonus)",
+  note="The question printed 'positive x-axis', but the normal meets the x-axis at M(-1/4, 0), on the negative side; the word 'positive' is removed. The triangle with vertices M(-1/4, 0), N(43/3, 0) and P(5, 7) has area (1/2)(175/12)(7) = 1225/24, so 24A = 1225.")
 
 at(14)
 
@@ -338,8 +337,9 @@ q(26, "Permutations and Combinations",
     r"using property \({}^nC_r + {}^mC_{a-r} = {}^{m+n}C_a\);",
     r"\(A = {}^{25}C_k\) and \(B = {}^{25}C_{k+1}\)",
     r"\(A + B = {}^{26}C_{k+1}\)"),
-  status="NEEDS_REVIEW",
-  note="The source prints the answer as '(12) or BONUS', but its own working ends with k_max = 10. 12 is entered as printed; decide the answer or whether this should be a bonus.")
+  status="BONUS",
+  key="Bonus on review (source: 12 or Bonus)",
+  note="Ill-posed: with the stated convention every term is defined, so the sum (= 25Ck + 25C(k+1) = 26C(k+1)) exists for every k and there is no maximum k; the source's working even stops at k = 10. 12 (the k at which the sum 26C(k+1) is greatest) is kept as the printed answer and every answer is to be accepted.")
 
 q(27, "Sequences and Series",
   p(r"The sum of first four terms of a geometric progression (G.P) is \(\frac{65}{12}\) and the sum of their respective reciprocals is \(\frac{65}{18}\). If the product of first three terms of the G.P. is 1, and the third term is \(\alpha\), then \(2\alpha\) is ________."),

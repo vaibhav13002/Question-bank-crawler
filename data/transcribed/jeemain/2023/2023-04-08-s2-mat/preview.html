@@ -11,7 +11,7 @@ body{font:15px/1.55 system-ui,sans-serif;max-width:900px;margin:24px auto;paddin
 img{max-width:100%;vertical-align:middle}
 </style></head><body>
 <h1>8 Apr 2023 Shift 2 · Maths</h1>
-<p>30 questions, 2 flagged for review (orange). Correct option in green. Source: data/raw/jeemain/2023/2023-04-08-s2/resonance_mathematics.pdf</p>
+<p>30 questions, 1 flagged for review (orange). Correct option in green. Source: data/raw/jeemain/2023/2023-04-08-s2/resonance_mathematics.pdf</p>
 <section class="q OK">
 <div class="meta"><b>Q1</b> · Vector Algebra · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 2</div>
 <p>The area of the quadrilateral ABCD with vertices A (2, 1, 1), B(1, 2, 5), C (\(-2, -3, 5\)) and D(1, \(-6, -7\)) is equal to</p><div class="opt ok"><b>(A)</b> \(8\sqrt{38}\)</div><div class="opt"><b>(B)</b> 48</div><div class="opt"><b>(C)</b> 54</div><div class="opt"><b>(D)</b> \(9\sqrt{38}\)</div>
@@ -52,11 +52,11 @@ img{max-width:100%;vertical-align:middle}
 <p>The absolute difference of the coefficients of \(x^{10}\) and \(x^7\) in the expansion of \(\left(2x^2 + \frac{1}{2x}\right)^{11}\) is equal to</p><div class="opt"><b>(A)</b> \(10^3 - 10\)</div><div class="opt"><b>(B)</b> \(13^3 - 13\)</div><div class="opt"><b>(C)</b> \(11^3 - 11\)</div><div class="opt ok"><b>(D)</b> \(12^3 - 12\)</div>
 
 <details open><summary>Solution</summary><p>\(T_{r+1} = {}^{11}C_r(2x^2)^{11-r}(2x)^{-r}\)</p><p>for coeff. \(x^7\) put \(22 - 2r - r = 7\)</p><p>\(r = 5\)</p><p>and for coeff \(x^{10}\) put \(22 - 3r = 10\)</p><p>\(r = 4\)</p><p>abs. diff. \(= \left|{}^{11}C_5 \cdot \frac{2^6}{2^5} - {}^{11}C_4 \cdot \frac{2^7}{2^4}\right|\)</p><p>\(|924 - 2640| = 1716 = 12^3 - 12\)</p></details>
-</section><section class="q NEEDS_REVIEW">
-<div class="meta"><b>Q9</b> · Integrals · MCQ_SINGLE · answer <b>A</b> · <b>NEEDS_REVIEW</b> · PDF page 6</div>
-<p>The integral \(\int\left(\left(\frac{x}{2}\right)^x + \left(\frac{2}{x}\right)^x\right)\log_2 x\, dx\) is equal to</p><div class="opt ok"><b>(A)</b> \(\left(\frac{x}{2}\right)^x - \left(\frac{2}{x}\right)^x + C\)</div><div class="opt"><b>(B)</b> \(\left(\frac{x}{2}\right)^x \log_2\left(\frac{2}{x}\right)^x + C\)</div><div class="opt"><b>(C)</b> \(\left(\frac{x}{2}\right)^x + \left(\frac{2}{x}\right)^x\)</div><div class="opt"><b>(D)</b> \(\left(\frac{x}{2}\right)^x \log_2\left(\frac{x}{2}\right)^x\)</div>
-<div class="note">Resonance prints NTA Ans. (1) but its own answer is &#x27;Bonus&#x27;, and gives no solution. Answer entered is NTA&#x27;s (option 1).</div>
-<details open><summary>Solution</summary><p><i>No solution in the source.</i></p></details>
+</section><section class="q BONUS">
+<div class="meta"><b>Q9</b> · Integrals · MCQ_SINGLE · answer <b>A, B, C, D</b> · <b>BONUS</b> · PDF page 6</div>
+<p>The integral \(\int\left(\left(\frac{x}{2}\right)^x + \left(\frac{2}{x}\right)^x\right)\log_2 x\, dx\) is equal to</p><div class="opt ok"><b>(A)</b> \(\left(\frac{x}{2}\right)^x - \left(\frac{2}{x}\right)^x + C\)</div><div class="opt ok"><b>(B)</b> \(\left(\frac{x}{2}\right)^x \log_2\left(\frac{2}{x}\right)^x + C\)</div><div class="opt ok"><b>(C)</b> \(\left(\frac{x}{2}\right)^x + \left(\frac{2}{x}\right)^x\)</div><div class="opt ok"><b>(D)</b> \(\left(\frac{x}{2}\right)^x \log_2\left(\frac{x}{2}\right)^x\)</div>
+<div class="note">Option 1 differentiates to ((x/2)^x + (2/x)^x) ln(ex/2), not ((x/2)^x + (2/x)^x) log2 x, and no other option works (checked numerically), so no option is correct as printed. A short working showing this has been added.</div>
+<details open><summary>Solution</summary><p>\(\frac{d}{dx}\left[\left(\frac{x}{2}\right)^x - \left(\frac{2}{x}\right)^x\right] = \left(\frac{x}{2}\right)^x\left(\ln\frac{x}{2} + 1\right) - \left(\frac{2}{x}\right)^x\left(\ln\frac{2}{x} - 1\right) = \left[\left(\frac{x}{2}\right)^x + \left(\frac{2}{x}\right)^x\right]\ln\frac{ex}{2}\)</p><p>This is not \(\left[\left(\frac{x}{2}\right)^x + \left(\frac{2}{x}\right)^x\right]\log_2 x\), and options (2), (3), (4) do not differentiate to it either, so no option is correct.</p></details>
 </section><section class="q OK">
 <div class="meta"><b>Q10</b> · Matrices · MCQ_SINGLE · answer <b>C</b> · <b>OK</b> · PDF page 6</div>
 <p>If \(A = \begin{bmatrix} 1 & 5 \\ \lambda & 10 \end{bmatrix}\), \(A^{-1} = \alpha A + \beta I\) and \(\alpha + \beta = -2\), then \(4\alpha^2 + \beta^2 + \lambda^2\) is equal to :</p><div class="opt"><b>(A)</b> 10</div><div class="opt"><b>(B)</b> 19</div><div class="opt ok"><b>(C)</b> 14</div><div class="opt"><b>(D)</b> 12</div>
@@ -152,10 +152,10 @@ img{max-width:100%;vertical-align:middle}
 <p>Let \(m\) and \(n\) be the numbers of real roots of the quadratic equations \(x^2 - 12x + [x] + 31 = 0\) and \(x^2 - 5|x + 2| - 4 = 0\) respectively, where \([x]\) denotes the greatest integer \(\le x\). Then \(m^2 + mn + n^2\) is equal to ______.</p>
 
 <details open><summary>Solution</summary><p>\(x^2 - 12x + 35 = 4 - [x]\)</p><p>\((x - 5)(x - 7) = 4 - [x]\)</p><p><img src="images/jeemain-2023-04-08-s2-mat-q28/1.png" alt="Graph of the parabola y = (x - 5)(x - 7) with the step function 4 - [x] drawn as short red horizontal segments over the intervals between 3 and 7; the parabola does not meet any segment"></p><p>No solution so \(m = 0\)</p><p>\(\frac{x^2 - 4}{5} = |x + 2|\)</p><p><img src="images/jeemain-2023-04-08-s2-mat-q28/2.png" alt="Graph of the parabola y = (x^2 - 4)/5 with vertex near x = 0 and the V-shaped graph y = |x + 2| with its vertex at x = -2; the two graphs meet at three points"></p><p>Number of solution are 3 so \(n = 3\)</p><p>\(m^2 + mn + n^2 = 0 + 0 + 9 = 9\)</p></details>
-</section><section class="q NEEDS_REVIEW">
-<div class="meta"><b>Q29</b> · Relations and Functions · NUMERIC · answer <b>384 (± 0)</b> · <b>NEEDS_REVIEW</b> · PDF page 17</div>
+</section><section class="q OK">
+<div class="meta"><b>Q29</b> · Relations and Functions · NUMERIC · answer <b>180 (± 0)</b> · <b>OK</b> · PDF page 17</div>
 <p>Let \(R = \{a, b, c, d, e\}\) and \(S = \{1, 2, 3, 4\}\). Total number of onto functions \(f : R \to S\) such that \(f(a) \ne 1\), is equal to ______.</p>
-<div class="note">NTA&#x27;s answer is 384 but Resonance&#x27;s own answer is 180, and its working gives 180. Answer entered is NTA&#x27;s (384); the printed solution contradicts it.</div>
+<div class="note">There are 240 onto maps from 5 elements to 4, and by symmetry a quarter of them (60) have f(a) = 1, leaving 180, which matches Resonance&#x27;s working (checked by full enumeration). NTA&#x27;s 384 is wrong.</div>
 <details open><summary>Solution</summary><p>If \(f(a) \ne 1\)</p><p>For \(a\) [remaining 4 to all 4 + remaining 4 to remaining 3]</p><p>\({}^3C_1\left[4! + \frac{4!}{2!\,2!} \times 3!\right]\)</p><p>\(3 \times (24 + 36) = 180\)</p></details>
 </section><section class="q OK">
 <div class="meta"><b>Q30</b> · Application of Integrals · NUMERIC · answer <b>17 (± 0)</b> · <b>OK</b> · PDF page 17</div>

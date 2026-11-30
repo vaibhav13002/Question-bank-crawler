@@ -1,6 +1,6 @@
 # 4 Apr 2024 Shift 1 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-04-s1/careerpoint_que_1733315917.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-04-s1/careerpoint_que_1733315917.pdf`
 
 
 ---
@@ -489,14 +489,14 @@ i.e., $\mathrm{E \lt C \lt A \lt B \lt D}$
 
 ---
 
-## Q51 · Thermodynamics · NEEDS_REVIEW · PDF page 21
+## Q51 · Thermodynamics · OK · PDF page 21
 
 The enthalpy of formation of ethane ($\mathrm{C_2H_6}$) from ethylene by addition of hydrogen where the bond energies of C – H, C – C, C=C, H – H are 414 kJ, 347 kJ, 615 kJ and 435 kJ respectively is - \_\_\_\_\_\_\_\_\_\_ kJ.
 
 
 **Answer:** 125 (± 0)
 
-> ⚠️ The printed answer is 125 but the working ends with -125 kJ (the enthalpy of formation is negative).
+> ⚠️ The working ends with ΔH = -125 kJ, and the blank in the question already carries the minus sign, so the value to enter is 125. The source's list of bonds omits C=C although it gives four energies; C=C is restored.
 
 **Solution:**
 

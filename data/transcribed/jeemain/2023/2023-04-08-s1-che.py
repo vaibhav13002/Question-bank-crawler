@@ -219,12 +219,12 @@ q(81, "Solutions",
 at(10)
 
 q(82, "Some Basic Concepts of Chemistry",
-  p(r"0.5 g of an organic compound (X) with 60% carbon will produce ____________ x 10<sup>−</sup> g of \(\mathrm{CO_2}\) on complete combustion."),
+  p(r"0.5 g of an organic compound (X) with 60% carbon will produce ____________ x 10<sup>−1</sup> g of \(\mathrm{CO_2}\) on complete combustion."),
   [], {"value": 11, "tolerance": 0},
   p(r"\(60 = \frac{12}{44} \times \frac{\text{wt. of CO}_2}{0.5} \times 100\)",
     r"wt. of \(\mathrm{CO_2} = \frac{60 \times 44 \times 0.5}{12 \times 100} = 1.1\)"),
-  status="NEEDS_REVIEW",
-  note="The exponent of 10 in the question is cut off in the source ('x 10<sup>−</sup> g'). The answer 11 matches 1.1 g only if the unit is x 10<sup>−1</sup> g.")
+  key="Verified on review (NTA key: 11)",
+  note="The exponent of 10 was cut off in the source ('x 10^- g'); restored to x 10^-1 g. 0.5 g with 60% carbon has 0.3 g C, giving 0.3 x 44/12 = 1.1 g CO2 = 11 x 10^-1 g.")
 
 q(83, "Chemical Kinetics",
   p("The number of given statements which is/are correct is ____________",

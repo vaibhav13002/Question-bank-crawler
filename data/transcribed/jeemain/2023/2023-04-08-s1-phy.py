@@ -20,10 +20,10 @@ q(32, "Waves",
   p(r"The engine of a train moving with speed 10 ms<sup>&minus;1</sup> towards a platform sounds a whistle at frequency 400 Hz. The frequency heard by a passenger inside the train is: (neglect air speed. Speed of sound in air = 330 ms<sup>&minus;1</sup>)"),
   opts("412 Hz", "388 Hz", "400 Hz", "200 Hz"),
   ["C"],
-  p(r"\(f' = \frac{(V + V_W)}{(V + V_W) - V_S} \cdot f\)",
-    r"\(= \frac{330 + 10}{330 + 10 - 120} \times 300 = \frac{340}{220} \times 300 = \frac{17}{11} \times 300 = \frac{5100}{11} = 464\) Hz"),
-  status="NEEDS_REVIEW",
-  note="The printed working uses a source speed of 120 and a frequency of 300 Hz, which are not in the question, and ends at 464 Hz, which is not the keyed answer. The passenger is moving with the source, so the heard frequency is 400 Hz (option 3), as keyed by NTA and Resonance. Answer kept as printed; the solution does not match the question.")
+  p(r"\(f' = \frac{V - V_O}{V - V_S} \cdot f\), with the observer (passenger) and the source (engine) both moving at 10 m/s in the same direction",
+    r"\(= \frac{330 - 10}{330 - 10} \times 400 = 400\) Hz"),
+  key="Verified on review (NTA key: option 3, Resonance: option 3)",
+  note="The printed working belonged to a different question (source speed 120, frequency 300 Hz, result 464 Hz) and has been replaced. The passenger moves with the source, so there is no relative motion and the frequency heard is 400 Hz (option 3).")
 
 q(33, "Electric Charges and Fields",
   p(r"Graphical variation of electric field due to a uniformly charged insulating solid sphere of radius R, with distance r from the centre O is represented by:",
@@ -179,9 +179,9 @@ q(47, "Mechanical Properties of Solids",
   ["A"],
   p(r"PE per unit volume \(= \frac{1}{2}\) stress \(\times\) strain",
     r"\(= \frac{1}{2}\,y\,(\text{strain})^2\)",
-    r"\(= \frac{1}{2} \times 1.6 \times 10^7 \times (.0004)^2 = \frac{1}{2} \times 1.6 \times 10^7 \times 4 \times 4 \times 10^{-8} = 1.6 \times 8 \times 10^{-1} = 1.28\ \mathrm{J/m^3}\)"),
-  status="NEEDS_REVIEW",
-  note="The printed working uses Y = 1.6 x 10^7 instead of the 7.0 x 10^10 given in the question and ends at 1.28 J/m^3, which is not any option. With Y = 7.0 x 10^10 the energy density is 5600 J/m^3 (option 1), as keyed by NTA and Resonance. Answer kept as printed; the solution does not match the question.")
+    r"\(= \frac{1}{2} \times 7.0 \times 10^{10} \times (0.0004)^2 = \frac{1}{2} \times 7.0 \times 10^{10} \times 16 \times 10^{-8} = 5600\ \mathrm{J/m^3}\)"),
+  key="Verified on review (NTA key: option 1, Resonance: option 1)",
+  note="The printed working used Y = 1.6 x 10^7 instead of the given 7.0 x 10^10 and ended at 1.28 J/m^3; its last line has been corrected. With the given Y the energy density is 5600 J/m^3 (option 1).")
 
 q(48, "Gravitation",
   p("Given below are two statements:",
@@ -233,12 +233,12 @@ at(10)
 q(53, "Magnetism and Matter",
   p(r"The magnetic intensity at the center of a long current carrying solenoid is found to be \(1.6 \times 10^3\ \mathrm{Am^{-1}}\). If the number of turns is 8 per cm, then the current flowing through the solenoid is ______ A."),
   [],
-  {"value": 5, "tolerance": 0},
+  {"value": 2, "tolerance": 0},
   p(r"\(B = \mu_0 nI\)",
     r"\(nI = B/\mu_0 = H\)",
-    r"\(I = H/n = \frac{4}{8 \times 10^2} = 5.0\) mA"),
-  status="NEEDS_REVIEW",
-  note="The question data (H = 1.6 x 10^3 A/m, n = 8 per cm = 800 per m) give I = 2 A, not 5. The printed working substitutes H = 4 and gets 5.0 mA. Answer kept as printed (NTA and Resonance both 5); the question, working and key do not agree.")
+    r"\(I = H/n = \frac{1.6 \times 10^3}{8 \times 10^2} = 2\) A"),
+  key="Verified on review (printed key: 5 for both NTA and Resonance)",
+  note="The source prints 5 as the answer, but its working substitutes H = 4 (not in the question) and gets 5.0 mA. With the given H = 1.6 x 10^3 A/m and n = 8 per cm = 800 per m, I = H/n = 2 A; the working has been corrected to this.")
 
 q(54, "Work, Energy and Power",
   p(r"The momentum of a body is increased by 50%. The percentage increase in the kinetic energy of the body is ____ %"),

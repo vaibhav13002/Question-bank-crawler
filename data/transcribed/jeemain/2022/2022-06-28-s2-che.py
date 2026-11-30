@@ -296,9 +296,10 @@ q(26, "Coordination Compounds",
     r"\([\mathrm{Fe(CN)_6}]^{4-}\): \(\mathrm{Fe^{2+}} \Rightarrow 3d^6 \Rightarrow t_{2g}^{2,2,2}, e^{0,0}\); 0",
     r"\([\mathrm{Ti(CN)_6}]^{3-}\): \(\mathrm{Ti^{3+}} \Rightarrow 3d^1 \Rightarrow t_{2g}^{1,0,0}, e^{0,0}\); 1",
     r"\([\mathrm{Co(CN)_6}]^{3-}\): \(\mathrm{Co^{3+}} \Rightarrow 3d^6 \Rightarrow t_{2g}^{2,2,2}, e^{0,0}\); 0",
-    r"\([\mathrm{Ni(CN)_6}]^{4-}\): \(\mathrm{Ni^{2+}} \Rightarrow 3d^8 \Rightarrow t_{2g}^{2,2,2}, e^{1,1}\); 2"),
-  status="NEEDS_REVIEW",
-  note="The solution's table lists [Ni(CN)6]4- (an octahedral Ni2+ complex with 2 unpaired electrons), but the question has [Ni(CN)4]2-, which is square planar and diamagnetic. Counting the question's complexes gives 2 paramagnetic ones (Fe3+ and Ti3+), matching the printed answer 2; counting by the solution's own table would give 3. Printed as in the source.")
+    r"\([\mathrm{Ni(CN)_4}]^{2-}\): \(\mathrm{Ni^{2+}} \Rightarrow 3d^8\), square planar (\(dsp^2\)), all eight d electrons paired; 0",
+    r"Paramagnetic: \([\mathrm{Fe(CN)_6}]^{3-}\) and \([\mathrm{Ti(CN)_6}]^{3-}\), so the number is 2."),
+  key="Verified on review (printed key: 2)",
+  note="The printed table had [Ni(CN)6]4- (2 unpaired electrons) instead of the question's [Ni(CN)4]2-, which is square planar and diamagnetic; that row has been corrected. Only [Fe(CN)6]3- and [Ti(CN)6]3- are paramagnetic, so the answer is 2 as keyed.")
 
 q(27, "Coordination Compounds",
   p(r"(a) \(\mathrm{CoCl_3 \cdot 4NH_3}\), (b) \(\mathrm{CoCl_3 \cdot 5NH_3}\), (c) \(\mathrm{CoCl_3 \cdot 6NH_3}\) and (d) \(\mathrm{CoCl(NO_3)_2 \cdot 5NH_3}\).",

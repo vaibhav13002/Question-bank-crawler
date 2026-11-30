@@ -1,6 +1,6 @@
 # 28 Jun 2022 Shift 2 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-28-s2/resonance_Physics-v1.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-28-s2/resonance_Physics-v1.pdf`
 
 
 ---
@@ -567,16 +567,16 @@ In a Young's double slit experiment, an angular width of the fringe is 0.35&deg;
 
 ---
 
-## Q24 · Alternating Current · NEEDS_REVIEW · PDF page 14
+## Q24 · Alternating Current · OK · PDF page 14
 
 In the given circuit, the magnitude of $V_L$ and $V_C$ are twice that of $V_R$. Given that $f = 50$ Hz, the inductance of the coil is $\frac{1}{K\pi}$ mH. The value of K is \_\_\_\_\_\_.
 
 <img src="images/jeemain-2022-06-28-s2-phy-q24/1.png" alt="a series circuit of a 220 V, 50 Hz source with a 5 ohm resistor (voltage VR), a capacitor C (voltage VC) and an inductor L (voltage VL)">
 
 
-**Answer:** 0 (± 0)
+**Answer:** 0.01 (± 0.01)
 
-> ⚠️ Resonance prints "JEE main answer is zero" while its working gives K = 0.01 (0.01 is rounded to the nearest integer, zero). The printed working also has slips ("L = 10/100$\pi$ = 1/10$\pi$ Hz", "$I_{rms}$ = 444" in the alternate solution). Answer entered as 0 (NTA's); the exact value is 0.01.
+> ⚠️ With V\_L = V\_C = 2V\_R the source voltage equals V\_R = 220 V, so I = 44 A, X\_L = 10 Ω and L = 1/(10π) H = 100/π mH, giving K = 0.01 exactly; NTA's 0 is this rounded to the nearest integer. Entered as 0.01 with tolerance 0.01, so both 0 and 0.01 are accepted. Slips in the printed working ('Hz' for the unit of L, 10^3 for 10^-3, I\_rms = 444) have been corrected.
 
 **Solution:**
 
@@ -590,9 +590,9 @@ $I_{rms} = \frac{220}{5} = 44$ A
 
 $X_L = \frac{440}{44} = 10\,\Omega$
 
-$L = \frac{10}{100\pi} = \frac{1}{10\pi}$ Hz
+$L = \frac{10}{100\pi} = \frac{1}{10\pi}$ H
 
-$\frac{1}{K\pi} \times 10^3 = \frac{1}{10\pi}$
+$\frac{1}{K\pi} \times 10^{-3} = \frac{1}{10\pi}$
 
 $K = \frac{1}{100}$
 
@@ -606,7 +606,7 @@ $V_S = V_R = 220$
 
 $I_{rms}(5) = 220$
 
-$I_{rms} = 444$
+$I_{rms} = 44$
 
 $V_L = 2V_R$
 

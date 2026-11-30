@@ -1,6 +1,6 @@
 # 25 Feb 2021 Shift 1 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-25-s1/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-25-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -551,14 +551,14 @@ $\mathrm{BF_3 + 3H_2O \to H_3BO_3 + 3HF}$
 
 ---
 
-## Q25 · Chemical Bonding and Molecular Structure · NEEDS_REVIEW · PDF page 11
+## Q25 · Chemical Bonding and Molecular Structure · OK · PDF page 11
 
 The ionization enthalpy $\mathrm{Na^+}$ formation from $\mathrm{Na_{(g)}}$ is 495.8 kJ mol$^{-1}$, while the electron gain enthalpy of Br is $-325.0$ kJ mol$^{-1}$. Given the lattice enthalpy of NaBr is $-728.4$ kJ mol$^{-1}$. The energy for the formation of NaBr ionic solid is ($-$) ......... $\times 10^{-1}$ kJ mol$^{-1}$.
 
 
 **Answer:** 5576 (± 0)
 
-> ⚠️ The source itself notes the question is incomplete: sublimation, vaporisation and bond dissociation enthalpies are missing, so the stated data does not give the enthalpy of formation. The key (5576) is obtained by using only the given values.
+> ⚠️ The source calls the question incomplete because the standard enthalpy of formation would also need the sublimation, vaporisation and bond dissociation enthalpies. But the question asks only for the energy of forming the ionic solid, and the given ionization enthalpy is for Na(g), so it means Na(g) + Br(g) to NaBr(s): 495.8 - 325.0 - 728.4 = -557.6 kJ/mol, i.e. 5576.
 
 **Solution:**
 

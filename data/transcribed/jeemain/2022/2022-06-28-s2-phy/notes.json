@@ -6,7 +6,7 @@
   "jeemain-2022-06-28-s2-phy-q12": "The printed working has \\(\\mu_r = \\chi - 1\\); it should be \\(\\mu_r = 1 + \\chi\\). The answer (fractional increase = \\(\\chi\\)) is unaffected.",
   "jeemain-2022-06-28-s2-phy-q13": "The printed working has \\(i^2 = \\sqrt{2} = 1.4\\); it should be \\(i^2 = 2\\), so \\(i = \\sqrt{2} = 1.4\\) A. The answer is correct.",
   "jeemain-2022-06-28-s2-phy-q22": "The printed working labels the values loosely: 8/10 k\\(\\Omega\\) is the maximum load resistance and 8/20 k\\(\\Omega\\) the minimum; the ratio 2 is correct.",
-  "jeemain-2022-06-28-s2-phy-q24": "Resonance prints \"JEE main answer is zero\" while its working gives K = 0.01 (0.01 is rounded to the nearest integer, zero). The printed working also has slips (\"L = 10/100\\(\\pi\\) = 1/10\\(\\pi\\) Hz\", \"\\(I_{rms}\\) = 444\" in the alternate solution). Answer entered as 0 (NTA's); the exact value is 0.01."
+  "jeemain-2022-06-28-s2-phy-q24": "With V_L = V_C = 2V_R the source voltage equals V_R = 220 V, so I = 44 A, X_L = 10 Ω and L = 1/(10π) H = 100/π mH, giving K = 0.01 exactly; NTA's 0 is this rounded to the nearest integer. Entered as 0.01 with tolerance 0.01, so both 0 and 0.01 are accepted. Slips in the printed working ('Hz' for the unit of L, 10^3 for 10^-3, I_rms = 444) have been corrected."
  },
  "pages": {
   "jeemain-2022-06-28-s2-phy-q1": 2,

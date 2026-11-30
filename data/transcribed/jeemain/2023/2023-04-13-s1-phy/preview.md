@@ -1,6 +1,6 @@
 # 13 Apr 2023 Shift 1 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-13-s1/resonance_physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-13-s1/resonance_physics.pdf`
 
 
 ---
@@ -631,14 +631,14 @@ $x = 16$
 
 ---
 
-## Q57 · Ray Optics and Optical Instruments · NEEDS_REVIEW · PDF page 14
+## Q57 · Ray Optics and Optical Instruments · OK · PDF page 14
 
-A fish rising vertically upward with a uniform velocity of 8 ms<sup>&minus;1</sup>, observes that a bird is diving vertically downward towards the fish with the velocity of 12 ms<sup>&minus;1</sup>. If the refractive index of water is, then the actual velocity of the diving bird to pick the fish, will be \_\_\_\_\_\_\_\_\_\_ms<sup>&minus;1</sup>
+A fish rising vertically upward with a uniform velocity of 8 ms<sup>&minus;1</sup>, observes that a bird is diving vertically downward towards the fish with the velocity of 12 ms<sup>&minus;1</sup>. If the refractive index of water is $\frac{4}{3}$, then the actual velocity of the diving bird to pick the fish, will be \_\_\_\_\_\_\_\_\_\_ms<sup>&minus;1</sup>
 
 
 **Answer:** 3 (± 0)
 
-> ⚠️ The refractive index of water is missing from the printed question (it reads "refractive index of water is, then"). The working uses 4/3, which gives the printed answer 3.
+> ⚠️ The source drops the refractive index of water from the question (it reads "refractive index of water is, then"); it has been restored as 4/3, the value the printed working uses. With it, 8 + (4/3)v = 12 gives v = 3 m/s.
 
 **Solution:**
 

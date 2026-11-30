@@ -63,12 +63,12 @@ q(37, "Coordination Compounds",
   p("Which of the following cannot be explained by crystal field theory ?"),
   opts("Magnetic properties of trtansition metal complexes", "The order of spectrochemical series",
        "Colour of metal complexes", "Stability of metal complexes"),
-  ["D"],
+  ["B"],
   p("CFT is used to explain many of the properties of coordination complex like the stability of complex, colour, magnetic properties of the complex and spin of the complex.",
     r"While size of splitting (\(\Delta\)) and the strength of ligand which decide spectro chemical series is explain by ligand field theory which is not explained by crystal field theory.",
-    "Given NTA Answer (4)", "Reso Answer (2)"), status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 2)",
-  note="NTA's answer is option 4; Resonance's own answer is option 2 (the order of the spectrochemical series is explained by ligand field theory, not crystal field theory). NTA's answer kept.")
+    "Given NTA Answer (4)", "Reso Answer (2)"),
+  key="Verified on review (NTA's answer as quoted by Resonance: option 4; Resonance: option 2)",
+  note="Crystal field theory explains colour, magnetism and stability (through CFSE), but treating ligands as point charges it predicts anionic ligands to split most, while they lie at the weak end of the spectrochemical series; it cannot explain that order (NCERT). Answer option (2), not NTA's option (4).")
 
 q(38, "Electrochemistry",
   p("Choose the correct representation of conductometric titration of benzoic acid vs sodium hydroxide"),

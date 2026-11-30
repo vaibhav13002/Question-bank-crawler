@@ -1,6 +1,6 @@
 # 24 Jun 2022 Shift 1 · Maths
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-24-s1/resonance_Mathematics.pdf`
+30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-24-s1/resonance_Mathematics.pdf`
 
 
 ---
@@ -485,22 +485,26 @@ If a random variable X follows the Binomial distribution B(33, p) such that $3P(
 
 ---
 
-## Q18 · Relations and Functions · NEEDS_REVIEW · PDF page 10
+## Q18 · Relations and Functions · BONUS · PDF page 10
 
 The domain of the function $f(x) = \frac{\cos^{-1}\left(\frac{x^2 - 5x + 6}{x^2 - 9}\right)}{\log_e(x^2 - 3x + 2)}$ is :
 
-- **(A)** $(-\infty, 1) \cup (2, \infty)$
-- **(B)** $(2, \infty)$
-- **(C)** $\left[-\frac{1}{2}, 1\right) \cup (2, \infty)$
+- **(A)** $(-\infty, 1) \cup (2, \infty)$ ✅
+- **(B)** $(2, \infty)$ ✅
+- **(C)** $\left[-\frac{1}{2}, 1\right) \cup (2, \infty)$ ✅
 - **(D)** $\left[-\frac{1}{2}, 1\right) \cup (2, \infty) - \left\{\frac{3 + \sqrt{5}}{2}, \frac{3 - \sqrt{5}}{2}\right\}$ ✅
 
-**Answer:** D
+**Answer:** A, B, C, D
 
-> ⚠️ Resonance prints "(D) or (BONUS)". Working it out, the domain is [-1/2, 1) U (2, infinity) minus {(3 + sqrt5)/2, (3 - sqrt5)/2, 3}; option D leaves x = 3 in (the fraction is undefined there), which is why a bonus was possible. NTA's answer D is kept.
+> ⚠️ The domain is [-1/2, 1) U (2, infinity) minus {(3 + sqrt5)/2, (3 - sqrt5)/2, 3}: x = 3 must also be removed because x^2 - 9 = 0 there. Option D leaves x = 3 in, so no option is exactly right. A solution has been added.
 
 **Solution:**
 
-*No solution in the source.*
+$\frac{x^2 - 5x + 6}{x^2 - 9} = \frac{x - 2}{x + 3}$ for $x \ne \pm 3$; $-1 \le \frac{x - 2}{x + 3} \le 1$ gives $x \ge -\frac{1}{2}$
+
+$x^2 - 3x + 2 \gt 0$ gives $x \lt 1$ or $x \gt 2$, and $x^2 - 3x + 2 \ne 1$ gives $x \ne \frac{3 \pm \sqrt{5}}{2}$
+
+So the domain is $\left[-\frac{1}{2}, 1\right) \cup (2, \infty) - \left\{\frac{3 + \sqrt{5}}{2}, \frac{3 - \sqrt{5}}{2}, 3\right\}$, which matches no option exactly (option D leaves out the point 3).
 
 
 ---
@@ -560,11 +564,19 @@ The number of choices for $\Delta \in \{\wedge, \vee, \Rightarrow, \Leftrightarr
 
 **Answer:** B
 
-> ⚠️ Option (D) is blank in the source PDF (its text is missing). The answer, option B, does not depend on it.
+> ⚠️ Option (D) is blank in the source PDF: copy its text from the NTA paper (most likely 4). The answer itself is verified: only the choices disjunction and implication make the statement a tautology, so the count is 2 (option B); a solution has been added.
 
 **Solution:**
 
-*No solution in the source.*
+$\wedge$: for p, q both true, $p \wedge q$ is true but $(p \wedge \sim q) \vee (\sim p \wedge q)$ is false, so it is not a tautology.
+
+$\vee$: $(p \vee \sim q) \vee (\sim p \vee q)$ is always true, so it is a tautology.
+
+$\Rightarrow$: $(p \Rightarrow \sim q) \vee (\sim p \Rightarrow q) = (\sim p \vee \sim q) \vee (p \vee q)$ is always true, so it is a tautology.
+
+$\Leftrightarrow$: for p, q both true, $p \Leftrightarrow q$ is true but $(p \Leftrightarrow \sim q) \vee (\sim p \Leftrightarrow q)$ is false, so it is not a tautology.
+
+So there are 2 choices.
 
 
 ---
@@ -625,7 +637,7 @@ Let a line having direction ratios 1, $-4$, 2 intersect the lines $\frac{x - 7}{
 
 ---
 
-## Q25 · Continuity and Differentiability · NEEDS_REVIEW · PDF page 12
+## Q25 · Continuity and Differentiability · OK · PDF page 12
 
 The number of points where the function
 
@@ -636,11 +648,17 @@ $[t]$ denotes the greatest integer $\le t$, is discontinuous is \_\_\_\_\_\_\_\_
 
 **Answer:** 7 (± 0)
 
-> ⚠️ NTA's answer is 7 but Resonance prints 8. NTA's answer is kept. No working is printed.
+> ⚠️ f is continuous at x = -1 (both sides give 2), [4x^2 - 1] jumps at x = +-1/2, +-1/sqrt2, +-sqrt3/2 (6 points), and at x = 1 the left limit is 2 while f(1) = 3, so there are 7 points of discontinuity, NTA's answer. The source prints no working; a solution has been added.
 
 **Solution:**
 
-*No solution in the source.*
+At $x = -1$: $f(-1) = |2 + 3 - 7| = 2$, and as $x \to -1^+$, $4x^2 - 1 \to 3^-$, so $[4x^2 - 1] \to 2$. f is continuous at $x = -1$.
+
+In $(-1, 1)$, $[4x^2 - 1]$ jumps where $4x^2 - 1 = 0, 1, 2$, i.e. at $x = \pm\frac{1}{2}, \pm\frac{1}{\sqrt{2}}, \pm\frac{\sqrt{3}}{2}$: 6 points (at $x = 0$, $4x^2 - 1 = -1$ is a minimum and f stays continuous).
+
+At $x = 1$: left limit $[3^-] = 2$, but $f(1) = |2| + |-1| = 3$, so f is discontinuous.
+
+Total number of points of discontinuity = 6 + 1 = 7
 
 
 ---

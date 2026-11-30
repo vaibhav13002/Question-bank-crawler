@@ -11,7 +11,7 @@ body{font:15px/1.55 system-ui,sans-serif;max-width:900px;margin:24px auto;paddin
 img{max-width:100%;vertical-align:middle}
 </style></head><body>
 <h1>6 Apr 2023 Shift 1 · Maths</h1>
-<p>30 questions, 1 flagged for review (orange). Correct option in green. Source: data/raw/jeemain/2023/2023-04-06-s1/resonance_mathematics-v1.pdf</p>
+<p>30 questions, 0 flagged for review (orange). Correct option in green. Source: data/raw/jeemain/2023/2023-04-06-s1/resonance_mathematics-v1.pdf</p>
 <section class="q OK">
 <div class="meta"><b>Q1</b> · Sets · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 2</div>
 <p>Let \(A = \{x \in R : [x + 3] + [x + 4] \le 3\}\), \(B = \left\lbrace x \in R : 3^x\left(\sum_{r=1}^{\infty}\frac{3}{10^r}\right)^{x-3} \lt 3^{-3x}\right\rbrace\), where \([t]\) denotes greatest integer functions. Then</p><div class="opt ok"><b>(A)</b> \(A = B\)</div><div class="opt"><b>(B)</b> \(A \subset B,\ A \ne B\)</div><div class="opt"><b>(C)</b> \(B \subset A,\ A \ne B\)</div><div class="opt"><b>(D)</b> \(A \cap B = \phi\)</div>
@@ -157,9 +157,9 @@ img{max-width:100%;vertical-align:middle}
 <p>Let the tangent to curve \(x^2 + 2x - 4y + 9 = 0\) at the point \(P(1, 3)\) on it meet the y-axis at A. Let the line passing through P and parallel to the line \(x - 3y = 6\) meet the parabola \(y^2 = 4x\) at B. If B lies on the line \(2x - 3y = 8\), then \((AB)^2\) is equal to _______________.</p>
 <div class="note">The question prints the curve as x^2 + 2x - 4y + 9x = 0; the working (tangent 2x - 2y + 4 = 0) uses the constant 9, so it is entered as x^2 + 2x - 4y + 9 = 0.</div>
 <details open><summary>Solution</summary><p>Equation of tangent at P(1, 3)</p><p>\(x + (x + 1) - 2(y + 3) + 9 = 0\)</p><p>\(2x - 2y + 4 = 0\)</p><p>\(A \equiv (0, 2)\)</p><p>Equation of line through \(P(1, 3)\) parallel to \(x - 3y = 6\) is</p><p>\(x - 3y + 8 = 0\).......(i)</p><p>\(\therefore B \equiv (16, 8)\)</p><p>\((AB)^2 = 16^2 + 36 = 292\)</p></details>
-</section><section class="q NEEDS_REVIEW">
-<div class="meta"><b>Q30</b> · Permutations and Combinations · NUMERIC · answer <b>171 (± 0)</b> · <b>NEEDS_REVIEW</b> · PDF page 15</div>
+</section><section class="q OK">
+<div class="meta"><b>Q30</b> · Permutations and Combinations · NUMERIC · answer <b>3483638676 (± 0)</b> · <b>OK</b> · PDF page 15</div>
 <p>The number of ways of giving 20 distinct oranges to 3 children such that each child gets at least one orange is _________</p>
-<div class="note">The question says the 20 oranges are distinct, but the printed working counts them as identical (non-negative solutions of t1 + t2 + t3 = 17, giving 19C2 = 171). For distinct oranges the count would be 3^20 - 3 * 2^20 + 3. Answer entered is the one printed (NTA and Resonance both give 171).</div>
-<details open><summary>Solution</summary><p>\(x_1 + x_2 + x_3 = 20\)</p><p>let \(x_1 = 1 + t_1,\ x_2 = 1 + t_2,\ x_3 = 1 + t_3\)</p><p>when \(t_1, t_2, t_3 \in \{0, 1, 2, \ldots\ldots 17\}\)</p><p>\(t_1 + t_2 + t_3 = 17\)--------(1)</p><p>So number of such distribution is equal to number of non-negative integral solutions of equation (1)</p><p>So required solution \(= {}^{17 + 3 - 1}C_{3-1} = {}^{19}C_2\)</p></details>
+<div class="note">The printed answer 171 = 19C2 treats the oranges as identical, but the question says distinct. For distinct oranges each child getting at least one: 3^20 - 3 x 2^20 + 3 = 3483638676. The working was replaced accordingly.</div>
+<details open><summary>Solution</summary><p>Each orange can go to any of the 3 children: \(3^{20}\) ways in all.</p><p>Remove the distributions in which some child gets nothing (inclusion-exclusion):</p><p>\(3^{20} - {}^3C_1\,2^{20} + {}^3C_2\,1^{20} = 3486784401 - 3145728 + 3 = 3483638676\)</p></details>
 </section></body></html>

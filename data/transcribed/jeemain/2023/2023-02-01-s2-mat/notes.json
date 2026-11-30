@@ -6,7 +6,7 @@
   "jeemain-2023-02-01-s2-mat-q83": "The PDF prints no options for this question (answer printed as (4), which is the value of the sum of squares), so it is entered as a numerical question.",
   "jeemain-2023-02-01-s2-mat-q85": "The working ends '(-1 - 26 + 17) = 10'; the sum is -10, so |a + b + c| = 10 as the question asks and the answer is unaffected.",
   "jeemain-2023-02-01-s2-mat-q86": "The sets in the printed working are garbled (labels, and S_2 ends at 239 instead of 399); the common terms 47, 107, 167 and the sum 321 are correct.",
-  "jeemain-2023-02-01-s2-mat-q87": "The answer key says 13 but the printed working ends with k = 26 (the working also has arithmetic slips: a factor 2 is carried wrongly and 3π/2 becomes 3π/4). Computing directly, the integral equals 13π/16, so k = 13, which matches the key. Working printed as is.",
+  "jeemain-2023-02-01-s2-mat-q87": "The printed working ended with k = 26 because it lost the factor 1/2 from the x -> pi - x step; that step and the following lines were corrected. Direct evaluation gives I = 13pi/16, so k = 13, the printed key.",
   "jeemain-2023-02-01-s2-mat-q90": "The printed working has a slip: the tangent at theta = 30 degrees is written with sqrt(13)/2 where cos 30 degrees = sqrt(3)/2 should stand; the next line (sqrt(3)x/8 + y/(4 sqrt(3)) = 1) and the answer are correct."
  },
  "pages": {

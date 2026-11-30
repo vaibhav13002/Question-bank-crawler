@@ -4,7 +4,7 @@
   "jeemain-2023-04-11-s1-mat-q3": "The printed working writes e^c = (3/e^2) e^{2x}; it should read e^c = 3/e^2 (the e^{2x} factor is already on the other side), and the next line uses e^c = 3/e^2 correctly.",
   "jeemain-2023-04-11-s1-mat-q4": "The printed working writes |A| = 1/(1 - alpha); for a 2 x 2 matrix A = kI the determinant is k^2, i.e. 1/(1 - alpha)^2, which is what the following steps use.",
   "jeemain-2023-04-11-s1-mat-q7": "The printed working writes the integrand after integration by parts as e^x * e^{2x}/sqrt(1 + e^{2x}); the extra factor e^x is a slip, since the next step integrates e^{2x}/sqrt(1 + e^{2x}) to sqrt(1 + e^{2x}). The answer is unaffected.",
-  "jeemain-2023-04-11-s1-mat-q15": "The answer key is blank in the source (NTA and RESO both print an empty bracket). The answer is taken from the printed working, which gives pi - tan^{-1}(8/9), option (3); checked: w1 - w2 = -9 + 8i.",
+  "jeemain-2023-04-11-s1-mat-q15": "The source leaves both keys blank. w1 = i(5 + 4i) = -4 + 5i and w2 = -i(3 + 5i) = 5 - 3i, so w1 - w2 = -9 + 8i, which lies in the second quadrant; its principal argument is pi - tan^-1(8/9), option 3.",
   "jeemain-2023-04-11-s1-mat-q18": "The printed working has 2cos^4 + 3cos^2 + 1 = 0 where 2cos^4 - 3cos^2 + 1 = 0 is meant (the next line factorises the latter); the count of 9 is correct.",
   "jeemain-2023-04-11-s1-mat-q21": "The source prints no options for this question; it is a numerical-answer question, answer 44.",
   "jeemain-2023-04-11-s1-mat-q24": "The printed working writes a = (sqrt(119) - 1)/2; solving 2a^2 + 2a - 9 = 0 gives (sqrt(19) - 1)/2, which is what is typed here. Either way a lies in (1, 2], so n = 2."

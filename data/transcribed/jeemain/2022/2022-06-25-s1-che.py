@@ -241,19 +241,17 @@ q(24, "Thermodynamics",
   note="The solution writes the product as 3Fe2O3 (the question has 2Fe2O3) and labels the enthalpy change as ΔS_r; the working and the answer 300 are unaffected.")
 
 q(25, "Some Basic Concepts of Chemistry",
-  p(r"1 L aqueous solution of \(\mathrm{H_2SO_4}\) contains 0.02 m mol \(\mathrm{H_2SO_4}\). 50% of this solution is diluted with deionized water to give 1 L solution (A). In solution (A), 0.01 m mol of \(\mathrm{H_2SO_4}\) are added. Total m mols of \(\mathrm{H_2SO_4}\) in the final solution is ________ \(\times 10^3\) m mols."),
+  p(r"1 L aqueous solution of \(\mathrm{H_2SO_4}\) contains 0.02 m mol \(\mathrm{H_2SO_4}\). 50% of this solution is diluted with deionized water to give 1 L solution (A). In solution (A), 0.01 m mol of \(\mathrm{H_2SO_4}\) are added. Total m mols of \(\mathrm{H_2SO_4}\) in the final solution is ________ \(\times 10^{-3}\) m mols."),
   [],
-  {"value": 15, "tolerance": 0},
+  {"value": 20, "tolerance": 0},
   p(r"Initial moles of \(\mathrm{H_2SO_4}\) (in/Lit.) = 0.02",
     r"In 50% solution moles of \(\mathrm{H_2SO_4}\) = 0.01",
     r"Added moles of \(\mathrm{H_2SO_4}\) = 0.01",
-    r"Total moles of \(\mathrm{H_2SO_4}\) in resulting solution = 0.02",
-    r"= \(20 \times 10^{-3}\) moles",
-    "= 20 milimoles",
+    r"Total m mols of \(\mathrm{H_2SO_4}\) in resulting solution = 0.02",
+    r"= \(20 \times 10^{-3}\) m mols",
     "Ans 20"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 20)",
-  note="The source prints \"NTA answer is 15, but Reso answer is 20.\" The answer here is NTA's (15); the printed solution leads to 20.")
+  key='Verified on review (NTA key: 15, Resonance: 20)',
+  note="Half the solution holds 0.01 mmol and 0.01 mmol more is added, so the final solution has 0.02 mmol = 20 x 10^-3 mmol; NTA's 15 does not follow from the data. The source prints the unit as x 10^3 m mols, a misprint for x 10^-3 that has been corrected in the question, and the working's 'moles'/'milimoles' have been corrected to m mols.")
 
 q(26, "Thermodynamics",
   p(r"The standard free energy change (\(\Delta G^\circ\)) for 50% dissociation of \(\mathrm{N_2O_4}\) into \(\mathrm{NO_2}\) at 27°C and 1 atm pressure is \(-x\) J mol\(^{-1}\). The value of \(x\) is ________. (Nearest Integer)",
@@ -304,23 +302,22 @@ q(29, "Coordination Compounds",
   p(r"If \(\mathrm{[Cu(H_2O)_4]^{2+}}\) absorbs a light of wavelength 600 nm for d-d transition, then the value of octahedral crystal field splitting energy for \(\mathrm{[Cu(H_2O)_6]^{2+}}\) will be ________ \(\times 10^{-21}\) J. [Nearest integer]",
     r"(Given: \(h = 6.63 \times 10^{-34}\) Js and \(c = 3.08 \times 10^8\) ms\(^{-1}\))"),
   [],
-  {"value": 745, "tolerance": 0},
+  {"value": 766, "tolerance": 0},
   p(r"\(\Delta_t = \frac{hc}{\lambda} = \left(\frac{6.63 \times 10^{-34} \times 3.08 \times 10^8}{600 \times 10^{-9}}\right) = 340.34 \times 10^{-21}\) J",
-    r"\(\Delta_o = \frac{9}{4}\Delta_t = \frac{9}{4} \times 340.34 \times 10^{-21} = 765.765 \times 10^{-21} \approx 766 \times 10^{21}\) J"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is 745, but the printed solution (with c = 3.08 × 10^8 m/s as given) works out to about 766 × 10^-21 J. 745 follows from using c = 3 × 10^8 m/s. The answer key and the solution disagree.")
+    r"\(\Delta_o = \frac{9}{4}\Delta_t = \frac{9}{4} \times 340.34 \times 10^{-21} = 765.765 \times 10^{-21} \approx 766 \times 10^{-21}\) J"),
+  key='Verified on review (printed key: 745)',
+  note='With the given h and c = 3.08 x 10^8 m/s, the tetrahedral splitting is hc/lambda = 340.34 x 10^-21 J and the octahedral splitting is (9/4) x 340.34 = 765.8 x 10^-21 J, so the answer is 766 (taking the 4-coordinate complex as tetrahedral, as intended). The printed key 745 comes from c = 3 x 10^8 m/s and does not fit the given data.')
 
 q(30, "Hydrocarbons",
   p(r"Number of grams of bromine that will completely react with 5.0 g of pent-1-ene is ________ \(\times 10^{-2}\) g. (Atomic mass of Br = 80 g/mol) [Nearest integer]"),
   [],
-  {"value": 1136, "tolerance": 0},
+  {"value": 1143, "tolerance": 0},
   p(r"Moles of Pent-1-ene = \(\frac{5}{70}\)",
     r"Moles of \(\mathrm{Br_2}\) = \(\frac{5}{70}\)",
     r"Weight of \(\mathrm{Br_2}\) = \(\frac{5}{70} \times 160\)",
-    "= 11.42",
-    r"= \(1142 \times 10^{-2}\) g."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 1142)",
-  note="The source prints \"NTA Answer is 1136, Reso answer is 1142.\" The answer here is NTA's (1136); the printed solution gives 1142.")
+    "= 11.4286",
+    r"= \(1142.86 \times 10^{-2}\) g \(\approx 1143 \times 10^{-2}\) g."),
+  key='Verified on review (NTA key: 1136, Resonance: 1142)',
+  note="One mole of Br2 (160 g) adds to one mole of pent-1-ene (C5H10, 70 g/mol), so the mass is (5/70) x 160 = 11.4286 g = 1142.86 x 10^-2 g, which rounds to 1143. Neither NTA's 1136 nor Resonance's truncated 1142 is the nearest integer; the working's last step has been corrected.")
 
 paper.save()

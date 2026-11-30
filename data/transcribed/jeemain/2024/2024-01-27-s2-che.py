@@ -274,7 +274,7 @@ q(58, "Structure of Atom",
   p("Species with noble gas configuration;",
     r"\(\mathrm{Sr^{2+}; Cs^{+}; Yb^{2+}}\)"),
   status="NEEDS_REVIEW",
-  note="Own working gives 2: Sr2+ = [Kr] and Cs+ = [Xe] are noble-gas; Yb2+ = [Xe]4f14 and Pb2+ = [Xe]4f14 5d10 6s2 are not, La2+ = [Xe]5d1, Fe2+ = [Ar]3d6. Career Point's key 3 counts Yb2+; check NTA's final key.")
+  note="Check NTA's final key and set the answer to it. Strictly only Sr2+ ([Kr]) and Cs+ ([Xe]) are isoelectronic with a noble gas, which gives 2; Career Point's 3 also counts Yb2+ ([Xe]4f14, all shells filled with an outer 5s2 5p6 octet). La2+ ([Xe]5d1), Pb2+ ([Xe]4f14 5d10 6s2) and Fe2+ ([Ar]3d6) are not noble-gas-like on either reading. Printed 3 kept until checked.")
 
 q(59, "Coordination Compounds",
   p(r"The Spin only magnetic moment value of square planar complex \(\mathrm{[Pt(NH_3)_2Cl(NH_2CH_3)]Cl}\) is __________ B.M. (Nearest integer)",

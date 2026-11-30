@@ -1,12 +1,12 @@
 {
  "notes": {
   "jeemain-2022-06-27-s1-mat-q70": "The printed question reads e^x|x| in the denominator; the solution (and the intended integrand) is e^{x|x|}, which is how it is typed here.",
-  "jeemain-2022-06-27-s1-mat-q74": "The printed key is option (1) = 6, but the printed solution ends at c = 4 (option 2). The solution factorises c^2 - 4c - 12 wrongly; (c - 6)(c + 2) = 0 gives c = 6, so the key (option 1) is correct and the working is wrong.",
+  "jeemain-2022-06-27-s1-mat-q74": "The printed working factorised c^2 - 4c - 12 as (c - 4)(c + 3) and ended at c = 4 (option 2). The correct factorisation (c - 6)(c + 2) gives c = 6, matching the key (option A); the last two steps have been corrected.",
   "jeemain-2022-06-27-s1-mat-q80": "In the printed truth table the first row of the column for (~(p ∧ q)) ∨ q is F, which is a slip: with p = q = T the expression is T, so the column is T, T, T, T and matches p → (p ∨ q). The header of the fourth column is printed as ~p ∧ q but holds the values of ~(p ∧ q). The key (option 4) is correct.",
   "jeemain-2022-06-27-s1-mat-q81": "The solution writes the denominator as e^{2x} + e^x (and e^{1-x} for f(1-x)), but the question has e^{2x} + e; the answer 99 follows from the question's function.",
   "jeemain-2022-06-27-s1-mat-q83": "The determinant expansion in the source is garbled; the expansion typed here is the correct one and gives the same final value.",
   "jeemain-2022-06-27-s1-mat-q84": "The source's figure shows five red boxes with labels x_1 ... x_6 for the gaps and ends; it is described in words in the solution instead of being cropped. The solution's step 'x_2 + ... + x_5 >= 2' means each of the four inner gaps holds at least 2 blue cubes (the source's statement is loose).",
-  "jeemain-2022-06-27-s1-mat-q86": "The key is marked 6.00* in the source. The solution takes only the part of A_1 above the x-axis (as the source's own remark says, A_1 would otherwise be unbounded or larger), which the question does not state. Kept as printed, k = 6."
+  "jeemain-2022-06-27-s1-mat-q86": "As printed, A1 is unbounded below: for negative y both |x| ≤ y^2 and |x| + 2y ≤ 8 hold over ever wider strips, so its area is infinite and no k works. Taking only the part above the x-axis, as the working does, gives area 40/3 and k = 6, which is kept as the value."
  },
  "pages": {
   "jeemain-2022-06-27-s1-mat-q61": 24,

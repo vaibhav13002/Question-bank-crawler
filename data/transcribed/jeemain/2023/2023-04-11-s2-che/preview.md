@@ -1,6 +1,6 @@
 # 11 Apr 2023 Shift 2 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-11-s2/resonance_chemistry.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-11-s2/resonance_chemistry.pdf`
 
 
 ---
@@ -611,16 +611,16 @@ Reactants are adsorbed on surface of catalyst, intermediate are formed.
 
 ---
 
-## Q86 · Biomolecules · NEEDS_REVIEW · PDF page 10
+## Q86 · Biomolecules · OK · PDF page 10
 
 Number of compounds from the following which will not produce orange red precipitate with Benedict solution is \_\_\_\_\_\_\_\_\_\_\_\_
 
 Glucose, maltose, sucrose, ribose, 2-deoxyribose, amylose, lactose
 
 
-**Answer:** 3 (± 0)
+**Answer:** 2 (± 0)
 
-> ⚠️ NTA's answer is 3 and Resonance's own answer is 2; the working names only sucrose and amylose as non-reducing, which gives 2. NTA's answer is used.
+> ⚠️ Glucose, maltose, ribose, 2-deoxyribose and lactose are reducing sugars (2-deoxyribose still has a free aldehyde group) and give the orange-red Cu2O precipitate; only sucrose and amylose do not, so the answer is 2.
 
 **Solution:**
 
@@ -686,7 +686,7 @@ The number of possible isomeric products formed when 3-chloro-1-butene reacts wi
 
 **Answer:** 4 (± 0)
 
-> ⚠️ NTA's answer is 4 and Resonance's own answer is 5; the printed working shows RR, SS, RS from the secondary carbocation and R + S from the primary one, which counts to 5. NTA's answer is used.
+> ⚠️ Check the final NTA key; the count depends on which carbocations are allowed. The Markovnikov secondary cation gives 2,3-dichlorobutane (RR, SS, meso = 3); a hydride shift to the Cl-stabilised cation adds 2,2-dichlorobutane, giving 4 (NTA). Resonance instead adds 1,3-dichlorobutane (R, S) from a primary cation, which is unlikely, giving 5. Best answer: 4.
 
 **Solution:**
 

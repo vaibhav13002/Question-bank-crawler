@@ -70,10 +70,10 @@ q(6, "Classification of Elements and Periodicity in Properties",
        r"<strong>A</strong> is correct but <strong>R</strong> is not correct.",
        r"<strong>A</strong> is not correct but <strong>R</strong> is correct."),
   ["A"],
-  p("Resonance is (B) NTA answer is (A)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option B)",
-  note="Resonance's solution says its own answer is (B) and NTA's is (A). The key shown is NTA's (A).")
+  p(r"N (\(2p^3\)) has a stable half-filled 2p subshell. In O (\(2p^4\)) two of the four 2p electrons must share one orbital, and the increased electron-electron repulsion makes one of them easier to remove.",
+    "So the first ionization enthalpy of O is lower than that of N, and R correctly explains A."),
+  key="Verified on review (NTA key as quoted by Resonance: option 1; Resonance: option 2)",
+  note="Resonance printed its own answer as B (R not the explanation) and NTA's as A, with no working. Oxygen's lower first ionization enthalpy is explained by exactly this extra electron-electron repulsion between the paired 2p electrons (NCERT's reason), so R explains A and the answer is A. A short working has been written in place of the key remark.")
 
 at(5)
 
@@ -297,10 +297,12 @@ q(29, "Alcohols, Phenols and Ethers",
   p(img(29, 15, (170, 480, 770, 608), "cyclohexanol treated successively with (i) K2Cr2O7, (ii) C6H5MgBr, (iii) H2O, (iv) H+ and heat gives 'X', the major product", level=215),
     r"the number of \(sp^2\) hybridised carbon(s) in compound 'X' is ____."),
   [], {"value": 8, "tolerance": 0},
-  p(img(29, 15, (170, 683, 760, 830), "cyclohexanol is oxidised to cyclohexanone, which reacts with the Grignard reagent to give a tertiary alkoxide with a CH3 group, then the tertiary alcohol, then dehydrates to 1-methylcyclohexene", level=215),
-    r"No. of \(sp^2\) carbon are 2 in final product."),
-  status="NEEDS_REVIEW",
-  note="The printed answer is 8, which fits the question's reagent C6H5MgBr (product 1-phenylcyclohexene: 6 + 2 sp2 carbons). The solution works with a CH3 group instead (1-methylcyclohexene) and says 2 sp2 carbons, contradicting the key.")
+  p(r"(i) \(\mathrm{K_2Cr_2O_7}\) oxidises cyclohexanol to cyclohexanone.",
+    r"(ii), (iii) \(\mathrm{C_6H_5MgBr}\) adds to the C=O; hydrolysis gives the tertiary alcohol 1-phenylcyclohexan-1-ol.",
+    r"(iv) \(\mathrm{H^+}\), heat dehydrates it to X = 1-phenylcyclohex-1-ene (the new C=C is conjugated with the ring).",
+    r"\(sp^2\) carbons in X: 6 (benzene ring) + 2 (C=C) = 8"),
+  key="Verified on review (printed key: 8)",
+  note="The printed working (a reaction scheme) used a CH3 group instead of the question's C6H5MgBr, giving 1-methylcyclohexene and 2 sp2 carbons, which contradicts the key. It has been rewritten in words with C6H5: X is 1-phenylcyclohexene with 8 sp2 carbons, matching the key.")
 
 q(30, "Aldehydes, Ketones and Carboxylic Acids",
   p("In the given reaction,",

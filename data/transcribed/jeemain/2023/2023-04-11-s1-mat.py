@@ -247,8 +247,8 @@ q(15, "Complex Numbers and Quadratic Equations",
     r"\(= -4 + 5i\) , \(= 5 - 3i\)",
     r"\(w_1 - w_2 = -9 + 8i\)",
     r"\(\Rightarrow\) principal arg \((w_1 - w_2) = \pi - \tan^{-1}\frac{8}{9}\)"),
-  status="NEEDS_REVIEW",
-  note="The answer key is blank in the source (NTA and RESO both print an empty bracket). The answer is taken from the printed working, which gives pi - tan^{-1}(8/9), option (3); checked: w1 - w2 = -9 + 8i.")
+  key="Verified on review (key blank in the source)",
+  note="The source leaves both keys blank. w1 = i(5 + 4i) = -4 + 5i and w2 = -i(3 + 5i) = 5 - 3i, so w1 - w2 = -9 + 8i, which lies in the second quadrant; its principal argument is pi - tan^-1(8/9), option 3.")
 
 at(10)
 

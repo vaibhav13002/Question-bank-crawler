@@ -1,6 +1,6 @@
 # 25 Jan 2023 Shift 2 · Chemistry
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-25-s2/resonance_Chemistry.pdf`
+30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-25-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -356,7 +356,7 @@ When the hydrogen ion concentration $\mathrm{[H^+]}$ changes by a factor of 1000
 
 **Answer:** C
 
-> ⚠️ The key is option 3 (increases by 3 units), but the printed working concludes 'Decreased by 3' (option 1). The question does not say whether [H+] rises or falls by the factor of 1000.
+> ⚠️ The question does not say whether [H+] rises or falls by the factor of 1000, so both option (1) (decreases by 3, if [H+] rises) and option (3) (increases by 3, if it falls) can be right; the source's working ends with 'decreased by 3' while NTA and Resonance key option 3. Decide whether to keep NTA's option 3, accept both 1 and 3, or mark it bonus.
 
 **Solution:**
 
@@ -388,7 +388,7 @@ In the light of the above statements, choose the most appropriate answer from th
 
 **Answer:** B
 
-> ⚠️ NTA's key is option 2; Resonance's own answer is option 4. NTA's answer kept.
+> ⚠️ Check against NCERT Class 11, Chemical Bonding (dipole moment): it says the dipole is 'depicted by a small arrow with tail on the negative centre and head pointing towards the positive centre' (Statement I) and that the crossed arrow 'symbolises the direction of the shift of electron density' (Statement II), which would make both correct, option (1). NTA keys option 2 and Resonance option 4; NTA's option 2 kept until checked.
 
 **Solution:**
 
@@ -651,7 +651,7 @@ Theory Based (1) and (3)
 
 ---
 
-## Q59 · Chemical Kinetics · NEEDS_REVIEW · PDF page 11
+## Q59 · Chemical Kinetics · OK · PDF page 11
 
 A first order reaction has the rate constant, k = 4.6 $\times$ $10^{-3}\ \mathrm{s^{-1}}$. The number of <strong>correct</strong> statement/s from the following is/are\_\_\_\_\_\_
 
@@ -668,15 +668,17 @@ D. The degree of dissociation is equal to $(1 - e^{-kt})$
 E. The rate and the rate constant have the same unit.
 
 
-**Answer:** 2 (± 0)
+**Answer:** 1 (± 0)
 
-> ⚠️ The key is 2 (statements C and D), but statement C as printed is false: the time for 90% completion is about 25 times the time for 10% completion, not the reverse. With C false, only D is correct (answer 1). NTA's key kept.
+> ⚠️ The key 2 counts statement C, but C as printed is reversed: with log 3 = 0.48 the time for 90% completion is 25 times that for 10%, not the other way round. A, B and E are false too, so only D is correct and the answer is 1; the solution is corrected.
 
 **Solution:**
 
-(C & D)
+Only D is correct.
 
-Statement 4 is correct
+A: a first order reaction never completes. B: half-life = 0.693/(4.6 × 10<sup>–3</sup>) ≈ 150 s. C: t<sub>90%</sub>/t<sub>10%</sub> = log 10 / log(10/9) = 1/0.04 = 25, so the 90% time is 25 times the 10% time, not the reverse. E: units differ (mol L<sup>–1</sup> s<sup>–1</sup> and s<sup>–1</sup>).
+
+D is correct:
 
 $C_t = C_o e^{-kt}$
 

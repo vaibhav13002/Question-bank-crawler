@@ -166,8 +166,8 @@ q(76, "Some Basic Concepts of Chemistry",
     r"(B) 1 g \(\mathrm{H_2}\) or \(\frac{1}{2}\) mol \(\mathrm{H_2}\) or 11.35 L volume at STP",
     r"(C) 1 mol \(\mathrm{N_2}\) = 28 g \(\mathrm{N_2}\)",
     r"(D) 0.5 mol \(\mathrm{SO_2}\) = 32 g \(\mathrm{SO_2}\)"),
-  status="NEEDS_REVIEW",
-  note="Both NTA and Resonance give option 3 (A-II, B-III, C-IV, D-I), but the printed working points to option 4 (A-II, B-IV, C-I, D-III): 1 g H2 is about 11.35 L at STP (B-IV), 1 mol N2 is 28 g (C-I) and 0.5 mol SO2 is 32 g (D-III). Key as printed.")
+  key="Verified on review (printed key: option 3 for both NTA and Resonance)",
+  note="The source prints option 3, but its own working gives option 4: 16 g CH4 is 1 mol with 10 electrons per molecule (A-II), 1 g H2 is 0.5 mol, about 11.35 L at STP (B-IV), 1 mol N2 weighs 28 g (C-I) and 0.5 mol SO2 weighs 32 g (D-III). Option 3 would need 1 mol N2 to occupy 11.4 L, which is wrong.")
 
 q(77, "The Solid State",
   p(r"The correct relationships between unit cell edge length 'a' and radius of sphere 'r' for face-centred and body-centred cubic structures respectively are:"),
@@ -283,7 +283,7 @@ q(90, "Redox Reactions",
   p("In alkaline medium, the reduction of permanganate anion involves a gain of ____________ electrons."),
   [], {"value": 3, "tolerance": 0},
   p(r"\(\mathrm{MnO_4^- + 3e^- + 2H_2O \longrightarrow MnO_2 + 4OH^-}\)"),
-  status="NEEDS_REVIEW",
-  note="The printed question has no blank or number before 'electrons' ('involves a gain of electrons'); a blank is added so it reads as a numerical question. NTA's answer is 3, as the working shows.")
+  key="Verified on review (NTA key: 3, Resonance: 3)",
+  note="The source has no blank before 'electrons'; a blank was added so it reads as a numerical question. In (faintly) alkaline medium permanganate is reduced to MnO2 (Mn +7 to +4), a gain of 3 electrons, as in NCERT.")
 
 paper.save()

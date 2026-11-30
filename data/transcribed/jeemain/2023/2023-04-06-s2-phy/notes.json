@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2023-04-06-s2-phy-q38": "The printed question repeats its sentence ('The maximum amplitude is 3V, while the modulation index is 60%'); the duplicate is left out. The printed working line 'A_m = 1.5 Volt' does not follow from the data (A_c = 7.5 V gives A_m = 4.5 V), but the answer 12 V is unaffected.",
-  "jeemain-2023-04-06-s2-phy-q47": "NTA's answer is option (3). Resonance marks the question Bonus, because its working gives ω = √(1.5qE/mℓ), which matches no option; it calls option (3) the closest.",
+  "jeemain-2023-04-06-s2-phy-q47": "In a uniform field the centre of mass stays at rest, so the dipole turns about it with I = (2/3)mℓ² and ω = √(3qE/2mℓ), which is none of the options. NTA's option (3) comes from taking the axis at the midpoint (I = 3mℓ²/4), which is wrong.",
   "jeemain-2023-04-06-s2-phy-q59": "The printed working takes the outer radius as 10 m (1000 cm) in the formula and gives 4 × 10⁻⁸ H.",
   "jeemain-2023-04-06-s2-phy-q60": "The printed working ends '= 98.98 N ≈ 99'; the value of T_max is 2.4745 N, which is 98.98/40 N, so x = 99."
  },

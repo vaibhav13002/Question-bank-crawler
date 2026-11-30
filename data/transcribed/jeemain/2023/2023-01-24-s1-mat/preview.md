@@ -1,6 +1,6 @@
 # 24 Jan 2023 Shift 1 · Maths
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-24-s1/resonance_Mathematics.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-24-s1/resonance_Mathematics.pdf`
 
 
 ---
@@ -92,7 +92,7 @@ Given below are two statements:
 
 **Answer:** A
 
-> ⚠️ The source gives option (1) with the one-line justification 'both (S1) and (S2) are true'. For a general sample space an event of probability 0 (or 1) need not be empty (or the whole space), so the key may be disputed; check against NTA's official key.
+> ⚠️ Check NTA's final key. For a general sample space both statements are false (an event of probability 0 need not be empty, e.g. a single point of a continuous space, or an outcome given probability 0), which is option (4); with the classical definition on a finite space of equally likely outcomes both are true, option (1), as the source keys it. Printed option (1) kept until checked.
 
 **Solution:**
 
@@ -603,18 +603,18 @@ $((\sim P) \vee Q) \wedge ((\sim Q) \vee P)$ Ans.
 
 ---
 
-## Q79 · Relations and Functions · NEEDS_REVIEW · PDF page 11
+## Q79 · Relations and Functions · OK · PDF page 11
 
 The relation $R = \lbrace(a, b) : \gcd(a, b) = 1;\ 2a \ne b;\ a, b \in \mathbb{Z}\rbrace$ is:
 
 - **(A)** reflexive but not symmetric
 - **(B)** transitive but not reflexive
-- **(C)** symmetric but not transitive ✅
-- **(D)** neither symmetric nor transitive
+- **(C)** symmetric but not transitive
+- **(D)** neither symmetric nor transitive ✅
 
-**Answer:** C
+**Answer:** D
 
-> ⚠️ The printed working ignores the condition 2a ≠ b and never examines transitivity. With that condition (2, 1) is in R but (1, 2) is not, so R does not look symmetric, which would make option (4) the answer; the source key is option (3). Check against NTA's official key.
+> ⚠️ The source's working ignores the condition 2a ≠ b: (2, 1) is in R but (1, 2) is not, so R is not symmetric, and (2, 3), (3, 2) in R with (2, 2) not in R shows it is not transitive. Answer option (4); the symmetry step of the solution is corrected and the transitivity check added.
 
 **Solution:**
 
@@ -630,23 +630,27 @@ $\Rightarrow$ R is not reflexive
 
 So, $aRb \Rightarrow \gcd(a, b) = 1$
 
-$\Rightarrow \gcd(b, a) = 1,\ \forall\ a, b \in \mathbb{Z}$ $\Rightarrow bRa,\ \forall\ a, b \in \mathbb{Z}$ $\Rightarrow$ R is symmetric relation on $\mathbb{Z}$
+But $2 \cdot 2 \ne 1$ and $\gcd(2, 1) = 1$, so $(2, 1) \in R$, while $2 \cdot 1 = 2$, so $(1, 2) \notin R$ $\Rightarrow$ R is not symmetric
+
+(3) $(2, 3) \in R$ and $(3, 2) \in R$, but $\gcd(2, 2) = 2$, so $(2, 2) \notin R$ $\Rightarrow$ R is not transitive
+
+Hence R is neither symmetric nor transitive.
 
 
 ---
 
-## Q80 · Vector Algebra · NEEDS_REVIEW · PDF page 11
+## Q80 · Vector Algebra · OK · PDF page 11
 
 Let $\vec{u} = \hat{i} - \hat{j} - 2\hat{k}$, $\vec{v} = 2\hat{i} + \hat{j} - \hat{k}$, $\vec{v} \cdot \vec{w} = 2$ and $\vec{v} \times \vec{w} = \vec{u} + \lambda\vec{v}$. Then $\vec{u} \cdot \vec{w}$ is equal to
 
-- **(A)** 1
+- **(A)** 1 ✅
 - **(B)** 2
-- **(C)** $\frac{3}{2}$ ✅
+- **(C)** $\frac{3}{2}$
 - **(D)** $-\frac{2}{3}$
 
-**Answer:** C
+**Answer:** A
 
-> ⚠️ The source key is option (3), 3/2, but its own working ends with u·w = 1, which is option (1). Check against NTA's official key.
+> ⚠️ The source keys option (3) but its own working, which is correct, gives u·w = -2λ = 1 with λ = -1/2: option (1).
 
 **Solution:**
 

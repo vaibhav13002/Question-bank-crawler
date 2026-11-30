@@ -1,11 +1,11 @@
 {
  "notes": {
-  "jeemain-2023-04-08-s2-che-q69": "NTA's answer is option 1; Resonance's own answer is option 4. The NTA answer is used.",
+  "jeemain-2023-04-08-s2-che-q69": "Options 2, 3 and 4 are the steps of ozone breakdown given in NCERT (CF2Cl2 photolysis, Cl + O3 → ClO + O2, ClO + O → Cl + O2). Option 1 (ClO → ClO2 + Cl, not even balanced) is not part of it, so the answer is option 1; Resonance's option 4 is a real step.",
   "jeemain-2023-04-08-s2-che-q72": "The printed key marks option 4 (R is the correct explanation of A); the solution only restates the two statements without giving an explanation.",
   "jeemain-2023-04-08-s2-che-q76": "The printed working writes (i) as 0.00252; the question has 0.00253 (same number of significant figures), so the working is written with 0.00253.",
   "jeemain-2023-04-08-s2-che-q83": "The printed working lists '8s' with 7 radial nodes; the question has 8p, so the working is written for 8p (6 radial nodes). The answer 3 is unchanged.",
-  "jeemain-2023-04-08-s2-che-q84": "NTA's answer is 1411; Resonance's own answer is 1401 (its working uses a sign of -2 for the gas-mole change, which gives 1401 with R = 8.314). The NTA answer is used. The question also says 'ethane' but writes the formula C2H4, as printed.",
-  "jeemain-2023-04-08-s2-che-q88": "NTA and Resonance both give 4, but the printed working reaches x = 5 (it takes Mn as +1). A 6.06 BM moment means 5 unpaired electrons, i.e. Mn(II) (3d5), which gives x = 4. The working contradicts the answer; printed as the source gives it.",
+  "jeemain-2023-04-08-s2-che-q84": "Resonance took ΔE as +1406 and got 1401; ΔE is -1406 kJ/mol, so ΔH = -1406 - 2(8.3 x 10^-3)(300) = -1411 kJ and the answer is 1411 (working corrected). The question said 'ethane' but its equation is for ethene (C2H4); 'ethane' has been changed to 'ethene'.",
+  "jeemain-2023-04-08-s2-che-q88": "The printed working took 6 unpaired electrons and Mn(+1) and reached x = 5, against its own key. 6.06 BM means 5 unpaired electrons, i.e. high-spin Mn(II) d5, so x = 4; the working has been corrected.",
   "jeemain-2023-04-08-s2-che-q89": "The printed working opens with the list 'XeO3, XeOF2, XeO2F2, XeOF4, XeF5-', which does not match the question's species; it is written here as the four species with a single lone pair (XeF5+, XeO3, XeO2F2, XeOF4). The structure drawings are given as text."
  },
  "pages": {

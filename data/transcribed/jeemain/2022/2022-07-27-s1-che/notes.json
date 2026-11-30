@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeemain-2022-07-27-s1-che-q14": "The source prints \"NTA Answer (A), Reso answer (D)\". NTA's answer, option A, is used here.",
-  "jeemain-2022-07-27-s1-che-q27": "The source prints \"NTA answer (1), Reso answer (3)\" and its solution works out 3. NTA's answer, 1, is used here."
+  "jeemain-2022-07-27-s1-che-q14": "NTA (A) and Resonance (D) disagree. The [10] annulene drawn has two inward H atoms whose clash keeps the ring non-planar, so it is non-aromatic: A is false and R is true, option D. The printed solution labelled (III) aromatic; that step is corrected.",
+  "jeemain-2022-07-27-s1-che-q27": "NTA (1) and Resonance (3) disagree. In Werner's theory the primary valency is the oxidation state of the metal; in [Co(NH3)4Cl2]Cl cobalt is +3, satisfied by all three chlorides (two of which also count as secondary valency), so the answer is 3."
  },
  "pages": {
   "jeemain-2022-07-27-s1-che-q1": 2,

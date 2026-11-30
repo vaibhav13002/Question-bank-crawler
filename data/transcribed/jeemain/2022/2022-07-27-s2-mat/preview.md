@@ -1,6 +1,6 @@
 # 27 Jul 2022 Shift 2 · Maths
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-27-s2/careerpoint_que_1733313454.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-27-s2/careerpoint_que_1733313454.pdf`
 
 
 ---
@@ -77,9 +77,9 @@ $Z_{\alpha\beta} = 1 - i$ and $Z_{\alpha\beta} = -1 - i$
 
 ---
 
-## Q3 · Complex Numbers and Quadratic Equations · NEEDS_REVIEW · PDF page 23
+## Q3 · Complex Numbers and Quadratic Equations · OK · PDF page 23
 
-If $\alpha, \beta$ are the roots of the equation $x^2 - \left(5 + 3^{\sqrt{\log_3 5}} - 3^{\sqrt{\log_5 3}}\right) + 3\left(3^{(\log_3 5)^{\frac{1}{3}}} - 5^{(\log_5 3)^{\frac{2}{3}}} - 1\right) = 0$, then the equation, whose roots are $\alpha + \frac{1}{\beta}$ and $\beta + \frac{1}{\alpha}$, is
+If $\alpha, \beta$ are the roots of the equation $x^2 - \left(5 + 3^{\sqrt{\log_3 5}} - 5^{\sqrt{\log_5 3}}\right)x + 3\left(3^{(\log_3 5)^{\frac{1}{3}}} - 5^{(\log_5 3)^{\frac{2}{3}}} - 1\right) = 0$, then the equation, whose roots are $\alpha + \frac{1}{\beta}$ and $\beta + \frac{1}{\alpha}$, is
 
 - **(A)** $3x^2 - 20x - 12 = 0$
 - **(B)** $3x^2 - 10x - 4 = 0$ ✅
@@ -88,7 +88,7 @@ If $\alpha, \beta$ are the roots of the equation $x^2 - \left(5 + 3^{\sqrt{\log_
 
 **Answer:** B
 
-> ⚠️ The question as printed does not match its solution: the equation lacks the 'x' in the middle term (the solution notes this), and the printed second exponential is $3^{\sqrt{\log_5 3}}$ while the solution works with $5^{\sqrt{\log_5 3}}$. Kept as printed; the answer (option 2) follows the solution's reading.
+> ⚠️ The printed question had two misprints, restored from the solution: the missing x after the middle bracket, and the term 3^(sqrt(log\_5 3)) changed to 5^(sqrt(log\_5 3)). Both exponential differences are then 0, the equation is x^2 - 5x - 3 = 0, and the new roots have sum 10/3 and product -4/3, giving option 2.
 
 **Solution:**
 
@@ -1021,14 +1021,14 @@ $\therefore |2x_1 + x_2| = \left|\frac{16}{5} + \frac{84}{5}\right| = 20$
 
 ---
 
-## Q30 · Vector Algebra · NEEDS_REVIEW · PDF page 38
+## Q30 · Vector Algebra · BONUS · PDF page 38
 
 Let $\vec{a}, \vec{b}, \vec{c}$ be three non-coplanar vectors such that $\vec{a} \times \vec{b} = 4\vec{c}$, $\vec{b} \times \vec{c} = 9\vec{a}$ and $\vec{c} \times \vec{a} = \alpha\vec{b}$, $\alpha \gt 0$. If $|\vec{a}| + |\vec{b}| + |\vec{c}| = \frac{1}{36}$ then $\alpha$ is equal \_\_\_\_\_\_\_\_ .
 
 
 **Answer:** 0 (± 0)
 
-> ⚠️ The source's own working ends with $\sqrt{\alpha} = -43/36$, which is impossible for $\alpha \gt 0$, yet its printed answer is [00]. Kept as 0; the question has no valid answer (it was likely a dropped or bonus question).
+> ⚠️ No valid answer: the conditions force a, b, c to be mutually perpendicular with |b| = 6, so |a| + |b| + |c| > 6 can never equal 1/36 (the working gives sqrt(alpha) = -43/36). The printed 0 is kept and every answer is to be accepted.
 
 **Solution:**
 

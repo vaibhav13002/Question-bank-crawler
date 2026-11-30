@@ -2,9 +2,9 @@
  "notes": {
   "jeemain-2023-04-11-s2-mat-q5": "The last line of the working is printed with \\(\\wedge\\) between p and (~q), but option (4) (the answer) has \\(\\vee\\); the answer is unaffected.",
   "jeemain-2023-04-11-s2-mat-q11": "In the printed working the branch for 0 \\le x < 1 is written x - 1 + 1 although |x - 1| = 1 - x there; g(f(x)) is 1 on that branch either way, and the answer is unaffected.",
-  "jeemain-2023-04-11-s2-mat-q13": "The question prints the right-hand side as (x^2 + 1)^2 / x^7, but the working integrates (1 + x^5)^2 / x^7 and only that gives the key 693/128, so the question probably should read (x^5 + 1)^2. Typed as printed.",
+  "jeemain-2023-04-11-s2-mat-q13": "The source printed the right-hand side as (x^2 + 1)^2/x^7; restored to (x^5 + 1)^2/x^7, which the working integrates and which gives the keyed value. With I.F. = x^5/(1 + x^5), y x^5/(1 + x^5) = -1/x + x^4/4 + 7/4, so y(2) = (21/4)(33/32) = 693/128 (option 2).",
   "jeemain-2023-04-11-s2-mat-q19": "In the printed working the line \"1034 - 7910 = 27\\(\\alpha\\)\" drops a zero (the terms are 10340 and 270\\(\\alpha\\)); the next line, \\(\\alpha = -243/27 = -9\\), is correct and the answer is unaffected.",
-  "jeemain-2023-04-11-s2-mat-q20": "NTA's answer is option (1) 10; Resonance's answer is Bonus. NTA's key is used here. The printed working ends at |x| = 5/16, which matches none of the options.",
+  "jeemain-2023-04-11-s2-mat-q20": "The 1011th term from the end is T1013, and T1013 = 1024 T1011 gives (625/64)/x^4 = 1024, so |x| = 5/16, which is not an option. NTA's 10 comes from the reverse condition (term from the beginning = 1024 times term from the end), which is not what the question says.",
   "jeemain-2023-04-11-s2-mat-q22": "The working says \"Let e^{2x} + 1/e^{2x} = t\" but then uses t^2 + 1/t^2 for e^{4x} + e^{-4x}, so t is e^{2x}; the answer is unaffected.",
   "jeemain-2023-04-11-s2-mat-q26": "The printed working drops the factor (z + conj z) and the squares at some steps (for example 13(z - conj z) stands for 13(z^2 - conj z^2)) and prints \"z + conj z \\pm 0\" for \\ne 0; the answer 1680 is unaffected."
  },

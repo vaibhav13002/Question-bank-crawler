@@ -117,12 +117,12 @@ $\Rightarrow x = \frac{m\omega^2 l_0}{k - m\omega^2}$
 
 ## Q5 · Laws of Motion · NEEDS_REVIEW · PDF page 4
 
-A stone tide to a string of length L is whirled in a vertical circle with the other end of the string at the centre. At a certain instant of time, the stone is at its lowest position and has a speed $u$. The magnitude of change in its velocity, as it reaches a position where the string is horizontal, is $\sqrt{x(u^2 - gL)}$. The value of $x$ is-
+A stone tied to a string of length L is whirled in a vertical circle with the other end of the string at the centre. At a certain instant of time, the stone is at its lowest position and has a speed $u$. The magnitude of change in its velocity, as it reaches a position where the string is horizontal, is $\sqrt{x(u^2 - gL)}$. The value of $x$ is-
 
 
 **Answer:** 2 (± 0)
 
-> ⚠️ The PDF prints no options for this question; only 'Ans. B'. From the working, |Δv| = sqrt(2(u^2 - gL)), so x = 2, which is entered as a numeric answer. The options (and which value option B is) should be checked against the original paper.
+> ⚠️ Options missing: the PDF prints only 'Ans. B'. The value is verified: at the horizontal position v^2 = u^2 - 2gL and v is perpendicular to u, so |Δv| = sqrt(u^2 + v^2) = sqrt(2(u^2 - gL)), x = 2 (entered as a numeric answer). To finish: copy the four options from the official paper (27 Jun 2022 Shift 2, Physics Q5), make it an MCQ and set the answer to the option equal to 2 (Resonance says option B). The typo 'tide' has been corrected to 'tied'.
 
 **Solution:**
 
@@ -133,6 +133,8 @@ $-mgl = \frac{1}{2}mv^2 - \frac{1}{2}mu^2$
 $v = \sqrt{u^2 - 2gl}$
 
 $|\Delta\vec{v}| = \sqrt{u^2 + u^2 - 2gl}$
+
+$= \sqrt{2(u^2 - gL)}$, so $x = 2$
 
 
 ---
@@ -296,7 +298,7 @@ The ratio of net force on a charged ball to the force between any two charged ba
 
 **Answer:** 1.7321 (± 0.0005)
 
-> ⚠️ The PDF prints no options for this question; only 'Ans. D'. From the working the ratio is the square root of 3, entered as a numeric answer (1.7321). The options should be checked against the original paper.
+> ⚠️ Options missing: the PDF prints only 'Ans. D'. The value is verified: the two Coulomb forces on a ball are equal (F) and 60° apart, so their resultant is √3 F and the ratio is √3 ≈ 1.732 (entered as a numeric answer). To finish: copy the four options from the official paper (27 Jun 2022 Shift 2, Physics Q12), make it an MCQ and set the answer to the option equal to √3 : 1 (Resonance says option D).
 
 **Solution:**
 

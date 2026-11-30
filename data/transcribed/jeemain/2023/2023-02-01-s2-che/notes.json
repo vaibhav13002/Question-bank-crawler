@@ -1,14 +1,14 @@
 {
  "notes": {
-  "jeemain-2023-02-01-s2-che-q35": "NTA's answer is option 2; Resonance's own answer is options 1 and 2 (1 is correct if the addition is at constant volume). The printed solution assumes constant pressure.",
-  "jeemain-2023-02-01-s2-che-q42": "Key (3) is printed by Resonance and NTA, but the reaction is SN1 (tertiary trityl chloride), whose rate is first order in the halide and independent of OH-, which fits graph (4) rather than (3). No solution is printed.",
-  "jeemain-2023-02-01-s2-che-q43": "Reason (R) as printed says the hydration enthalpy of Cu2+ is 'much less' than that of Cu+, which contradicts the printed solution (it is higher in magnitude). The key (1) follows the solution's reading.",
-  "jeemain-2023-02-01-s2-che-q48": "Option (4) as printed is identical in sense to option (2) except for its wording ('Statement I is incorrect but Statement II is incorrect' is meant to read both incorrect); the keyed option (3) is unaffected.",
+  "jeemain-2023-02-01-s2-che-q35": "Still open: the question does not say whether helium is added at constant volume (no effect, option 1) or constant pressure (forward shift, option 2); both readings are standard. Check NTA's final key: if it accepts both, set the answer to options 1 and 2.",
+  "jeemain-2023-02-01-s2-che-q42": "The printed key (3) (rate proportional to [OH-]) is wrong: trityl chloride reacts by SN1, rate = k[(C6H5)3C-Cl], independent of [OH-] and [pyridine], which is graph 4. The source prints the reactant as (C6H5)2C-Cl; corrected to (C6H5)3C-Cl.",
+  "jeemain-2023-02-01-s2-che-q43": "Reason (R) is right as a signed statement: the hydration enthalpy of Cu2+ (about -2100 kJ/mol) is much less (more negative) than that of Cu+ (about -580 kJ/mol), and this is why Cu2+(aq) is more stable, so option 1. The source's assertion 'Cu2+ ... more stable than Cu2+' is a typo for Cu+.",
+  "jeemain-2023-02-01-s2-che-q48": "Sulphanilic acid has no -COOH (Statement I false) and contains both N and S, giving blood-red Fe(SCN) colour in Lassaigne's test (Statement II true), so option 3. Option 4 is printed as 'Statement I is incorrect but Statement II is incorrect' (meant: I correct, II incorrect); it does not affect the answer.",
   "jeemain-2023-02-01-s2-che-q52": "The printed working has 0.5 × 7 in the denominator; the molar mass of acetic acid is 60, which gives the printed 0.372, so it is written as 60.",
   "jeemain-2023-02-01-s2-che-q53": "The printed working has 'Solvent = Br2' for the solute and 'm = 10 × 3.0 = 32 g'; written as Solute and 3.2, which is what the question's data and the 32 g result give.",
-  "jeemain-2023-02-01-s2-che-q54": "The key is 3, but the printed solution says copper matte is Cu2S and FeS, which among the listed compounds gives 1 (only Cu2S); the data do not lead to the key.",
-  "jeemain-2023-02-01-s2-che-q55": "The question is cut off after 'The heat evolved during' (the process and the unit are missing); the printed solution gives the combustion enthalpy of ethane in kJ/mol, and the key is its magnitude.",
-  "jeemain-2023-02-01-s2-che-q56": "NTA's answer is 14; Resonance's own answer is 13040 (its working is shown).",
+  "jeemain-2023-02-01-s2-che-q54": "Still open: copper matte is Cu2S + FeS (NCERT), which gives 1 from this list (only Cu2S), yet NTA and Resonance both key 3 (presumably counting Cu2S, Cu2O and FeO). Check NTA's final key and the intended textbook definition; by NCERT the answer is 1.",
+  "jeemain-2023-02-01-s2-che-q55": "The source cuts the question off after 'The heat evolved during'; completed as 'the combustion of ethane at constant pressure is ___ kJ mol^-1', which is what the working and both keys compute. The working's moles of ethane (0.1) were corrected to 0.01: dE = -1000 kJ/mol, dH = -1000 - 6.2 = -1006 kJ/mol.",
+  "jeemain-2023-02-01-s2-che-q56": "Still open: NTA's 14 does not fit the question as printed (x 10^-8 S m^-1). kappa = 6e-3 x 1e-2 + 7e-3 x 1e-2 + 8e-3 x 4.9e-5 = 1.3039e-4 S m^-1 = 13039 x 10^-8 (Resonance's 13040; 13069 if the Ag+ from AgBr is also counted). Check NTA's official paper for the unit (x 10^-5 would give 13) and its final key.",
   "jeemain-2023-02-01-s2-che-q57": "The printed solution stops after Z for bcc. Completing it: ratio = (4/2.0^3)/(2/2.5^3) = 3.9, nearest integer 4."
  },
  "pages": {

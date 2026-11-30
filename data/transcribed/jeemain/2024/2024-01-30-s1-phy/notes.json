@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2024-01-30-s1-phy-q3": "Solution corrected: source had swapped the slopes of A and B. As drawn (positive slopes γ and 1) no option matches; options (2) and (3) are the same statement (intended reading: A adiabatic C=0, B isothermal C=∞), stored both; NTA's final key not available in source."
+  "jeemain-2024-01-30-s1-phy-q3": "As drawn both lines have positive slope (PV^-γ and PV^-1 = constant), so C_A = C_V + R/(γ+1) and C_B = C_V + R/2 and no option is correct. The intended reading (A adiabatic, C_A = 0; B isothermal, C_B = ∞) is printed twice, as options (2) and (3), so the question is flawed either way."
  },
  "pages": {
   "jeemain-2024-01-30-s1-phy-q1": 1,

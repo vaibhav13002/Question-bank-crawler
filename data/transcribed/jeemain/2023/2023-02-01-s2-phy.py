@@ -77,21 +77,14 @@ q(6, "Laws of Motion",
   opts("Figure (b)", "Figure (c)", "Figure (a)", "Figure (d)"),
   ["A"],
   p(r"Impulse \((I) = \int F\,dt\)",
-    "So impulse is area under curve between F & t",
-    "For option (1)",
-    r"Area \(= \frac{1}{2} \times 0.1 \times 0.5 = \frac{0.05}{2} = 0.025\) N.s",
-    r"\(I_A = 0.025\) N.s",
-    "For option (2)",
-    r"Area \(= 0.5 \times 0.1 = 0.05\) N.s",
-    r"\(I_B = 0.05\) N.s",
-    "For option (3)",
-    r"Area \(= 1/2 \times 0.5 \times 0.5 = 0.0125\) N.s",
-    r"\(I_C = 0.0125\) N.s",
-    "For option (4)",
-    r"Area \(= 1/2 \times 0.2 \times 0.75 = 0.075\) N.s",
-    r"\(I_D = 0.075\) N.s"),
-  status="NEEDS_REVIEW",
-  note="The printed solution uses time values (0.1, 0.2) that do not match the figure (1.0 s and 2.0 s) and does not match the printed answer. From the figure the areas are (a) 0.25, (b) 1.0, (c) 0.375, (d) 0.5 N s, so figure (b) = option (1), which is the printed answer.")
+    "So impulse is area under curve between F &amp; t",
+    r"Figure (a): Area \(= \frac{1}{2} \times 1.0 \times 0.5 = 0.25\) N.s",
+    r"Figure (b): Area \(= 0.5 \times 2.0 = 1.0\) N.s",
+    r"Figure (c): Area \(= \frac{1}{2} \times 1.0 \times 0.75 = 0.375\) N.s",
+    r"Figure (d): Area \(= \frac{1}{2} \times 2.0 \times 0.5 = 0.5\) N.s",
+    "So the impulse is highest in figure (b)."),
+  key='Verified on review (printed key: option 1)',
+  note="The printed working used time values (0.1, 0.2) that do not match the figure; it was redone with the figure's values: areas (a) 0.25, (b) 1.0, (c) 0.375, (d) 0.5 N s, so figure (b), option 1.")
 
 at(6)
 
@@ -298,9 +291,9 @@ q(21, "Oscillations",
     r"\(\frac{1}{2}KA^2 = 0.25\)",
     r"\(A = 0.05\) m",
     r"\(\therefore\ K = 200\) N/m"),
-  status="NEEDS_REVIEW",
   key="NTA answer as quoted by Resonance (Resonance's own answer: 67 or 200)",
-  note="The source gives 'NTA Ans is 50 & Reso Ans. is 67 or 200'. NTA's answer 50 is used; Resonance's two solutions give 67 (K = 200/3) and 200.")
+  status='NEEDS_REVIEW',
+  note="Still open: 'energy of the block at x = 5 cm' is ambiguous. Read as the total energy of the oscillation (amplitude 10 cm), 1/2 k (0.1)^2 = 0.25 gives k = 50 (NTA's key, and the only exact integer); read as the kinetic energy at x = 5 cm, k = 200/3 = 67. Recommend accepting NTA's 50 unless NTA's final key says otherwise.")
 
 at(16)
 

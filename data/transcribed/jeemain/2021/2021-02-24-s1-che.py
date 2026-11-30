@@ -101,11 +101,11 @@ q(9, "Haloalkanes and Haloarenes",
   opts(img(9, 5, (200, 1050, 485, 1125), "option 1: two CH3-CH2-CH-CH2-CH-CH3 chains joined through bonds between their CH carbons, a dimer", level=215),
        img(9, 5, (634, 1020, 900, 1130), "option 2: the di-Grignard reagent CH3CH2-CH(MgBr)-CH2-CH(MgBr)-CH3", level=215),
        img(9, 5, (200, 1140, 520, 1210), "option 3: two CH3-CH2-CH-CH2-CH-CH3 chains joined through their CH carbons, a larger dimeric product", level=215),
-       img(9, 5, (634, 1140, 830, 1210), "option 4: a cyclopropane ring bearing CH3 and CH2CH3 groups on two carbons (1-ethyl-2-methylcyclopropane)", level=215)),
+       img(9, 5, (634, 1140, 830, 1210), "option 4: a cyclopropane ring bearing a CH3 group on each of two ring carbons (CH3-CH, CH2, CH-CH3: 1,2-dimethylcyclopropane)", level=215)),
   ["B"],
   p("It is 1,3-dihalide, in this case internal Wurtz reaction takes place & form cyclopropane ring."),
   status="NEEDS_REVIEW",
-  note="The source's answer is option (2) (the di-Grignard reagent), but its own solution says the 1,3-dihalide undergoes internal Wurtz reaction to form a cyclopropane ring, which is option (4). The answer and the working disagree.")
+  note="Decide between option 2 and option 4 against NTA's final key for 24 Feb 2021 Shift 1. The printed key is (2), the di-Grignard reagent (the literal 'first step' with excess Mg), but the printed solution argues an internal Wurtz reaction to a cyclopropane, option (4). Option 4 as drawn is 1,2-dimethylcyclopropane (5 carbons), while ring closure of this 6-carbon dibromide would give 1-ethyl-2-methylcyclopropane, so option 4 also has a carbon missing. Best answer: option 2 as printed (kept).")
 
 at(6)
 
@@ -265,10 +265,10 @@ q(24, "Chemical Kinetics",
   note="The question gives k as 3.3 × 10⁻⁴ s⁻¹ but the working uses 3.33 × 10⁻⁴; the answer 26 is the same.")
 
 q(25, "Solutions",
-  p(r"When 9.15 g of \(\mathrm{ClCH_2COOH}\) is added to 500 mL of water, its freezing point drops by 0.5\(^\circ\)C. The dissociation constant of \(\mathrm{ClCH_2COOH}\) is \(x \times 10^{-3}\). The value of x is.........",
+  p(r"When 9.45 g of \(\mathrm{ClCH_2COOH}\) is added to 500 mL of water, its freezing point drops by 0.5\(^\circ\)C. The dissociation constant of \(\mathrm{ClCH_2COOH}\) is \(x \times 10^{-3}\). The value of x is.........",
     "(Rounded off to the nearest integer)",
     r"[\(K_{f(H_2O)} = 1.86\) K kg \(\mathrm{mol^{-1}}\)]"),
-  [], {"value": 34, "tolerance": 0},
+  [], {"value": 36, "tolerance": 1},
   p(r"\(\mathrm{ClCH_2COOH \longrightarrow ClCH_2COO^- + H^+}\) [\(n = 2\)]",
     r"\(i = 1 + (n-1)\alpha = (1-\alpha)\)",
     r"\(\Delta T_F = i\,[K_F \times m]\)",
@@ -277,10 +277,10 @@ q(25, "Solutions",
     r"\(i = 1 + (n-1)\alpha\), \(n = 2\), \(i = 1 + \alpha\)",
     r"\(\alpha = i - 1 = 1.344 - 1\), \(\alpha = 0.344\)",
     r"\(K_a = \dfrac{c\alpha^2}{1-\alpha}\)",
-    r"\(= \dfrac{0.2 \times 0.34 \times 0.34}{1 - 0.34} = 0.035 \approx 35 \times 10^{-3}\)",
-    "so Ans. is 35"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is (34) but the working ends with \"so Ans. is 35\". The working also uses 9.45 g where the question says 9.15 g.")
+    r"\(= \dfrac{0.2 \times 0.344 \times 0.344}{1 - 0.344} = 0.036 = 36 \times 10^{-3}\)",
+    "so Ans. is 36"),
+  key="Verified on review (printed answer: 34; printed working: 35)",
+  note="The question printed 9.15 g, a misprint for 9.45 g (0.1 mol, molality 0.2, as the working uses); restored to 9.45 g. With α = 0.344 exactly, Ka = 0.2 × 0.344^2 / 0.656 = 0.0361, so x = 36; the working's last line rounded α to 0.34 and got 35, and is corrected. Tolerance 1 also accepts 35 from that rounding.")
 
 at(11)
 

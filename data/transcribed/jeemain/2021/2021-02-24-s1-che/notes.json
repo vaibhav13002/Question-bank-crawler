@@ -1,8 +1,8 @@
 {
  "notes": {
-  "jeemain-2021-02-24-s1-che-q9": "The source's answer is option (2) (the di-Grignard reagent), but its own solution says the 1,3-dihalide undergoes internal Wurtz reaction to form a cyclopropane ring, which is option (4). The answer and the working disagree.",
+  "jeemain-2021-02-24-s1-che-q9": "Decide between option 2 and option 4 against NTA's final key for 24 Feb 2021 Shift 1. The printed key is (2), the di-Grignard reagent (the literal 'first step' with excess Mg), but the printed solution argues an internal Wurtz reaction to a cyclopropane, option (4). Option 4 as drawn is 1,2-dimethylcyclopropane (5 carbons), while ring closure of this 6-carbon dibromide would give 1-ethyl-2-methylcyclopropane, so option 4 also has a carbon missing. Best answer: option 2 as printed (kept).",
   "jeemain-2021-02-24-s1-che-q24": "The question gives k as 3.3 × 10⁻⁴ s⁻¹ but the working uses 3.33 × 10⁻⁴; the answer 26 is the same.",
-  "jeemain-2021-02-24-s1-che-q25": "The printed answer is (34) but the working ends with \"so Ans. is 35\". The working also uses 9.45 g where the question says 9.15 g.",
+  "jeemain-2021-02-24-s1-che-q25": "The question printed 9.15 g, a misprint for 9.45 g (0.1 mol, molality 0.2, as the working uses); restored to 9.45 g. With α = 0.344 exactly, Ka = 0.2 × 0.344^2 / 0.656 = 0.0361, so x = 36; the working's last line rounded α to 0.34 and got 35, and is corrected. Tolerance 1 also accepts 35 from that rounding.",
   "jeemain-2021-02-24-s1-che-q26": "The working gives the product as 7.9 × 10¹²; the product of the four constants is 7.9 × 10¹¹, which is what gives 1.26 × 10⁻¹². The answer 1 is unaffected.",
   "jeemain-2021-02-24-s1-che-q30": "The question as printed reads \"x × 5 10⁻¹\" (a stray 5); it is typed here as x × 10⁻¹, which the solution (2 × 10⁻¹) confirms."
  },

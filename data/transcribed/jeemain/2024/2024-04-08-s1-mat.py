@@ -212,7 +212,7 @@ q(75, "Complex Numbers and Quadratic Equations",
     r"\(\left|\text{Re}\left(\overline{z + 2}\right)\right| = \frac{2\sqrt{6}}{5}\)"))
 
 q(76, "Complex Numbers and Quadratic Equations",
-  p(r"If the set \(R = \{(a, b) ; a + 5b = 42,\ a, b \in \mathbb{N}\}\) has m elements and \(\displaystyle\sum_{n=1}^{m}\left(1 + i^{n!}\right) = x + iy\), where \(i = \sqrt{-1}\), then the value of \(m + x + y\) is :"),
+  p(r"If the set \(R = \{(a, b) ; a + 5b = 42,\ a, b \in \mathbb{N}\}\) has m elements and \(\displaystyle\sum_{n=1}^{m}\left(1 - i^{n!}\right) = x + iy\), where \(i = \sqrt{-1}\), then the value of \(m + x + y\) is :"),
   opts("8", "12", "4", "5"),
   ["B"],
   p(r"\(a + 5b = 42\), \(a, b \in \mathbb{N}\)",
@@ -228,8 +228,8 @@ q(76, "Complex Numbers and Quadratic Equations",
     r"\(= 1 - i + 2 + 1 + 1\)",
     r"\(= 5 - i = x + iy\)",
     r"\(m + x + y = 8 + 5 - 1 = 12\)"),
-  status="NEEDS_REVIEW",
-  note=r"The question has \(1 + i^{n!}\) but the solution works with \(1 - i^{n!}\), and the printed working has slips too. With the sign as printed in the question the sum is 11 + i and m + x + y = 20, which is not an option; the key (B, 12) matches only the solution's sign.")
+  key="Verified on review (printed key: option 2)",
+  note=r"Restored the sum in the question from \(1 + i^{n!}\) to \(1 - i^{n!}\), as in the solution: with + the result is 20, not an option. With - the sum is 5 - i and m + x + y = 8 + 5 - 1 = 12.")
 
 at(28)
 

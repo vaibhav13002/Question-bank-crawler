@@ -28,7 +28,7 @@ q(61, "Binomial Theorem",
 
 q(62, "Vector Algebra",
   p(r"A vector \(\vec{v}\) in the first octant is inclined to the x-axis at \(60^\circ\), to the y-axis at \(45^\circ\) and to the z-axis at an acute angle. If a plane passing through the points \(\left(\sqrt{2}, -1, 1\right)\) and (a, b, c) is normal to \(\vec{v}\), then"),
-  opts(r"\(\sqrt{2}a - b + c = 1\)", r"\(a + \sqrt{2}a + c = 1\)", r"\(\sqrt{2}a + b + c = 1\)", r"\(a + b + \sqrt{2}a = 1\)"),
+  opts(r"\(\sqrt{2}a - b + c = 1\)", r"\(a + \sqrt{2}b + c = 1\)", r"\(\sqrt{2}a + b + c = 1\)", r"\(a + b + \sqrt{2}c = 1\)"),
   ["B"],
   p(r"Let \(\vec{v} = l\hat{i} + m\hat{j} + n\hat{k}\)",
     r"\(\therefore l = \cos 60^\circ = \frac{1}{2}\)",
@@ -38,8 +38,8 @@ q(62, "Vector Algebra",
     r"\(\Rightarrow \hat{n} = \frac{1}{2}\left(\hat{i} + \sqrt{2}\hat{j} + \hat{k}\right)\)",
     r"So, dr's of normal to the plane can be taken as \(1, \sqrt{2}, 1\)",
     r"Hence \(1\left(a - \sqrt{2}\right) + \sqrt{2}(b + 1) + 1(c - 1) = 0 \Rightarrow a + \sqrt{2}b + c = 1\)"),
-  status="NEEDS_REVIEW",
-  note="Options (2) and (4) are printed as \"a + √2a + c = 1\" and \"a + b + √2a = 1\"; the working gives a + √2b + c = 1, which is what option (2) is meant to be (option (4) is probably a + b + √2c = 1).")
+  key='Verified on review (NTA and Resonance: option 2)',
+  note='The source prints options 2 and 4 as a + sqrt2 a + c = 1 and a + b + sqrt2 a = 1; restored to a + sqrt2 b + c = 1 and a + b + sqrt2 c = 1. The normal has direction ratios 1, sqrt2, 1, so the plane is a + sqrt2 b + c = 1, option 2.')
 
 at(3)
 
@@ -94,16 +94,15 @@ q(65, "Limits and Derivatives",
 q(66, "Inverse Trigonometric Functions",
   p(r"Let \(a_1 = 1, a_2, a_3, a_4, \ldots\) be consecutive natural number, then \(\tan^{-1}\left(\frac{1}{1 + a_1 a_2}\right) + \tan^{-1}\left(\frac{1}{1 + a_2 a_3}\right) + \ldots + \tan^{-1}\left(\frac{1}{1 + a_{2021} a_{2022}}\right)\) is equal to"),
   opts(r"\(\cot^{-1}(2022) - \frac{\pi}{4}\)", r"\(\frac{\pi}{4} - \cot^{-1}(2022)\)", r"\(\tan^{-1}(2022) - \frac{\pi}{4}\)", r"\(\frac{\pi}{4} - \tan^{-1}(2022)\)"),
-  ["B"],
+  ["B", "C"],
   p(r"\(a_1, a_2, a_3, \ldots\) are consecutive natural number",
     r"\(\therefore \tan^{-1}\left(\frac{a_2 - a_1}{1 + a_1 a_2}\right) + \tan^{-1}\left(\frac{a_3 - a_2}{1 + a_2 a_3}\right) + \ldots + \tan^{-1}\left(\frac{a_{2022} - a_{2021}}{1 + a_{2021} a_{2022}}\right)\)",
     r"\(= \tan^{-1} a_2 - \tan^{-1} a_1 + \tan^{-1} a_3 - \tan^{-1} a_2 + \ldots + \tan^{-1} a_{2022} - \tan^{-1} a_{2021}\)",
     r"\(= \tan^{-1} a_{2022} - \tan^{-1} 1\)",
     r"\(= \tan^{-1} 2022 - \frac{\pi}{4}\)",
     r"\(= \frac{\pi}{2} - \cot^{-1} 2022 - \frac{\pi}{4} = \frac{\pi}{4} - \cot^{-1} 2022\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: options 2 and 3)",
-  note="Options (2) and (3) are equal (both give tan^-1(2022) - pi/4, as the solution shows). NTA's key is option 2; Resonance gives (2, 3).")
+  key='Verified on review (NTA key as quoted by Resonance: option 2; Resonance: options 2 and 3)',
+  note='The sum telescopes to tan^-1(2022) - pi/4 (option 3), which equals pi/4 - cot^-1(2022) (option 2), so both are accepted.')
 
 at(5)
 

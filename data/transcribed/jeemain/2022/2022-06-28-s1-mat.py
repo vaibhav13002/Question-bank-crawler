@@ -195,9 +195,9 @@ q(74, "Conic Sections",
     r"\(= \dfrac{10}{\sqrt{5} - 1} \cdot \dfrac{4}{4 + 6 - 2\sqrt{5}}\)",
     r"\(= \dfrac{40}{2\sqrt{5}(\sqrt{5} - 1)^2} = \dfrac{4\sqrt{5}}{6 - 2\sqrt{5}}\)",
     r"\(= \dfrac{4\sqrt{5}(6 + 2\sqrt{5})}{16}\)",
-    r"\(= \dfrac{5(3 + \sqrt{5})}{2}\)"),
-  note="The printed working ends with an area of 5(3 + √5)/2, which does not equal option 3, (5 + 3√5)/2. A direct check gives (5 + 3√5)/2, so the key is right and the printed working has an error.",
-  status="NEEDS_REVIEW")
+    r"\(= \dfrac{24\sqrt{5} + 40}{16} = \dfrac{5 + 3\sqrt{5}}{2}\)"),
+  key="Verified on review (printed key: option 3)",
+  note="The printed working's last step gave 5(3 + √5)/2 instead of (5 + 3√5)/2; corrected. A direct check (tangent at O: x + 2y = 0, tangent at P: x = 1 + √5, so Q = (1 + √5, -(1 + √5)/2) and area = ½(1 + √5)(5 + √5)/2) also gives (5 + 3√5)/2, option C.")
 
 at(24)
 

@@ -62,14 +62,13 @@ q(37, "Alternating Current",
     "In the light of given statements, choose the most appropriate answer from the options given below."),
   opts("Both Statement I and Statement II are true.", "Statement I is incorrect but Statement II is true.",
        "Both Statement I and Statement II are False.", "Statement I is correct but Statement II is false."),
-  ["B"],
+  ["A"],
   p(img(37, 4, (180, 215, 920, 430), "two graphs against angular frequency: impedance Z falls to a minimum Z_min = R at the resonant frequency and rises again, and current i rises to a maximum i_max at the resonant frequency and falls again"),
     "At resonance",
     r"\(Z = Z_{min} = R\)",
     r"So \(\cos\phi = \frac{R}{Z} = 1\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 1)",
-  note="NTA's answer is option (2) but the printed working shows both statements true, which is option (1), Resonance's own answer. NTA's answer has been kept.")
+  key='Verified on review (NTA key: option 2, Resonance: option 1)',
+  note="NTA's key gives option (2), but both statements are true: the current in a series LCR circuit rises to a maximum at resonance and then falls as the frequency increases, and the power factor at resonance is R/Z = 1. So the answer is option (1), as Resonance says.")
 
 at(4)
 
@@ -109,12 +108,11 @@ q(40, "Gravitation",
   p("The ratio of escape velocity of a planet to the escape velocity of earth will be:",
     "Given: Mass of the planet is 16 times mass of earth and radius of the planet is 4 times the radius of earth."),
   opts("2 : 1", "1 : 4", "4 : 1", r"1 : \(\sqrt{2}\)"),
-  ["C"],
+  ["A"],
   p(r"\(v = \sqrt{\frac{2GM}{R}}\)",
     r"\(\frac{v_p}{v_e} = \sqrt{\frac{M_p}{M_e}\frac{R_e}{R_p}} = \sqrt{16 \times \frac{1}{4}} = 2\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 1)",
-  note="NTA's answer is option (3), 4 : 1, but the printed working gives a ratio of 2, which is option (1), Resonance's own answer. NTA's answer has been kept.")
+  key='Verified on review (NTA key: option 3, Resonance: option 1)',
+  note="NTA's key gives 4 : 1, but v = sqrt(2GM/R) gives v_p/v_e = sqrt(16 x 1/4) = 2, so the ratio is 2 : 1 (option 1), as the printed working shows.")
 
 q(41, "Ray Optics and Optical Instruments",
   p("An ice cube has a bubble inside. When viewed from one side the apparent distance of the bubble is 12 cm. When viewed from the opposite side, the apparent distance of the bubble is observed as 4 cm. If the side of the ice cube is 24 cm, the refractive index of the ice cube is"),
@@ -220,11 +218,12 @@ q(48, "Oscillations",
 q(49, "Atoms",
   p("A 12.5 eV electron beam is used to bombard gaseous hydrogen at room temperature. The number of spectral lines emitted will be:"),
   opts("4", "1", "2", "3"),
-  ["B"],
-  None,
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="NTA's answer is option (2), 1 line; Resonance's own answer is Bonus. NTA's answer has been kept.")
+  ["D"],
+  p(r"A hydrogen atom in the ground state can take at most 12.5 eV from an electron of the beam.",
+    r"\(E_3 - E_1 = 13.6\left(1 - \frac{1}{9}\right) = 12.09\) eV \(\lt\) 12.5 eV, while \(E_4 - E_1 = 13.6\left(1 - \frac{1}{16}\right) = 12.75\) eV \(\gt\) 12.5 eV",
+    r"So the atoms are excited up to n = 3, and the number of spectral lines emitted is \(\frac{n(n - 1)}{2} = \frac{3 \times 2}{2} = 3\)"),
+  key='Verified on review (NTA key: option 2, Resonance: Bonus)',
+  note="NTA's key gives 1 line and Resonance marks the question Bonus. A 12.5 eV electron can raise a hydrogen atom from n = 1 to n = 3 (12.09 eV) but not to n = 4 (12.75 eV), so 3 lines are emitted (option 4). The source prints no working; a solution has been added.")
 
 q(50, "Electric Charges and Fields",
   p("Given below are two statements: one is labelled as <strong>Assertion A</strong> and the other is labelled as <strong>Reason R</strong>",

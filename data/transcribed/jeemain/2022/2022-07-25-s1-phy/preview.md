@@ -1,6 +1,6 @@
 # 25 Jul 2022 Shift 1 · Physics
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-25-s1/resonance_Physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-25-s1/resonance_Physics.pdf`
 
 
 ---
@@ -179,7 +179,7 @@ $P_f = \frac{P_i}{2^{\gamma+1}} = \frac{2 \times 10^7}{2^{5/2}} = \frac{10^7}{2\
 
 ---
 
-## Q8 · Kinetic Theory · NEEDS_REVIEW · PDF page 6
+## Q8 · Kinetic Theory · OK · PDF page 6
 
 Following statements are given :
 
@@ -189,7 +189,7 @@ Following statements are given :
 
 (C) The average kinetic energy of a gas molecule decreases with increase in volume.
 
-(D) Pressure of a gas increases with increase in temperature at constant pressure.
+(D) Pressure of a gas increases with increase in temperature at constant volume.
 
 (E) The volume of gas decreases with increase in temperature.
 
@@ -202,7 +202,7 @@ Choose the correct answer from the options given below :
 
 **Answer:** A
 
-> ⚠️ Statement (D) as printed says "at constant pressure", which is wrong (pressure rises with temperature at constant volume); the solution itself says there is a mistake in option (D). NTA's key and Resonance's key are both (A) 'A and D only', which includes this faulty statement.
+> ⚠️ Statement (D) was printed as '... at constant pressure', which contradicts itself; the solution points out the mistake and both keys count (D) as true, so it has been restored to 'at constant volume'. Then (A) and (D) are true and (B), (C), (E) false, giving option A.
 
 **Solution:**
 
@@ -327,7 +327,7 @@ $M = \frac{2\sqrt{2}\mu_0 \ell^2}{\pi L}$
 
 ---
 
-## Q14 · Alternating Current · NEEDS_REVIEW · PDF page 10
+## Q14 · Alternating Current · OK · PDF page 10
 
 The rms value of conduction current in a parallel plate capacitor is 6.9 $\mu$A. The capacity of this capacitor, if it is connected to 230 V ac supply with an angular frequency of 600 rad/s, will be :
 
@@ -338,21 +338,19 @@ The rms value of conduction current in a parallel plate capacitor is 6.9 $\mu$A.
 
 **Answer:** B
 
-> ⚠️ The printed working uses 6.9 × 10⁻¹⁰ A for the current (the question says 6.9 µA), inserts an extra factor 2π and ends at 7.93 pF, which is not any option. The key (B) 50 pF is what the question's data give: C = I/(Vω) = 6.9×10⁻⁶/(230×600) = 50 pF.
+> ⚠️ The printed working used 6.9 × 10⁻¹⁰ A for the current and an extra factor 2π (ω is already given), ending at 7.93 pF. With the question's data C = I/(Vω) = 6.9 × 10⁻⁶/(230 × 600) = 50 pF, option B; those steps have been corrected.
 
 **Solution:**
 
 $X_c = \frac{1}{c\omega}$
 
-$X_c = \frac{V_{rms}}{I_m} = \frac{230}{6.9 \times 10^{-10}} = \frac{2.3}{6.9} \times 10^8 = \frac{1}{3} \times 10^8$
+$X_c = \frac{V_{rms}}{I_{rms}} = \frac{230}{6.9 \times 10^{-6}} = \frac{2.3}{6.9} \times 10^8 = \frac{1}{3} \times 10^8\ \Omega$
 
 $\frac{1}{c\omega} = \frac{1}{3} \times 10^8$
 
-$c = \frac{1}{\frac{1}{3} \times 10^8} = \frac{1}{\frac{1}{3} \times 10^8 \times 2\pi \times 600}$
+$c = \frac{1}{\frac{1}{3} \times 10^8 \times 600} = \frac{1}{2 \times 10^{10}}$
 
-$= \frac{1}{400\pi \times 10^8}$
-
-$= \frac{1}{4\pi} \times 10^{-10} = \frac{100}{4\pi} \times 10^{-12} = \frac{25}{\pi}$ PF $= 7.93$ PF
+$= 5 \times 10^{-11}$ F $= 50$ pF
 
 
 ---
@@ -609,7 +607,7 @@ $= 72\pi \times 10^{15}$
 
 ---
 
-## Q27 · Current Electricity · NEEDS_REVIEW · PDF page 17
+## Q27 · Current Electricity · OK · PDF page 17
 
 In the given figure, the value of $V_o$ will be \_\_\_\_\_\_\_\_ V.
 
@@ -618,7 +616,7 @@ In the given figure, the value of $V_o$ will be \_\_\_\_\_\_\_\_ V.
 
 **Answer:** 4 (± 0)
 
-> ⚠️ The working ends with "V0 = 1 V" and a sketch with cells 5V0 and 4V0, which contradict the key and its own result εeq = 4 V. The key is 4 (NTA and Resonance), which is the equivalent emf of the three branches.
+> ⚠️ The printed working ended with a stray 'V0 = 1 V' and a sketch with cells 5V0 and 4V0, which contradict its own result; these have been removed. With the positive plates facing the output, V0 = (2 + 4 + 6)/(1 + 1 + 1) = 4 V (Millman's theorem), matching the key.
 
 **Solution:**
 
@@ -626,9 +624,7 @@ $I = \dfrac{\frac{E_1}{r_1} + \frac{E_2}{r_2} + \frac{E_3}{r_3} + \dots + \frac{
 
 $\varepsilon_{eq} = \dfrac{\frac{2}{1} + \frac{4}{1} + \frac{6}{1}}{\frac{1}{1} + \frac{1}{1} + \frac{1}{1}} = \frac{12}{3}$ V $= 4$ V
 
-$V_0 = 1$ V
-
-<img src="images/jeemain-2022-07-25-s1-phy-q27/2.png" alt="a chain from point O through cells of 5V0 and 4V0 in series to the point V0">
+No current is drawn at the output, so $V_0$ equals this equivalent emf: $V_0 = 4$ V
 
 
 ---

@@ -133,10 +133,10 @@ q(12, "Electromagnetic Induction",
 q(13, "Alternating Current",
   p(r"If R, \(X_L\), and \(X_C\) represent resistance, inductive reactance and capacitive reactance. Then which of the following is dimensionless :"),
   opts(r"\(R X_L X_C\)", r"\(\frac{R}{\sqrt{X_L X_C}}\)", r"\(\frac{R}{\sqrt{X_L X_C}}\)", r"\(\nu R \frac{X_L}{X_C}\)"),
-  ["B"],
+  ["B", "C"],
   p("resistance, inductive reactance and capacitive reactance have same units ohm. inductive reactance and capacitive reactance are equivalent to resistance"),
-  status="NEEDS_REVIEW",
-  note="Options (2) and (3) are printed identically in the source; key (2) kept as printed.")
+  key='Verified on review (printed key: option 2)',
+  note='Options 2 and 3 are printed identically in the source, both R/sqrt(X_L X_C), which is dimensionless (R, X_L and X_C are all in ohm), so both are accepted. Options 1 (ohm^3) and 4 (frequency x ohm) are not dimensionless.')
 
 q(14, "Electromagnetic Waves",
   p(r"The amplitude of \(15\sin(1000\,\pi\, t)\) is modulated by \(10\sin(4\pi\, t)\) signal. The amplitude modulated signal contains frequency (ies) of",
@@ -261,15 +261,15 @@ q(25, "Motion in a Plane",
 q(26, "Work, Energy and Power",
   p(r"A lift of mass M = 500 kg is descending with speed of 2 ms<sup>-1</sup>. Its supporting cable begins to slip thus allowing it to fall with a constant acceleration of 2 ms<sup>-2</sup>. The kinetic energy of the lift at the end of fall through to a distance of 6 m will be_______ kJ."),
   [],
-  {"value": 10, "tolerance": 0},
+  {"value": 7, "tolerance": 0},
   p(r"\(V = 2\) m/s  \(a = 2\ \mathrm{m/s^2}\)",
     r"at \(d = 6\)",
     "Velocity  \\(V^2 = u^2 + 2as\\)",
     r"\(V = \sqrt{4 + 2 \times 2 \times 6}\)",
     r"\(V = \sqrt{28}\)",
     r"Then \(KE = \frac{1}{2}mv^2 = \frac{1}{2} \times 500 \times (\sqrt{28})^2 = \frac{1}{2} \times 500 \times 28 = 500 \times 14 = 7000\) J ; \(K.E. = 7\) kJ"),
-  status="NEEDS_REVIEW",
-  note="Resonance's answer is 10, but its own working gives K.E. = 7000 J = 7 kJ. Key kept as printed.")
+  key='Verified on review (printed key: 10)',
+  note='The printed key 10 is wrong; its own working gives 7. v^2 = 2^2 + 2 x 2 x 6 = 28, so K.E. = 1/2 x 500 x 28 = 7000 J = 7 kJ.')
 
 at(10)
 

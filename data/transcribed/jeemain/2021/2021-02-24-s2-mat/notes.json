@@ -1,8 +1,8 @@
 {
  "notes": {
-  "jeemain-2021-02-24-s2-mat-q23": "The printed answer is (56), but the printed working gives 4r^2 = 225/4 = 56.25, so 56.25 is entered here. Check against the NTA key.",
-  "jeemain-2021-02-24-s2-mat-q25": "The source prints the answer as '(1225) or BONUS'. The normal meets the x-axis at M(-1/4, 0), on the negative side, so 'positive x-axis' in the question is doubtful. 1225 is entered; decide whether this should be a bonus.",
-  "jeemain-2021-02-24-s2-mat-q26": "The source prints the answer as '(12) or BONUS', but its own working ends with k_max = 10. 12 is entered as printed; decide the answer or whether this should be a bonus."
+  "jeemain-2021-02-24-s2-mat-q23": "The printed answer (56) conflicts with its own working. The locus is x^2 + y^2 + (25/2)x + 25 = 0 with centre (-25/4, 0), so r^2 = 625/16 - 25 = 225/16 and 4r^2 = 56.25 exactly.",
+  "jeemain-2021-02-24-s2-mat-q25": "The question printed 'positive x-axis', but the normal meets the x-axis at M(-1/4, 0), on the negative side; the word 'positive' is removed. The triangle with vertices M(-1/4, 0), N(43/3, 0) and P(5, 7) has area (1/2)(175/12)(7) = 1225/24, so 24A = 1225.",
+  "jeemain-2021-02-24-s2-mat-q26": "Ill-posed: with the stated convention every term is defined, so the sum (= 25Ck + 25C(k+1) = 26C(k+1)) exists for every k and there is no maximum k; the source's working even stops at k = 10. 12 (the k at which the sum 26C(k+1) is greatest) is kept as the printed answer and every answer is to be accepted."
  },
  "pages": {
   "jeemain-2021-02-24-s2-mat-q1": 2,

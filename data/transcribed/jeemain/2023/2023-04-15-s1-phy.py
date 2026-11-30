@@ -26,9 +26,8 @@ q(32, "Kinetic Theory",
     r"Average linear KE of \(\mathrm{H_2} = \frac{3}{2}KT\)",
     r"Average linear KE of Ar \(= \frac{3}{2}KT\)",
     r"\(\frac{\text{linear} \langle KE \rangle_{\mathrm{H_2}}}{\text{linear} \langle KE \rangle_{\mathrm{Ar}}} = \frac{1}{1}\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="NTA's answer is (1), but Resonance's own answer is Bonus: the question does not say whether the average kinetic energy is the total or only the translational part, and the working gives 5/3 for the total and 1 for the translational part.")
+  key='Verified on review (NTA key: option 1, Resonance: Bonus)',
+  note='Resonance marks it Bonus because the question does not say whether translational or total kinetic energy is meant. The total-energy ratio, (3/2)kT/(5/2)kT = 3/5, is not an option, while the average translational kinetic energy per molecule, (3/2)kT, is the same for both gases, so the ratio is 1 (option 1).')
 
 q(33, "Dual Nature of Radiation and Matter",
   p(r"The de Broglie wavelength of an electron having kinetic energy E is \(\lambda\). If the kinetic energy of electron becomes \(\frac{E}{4}\), then its de-Broglie wavelength will be:"),
@@ -319,7 +318,7 @@ q(59, "Atoms",
 at(13)
 
 q(60, "Mechanical Properties of Fluids",
-  p(r"There is an air bubble of radius 1.0 mm in a liquid of surface tension 0.0075 Nm<sup>&minus;1</sup> and density 1000 kg m<sup>&minus;3</sup> at a depth of 10 cm below the free surface. The amount by which the pressure inside the bubble is greater than the atmospheric pressure is _____________ Pa (g = 10 ms<sup>&minus;2</sup>)"),
+  p(r"There is an air bubble of radius 1.0 mm in a liquid of surface tension 0.075 Nm<sup>&minus;1</sup> and density 1000 kg m<sup>&minus;3</sup> at a depth of 10 cm below the free surface. The amount by which the pressure inside the bubble is greater than the atmospheric pressure is _____________ Pa (g = 10 ms<sup>&minus;2</sup>)"),
   [],
   {"value": 1150, "tolerance": 0},
   p(img(60, 13, (215, 300, 490, 610), "a tank of liquid of depth h with an air bubble at the bottom; the pressure at the free surface is P0, outside the bubble it is P0 + rho g h, and inside the bubble P0 + rho g h + 2T/r"),
@@ -327,7 +326,7 @@ q(60, "Mechanical Properties of Fluids",
     r"\(\Delta P = \rho gh + \frac{2T}{r}\)",
     r"\(\Delta P = (10^3)(10)(0.1) + \frac{2 \times 0.075}{10^{-3}}\)",
     r"\(\Delta P = 1150\) Pa"),
-  status="NEEDS_REVIEW",
-  note="The question prints the surface tension as 0.0075 N/m, but the working (and the answer 1150 Pa) use 0.075 N/m. With 0.0075 the answer would be 1015 Pa.")
+  key='Verified on review (NTA key: 1150, Resonance: 1150)',
+  note='The source prints the surface tension as 0.0075 N/m, but both keys and the working use 0.075 N/m (2T/r = 150 Pa, rho g h = 1000 Pa, total 1150 Pa); the question text has been corrected to 0.075 N/m.')
 
 paper.save()

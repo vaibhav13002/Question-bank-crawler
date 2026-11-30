@@ -274,9 +274,11 @@ q(55, "Organic Chemistry: Some Basic Principles and Techniques",
   p("Number of carbocation from the following that are not stabilized by hyperconjugation is ............",
     img(55, 21, (425, 1110, 820, 1390), "Seven carbocations as printed: a branched alkyl cation with the + on a carbon in a branched chain, a second alkyl cation labelled (tert.-Butyl), another labelled (tert.-Butyl), the methyl cation CH3+, the cyclopentadienyl cation (five-membered ring with two C=C and a + on the remaining carbon), CH2+-O-CH3, a tert-butyl cation (+ on a carbon bonded to three methyl groups), and (CH3)2N-CH2+")),
   [], {"value": 5, "tolerance": 0},
-  p(img(55, 22, (200, 150, 520, 390), "The solution's carbocations: a cation with the charge on a carbon bonded to two tert-butyl groups, CH3+, the cyclopentadienyl cation, +CH2-O-CH3 and a dimethylaminomethyl cation (CH3)2N-CH2+")),
-  status="NEEDS_REVIEW",
-  note="The figure of carbocations in the question is garbled (labels '(tert.-Butyl)' appear beside structures) and does not match the five structures drawn in the solution, so the count of 5 could not be checked against the figure.")
+  p(img(55, 22, (200, 150, 520, 390), "The solution's carbocations: a cation with the charge on a carbon bonded to two tert-butyl groups, CH3+, the cyclopentadienyl cation, +CH2-O-CH3 and a dimethylaminomethyl cation (CH3)2N-CH2+"),
+    "These five have no C-H bond on a carbon next to the positive carbon, so they are not stabilized by hyperconjugation; the other two (the branched alkyl cation and the tert-butyl cation) are.",
+    "Answer = 5"),
+  key="Verified on review (printed key: 5)",
+  note="In the question figure the structure with ⊕ flanked by the labels '(tert.-Butyl) (tert.-Butyl)' is the di-tert-butylmethyl cation, as in the solution. Of the seven, (tBu)2CH+, CH3+, the cyclopentadienyl cation, +CH2-O-CH3 and (CH3)2N-CH2+ have no α C-H, so 5 are not stabilized by hyperconjugation.")
 
 at(22)
 

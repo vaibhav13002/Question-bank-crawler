@@ -188,7 +188,7 @@ q(73, "Limits and Derivatives",
     r"\(f(1) = -2\), \(f(2) = 2\), \(f(3) = 12\)"))
 
 q(74, "Three Dimensional Geometry",
-  p(r"Let the plane containing the line of intersection of the planes \(P_1 : x + (\lambda + 4)y + z = 1\) and \(P_2 : 2x + y + z = 2\) pass through the points \((0, 1, 0)\) and \((1, 0, 1)\). Then the distance of the point \((2\lambda, \lambda, -\lambda)\)"),
+  p(r"Let the plane containing the line of intersection of the planes \(P_1 : x + (\lambda + 4)y + z = 1\) and \(P_2 : 2x + y + z = 2\) pass through the points \((0, 1, 0)\) and \((1, 0, 1)\). Then the distance of the point \((2\lambda, \lambda, -\lambda)\) from the plane \(P_2\) is"),
   opts(r"\(5\sqrt{6}\)", r"\(2\sqrt{6}\)", r"\(3\sqrt{6}\)", r"\(4\sqrt{6}\)"),
   ["C"],
   p(r"Eq. of plane containing the line of intersection of planes is given by",
@@ -200,8 +200,8 @@ q(74, "Three Dimensional Geometry",
     r"\(\Rightarrow k = -1, \lambda = -4\)",
     r"Now given point \((-8, -4, 4)\)",
     r"Its distance from plane \(P_2 = \left|\frac{-16 - 4 + 4 - 2}{\sqrt{6}}\right| = 3\sqrt{6}\)"),
-  status="NEEDS_REVIEW",
-  note="The question as printed breaks off after \"the distance of the point (2λ, λ, -λ)\": the plane it is measured from is missing. The solution measures the distance from the plane P2, which gives the keyed answer 3√6.")
+  key="Verified on review (printed key: option 3)",
+  note="The question as printed breaks off after 'the distance of the point (2λ, λ, -λ)'; restored 'from the plane P2 is', the plane the solution uses. λ = -4 gives the point (-8, -4, 4) at distance 18/√6 = 3√6 from P2.")
 
 q(75, "Statistics",
   p(r"Let the six numbers \(a_1, a_2, a_3, a_4, a_5, a_6\) be in AP. and \(a_1 + a_3 = 10\), If the mean of these six numbers is \(\frac{19}{2}\) and their variance is \(\sigma^2\), then \(8\sigma^2\) is equal to ."),
@@ -268,15 +268,15 @@ q(80, "Determinants",
     r"\(4x + 3y - 4z = 4\)",
     r"\(8x + 4y - \lambda z = 9 + \mu\)",
     r"has infinitely many solution, then the ordered pair \((\lambda, \mu)\) is equal to:"),
-  opts(r"\(\left(\frac{75}{5}, -\frac{21}{5}\right)\)", r"\(\left(\frac{72}{5}, \frac{21}{5}\right)\)", r"\(\left(-\frac{72}{5}, -\frac{21}{5}\right)\)", r"\(\left(-\frac{72}{5}, \frac{21}{5}\right)\)"),
+  opts(r"\(\left(\frac{72}{5}, -\frac{21}{5}\right)\)", r"\(\left(\frac{72}{5}, \frac{21}{5}\right)\)", r"\(\left(-\frac{72}{5}, -\frac{21}{5}\right)\)", r"\(\left(-\frac{72}{5}, \frac{21}{5}\right)\)"),
   ["A"],
   p(r"\(D = \begin{vmatrix} 1 & 2 & 3 \\ 4 & 3 & -4 \\ 8 & 4 & -\lambda \end{vmatrix} = 0\)",
     r"\(\Rightarrow 5\lambda = 72 \Rightarrow \lambda = 72/5\).",
     r"and \(D_3 = \begin{vmatrix} 1 & 2 & 3 \\ 4 & 3 & 4 \\ 8 & 4 & 9 + \mu \end{vmatrix} = 0\)",
     r"\(\Rightarrow 5\mu + 21 = 0\)",
     r"\(\mu = -21/5\)."),
-  status="NEEDS_REVIEW",
-  note="Option (1) is printed with 75/5 as the first entry, but the solution finds λ = 72/5 and keys option (1). The printed option is kept as it stands.")
+  key="Verified on review (printed key: option 1)",
+  note="Option (1) is printed as (75/5, -21/5); restored to (72/5, -21/5), as the other options and the solution show. D = 5λ - 72 = 0 and D3 = -(5μ + 21) = 0 give λ = 72/5, μ = -21/5, and the third equation is then a combination of the first two.")
 
 at(10)
 
@@ -390,7 +390,7 @@ q(87, "Probability",
 at(13)
 
 q(88, "Three Dimensional Geometry",
-  p(r"If the shortest between the line \(\frac{x + \sqrt{6}}{2} = \frac{y - \sqrt{6}}{3} = \frac{z - \sqrt{6}}{4}\) and \(\frac{x - \lambda}{3} = \frac{y - 2\sqrt{6}}{4} = \frac{z + 2\sqrt{6}}{5}\) is 6, then the square of all possible values of \(\lambda\) is"),
+  p(r"If the shortest distance between the lines \(\frac{x + \sqrt{6}}{2} = \frac{y - \sqrt{6}}{3} = \frac{z - \sqrt{6}}{4}\) and \(\frac{x - \lambda}{3} = \frac{y - 2\sqrt{6}}{4} = \frac{z + 2\sqrt{6}}{5}\) is 6, then the square of the sum of all possible values of \(\lambda\) is"),
   [],
   {"value": 384, "tolerance": 0},
   p(r"\(A(-\sqrt{6}, \sqrt{6}, \sqrt{6})\)",
@@ -405,9 +405,9 @@ q(88, "Three Dimensional Geometry",
     r"\(\lambda - 4\sqrt{6} = \pm 6\sqrt{6}\)",
     r"\(\lambda = 10\sqrt{6}, -2\sqrt{6}\)",
     r"Sum of all values of \(\lambda = 8\sqrt{6}\)",
-    r"So, sum of square of these values of \(\lambda = 384\)"),
-  status="NEEDS_REVIEW",
-  note="The question as printed asks for \"the square of all possible values of λ\" (and lacks the word \"distance\"). The keyed answer 384 is the square of the sum of the values, (8√6)^2, as the solution computes; the sum of the squares would be 624.")
+    r"So, square of the sum of these values of \(\lambda = (8\sqrt{6})^2 = 384\)"),
+  key="Verified on review (printed key: 384)",
+  note="Restored the question to 'the shortest distance between the lines ... the square of the sum of all possible values of λ' (the source drops 'distance' and 'the sum of'); λ = 10√6 or -2√6, and (8√6)² = 384. The solution's last line said 'sum of square' and is corrected.")
 
 at(14)
 
@@ -424,7 +424,7 @@ q(89, "Sequences and Series",
     r"\(\Rightarrow n = \frac{-6}{5}\), \(n = 5\)"))
 
 q(90, "Trigonometric Functions",
-  p(r"Let \(S = \lbrace\theta \in [0, 2\pi] : \tan(\pi\cos\theta) + \tan(\pi\sin\theta) = 0\rbrace\)",
+  p(r"Let \(S = \lbrace\theta \in [0, 2\pi) : \tan(\pi\cos\theta) + \tan(\pi\sin\theta) = 0\rbrace\)",
     r"Then \(\sum_{\theta \in S} \sin^2\left(\theta + \frac{\pi}{4}\right)\) is equal to"),
   [],
   {"value": 2, "tolerance": 0},
@@ -439,7 +439,7 @@ q(90, "Trigonometric Functions",
     r"\(\sin\theta + \cos\theta = 0\): \(\tan\theta = -1\), \(\theta = \frac{3\pi}{4}, \frac{7\pi}{4}\);",
     r"\(\sin\theta + \cos\theta = -1\): \(\theta = \frac{3\pi}{2}, \pi\)",
     r"So, \(\sum_{\theta \in S} \sin^2\left(\theta + \frac{\pi}{4}\right) = 4\left(\frac{1}{2}\right) + 2(0) = 2\)"),
-  status="NEEDS_REVIEW",
-  note="The source prints no options for this question and keys \"(2)\", while its solution also ends at the value 2, so it is kept as a numeric question with answer 2. The working leaves out θ = 2π (which also satisfies the condition in [0, 2π]); counting it the sum would be 5/2.")
+  key="Verified on review (printed key: 2)",
+  note="The source prints the interval as [0, 2π) (half-open); the transcript had [0, 2π] and is corrected. S = {0, π/2, 3π/4, π, 3π/2, 7π/4}, and the sum is 4(1/2) + 2(0) = 2. No options are printed, so it is kept as a numeric question.")
 
 paper.save()

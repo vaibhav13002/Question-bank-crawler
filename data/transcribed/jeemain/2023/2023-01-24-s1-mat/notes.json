@@ -1,9 +1,9 @@
 {
  "notes": {
-  "jeemain-2023-01-24-s1-mat-q63": "The source gives option (1) with the one-line justification 'both (S1) and (S2) are true'. For a general sample space an event of probability 0 (or 1) need not be empty (or the whole space), so the key may be disputed; check against NTA's official key.",
+  "jeemain-2023-01-24-s1-mat-q63": "Check NTA's final key. For a general sample space both statements are false (an event of probability 0 need not be empty, e.g. a single point of a continuous space, or an outcome given probability 0), which is option (4); with the classical definition on a finite space of equally likely outcomes both are true, option (1), as the source keys it. Printed option (1) kept until checked.",
   "jeemain-2023-01-24-s1-mat-q78": "Fourth and fifth lines of the printed working do not follow from the line before them; the final equivalence (P and Q equivalent) is correct.",
-  "jeemain-2023-01-24-s1-mat-q79": "The printed working ignores the condition 2a ≠ b and never examines transitivity. With that condition (2, 1) is in R but (1, 2) is not, so R does not look symmetric, which would make option (4) the answer; the source key is option (3). Check against NTA's official key.",
-  "jeemain-2023-01-24-s1-mat-q80": "The source key is option (3), 3/2, but its own working ends with u·w = 1, which is option (1). Check against NTA's official key."
+  "jeemain-2023-01-24-s1-mat-q79": "The source's working ignores the condition 2a ≠ b: (2, 1) is in R but (1, 2) is not, so R is not symmetric, and (2, 3), (3, 2) in R with (2, 2) not in R shows it is not transitive. Answer option (4); the symmetry step of the solution is corrected and the transitivity check added.",
+  "jeemain-2023-01-24-s1-mat-q80": "The source keys option (3) but its own working, which is correct, gives u·w = -2λ = 1 with λ = -1/2: option (1)."
  },
  "pages": {
   "jeemain-2023-01-24-s1-mat-q61": 2,

@@ -1,6 +1,6 @@
 # 29 Jun 2022 Shift 1 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-29-s1/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-29-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -153,9 +153,9 @@ Pt (Z = 78) = [Xe] $\mathrm{4f^{14}\,5d^{9}\,6s^{1}}$
 
 ---
 
-## Q7 · General Principles and Processes of Isolation of Elements · NEEDS_REVIEW · PDF page 5
+## Q7 · General Principles and Processes of Isolation of Elements · OK · PDF page 5
 
-In isolation of which one of the following metals from their ores, the use of cyanide salt is commonly involved ?
+In isolation of which one of the following metals from their ores, the use of cyanide salt is not commonly involved ?
 
 - **(A)** Zinc
 - **(B)** Gold
@@ -164,11 +164,13 @@ In isolation of which one of the following metals from their ores, the use of cy
 
 **Answer:** D
 
-> ⚠️ The source's answer is (D) Copper, with a solution about self-reduction of copper pyrites that does not mention cyanide. Cyanide leaching is the standard process for gold and silver (options B and C), so the key looks wrong. The printed answer is kept for review. The question text is also cut off at the right edge of the page ("cyanide salt"); completed as "cyanide salt is commonly involved".
+> ⚠️ The question line is cut off at the right edge of the source page after 'cyanide salt'; the key (D, copper) fits only the reading 'is not commonly involved', which has been restored. Cyanide is used for gold and silver (leaching) and for zinc (NaCN depressant for ZnS in froth flotation), not for copper, which is extracted from copper pyrites by self-reduction. A line on this has been added to the working.
 
 **Solution:**
 
-Chief extraction of Cu is, $\mathrm{CuFeS_2}$. In it self reduction is involved.
+Gold and silver are leached from their ores with NaCN or KCN (cyanide process), and NaCN is used as a depressant for ZnS in the froth flotation that separates it from PbS.
+
+Chief extraction of Cu is, $\mathrm{CuFeS_2}$. In it self reduction is involved; no cyanide is used.
 
 
 ---

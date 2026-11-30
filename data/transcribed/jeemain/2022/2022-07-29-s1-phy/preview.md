@@ -512,7 +512,7 @@ An object is projected in the air with initial velocity u at an angle $\theta$. 
 
 **Answer:** 15 (± 0)
 
-> ⚠️ NTA's answer is 15, but Resonance says 15 degrees and 75 degrees are both correct (the same range is obtained at both angles), so a numeric answer of 15 alone may mark 75 wrong.
+> ⚠️ Verified: sin 2θ = 1/2 gives both 15° and 75°, and the question does not pick one, so both are correct; NTA's key is 15. A numeric answer can hold only one value, so a human must decide: keep 15 (NTA) and accept that 75 will be marked wrong, or reword the question to ask for the smaller angle (answer 15), or mark it BONUS.
 
 **Solution:**
 

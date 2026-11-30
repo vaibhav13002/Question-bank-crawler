@@ -4,8 +4,8 @@
   "jeemain-2023-04-06-s2-mat-q8": "The upper bound in the printed working is written with exponent 1/(2n-1) in its second line and 1/(2n+1) in its first; kept as printed.",
   "jeemain-2023-04-06-s2-mat-q11": "The question prints 'then the m^2 - n' (typed here as 'then m^2 - n^2'); the working computes m^2 - n^2 = 240, the key.",
   "jeemain-2023-04-06-s2-mat-q14": "The printed working writes D_z = beta - 10 - 4 = beta = 14 and uses D_x in options 3 and 4; it should read D_z = beta - 14, and D_z (not D_x) is non-zero when beta is not 14. Typed with these corrections; the answer is unchanged.",
-  "jeemain-2023-04-06-s2-mat-q19": "Resonance prints NTA Ans. (2), i.e. 0, but its own answer is 'Infinite', and its working (case a = -b gives x^2 - y^2 - x = 1, infinitely many solutions) contradicts 0. Answer entered is NTA's (option 2).",
-  "jeemain-2023-04-06-s2-mat-q21": "The question prints f(x) = x/(1 + x^2)^(1/n), but the working uses f^n(x) = x/(1 + n x^n)^(1/n), which is the composition of f(x) = x/(1 + x^n)^(1/n); the question as printed probably has a typo (x^2 for x^n). Kept as printed; the answer 0 is the same in NTA's and Resonance's lists."
+  "jeemain-2023-04-06-s2-mat-q19": "For a = -b the set is infinite, but that is not an option; for every other pair a ≠ b the set is empty, so the intended answer is 0 (option 2). A closing line saying this has been added to the working.",
+  "jeemain-2023-04-06-s2-mat-q21": "The source printed f(x) = x/(1 + x^2)^(1/n); restored to x/(1 + x^n)^(1/n), whose n-fold composition is the x/(1 + nx^n)^(1/n) used in the working (the substitution there is also corrected to 1 + nx^n = t^n). The answer is 0 either way, since 0 ≤ f^n(x) ≤ x on [0, 1] makes the integral at most 1/n."
  },
  "pages": {
   "jeemain-2023-04-06-s2-mat-q1": 2,

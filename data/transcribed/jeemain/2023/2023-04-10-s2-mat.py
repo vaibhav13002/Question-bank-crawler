@@ -51,13 +51,12 @@ q(4, "Sets",
 q(5, "Permutations and Combinations",
   p(r"Eight persons are to be transported from city A to city B in three cars of different makes. If each car can accommodate at most three persons, then the number of ways, in which they can be transported, is"),
   opts("1120", "1680", "3360", "560"),
-  ["C"],
+  ["B"],
   p(r"The persons are split among the three cars as 3, 3, 2:",
     r"\(\frac{8!}{3!\,3!\,2!\,2!} \cdot 3!\)",
     r"\(= 1680\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 2)",
-  note="NTA's answer is option (3) 3360; Resonance's answer and working give 1680 (option 2). NTA's key is used here; the printed working supports option (2).")
+  key="Verified on review (NTA key: option 3, Resonance: option 2)",
+  note="With at most 3 per car the only split is 3, 3, 2: choose which car gets 2 (3 ways) and then 8!/(3! 3! 2!) = 560 assignments, giving 1680 (option 2, confirmed by enumeration). NTA's 3360 double counts.")
 
 q(6, "Conic Sections",
   p(r"Let a circle of radius 4 be concentric to the ellipse \(15x^2 + 19y^2 = 285\). Then the common tangents are inclined to the minor axis of the ellipse at the angle"),
@@ -173,9 +172,9 @@ q(14, "Probability",
     r"So \({}^nC_7 = {}^nC_9\)",
     r"So \(n = 16\)",
     r"So, Probability of getting even numbers twice \(= {}^{16}C_2\left(\frac{1}{2}\right)^{16} = \frac{K}{2^{15}}\)",
-    r"So \(K = 16\)."),
-  status="NEEDS_REVIEW",
-  note="Option (2) is printed as the letter \"B\" (the number is unreadable in the source). The printed working ends with K = 16, which does not match the key (3) 60; the correct value is 16C2 / 2 = 60, so the key is right and the working's last step is wrong.")
+    r"So \(K = \frac{{}^{16}C_2}{2} = \frac{120}{2} = 60\)."),
+  key="Verified on review (NTA key: option 3, Resonance: option 3)",
+  note="The printed working ended with K = 16; corrected to K = 16C2/2 = 60 (option 3), matching the key. Option (2) is printed only as the letter 'B' in the source; it is not the answer.")
 
 at(8)
 
@@ -313,7 +312,7 @@ at(13)
 q(24, "Differential Equations",
   p(r"Let the tangent at any point P on a curve passing through the points \((1, 1)\) and \(\left(\frac{1}{10}, 100\right)\), intersect positive x-axis and y-axis at the point A and B respectively. If \(PA : PB = 1 : k\) and \(y = y(x)\) is the solution of the differential equation \(e^{\frac{dy}{dx}} = kx + \frac{k}{2},\ y(0) = k\), then \(4y(1) - 5\log_e 3\) is equal to ______."),
   [],
-  {"value": 6, "tolerance": 0},
+  {"value": 5.1, "tolerance": 0.1},
   p(img(24, 13, (150, 370, 470, 630), "A curve with a point P on it; the tangent at P is drawn as a line cutting the positive y-axis at B above and the positive x-axis at A to the right"),
     r"tangent at \(P(x, y)\)",
     r"\(Y - y = m(X - x)\)",
@@ -331,10 +330,10 @@ q(24, "Differential Equations",
     r"Now \(y(0) = C = K = 2\)",
     r"\(\therefore y(x) = \left(x + \frac{1}{2}\right)\ln(2x + 1) - x + 2 \Rightarrow 4y(1) = 4 + 6\ln 3\)",
     r"Now \(4y(1) - 5\ln 3 = 4 + \ln 3\)",
-    r"Approximate value \(= 5\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 5)",
-  note="NTA's answer is 6 (highlighted in the source); Resonance's answer is 5. NTA's key is used here. The printed working gives 4 + ln 3, which is about 5.1.")
+    r"\(= 5.0986\ldots\), which is not an integer."),
+  status="BONUS",
+  key="Bonus on review (NTA key: 6, Resonance: 5)",
+  note="The exact value is 4 + ln 3 ≈ 5.0986, which is not an integer, and the question does not ask for the nearest integer, so neither NTA's 6 nor Resonance's 5 is exact. Kept as a bonus with the value 4 + ln 3 ≈ 5.1.")
 
 at(14)
 

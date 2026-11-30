@@ -1,13 +1,13 @@
 {
  "notes": {
   "jeemain-2023-01-29-s2-phy-q2": "The working uses an area of 25 cm^2 (l = 5 cm) although the question prints 23 cm^2, and its last line prints 10^-7, which does not match the key (1.0 x 10^-3 J; with l = 5 cm, v = l/t = 0.05 m/s, emf = Blv = 0.1 V, W = emf^2 t / R = 1.0 x 10^-3 J). With the printed 23 cm^2: emf = 40 x 2.3e-3 / 1 = 0.092 V, W = 8.5 x 10^-4 J, nearest option 1.0 x 10^-3 J, so the key stands. Printed as in the source.",
-  "jeemain-2023-01-29-s2-phy-q6": "The question prints the term as (y - 1/B), which would make B a length; the working and the key (B = [L^-1 T^-1]) use (y - t/B). Question printed as in the source.",
+  "jeemain-2023-01-29-s2-phy-q6": "The source prints the new equation as (a - At)^2 (y - 1/B)^2 = a^2; restored to (x - At)^2 + (y - t/B)^2 = a^2, the form the printed working uses (with 1/B no option fits). Then [A] = [x]/[t] = [LT] and [B] = [t]/[y] = [L^-1 T^-1], option 1.",
   "jeemain-2023-01-29-s2-phy-q9": "The working prints 'Heat required ... = 1600 J = 16 kJ'; 600 x 2222.3 x 12 / 1000 is about 16000 J (= 16 kJ), written here as 16000 J.",
   "jeemain-2023-01-29-s2-phy-q10": "The last step of the working prints 'a = -2 i', which does not follow from the line before it (a = 8 i, the key's option 3). Printed as in the source.",
   "jeemain-2023-01-29-s2-phy-q13": "The working uses a mass of 5.4 x 10^5 kg, the question prints 5.0 x 10^5 kg (which gives 9.26 %, nearer to 10 than to 8, so the key stands). Printed as in the source.",
   "jeemain-2023-01-29-s2-phy-q15": "The question prints the charge as '2 x 10^-2' with no unit (coulomb is meant, as the working shows).",
   "jeemain-2023-01-29-s2-phy-q16": "Options are truth tables, given here as rows 'A B X'. No solution is printed.",
-  "jeemain-2023-01-29-s2-phy-q18": "The figure carries no (a)/(b) labels; taking the left circuit (with L and C) as (a), the right as (b), but the working uses Z_a = 40 and Z_b = sqrt(40^2 + (X_L - X_C)^2), i.e. the labels (a) and (b) are swapped relative to the figure. The key (option 3) follows the working's labelling (b = the circuit with L and C). Check the figure against the key.",
+  "jeemain-2023-01-29-s2-phy-q18": "Still open: the figure in the source has no (a)/(b) labels. Check the figure in NTA's official paper: if (a) is the circuit with only the 40 ohm resistor and (b) the R-L-C circuit, option 3 is right (Z_b >= Z_a, so I_b <= I_a), as the key and working assume; if (a) is the R-L-C circuit, option 2 is right instead. Options 1 and 4 are wrong either way.",
   "jeemain-2023-01-29-s2-phy-q21": "The printed working writes L = integral of tau dt = 20/sqrt(2) = sqrt(K); the integral over 0 to 2 s is 40/sqrt(2), which is what gives K = 1600/2 = 800. Typed with the integration step shown.",
   "jeemain-2023-01-29-s2-phy-q27": "The working takes E = -dU/dr = 4ar, dropping the sign (E = -4ar r-hat); with the sign, rho = -12 epsilon a = -lambda a epsilon, so lambda = 12 as keyed."
  },

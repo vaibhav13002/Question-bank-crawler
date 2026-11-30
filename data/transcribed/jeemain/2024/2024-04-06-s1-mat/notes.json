@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2024-04-06-s1-mat-q62": "The printed solution stops after finding BD and AC and does not finish the calculation.",
-  "jeemain-2024-04-06-s1-mat-q65": "Career Point's own key is Bonus (the codomain is not stated); it quotes NTA's answer as option 3. NTA's answer is used.",
+  "jeemain-2024-04-06-s1-mat-q65": "With domain R and, as usual when none is stated, codomain R, f is many-one (f(-5) = f(3) = 0) and its range is [-2, 8/5] ≠ R, so it is neither one-one nor onto (option 3). Career Point's Bonus rests only on the unstated codomain.",
   "jeemain-2024-04-06-s1-mat-q78": "In the printed working the line for y leaves out the division by ln x (it should be y = (-3 ln x/(2x) - 3/(2x)) / ln x); the value y(e) is unaffected.",
   "jeemain-2024-04-06-s1-mat-q80": "In the printed working the sign of the 2x^2 ln x term in f(x) is inconsistent with the derivative that follows (it should be +2x^2 ln x); the final value is unaffected.",
   "jeemain-2024-04-06-s1-mat-q82": "The printed figure labels the point on the parabola as (7, 11), but the question and the working use the point (7, 1)."

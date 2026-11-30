@@ -257,7 +257,7 @@ q(85, "Chemical Bonding and Molecular Structure",
 q(86, "Electrochemistry",
   p(r"\(\mathrm{FeO_4^{2-} \xrightarrow{+2.2\,V} Fe^{3+} \xrightarrow{+0.70\,V} Fe^{2+} \xrightarrow{-0.45\,V} Fe^{0}}\)",
     r"\(E^{\theta}_{\mathrm{FeO_4^{2-}/Fe^{2+}}}\) is \(x \times 10^{-3}\) V. The value of x is _______"),
-  [], {"value": 725, "tolerance": 0},
+  [], {"value": 1825, "tolerance": 0},
   p(r"\(\mathrm{FeO_4^{2-} + 8H^+ + 3e^- \longrightarrow Fe^{3+} + 4H_2O}\) \(\qquad E_1^0 = 2.20\) V, \(\Delta G_1^0 = -3F(2.20)\)",
     r"\(\mathrm{Fe^{3+} + e^- \longrightarrow Fe^{2+}}\) \(\qquad E_2^0 = 0.7\) V, \(\Delta G_2^0 = -1 \times F(0.7)\)",
     "Target eq.",
@@ -265,9 +265,8 @@ q(86, "Electrochemistry",
     r"Target eq. = eq\(_1\) + eq\(_2\)",
     r"\(-4F\,E_3^0 = -3F \times 2.20 - 1 \times F(0.7)\)",
     r"\(E_3^0 = \left[\dfrac{3 \times 2.20 + 0.7}{4}\right] = 1.825 = 1825 \times 10^{-3}\) V"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 725)",
-  note="The source prints the answer 725 (for both NTA and Resonance), but its own solution works out 1.825 V = 1825 x 10^-3 V, so x = 1825. The printed answer 725 is kept; the key needs checking.")
+  key="Verified on review (printed key: 725 for both NTA and Resonance)",
+  note="The source prints 725, but combining the 3-electron and 1-electron steps through ΔG gives E = (3 x 2.20 + 0.70)/4 = 1.825 V = 1825 x 10^-3 V, as its own working shows, so x = 1825 (725 looks like a dropped leading 1).")
 
 at(11)
 
@@ -288,14 +287,13 @@ q(88, "States of Matter",
 
 q(89, "Solutions",
   p("If the degree of dissociation of aqueous solution of weak monobasic acid is determined to be 0.3, then the observed freezing point will be _____ % higher than the expected/theoretical freezing point. (Nearest integer)"),
-  [], {"value": 65, "tolerance": 0},
+  [], {"value": 30, "tolerance": 0},
   p(r"For calculated value \(\Delta T_f\)", r"\((\Delta T_f) = K_f \times m\)", r"For observed value of \(\Delta T_f\)",
     r"\(\Delta T_f = i[K_f \times m]\)", r"\(i = 1 + (n-1)\alpha\)", r"\(i = 1 + (2-1)\,0.3\)", r"\(i = 1.3\)",
     r"\((\Delta T_f)_{observed} = 1.3[K_f \times m]\)",
     r"% greater observed \(\Delta T_f = \dfrac{(\Delta T_f)_{observed} - (\Delta T_f)_{Calculated}}{(\Delta T_f)_{Calculated}} \times 100 = 0.3 \times 100 = 30\ \%\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 65)",
-  note="The source prints the answer 65 (for both NTA and Resonance), but its own solution works out 30 %. The printed answer 65 is kept; the key needs checking.")
+  key="Verified on review (printed key: 65 for both NTA and Resonance)",
+  note="The source prints 65, but for a monobasic acid with α = 0.3, i = 1.3, so the observed freezing-point depression is 30% more than the expected value, as its own working shows. 'Freezing point' in the question means the depression of freezing point; the answer is 30.")
 
 q(90, "Equilibrium",
   p("The number of correct statement/s involving equilibria in physical processes from the following is ____",

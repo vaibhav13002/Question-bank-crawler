@@ -1,6 +1,6 @@
 # 5 Apr 2024 Shift 2 · Maths
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-05-s2/careerpoint_que_1733315949.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-05-s2/careerpoint_que_1733315949.pdf`
 
 
 ---
@@ -613,14 +613,14 @@ $\Rightarrow \sigma + \mu = 2\mu + 2 = 5$
 
 ---
 
-## Q82 · Differential Equations · NEEDS_REVIEW · PDF page 29
+## Q82 · Differential Equations · OK · PDF page 29
 
-Let $y = y(x)$ be the solution of the differential equation $\dfrac{dy}{dx} + \dfrac{2x}{(1 + x^2)^2}\,y = x e^{\frac{1}{(1 + x^2)}}$; $y(0) = 0$. Then the area enclosed by the curve $f(x) = y(x)\,e^{\frac{1}{(1 + x^2)}}$ and the line $y - x = 4$ is $\_\_\_\_\_\_\_$.
+Let $y = y(x)$ be the solution of the differential equation $\dfrac{dy}{dx} + \dfrac{2x}{(1 + x^2)^2}\,y = x e^{\frac{1}{(1 + x^2)}}$; $y(0) = 0$. Then the area enclosed by the curve $f(x) = y(x)\,e^{\frac{-1}{(1 + x^2)}}$ and the line $y - x = 4$ is $\_\_\_\_\_\_\_$.
 
 
 **Answer:** 18 (± 0)
 
-> ⚠️ The question prints the exponent of f(x) as +1/(1+x^2), but the solution uses f(x) = y(x) e^(-1/(1+x^2)) = x^2/2 (the integrating factor is e^(-1/(1+x^2))); the sign looks lost in print. Printed text kept. The solution figure labels the line 'y = x/4' where y = x + 4 is meant. Answer 18 agrees with the solution.
+> ⚠️ Restored the exponent in f(x) from +1/(1+x²) to -1/(1+x²): as printed f would be (x²/2)e^(2/(1+x²)), while the solution uses f = y·e^(-1/(1+x²)) = x²/2, which meets y = x + 4 at x = -2 and 4 and encloses area 18. The solution figure labels the line 'y = x/4' where y = x + 4 is meant.
 
 **Solution:**
 
@@ -745,14 +745,14 @@ $11a + 18b = 11 \times 2 + 18 \times 3 = 76$
 
 ---
 
-## Q86 · Limits and Derivatives · NEEDS_REVIEW · PDF page 31
+## Q86 · Limits and Derivatives · OK · PDF page 31
 
-Let $a \gt 0$ be a root of the equation $2x^2 + x - 2 = 0$. If $\displaystyle\lim_{x \to \frac{1}{a}} \dfrac{16\left(1 - \cos(2 + x - 2x^2)\right)}{(1 - ax^2)} = \alpha + \beta\sqrt{17}$, where $\alpha, \beta \in Z$ then $\alpha + \beta$ is equal to $\_\_\_\_\_\_$.
+Let $a \gt 0$ be a root of the equation $2x^2 + x - 2 = 0$. If $\displaystyle\lim_{x \to \frac{1}{a}} \dfrac{16\left(1 - \cos(2 + x - 2x^2)\right)}{(1 - ax)^2} = \alpha + \beta\sqrt{17}$, where $\alpha, \beta \in Z$ then $\alpha + \beta$ is equal to $\_\_\_\_\_\_$.
 
 
 **Answer:** 170 (± 0)
 
-> ⚠️ The denominator is printed as (1 - ax^2) but the solution uses (1 - ax)^2 (its factor a^2(x - 1/a)^2); with (1 - ax^2) the limit would not be a form of 0/0. Printed text kept. The answer 170 agrees with (1 - ax)^2.
+> ⚠️ Restored the denominator from (1 - ax²) to (1 - ax)², which the solution uses; as printed the denominator does not vanish at x = 1/a and the limit would be 0. With (1 - ax)² the limit is 136/a² = 153 + 17√17, so α + β = 170.
 
 **Solution:**
 

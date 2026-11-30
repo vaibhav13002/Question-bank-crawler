@@ -316,9 +316,9 @@ q(80, "Three Dimensional Geometry",
 q(81, "Permutations and Combinations",
   p(r"Let \(A = [a_{ij}],\ a_{ij} \in Z \cap [0, 4],\ 1 \le i, j \le 2\). The number of matrices A such that the sum of all entries is a prime number \(p \in (2, 13)\) is _______ ."),
   [],
-  {"value": 196, "tolerance": 0},
+  {"value": 204, "tolerance": 0},
   p(r"Let \(A = \begin{bmatrix} a_{11} & a_{12} \\ a_{21} & a_{22} \end{bmatrix}\)  \(a_{11}, a_{12}, a_{21}, a_{22} \in \{0, 1, 2, 3, 4\}\)",
-    r"Now \(a_{11} + a_{12} + a_{23} + a_{22} =\) prime number \(p = 3, 5, 7, 11\)",
+    r"Now \(a_{11} + a_{12} + a_{21} + a_{22} =\) prime number \(p = 3, 5, 7, 11\)",
     r"\(\Rightarrow (x^0 + x^1 + x^2 + x^3 + x^4)^4\)",
     r"\(\Rightarrow \left(\frac{1 - x^5}{1 - x}\right)^4 = (1 - x^5)^4(1 - x)^{-4}\)",
     r"\(= \left({}^4C_{r_1}(-x^5)^{r_1}\right)\left({}^{4 + r_2 - 1}C_{r_2}x^{r_2}\right)\)",
@@ -330,9 +330,8 @@ q(81, "Permutations and Combinations",
     r"when \(5r_1 + r_2 = 11 \Rightarrow r_1 = 0,\ r_2 = 11\) or \(r_1 = 1,\ r_2 = 6\) or \(r_1 = 2,\ r_2 = 1\)",
     r"sum of all coefficient \(= {}^4C_0 \times {}^6C_3 + {}^4C_0\,{}^8C_5 - {}^4C_1\,{}^3C_0 + {}^4C_0\,{}^{10}C_7 - {}^4C_1\,{}^5C_2 + {}^4C_0\,{}^{14}C_{11} - {}^4C_1\,{}^9C_6 + {}^4C_2\,{}^4C_1\)",
     r"\(= 204\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 204)",
-  note="Resonance prints NTA Ans. 196 but its own answer and working give 204 (counting matrices with entries 0 to 4 and entry sum 3, 5, 7 or 11 gives 20 + 52 + 80 + 52 = 204). Answer entered is NTA's 196. The working prints a_23 in the sum where a_21 is meant.")
+  key='Verified on review (NTA key as quoted by Resonance: 196; Resonance: 204)',
+  note="NTA's 196 is wrong. With entries 0 to 4 and entry sum 3, 5, 7 or 11 (the primes in (2, 13)) there are 20 + 52 + 80 + 52 = 204 matrices (checked by direct count).")
 
 at(13)
 

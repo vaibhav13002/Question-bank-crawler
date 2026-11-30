@@ -1,6 +1,6 @@
 # 9 Apr 2024 Shift 2 · Physics
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-09-s2/careerpoint_que_1733316015.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-09-s2/careerpoint_que_1733316015.pdf`
 
 
 ---
@@ -429,7 +429,7 @@ $\therefore$ Approximately close to 7.62
 
 ---
 
-## Q17 · Thermodynamics · NEEDS_REVIEW · PDF page 7
+## Q17 · Thermodynamics · OK · PDF page 7
 
 A real gas within a closed chamber at $27^\circ$C undergoes the cyclic process as shown in figure. The gas obeys $PV^3 = RT$ equation for the path A to B. The net work done in the complete cycle is (assuming R = 8J/mol-K):
 
@@ -442,7 +442,7 @@ A real gas within a closed chamber at $27^\circ$C undergoes the cyclic process a
 
 **Answer:** B
 
-> ⚠️ The source itself says the data is inconsistent in process AB (PV^3 = RT at 300 K does not give P = 20 at V = 2 and P = 10 at V = 4) and that the question needs to be challenged; its answer is option (2) 205 J.
+> ⚠️ The data on AB are inconsistent (PV³ = RT at 300 K does not give the marked points), but the intended working, taking T = 300 K on AB for one mole, gives W\_AB = 225 J, W\_BC = -20 J, W\_CA = 0, net 205 J, and only option (2) fits; the options are built from these numbers.
 
 **Solution:**
 

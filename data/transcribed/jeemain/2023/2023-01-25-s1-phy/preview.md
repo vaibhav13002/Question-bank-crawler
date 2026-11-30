@@ -1,6 +1,6 @@
 # 25 Jan 2023 Shift 1 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-25-s1/resonance_Physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-25-s1/resonance_Physics.pdf`
 
 
 ---
@@ -617,16 +617,16 @@ $\vec{r} = \frac{1}{2}\left(\frac{\sqrt{3}}{2}\hat{i} + \frac{\hat{j}}{2} - \sqr
 
 ---
 
-## Q24 · Work, Energy and Power · NEEDS_REVIEW · PDF page 11
+## Q24 · Work, Energy and Power · OK · PDF page 11
 
 An object of mass 'm' initially at rest on a smooth horizontal plane starts moving under the action of force F = 2N. In the process of its linear motion, the angle $\theta$ (as shown in figure) between the direction of force and horizontal varies as $\theta = kx$, where k is a constant and x is the distance covered by the object from its initial position. The expression of kinetic energy of the object will be $E = \frac{n}{k}\sin\theta$. The value of n is
 
 <img src="images/jeemain-2023-01-25-s1-phy-q24/1.png" alt="block of mass m on a smooth horizontal surface acted on by a force F directed at angle theta above the horizontal">
 
 
-**Answer:** 0 (± 0)
+**Answer:** 2 (± 0)
 
-> ⚠️ Resonance's printed answer is 0, but its own working gives E = (2/k) sin(theta), so n = 2. Answer kept as printed.
+> ⚠️ Resonance prints 0, but the work-energy theorem gives E = ∫2cos(kx)dx = (2/k) sin θ, as its own working shows, so n = 2.
 
 **Solution:**
 

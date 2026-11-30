@@ -233,11 +233,11 @@ q(55, "Atoms",
 q(56, "Current Electricity",
   p(r"The number density of free electrons in copper is nearly \(8 \times 10^{28}\ \mathrm{m^{-3}}\). A copper wire has its area of cross section= \(2 \times 10^{-6}\ \mathrm{m^2}\) and is carrying a current of 3.2 A. The drift speed of the electrons is______\(\times 10^{-6}\)"),
   [],
-  {"value": 25, "tolerance": 0},
+  {"value": 125, "tolerance": 0},
   p(r"\(i = neAv_d\)",
     r"\(v_d = \frac{i}{neA} = \frac{3.2}{8 \times 10^{28} \times 1.6 \times 10^{-19} \times 2 \times 10^{-6}} = \frac{1}{8 \times 10^3} = \frac{5}{4} \times 10^{-4} = 125 \times 10^{-6}\)."),
-  status="NEEDS_REVIEW",
-  note="The printed answer is 25 (both NTA and Resonance), but the printed working gives 125 × 10⁻⁶ m/s, i.e. 125 in the units asked. The answer 25 is kept as printed.")
+  key="Verified on review (printed key: 25 for both NTA and Resonance)",
+  note="The source prints 25, but v_d = I/(neA) = 3.2/(8 x 10^28 x 1.6 x 10^-19 x 2 x 10^-6) = 1.25 x 10^-4 m/s = 125 x 10^-6 m/s, as its own working shows. The answer is 125.")
 
 at(9)
 

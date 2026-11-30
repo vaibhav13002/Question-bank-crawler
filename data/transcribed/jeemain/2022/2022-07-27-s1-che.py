@@ -164,11 +164,13 @@ q(14, "Organic Chemistry: Some Basic Principles and Techniques",
     "In the light of the above statements, choose the <em>most appropriate</em> answer from the options given below."),
   opts("Both A and R are correct and R is the correct explanation of A.", "Both A and R are correct but R is NOT the correct explanation of A.",
        "A is correct but R is not correct.", "A is not correct but R is correct."),
-  ["A"],
-  p(img(14, 9, (170, 330, 560, 455), "(I) benzene, aromatic; (II) cyclooctatetraene, non aromatic; (III) cis-[10] annulene drawn as a ten-membered ring, aromatic", level=215)),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option D)",
-  note="The source prints \"NTA Answer (A), Reso answer (D)\". NTA's answer, option A, is used here.")
+  ["D"],
+  p("(I) [6] Annulene (benzene): planar, 6 \u03c0 electrons, aromatic.",
+    "(II) [8] Annulene: tub-shaped (non-planar), non-aromatic.",
+    "(III) [10] Annulene: although it has 10 \u03c0 electrons, the two H atoms inside the ring repel each other, so the ring cannot be planar; it is non-aromatic.",
+    "So Assertion A is not correct, while Reason R (planarity is a requirement for aromaticity) is correct."),
+  key="Verified on review (NTA answer as quoted by Resonance: option A; Resonance: option D)",
+  note="NTA (A) and Resonance (D) disagree. The [10] annulene drawn has two inward H atoms whose clash keeps the ring non-planar, so it is non-aromatic: A is false and R is true, option D. The printed solution labelled (III) aromatic; that step is corrected.")
 
 at(9)
 
@@ -303,12 +305,11 @@ at(15)
 
 q(27, "Coordination Compounds",
   p(r"The conductivity of a solution of complex with formula \(\mathrm{CoCl_3(NH_3)_4}\) corresponds to 1:1 electrolyte, then the primary valency of central metal ion is ____"),
-  [], {"value": 1, "tolerance": 0},
+  [], {"value": 3, "tolerance": 0},
   p(r"\(\mathrm{CoCl_3(NH_3)_4} \Rightarrow \mathrm{[Co(NH_3)_4Cl_2]Cl}\), in which the ligands inside the bracket (the \(\mathrm{NH_3}\) and the two \(\mathrm{Cl^-}\)) are secondary valency (SV), the two \(\mathrm{Cl^-}\) inside the bracket count in both primary valency (PV) and secondary valency (SV), and the \(\mathrm{Cl^-}\) outside the bracket is primary valency (PV).",
     "Primary valence of central atom = 3.."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 3)",
-  note="The source prints \"NTA answer (1), Reso answer (3)\" and its solution works out 3. NTA's answer, 1, is used here.")
+  key="Verified on review (NTA answer as quoted by Resonance: 1; Resonance: 3)",
+  note="NTA (1) and Resonance (3) disagree. In Werner's theory the primary valency is the oxidation state of the metal; in [Co(NH3)4Cl2]Cl cobalt is +3, satisfied by all three chlorides (two of which also count as secondary valency), so the answer is 3.")
 
 q(28, "Redox Reactions",
   p(r"In the titration of \(\mathrm{KMnO_4}\) and oxalic acid in acidic medium, the change in oxidation number of carbon at the end point is ____"),

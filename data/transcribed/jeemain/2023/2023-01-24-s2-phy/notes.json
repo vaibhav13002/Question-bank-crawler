@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2023-01-24-s2-phy-q1": "The question prints Q = 4i + 2j + mk, which gives (m + 2)^2 = 0, i.e. m = -2 (not an option). The key (option 2) and the working (4 - 4m + m^2 = 0) correspond to Q = 4i - 2j + mk, so a minus sign appears to be missing in the source."
+  "jeemain-2023-01-24-s2-phy-q1": "Restored Q from 4i + 2j + mk to 4i - 2j + mk, as the working uses: as printed m = -2, not an option. With -2j, P·Q = 4 - 4m + m² = (m - 2)² = 0 gives m = 2."
  },
  "pages": {
   "jeemain-2023-01-24-s2-phy-q1": 2,

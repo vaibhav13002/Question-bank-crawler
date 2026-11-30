@@ -1,6 +1,6 @@
 # 26 Jul 2022 Shift 1 · Maths
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-26-s1/resonance_Mathematics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-26-s1/resonance_Mathematics.pdf`
 
 
 ---
@@ -505,14 +505,14 @@ Total number of integers $= 30 + 30 + 60 + 30 + 20 + 10 = 180$
 
 ---
 
-## Q23 · Sequences and Series · NEEDS_REVIEW · PDF page 10
+## Q23 · Sequences and Series · OK · PDF page 10
 
 The series of positive multiples of 3 is divided into sets : $\{3\}, \{6, 9, 12\}, \{15, 18, 21, 24, 27\}, \dots$ Then the sum of the elements in the $11^{th}$ set is equal to \_\_\_\_\_\_\_\_.
 
 
-**Answer:** 6963 (± 0)
+**Answer:** 6993 (± 0)
 
-> ⚠️ The printed answer (NTA and Resonance) is 6963, but the printed solution works out to 21 × 333 = 6993, and 21 × 333 is indeed 6993. The printed key and the solution disagree.
+> ⚠️ Both keys are printed as 6963, but the working and a direct check give 6993: the first 10 sets hold 1 + 3 + ... + 19 = 100 terms, so the 11th set runs from 3 × 101 = 303 to 3 × 121 = 363 with 21 terms, sum 21 × 333 = 6993.
 
 **Solution:**
 

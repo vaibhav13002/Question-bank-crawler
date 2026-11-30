@@ -185,13 +185,13 @@ q(42, GOC,
 q(43, GOC,
   p("Which of the following are aromatic ?",
     img(43, 14, (185, 1170, 540, 1345),
-        "Four structures. A: naphthalene (two fused benzene rings). B: styrene, a benzene ring with a vinyl group. C: ten-carbon bicyclic fused ring system with alternating double bonds (cyclodecapentaene-type). D: a large annulene ring with alternating double bonds")),
+        "Four structures. A: a dihydronaphthalene (two fused six-membered rings with four C=C and an sp3 CH2, no complete benzene ring). B: styrene, a benzene ring with a vinyl group. C: ten-carbon bicyclic fused ring system with alternating double bonds (cyclodecapentaene-type). D: a large annulene ring with alternating double bonds")),
   opts("B and D only", "A and C only", "A and B only", "C and D only"),
   ["A"],
   p(img(43, 15, (185, 105, 860, 290),
         "Classification of the four structures: A non aromatic, B aromatic, C non aromatic, D aromatic")),
-  status="NEEDS_REVIEW",
-  note="The printed answer (B and D only) follows the solution, which labels A as non-aromatic although A is drawn as naphthalene, which is aromatic. Answer key kept as printed.")
+  key="Verified on review (printed key: option 1)",
+  note="A is drawn with only four C=C and an sp3 CH2 (a dihydronaphthalene with no complete benzene ring), not naphthalene, so it is non-aromatic as the solution says. B (styrene) and D (a planar 4n+2 annulene) are aromatic, C ([10]annulene) is not: B and D only.")
 
 at(15)
 

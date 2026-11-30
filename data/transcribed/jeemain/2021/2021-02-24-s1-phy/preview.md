@@ -1,6 +1,6 @@
 # 24 Feb 2021 Shift 1 · Physics
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-24-s1/resonance_Physics_v1.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-24-s1/resonance_Physics_v1.pdf`
 
 
 ---
@@ -433,18 +433,18 @@ $T = \frac{2\pi}{\omega} = 2\pi\sqrt{\frac{d^3}{3Gm}}$
 
 ---
 
-## Q18 · Gravitation · NEEDS_REVIEW · PDF page 12
+## Q18 · Gravitation · OK · PDF page 12
 
 Consider two satellites S<sub>1</sub> and S<sub>2</sub> with periods of revolution 1 hr. and 8 hr. respectively revolving around a planet in circular orbits. The ratio of angular velocity of satellite S<sub>1</sub> to the angular velocity of satellite S<sub>2</sub> is :
 
-- **(A)** 8 : 1
-- **(B)** 2 : 1 ✅
+- **(A)** 8 : 1 ✅
+- **(B)** 2 : 1
 - **(C)** 1 : 8
 - **(D)** 1 : 4
 
-**Answer:** B
+**Answer:** A
 
-> ⚠️ Resonance prints answer (1) and its working gives 8 : 1, but adds that the JEE (NTA) answer is (2), 2 : 1. NTA's answer is used here; the working supports option (1).
+> ⚠️ Resonance quotes NTA's answer as (2), 2 : 1, but angular velocity is 2π/T, so ω1/ω2 = T2/T1 = 8/1, option 1 (2 : 1 would be the ratio of orbital speeds, not angular velocities).
 
 **Solution:**
 
@@ -709,14 +709,14 @@ $y = \frac{4\mu^2}{4} = \frac{1}{4}$ m = 25 cm
 
 ---
 
-## Q30 · Alternating Current · NEEDS_REVIEW · PDF page 18
+## Q30 · Alternating Current · OK · PDF page 18
 
 A resonance circuit having inductance and resistance $2 \times 10^{-4}$ H and 6.28 $\Omega$ respectively oscillates at 10 MHz frequency. The value of quality factor of this resonator is $(\pi = 3.14)$ :
 
 
-**Answer:** 200 (± 0)
+**Answer:** 2000 (± 0)
 
-> ⚠️ The paper numbers the numerical-value questions 1-10 again after the single-choice 1-20; this is its printed number 10, entered here as Q30 so that no two questions share a number. Resonance prints answer 2000 and its working gives 2000, but adds that the JEE (NTA) answer is 200. NTA's answer is used here.
+> ⚠️ The paper numbers the numerical-value questions 1-10 again after the single-choice 1-20; this is its printed number 10, entered here as Q30 so that no two questions share a number. Resonance quotes NTA's answer as 200, but Q = ωL/R = (2π × 10^7)(2 × 10^-4)/6.28 = 2000, which is the answer used.
 
 **Solution:**
 

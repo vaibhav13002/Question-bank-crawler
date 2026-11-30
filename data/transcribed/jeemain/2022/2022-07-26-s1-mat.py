@@ -202,13 +202,13 @@ q(22, "Permutations and Combinations",
 
 q(23, "Sequences and Series",
   p(r"The series of positive multiples of 3 is divided into sets : \(\{3\}, \{6, 9, 12\}, \{15, 18, 21, 24, 27\}, \dots\) Then the sum of the elements in the \(11^{th}\) set is equal to ________."),
-  [], {"value": 6963, "tolerance": 0},
+  [], {"value": 6993, "tolerance": 0},
   p(r"Number of elements in \(a_{11} = 1 + (11 - 1)2 = 21\)",
     r"First term of \(a_{11} = 303\)",
     r"Sum of all elements of \(a_{11} = \frac{21}{2}\left[2 \times 303 + (21 - 1)3\right] = 21 \times 303 + 21 \times 30\)",
     r"\(= 21 \times 333 = 6993\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer (NTA and Resonance) is 6963, but the printed solution works out to 21 × 333 = 6993, and 21 × 333 is indeed 6993. The printed key and the solution disagree.")
+  key="Verified on review (printed keys: 6963, a misprint)",
+  note="Both keys are printed as 6963, but the working and a direct check give 6993: the first 10 sets hold 1 + 3 + ... + 19 = 100 terms, so the 11th set runs from 3 × 101 = 303 to 3 × 121 = 363 with 21 terms, sum 21 × 333 = 6993.")
 
 at(11)
 

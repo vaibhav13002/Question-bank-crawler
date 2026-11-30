@@ -11,7 +11,7 @@ body{font:15px/1.55 system-ui,sans-serif;max-width:900px;margin:24px auto;paddin
 img{max-width:100%;vertical-align:middle}
 </style></head><body>
 <h1>1 Feb 2023 Shift 2 · Maths</h1>
-<p>30 questions, 3 flagged for review (orange). Correct option in green. Source: data/raw/jeemain/2023/2023-02-01-s2/resonance_Mathematics.pdf</p>
+<p>30 questions, 2 flagged for review (orange). Correct option in green. Source: data/raw/jeemain/2023/2023-02-01-s2/resonance_Mathematics.pdf</p>
 <section class="q OK">
 <div class="meta"><b>Q61</b> · Relations and Functions · MCQ_SINGLE · answer <b>D</b> · <b>OK</b> · PDF page 2</div>
 <p>Let \(P(S)\) denote the power set of \(S = \{1, 2, 3, \ldots, 10\}\). Define the relation \(R_1\) and \(R_2\) on \(P(S)\) as \(A R_1 B\) if \((A \cap B^c) \cup (B \cap A^c) = \phi\) and \(A R_2 B\) if \(A \cup B^c = B \cup A^c\), \(\forall A, B \in P(S)\). Then</p><div class="opt"><b>(A)</b> both \(R_1\) and \(R_2\) are not equivalence relations</div><div class="opt"><b>(B)</b> only \(R_2\) is an equivalence relation</div><div class="opt"><b>(C)</b> only \(R_1\) is an equivalence relation</div><div class="opt ok"><b>(D)</b> both \(R_1\) and \(R_2\) are equivalence relations</div>
@@ -142,11 +142,11 @@ img{max-width:100%;vertical-align:middle}
 <p>The sum of common terms of the following three arithmetic progressions.</p><p>3, 7, 11, 15, ………, 399</p><p>2, 5, 8, 11, ………, 359 and</p><p>2, 7, 12, 17, ………, 197</p><p>is equal to</p>
 <div class="note">The sets in the printed working are garbled (labels, and S_2 ends at 239 instead of 399); the common terms 47, 107, 167 and the sum 321 are correct.</div>
 <details open><summary>Solution</summary><p>\(S_1 = \{2, 5, 8, 11, 14, \_\_\_\_\_, 359\}\)</p><p>\(S_2 = \{3, 7, 11, 15, \_\_\_\_\_, 239\}\)</p><p>\(S_3 = \{7, 12, 17, 22, \_\_\_\_\_, 197\}\)</p><p>common AP</p><p>\(S = \{47, 107, 167\}\)</p><p>Hence sum of common AP = 321</p></details>
-</section><section class="q NEEDS_REVIEW">
-<div class="meta"><b>Q87</b> · Integrals · NUMERIC · answer <b>13 (± 0)</b> · <b>NEEDS_REVIEW</b> · PDF page 14</div>
+</section><section class="q OK">
+<div class="meta"><b>Q87</b> · Integrals · NUMERIC · answer <b>13 (± 0)</b> · <b>OK</b> · PDF page 14</div>
 <p>If \(\int_0^{\pi} \frac{5^{\cos x}\left(1 + \cos x \cos 3x + \cos^2 x + \cos^3 x \cos 3x\right)}{1 + 5^{\cos x}}dx = \frac{k\pi}{16}\), then k is equal to</p>
-<div class="note">The answer key says 13 but the printed working ends with k = 26 (the working also has arithmetic slips: a factor 2 is carried wrongly and 3π/2 becomes 3π/4). Computing directly, the integral equals 13π/16, so k = 13, which matches the key. Working printed as is.</div>
-<details open><summary>Solution</summary><p>\(I = \int_0^{\pi} \frac{5^{\cos x}\left(1 + \cos x \cos 3x + \cos^2 x + \cos^3 x \cos 3x\right)}{1 + 5^{\cos x}}dx\)</p><p>\(= 2\int_0^{\pi/2}\left(1 + \cos x \cos 3x + \cos^2 x + \cos^3 x \cos 3x\right)dx\)</p><p>\(= \int_0^{\pi/2} 2 + \cos 4x + \cos 2x + 1 + \cos 2x + 2\cos 3x\left(\frac{\cos 3x + 3\cos x}{4}\right)dx\)</p><p>\(= \int_0^{\pi/2} 3\,dx + 0 + 0 + 0 + \int_0^{\pi/2}\frac{1}{2}(\cos^2 3x + 3\cos x \cos 3x)dx\)</p><p>\(= \frac{3\pi}{2} + \frac{1}{4}\int_0^{\pi/2}(1 + \cos 6x + 3(\cos 4x + \cos 2x))dx\)</p><p>\(= \frac{3\pi}{4} + \frac{1}{4} \cdot \frac{\pi}{2} = \frac{13\pi}{8} = \frac{k\pi}{16}\)</p><p>\(\Rightarrow k = 26\)</p></details>
+<div class="note">The printed working ended with k = 26 because it lost the factor 1/2 from the x -&gt; pi - x step; that step and the following lines were corrected. Direct evaluation gives I = 13pi/16, so k = 13, the printed key.</div>
+<details open><summary>Solution</summary><p>\(I = \int_0^{\pi} \frac{5^{\cos x}\left(1 + \cos x \cos 3x + \cos^2 x + \cos^3 x \cos 3x\right)}{1 + 5^{\cos x}}dx\)</p><p>Using \(x \to \pi - x\) and adding: \(2I = \int_0^{\pi}\left(1 + \cos x \cos 3x + \cos^2 x + \cos^3 x \cos 3x\right)dx = 2\int_0^{\pi/2}\left(1 + \cos x \cos 3x + \cos^2 x + \cos^3 x \cos 3x\right)dx\)</p><p>\(\Rightarrow I = \int_0^{\pi/2}\left(1 + \cos x \cos 3x + \cos^2 x + \cos^3 x \cos 3x\right)dx\)</p><p>\(= \frac{1}{2}\int_0^{\pi/2}\left(2 + \cos 4x + \cos 2x + 1 + \cos 2x + 2\cos 3x\left(\frac{\cos 3x + 3\cos x}{4}\right)\right)dx\)</p><p>\(= \frac{1}{2}\int_0^{\pi/2} 3\,dx + 0 + 0 + 0 + \frac{1}{4}\int_0^{\pi/2}(\cos^2 3x + 3\cos x \cos 3x)dx\)</p><p>\(= \frac{3\pi}{4} + \frac{1}{8}\int_0^{\pi/2}(1 + \cos 6x + 3(\cos 4x + \cos 2x))dx\)</p><p>\(= \frac{3\pi}{4} + \frac{1}{8} \cdot \frac{\pi}{2} = \frac{13\pi}{16} = \frac{k\pi}{16}\)</p><p>\(\Rightarrow k = 13\)</p></details>
 </section><section class="q OK">
 <div class="meta"><b>Q88</b> · Conic Sections · NUMERIC · answer <b>16 (± 0)</b> · <b>OK</b> · PDF page 14</div>
 <p>If the x-intercept of a focal chord of the parabola \(y^2 = 8x + 4y + 4\) is 3, then the length of this chord is equal to</p>

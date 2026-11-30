@@ -285,9 +285,12 @@ q(27, "Electrochemistry",
   p(r"Anode \(\Rightarrow \frac{1}{2}\mathrm{H_2(g)} \longrightarrow \mathrm{H^+(aq)} + e^-\)",
     r"Cathode \(\Rightarrow \mathrm{Ag^+} + e^- \longrightarrow \mathrm{Ag(s)}\)",
     r"\(\frac{1}{2}\mathrm{H_2(g)} + \mathrm{Ag^+(aq)} \xrightarrow{n=1} \mathrm{H^+(aq)} + \mathrm{Ag(s)}\)",
-    r"\(\Delta G^\circ = -nFE^\circ_{cell} = -1 \times 96500 \times 0.5332 = 51453.8\ \mathrm{J\,mol^{-1}} = 51.4538\ \mathrm{kJ\,mol^{-1}}\)"),
-  status="NEEDS_REVIEW",
-  note="The printed working writes -1 x 96500 x 0.5332 = 51453.8 (the sign is lost: the product is -51453.8 J) and gives the answer as 51, although -nFE would be about -51 kJ per mol. The sign of the key should be checked against NTA's key.")
+    r"\(\Delta_r G^\circ = -nFE^\circ_{cell} = -1 \times 96500 \times 0.5332 = -51453.8\ \mathrm{J\,mol^{-1}} = -51.4538\ \mathrm{kJ\,mol^{-1}}\)",
+    r"\(\Delta_r G^\circ = \Delta_f G^\circ(\mathrm{H^+}) + \Delta_f G^\circ(\mathrm{Ag}) - \Delta_f G^\circ(\mathrm{Ag^+}) - \frac{1}{2}\Delta_f G^\circ(\mathrm{H_2}) = -\Delta_f G^\circ(\mathrm{Ag^+})\)",
+    r"(\(\Delta_f G^\circ\) is zero for \(\mathrm{H^+(aq)}\), \(\mathrm{H_2(g)}\) and \(\mathrm{Ag(s)}\))",
+    r"\(\Delta_f G^\circ(\mathrm{Ag^+}) = +51.45\ \mathrm{kJ\,mol^{-1}} \approx 51\)"),
+  key="Verified on review (printed key: 51)",
+  note="The printed working wrote -1 x 96500 x 0.5332 = +51453.8 J, dropping the sign. The cell reaction's ΔrG° is -51.45 kJ/mol; the ΔfG° asked can only be that of Ag+(aq) (it is zero for H+(aq), H2 and Ag), which is +51.45 kJ/mol, so 51 is right. The sign has been corrected and the last two steps added.")
 
 q(28, "Chemical Kinetics",
   p(r"It has been found that for a chemical reaction with rise in temperature by 9 K the rate constant gets doubled. Assuming a reaction to be occurring at 300 K, the value of activation energy is found to be __________ kJ mol\(^{-1}\). [nearest integer]",

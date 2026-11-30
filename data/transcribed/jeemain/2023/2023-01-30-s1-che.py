@@ -279,14 +279,13 @@ at(11)
 q(57, "Some Basic Concepts of Chemistry",
   p(r"Some amount of dichloromethane (\(\mathrm{CH_2Cl_2}\)) is added to 671.141 mL of chloroform (\(\mathrm{CHCl_3}\)) to prepare \(2.6 \times 10^{-3}\) M solution of \(\mathrm{CH_2Cl_2}\) (DCM). The concentration of DCM is ______ ppm (by mass).",
     r"Given : atomic mass : C = 12, H = 1, Cl = 35.5 density of \(\mathrm{CHCl_3}\) = 1.49 g cm<sup>–3</sup>"),
-  [], {"value": 221, "tolerance": 0},
+  [], {"value": 148, "tolerance": 0},
   p(r"Molarity = \(\frac{W \times 1000}{M_W \times V}\)",
     r"\(2.6 \times 10^{-3} = \frac{W \times 1000}{85 \times 671.141}\)",
     r"\(W = \frac{2.6 \times 10^{-3} \times 85 \times 671.141}{1000} = 0.148\) g",
     r"Conc. of DCM (in ppm) = \(\frac{0.148}{1.49 \times 671.141} \times 10^6\) = 148 ppm"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 148)",
-  note="The source prints NTA's answer as 221 and Resonance's own answer as 148; its working gives 148 ppm. NTA's 221 is used here; check which is right.")
+  key='Verified on review (NTA key as quoted by Resonance: 221; Resonance: 148)',
+  note="NTA's 221 is wrong. DCM mass = 2.6 x 10^-3 x 0.671141 x 85 = 0.1483 g, chloroform mass = 671.141 x 1.49 = 1000 g, so DCM = 0.1483/1000 x 10^6 = 148 ppm by mass.")
 
 q(58, "Chemical Kinetics",
   p(r"If compound A reacts with B following first order kinetics with rate constant \(2.011 \times 10^{-3}\) s<sup>–1</sup>. The time taken by A (in seconds) to reduce from 7 g to 2 g will be ______. (Nearest Integer)",

@@ -1,6 +1,6 @@
 # 27 Jul 2022 Shift 1 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-27-s1/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-27-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -371,7 +371,7 @@ Fact from NCERT - XI.
 
 ---
 
-## Q14 · Organic Chemistry: Some Basic Principles and Techniques · NEEDS_REVIEW · PDF page 8
+## Q14 · Organic Chemistry: Some Basic Principles and Techniques · OK · PDF page 8
 
 Given below are two statements: one is labelled as <strong>Assertion A</strong> and, the other is labelled as <strong>Reason R</strong>.
 
@@ -383,18 +383,24 @@ Given below are two statements: one is labelled as <strong>Assertion A</strong> 
 
 In the light of the above statements, choose the <em>most appropriate</em> answer from the options given below.
 
-- **(A)** Both A and R are correct and R is the correct explanation of A. ✅
+- **(A)** Both A and R are correct and R is the correct explanation of A.
 - **(B)** Both A and R are correct but R is NOT the correct explanation of A.
 - **(C)** A is correct but R is not correct.
-- **(D)** A is not correct but R is correct.
+- **(D)** A is not correct but R is correct. ✅
 
-**Answer:** A
+**Answer:** D
 
-> ⚠️ The source prints "NTA Answer (A), Reso answer (D)". NTA's answer, option A, is used here.
+> ⚠️ NTA (A) and Resonance (D) disagree. The [10] annulene drawn has two inward H atoms whose clash keeps the ring non-planar, so it is non-aromatic: A is false and R is true, option D. The printed solution labelled (III) aromatic; that step is corrected.
 
 **Solution:**
 
-<img src="images/jeemain-2022-07-27-s1-che-q14/2.png" alt="(I) benzene, aromatic; (II) cyclooctatetraene, non aromatic; (III) cis-[10] annulene drawn as a ten-membered ring, aromatic">
+(I) [6] Annulene (benzene): planar, 6 π electrons, aromatic.
+
+(II) [8] Annulene: tub-shaped (non-planar), non-aromatic.
+
+(III) [10] Annulene: although it has 10 π electrons, the two H atoms inside the ring repel each other, so the ring cannot be planar; it is non-aromatic.
+
+So Assertion A is not correct, while Reason R (planarity is a requirement for aromaticity) is correct.
 
 
 ---
@@ -723,14 +729,14 @@ $= 0.0108 \times 10^{-8}\ \left(\dfrac{\text{Mole}}{\text{lit}}\right)^3$
 
 ---
 
-## Q27 · Coordination Compounds · NEEDS_REVIEW · PDF page 15
+## Q27 · Coordination Compounds · OK · PDF page 15
 
 The conductivity of a solution of complex with formula $\mathrm{CoCl_3(NH_3)_4}$ corresponds to 1:1 electrolyte, then the primary valency of central metal ion is \_\_\_\_
 
 
-**Answer:** 1 (± 0)
+**Answer:** 3 (± 0)
 
-> ⚠️ The source prints "NTA answer (1), Reso answer (3)" and its solution works out 3. NTA's answer, 1, is used here.
+> ⚠️ NTA (1) and Resonance (3) disagree. In Werner's theory the primary valency is the oxidation state of the metal; in [Co(NH3)4Cl2]Cl cobalt is +3, satisfied by all three chlorides (two of which also count as secondary valency), so the answer is 3.
 
 **Solution:**
 

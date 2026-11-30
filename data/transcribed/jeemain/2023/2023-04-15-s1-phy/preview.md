@@ -1,6 +1,6 @@
 # 15 Apr 2023 Shift 1 · Physics
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-15-s1/resonance_physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-15-s1/resonance_physics.pdf`
 
 
 ---
@@ -27,7 +27,7 @@ $v\big|_{\text{at } t=2} = 10 \times (2) - 4 = 16$ m/sec.
 
 ---
 
-## Q32 · Kinetic Theory · NEEDS_REVIEW · PDF page 2
+## Q32 · Kinetic Theory · OK · PDF page 2
 
 A flask contains Hydrogen and Argon in the ratio 2 : 1 by mass. The temperature of the mixture is 30&deg;C. The ratio of average kinetic energy per molecule of the two gases (K argon/K hydrogen) is :
 
@@ -40,7 +40,7 @@ A flask contains Hydrogen and Argon in the ratio 2 : 1 by mass. The temperature 
 
 **Answer:** A
 
-> ⚠️ NTA's answer is (1), but Resonance's own answer is Bonus: the question does not say whether the average kinetic energy is the total or only the translational part, and the working gives 5/3 for the total and 1 for the translational part.
+> ⚠️ Resonance marks it Bonus because the question does not say whether translational or total kinetic energy is meant. The total-energy ratio, (3/2)kT/(5/2)kT = 3/5, is not an option, while the average translational kinetic energy per molecule, (3/2)kT, is the same for both gases, so the ratio is 1 (option 1).
 
 **Solution:**
 
@@ -705,14 +705,14 @@ So $\frac{\lambda_1}{\lambda_2} = \frac{36}{5R} \times \frac{7R}{144} = \frac{7}
 
 ---
 
-## Q60 · Mechanical Properties of Fluids · NEEDS_REVIEW · PDF page 13
+## Q60 · Mechanical Properties of Fluids · OK · PDF page 13
 
-There is an air bubble of radius 1.0 mm in a liquid of surface tension 0.0075 Nm<sup>&minus;1</sup> and density 1000 kg m<sup>&minus;3</sup> at a depth of 10 cm below the free surface. The amount by which the pressure inside the bubble is greater than the atmospheric pressure is \_\_\_\_\_\_\_\_\_\_\_\_\_ Pa (g = 10 ms<sup>&minus;2</sup>)
+There is an air bubble of radius 1.0 mm in a liquid of surface tension 0.075 Nm<sup>&minus;1</sup> and density 1000 kg m<sup>&minus;3</sup> at a depth of 10 cm below the free surface. The amount by which the pressure inside the bubble is greater than the atmospheric pressure is \_\_\_\_\_\_\_\_\_\_\_\_\_ Pa (g = 10 ms<sup>&minus;2</sup>)
 
 
 **Answer:** 1150 (± 0)
 
-> ⚠️ The question prints the surface tension as 0.0075 N/m, but the working (and the answer 1150 Pa) use 0.075 N/m. With 0.0075 the answer would be 1015 Pa.
+> ⚠️ The source prints the surface tension as 0.0075 N/m, but both keys and the working use 0.075 N/m (2T/r = 150 Pa, rho g h = 1000 Pa, total 1150 Pa); the question text has been corrected to 0.075 N/m.
 
 **Solution:**
 

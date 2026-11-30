@@ -1,6 +1,6 @@
 # 29 Jun 2022 Shift 2 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-29-s2/resonance_Physics-v1.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-29-s2/resonance_Physics-v1.pdf`
 
 
 ---
@@ -282,18 +282,18 @@ $= 35.7$
 
 ---
 
-## Q11 · Electromagnetic Waves · NEEDS_REVIEW · PDF page 8
+## Q11 · Electromagnetic Waves · OK · PDF page 8
 
 The TV transmission tower at a particular station has a height of 125 m. For doubling the coverage of its range, the height of the tower should be increased by
 
 - **(A)** 125 m
 - **(B)** 250 m
-- **(C)** 375 m
-- **(D)** 500 m ✅
+- **(C)** 375 m ✅
+- **(D)** 500 m
 
-**Answer:** D
+**Answer:** C
 
-> ⚠️ The key is (D) 500 m, but the working gives the new height h' = 500 m, so the height must be increased by 375 m (option C); the source's key and working disagree on what the question asks.
+> ⚠️ Resonance's key D (500 m) is the new height, not the increase asked for. Doubling the range needs h' = 4h = 500 m, so the tower must be raised by 375 m (option C); that last step has been added to the working.
 
 **Solution:**
 
@@ -302,6 +302,8 @@ $d = \sqrt{2hR}$
 $2d = \sqrt{2h'R}$
 
 $h' = 4h = 4 \times 125 = 500$ m
+
+Increase in height $= h' - h = 500 - 125 = 375$ m
 
 
 ---

@@ -50,11 +50,11 @@ q(4, "Binomial Theorem",
   p(r"\(\displaystyle\sum_{\substack{i,j=0 \\ i \ne j}}^{n} {}^nC_i\,{}^nC_j\) is equal to"),
   opts(r"\(2^{2n} - {}^{2n}C_n\)", r"\(2^{2n-1} - {}^{2n-1}C_{n-1}\)",
        r"\(2^{2n} - \frac{1}{2}\,{}^{2n}C_n\)", r"\(2^{n-1} + {}^{2n-1}C_n\)"),
-  ["B"],
-  None,
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option A)",
-  note="The key is disputed: NTA's answer is (B) but Resonance's own answer is (A). No solution is printed.")
+  ["A"],
+  p(r"\(\displaystyle\sum_{\substack{i,j=0 \\ i \ne j}}^{n} {}^nC_i\,{}^nC_j = \left(\sum_{i=0}^{n} {}^nC_i\right)^2 - \sum_{i=0}^{n} \left({}^nC_i\right)^2\)",
+    r"\(= 2^{2n} - {}^{2n}C_n\)"),
+  key="Verified on review (NTA answer as quoted by Resonance: option B; Resonance: option A)",
+  note="NTA's quoted key (B) and Resonance (A) disagree. The sum over all ordered pairs with i not equal to j is (2^n)^2 minus the sum of squares of the coefficients, which is option A; option B is half of that, the sum over i < j only. No solution was printed; a short one is added.")
 
 q(5, "Application of Derivatives",
   p(r"Let P and Q be any points on the curves \((x - 1)^2 + (y + 1)^2 = 1\) and \(y = x^2\), respectively. The distance between P and Q is minimum for some value of the abscissa of P in the interval"),
@@ -166,7 +166,7 @@ q(13, "Conic Sections",
     r"\(\Rightarrow a = -2,\ b = 1\) and \(c = -13\)",
     r"So, \(a + b - c = -2 + 1 + 13 = 12\)"),
   status="NEEDS_REVIEW",
-  note="The options are missing from the source PDF; only the key (A) and the working are printed. The working gives 12, so the question is entered as a numerical answer. Restore the options if they are available.")
+  note="Options are missing from the source PDF (only the key, option A, and the working are printed), so the question is entered as a numerical answer. The answer 12 is verified (circle on PQ as diameter: x^2 + y^2 - 4x + 2y - 13 = 0, so a = -2, b = 1, c = -13). To do: copy the four options from the official 26 Jul 2022 Shift 2 paper and make it an MCQ with the option equal to 12 (option A).")
 
 q(14, "Conic Sections",
   p(r"If the line \(x - 1 = 0\) is a directrix of the hyperbola \(kx^2 - y^2 = 6\), then the hyperbola passes through the point"),
@@ -248,9 +248,8 @@ q(19, "Integrals",
        r"\(\frac{1}{2}\log_e\left|\frac{\tan\left(\frac{x}{2} - \frac{\pi}{12}\right)}{\tan\left(\frac{x}{2} - \frac{\pi}{6}\right)}\right| + C\)"),
   ["A"],
   None,
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option D)",
-  note="The key is disputed: NTA's answer is (A) but Resonance's own answer is (D). No solution is printed.")
+  key="Verified on review (NTA answer as quoted by Resonance: option A; Resonance: option D)",
+  note="NTA (A) and Resonance (D) disagree. Differentiating option A gives back the integrand exactly (checked at several x), while option D's derivative does not match, so A is correct.")
 
 at(14)
 
@@ -279,11 +278,14 @@ at(15)
 q(22, "Three Dimensional Geometry",
   p(r"The largest value of \(a\), for which the perpendicular distance of the plane containing the lines \(\vec{r} = (\hat{i} + \hat{j}) + \lambda(\hat{i} + a\hat{j} - \hat{k})\) and \(\vec{r} = (\hat{i} + \hat{j}) + \mu(-\hat{i} + \hat{j} - a\hat{k})\) from the point \((2, 1, 4)\) is \(\sqrt{3}\), is ________."),
   [],
-  {"value": 20, "tolerance": 0},
-  None,
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 2)",
-  note="The key is disputed: NTA's answer is 20 but Resonance's own answer is 2. No solution is printed.")
+  {"value": 2, "tolerance": 0},
+  p(r"Both lines pass through \((1, 1, 0)\). Normal to the plane: \((\hat{i} + a\hat{j} - \hat{k}) \times (-\hat{i} + \hat{j} - a\hat{k}) = (1 + a)\left((1 - a)\hat{i} + \hat{j} + \hat{k}\right)\)",
+    r"Plane: \((1 - a)(x - 1) + (y - 1) + z = 0\)",
+    r"Distance from \((2, 1, 4)\): \(\frac{|(1 - a) + 4|}{\sqrt{(1 - a)^2 + 2}} = \sqrt{3}\)",
+    r"\(\Rightarrow (5 - a)^2 = 3(a^2 - 2a + 3) \Rightarrow a^2 + 2a - 8 = 0 \Rightarrow a = 2\) or \(-4\)",
+    r"Largest value of \(a = 2\)"),
+  key="Verified on review (NTA answer as quoted by Resonance: 20; Resonance: 2)",
+  note="The quoted NTA key (20) and Resonance (2) disagree. Solving gives a^2 + 2a - 8 = 0, so a = 2 or -4 and the largest value is 2; at a = 20 the distance is 15/sqrt(363), not sqrt(3). No solution was printed; a short one is added.")
 
 q(23, "Permutations and Combinations",
   p(r"Numbers are to be formed between 1000 and 3000, which are divisible by 4, using the digits 1, 2, 3, 4, 5 and 6 without repetition of digits. Then the total number of such numbers is ________."),

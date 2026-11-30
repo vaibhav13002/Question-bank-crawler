@@ -395,7 +395,7 @@ at(33)
 q(83, "Application of Integrals",
   p(r"The area of one region enclosed by the parabolas \(y = x^2 - 5x\) and \(y = 7x - x^2\) is ________ ."),
   [],
-  {"value": 198, "tolerance": 0},
+  {"value": 72, "tolerance": 0},
   p(r"\(y = x^2 - 5x\) and \(y = 7x - x^2\)",
     img(83, 33, (195, 805, 530, 1045), "the parabola f(x) = x^2 - 5x opening upward through the origin and (5, 0), and the parabola g(x) = 7x - x^2 opening downward through the origin and (7, 0); they meet at the origin and at (6, 6), and the lens-shaped region between them from x = 0 to x = 6 is hatched"),
     r"\(\int_0^6 (g(x) - f(x))\,dx\)",
@@ -403,9 +403,8 @@ q(83, "Application of Integrals",
     r"\(\int_0^6 (12x - 2x^2)\,dx = \left[12\frac{x^2}{2} - \frac{2x^3}{3}\right]_0^6\)",
     r"\(\Rightarrow 6(6)^2 - \frac{2}{3}(6)^3\)",
     r"\(= 216 - 144 = 72\) unit\(^2\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Career Point (Career Point's own answer: 72)",
-  note="The source prints its own answer 72 (which its working gives) and also 'NTA Ans. (198)'; NTA's answer 198 is used here as the key. The source does not explain 198.")
+  key="Verified on review (Career Point: 72; NTA's answer as quoted by Career Point: 198)",
+  note="The parabolas meet only at x = 0 and x = 6 and enclose one region of area ∫(12x - 2x²)dx from 0 to 6 = 72, as the printed working gives. The quoted NTA answer 198 does not fit the question as printed (it may belong to a different version), so 72 is used.")
 
 at(34)
 

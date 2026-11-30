@@ -1,6 +1,6 @@
 # 9 Apr 2024 Shift 1 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-09-s1/careerpoint_que_1733316004.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-09-s1/careerpoint_que_1733316004.pdf`
 
 
 ---
@@ -591,7 +591,7 @@ $V = 36\pi$
 
 ---
 
-## Q23 · Nuclei · NEEDS_REVIEW · PDF page 8
+## Q23 · Nuclei · OK · PDF page 8
 
 A star has 100% helium composition. It starts to convert three $^4$He into one $^{12}$C via triple alpha process as $^4$He + $^4$He + $^4$He $\rightarrow$ $^{12}$C + Q. The mass of the star is $2.0 \times 10^{32}$ kg and it generates energy at the rate of $5.808 \times 10^{30}$ W. The rate of converting these $^4$He to $^{12}$C is $n \times 10^{42}\ \text{s}^{-1}$, where n is \_\_\_\_\_\_\_.
 
@@ -600,7 +600,7 @@ A star has 100% helium composition. It starts to convert three $^4$He into one $
 
 **Answer:** 5 (± 0)
 
-> ⚠️ Career Point prints its own answer 15 (its working counts three 4He per reaction) and gives NTA's answer as 5; NTA's 5 is used.
+> ⚠️ Q = 0.0078 u × 931.5 = 7.266 MeV per reaction, so the reaction rate is 5.808×10^30 / (7.266×10^6 × 1.6×10^-19) ≈ 5×10^42 s^-1. The question defines one conversion as three 4He to one 12C, so n = 5; Career Point's 15 counts 4He nuclei instead. The last lines of the working are corrected.
 
 **Solution:**
 
@@ -620,9 +620,9 @@ $\frac{N}{t} = \frac{\text{power}}{Q} = \frac{5.808 \times 10^{30}}{7.266 \times
 
 $\frac{N}{t} = 5 \times 10^{42}$
 
-rate of conversion of $^4$He into $^{12}$C $= 15 \times 10^{30}$
+Each conversion (three $^4$He into one $^{12}$C) is one reaction, so the rate of conversion is $5 \times 10^{42}\ \text{s}^{-1}$
 
-Hence, n = 15
+Hence, n = 5
 
 
 ---

@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2023-04-10-s1-phy-q47": "The printed working writes the factors as 2, 2, 2 and 1/2 on the first line and uses 2, 3, 1 and 1/2 on the second; the exponents in the question are 2 for a, 3 for b, 1 for c and 1/2 for d, so the working has been written with those. The result of 13% is unaffected.",
-  "jeemain-2023-04-10-s1-phy-q59": "NTA's key is 245 and Resonance's own answer is -245. The printed working gives W_f = -245 J, which is the work done by the tube on the block (the block loses energy), so the sign differs from NTA's. NTA's 245 is kept as the answer. The printed working reads 10 x 10.3 for the work of gravity; it should be 10 x 0.3 (g x height of 0.3 m), which has been corrected."
+  "jeemain-2023-04-10-s1-phy-q59": "The tube's normal force does no work, so the tube's work is the friction work: W = 0 - (1/2)(1)(22^2) - (1)(10)(0.3) = -245 J. It is negative because the block loses energy, so the answer is -245 (NTA's 245 drops the sign). The printed '10 x 10.3' was corrected to 10 x 0.3."
  },
  "pages": {
   "jeemain-2023-04-10-s1-phy-q31": 2,

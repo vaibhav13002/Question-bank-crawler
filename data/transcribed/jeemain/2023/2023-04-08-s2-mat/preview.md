@@ -1,6 +1,6 @@
 # 8 Apr 2023 Shift 2 · Maths
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-08-s2/resonance_mathematics.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-08-s2/resonance_mathematics.pdf`
 
 
 ---
@@ -289,22 +289,24 @@ $|924 - 2640| = 1716 = 12^3 - 12$
 
 ---
 
-## Q9 · Integrals · NEEDS_REVIEW · PDF page 6
+## Q9 · Integrals · BONUS · PDF page 6
 
 The integral $\int\left(\left(\frac{x}{2}\right)^x + \left(\frac{2}{x}\right)^x\right)\log_2 x\, dx$ is equal to
 
 - **(A)** $\left(\frac{x}{2}\right)^x - \left(\frac{2}{x}\right)^x + C$ ✅
-- **(B)** $\left(\frac{x}{2}\right)^x \log_2\left(\frac{2}{x}\right)^x + C$
-- **(C)** $\left(\frac{x}{2}\right)^x + \left(\frac{2}{x}\right)^x$
-- **(D)** $\left(\frac{x}{2}\right)^x \log_2\left(\frac{x}{2}\right)^x$
+- **(B)** $\left(\frac{x}{2}\right)^x \log_2\left(\frac{2}{x}\right)^x + C$ ✅
+- **(C)** $\left(\frac{x}{2}\right)^x + \left(\frac{2}{x}\right)^x$ ✅
+- **(D)** $\left(\frac{x}{2}\right)^x \log_2\left(\frac{x}{2}\right)^x$ ✅
 
-**Answer:** A
+**Answer:** A, B, C, D
 
-> ⚠️ Resonance prints NTA Ans. (1) but its own answer is 'Bonus', and gives no solution. Answer entered is NTA's (option 1).
+> ⚠️ Option 1 differentiates to ((x/2)^x + (2/x)^x) ln(ex/2), not ((x/2)^x + (2/x)^x) log2 x, and no other option works (checked numerically), so no option is correct as printed. A short working showing this has been added.
 
 **Solution:**
 
-*No solution in the source.*
+$\frac{d}{dx}\left[\left(\frac{x}{2}\right)^x - \left(\frac{2}{x}\right)^x\right] = \left(\frac{x}{2}\right)^x\left(\ln\frac{x}{2} + 1\right) - \left(\frac{2}{x}\right)^x\left(\ln\frac{2}{x} - 1\right) = \left[\left(\frac{x}{2}\right)^x + \left(\frac{2}{x}\right)^x\right]\ln\frac{ex}{2}$
+
+This is not $\left[\left(\frac{x}{2}\right)^x + \left(\frac{2}{x}\right)^x\right]\log_2 x$, and options (2), (3), (4) do not differentiate to it either, so no option is correct.
 
 
 ---
@@ -949,14 +951,14 @@ $m^2 + mn + n^2 = 0 + 0 + 9 = 9$
 
 ---
 
-## Q29 · Relations and Functions · NEEDS_REVIEW · PDF page 17
+## Q29 · Relations and Functions · OK · PDF page 17
 
 Let $R = \{a, b, c, d, e\}$ and $S = \{1, 2, 3, 4\}$. Total number of onto functions $f : R \to S$ such that $f(a) \ne 1$, is equal to \_\_\_\_\_\_.
 
 
-**Answer:** 384 (± 0)
+**Answer:** 180 (± 0)
 
-> ⚠️ NTA's answer is 384 but Resonance's own answer is 180, and its working gives 180. Answer entered is NTA's (384); the printed solution contradicts it.
+> ⚠️ There are 240 onto maps from 5 elements to 4, and by symmetry a quarter of them (60) have f(a) = 1, leaving 180, which matches Resonance's working (checked by full enumeration). NTA's 384 is wrong.
 
 **Solution:**
 

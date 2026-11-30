@@ -1,6 +1,6 @@
 # 1 Feb 2023 Shift 1 · Physics
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-02-01-s1/resonance_Physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-02-01-s1/resonance_Physics.pdf`
 
 
 ---
@@ -105,7 +105,7 @@ $E = 28.41$ MeV
 
 ---
 
-## Q5 · Alternating Current · NEEDS_REVIEW · PDF page 3
+## Q5 · Alternating Current · OK · PDF page 3
 
 Match List I with List II:
 
@@ -114,17 +114,19 @@ Match List I with List II:
 Choose the <strong>correct</strong> answer from the options given below:
 
 - **(A)** A-IV, B- III, C-I, D-II
-- **(B)** A-II, B- IV, C-I, D-III
+- **(B)** A-II, B- IV, C-I, D-III ✅
 - **(C)** A-II, B- I, C-III, D-IV
-- **(D)** A-IV, B- II, C-I, D-III ✅
+- **(D)** A-IV, B- II, C-I, D-III
 
-**Answer:** D
+**Answer:** B
 
-> ⚠️ The source keys option (4) (A-IV, B-II), but an AC generator works on electromagnetic induction (II) and a transformer on mutual induction (IV), which is option (2). The key is kept as printed; the answer is in doubt.
+> ⚠️ The printed key (4) pairs the AC generator with mutual induction, which is wrong; generator - electromagnetic induction, transformer - mutual induction, so the match is option 2. No solution is printed; a short one was added.
 
 **Solution:**
 
-*No solution in the source.*
+An AC generator works on electromagnetic induction (A-II), a transformer on mutual induction (B-IV), resonance needs both L and C (C-I) and the sharpness of resonance is measured by the quality factor (D-III).
+
+So A-II, B-IV, C-I, D-III.
 
 
 ---
@@ -211,7 +213,7 @@ Average velocity $= \frac{3}{\frac{v_2v_3 + v_1v_3 + v_1v_2}{v_1v_2v_3}} = \frac
 
 ---
 
-## Q9 · Electromagnetic Waves · NEEDS_REVIEW · PDF page 4
+## Q9 · Electromagnetic Waves · OK · PDF page 4
 
 Match List I with List II:
 
@@ -220,17 +222,19 @@ Match List I with List II:
 Choose the <strong>correct</strong> answer from the options given below:
 
 - **(A)** A-I, B- II, C-III, D-IV
-- **(B)** A-I, B- III, C-IV, D-II ✅
-- **(C)** A-IV, B- I, C-II, D-III
+- **(B)** A-I, B- III, C-IV, D-II
+- **(C)** A-IV, B- I, C-II, D-III ✅
 - **(D)** A-IV, B- III, C-II, D-I
 
-**Answer:** B
+**Answer:** C
 
-> ⚠️ The source keys option (2) (A-I, B-III, C-IV, D-II). By the standard facts (microwaves: klystron; gamma rays: radioactive decay; radio waves: acceleration of electrons in aerials; X-rays: inner shell electrons) the match is A-IV, B-I, C-II, D-III, which is option (3). The printed working '(A)→(P), (B)→(S), (C)→(R), (D)→Q' does not use these lists. The key is kept as printed; the answer is in doubt.
+> ⚠️ The printed key (2) is wrong: microwaves - klystron, gamma rays - radioactive decay, radio waves - electrons in aerials, X-rays - inner shell electrons, which is option 3. The printed working '(A)->(P), (B)->(S), ...' does not use these lists and was replaced.
 
 **Solution:**
 
-(A) $\to$ (P), (B) $\to$ (S), (C) $\to$ (R), (D) $\to$ Q
+Microwaves are produced by a klystron valve (A-IV), gamma rays by radioactive decay of nuclei (B-I), radio waves by rapid acceleration and deceleration of electrons in aerials (C-II) and X-rays by transitions of inner shell electrons (D-III).
+
+So A-IV, B-I, C-II, D-III.
 
 
 ---

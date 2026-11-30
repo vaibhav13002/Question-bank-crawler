@@ -560,7 +560,7 @@ A diatomic molecule has a dipole moment of 1.2 D. If the bond distance is 1 Å, 
 
 **Answer:** 1.2e-09 (± 0)
 
-> ⚠️ Source key 1.2 × 10^-9 is not an integer answer; q = μ/d = 1.2×10^-10 esu, which as a fraction of e (4.8×10^-10 esu) is 0.25 = 2.5×10^-1 (would round to 3, or 0 if read literally). NTA key not available to settle.
+> ⚠️ Check NTA's final key for this numeric question and store that value. As printed, q = μ/d = 1.2×10^-10 esu = 0.0000000012 × 10^-1 esu, which rounds to 0; if 'fractional charge' means the fraction of the electronic charge, δ = 1.2×10^-10 / 4.8×10^-10 = 0.25 = 2.5 × 10^-1 (rounds to 3). Career Point's key 1.2×10^-9 is not an integer answer; it is kept until checked.
 
 **Solution:**
 

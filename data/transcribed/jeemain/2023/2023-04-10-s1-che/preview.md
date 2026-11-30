@@ -1,6 +1,6 @@
 # 10 Apr 2023 Shift 1 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-10-s1/resonance_chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-10-s1/resonance_chemistry.pdf`
 
 
 ---
@@ -625,16 +625,16 @@ $\mathrm{IF_7}$: number of lone pair of electrons on central atom = 0
 
 ---
 
-## Q86 · Electrochemistry · NEEDS_REVIEW · PDF page 10
+## Q86 · Electrochemistry · OK · PDF page 10
 
 $\mathrm{FeO_4^{2-} \xrightarrow{+2.2\,V} Fe^{3+} \xrightarrow{+0.70\,V} Fe^{2+} \xrightarrow{-0.45\,V} Fe^{0}}$
 
 $E^{\theta}_{\mathrm{FeO_4^{2-}/Fe^{2+}}}$ is $x \times 10^{-3}$ V. The value of x is \_\_\_\_\_\_\_
 
 
-**Answer:** 725 (± 0)
+**Answer:** 1825 (± 0)
 
-> ⚠️ The source prints the answer 725 (for both NTA and Resonance), but its own solution works out 1.825 V = 1825 x 10^-3 V, so x = 1825. The printed answer 725 is kept; the key needs checking.
+> ⚠️ The source prints 725, but combining the 3-electron and 1-electron steps through ΔG gives E = (3 x 2.20 + 0.70)/4 = 1.825 V = 1825 x 10^-3 V, as its own working shows, so x = 1825 (725 looks like a dropped leading 1).
 
 **Solution:**
 
@@ -701,14 +701,14 @@ $P_2 = \left(\dfrac{940.3}{0.6}\right) = 1567.16$ mm Hg
 
 ---
 
-## Q89 · Solutions · NEEDS_REVIEW · PDF page 11
+## Q89 · Solutions · OK · PDF page 11
 
 If the degree of dissociation of aqueous solution of weak monobasic acid is determined to be 0.3, then the observed freezing point will be \_\_\_\_\_ % higher than the expected/theoretical freezing point. (Nearest integer)
 
 
-**Answer:** 65 (± 0)
+**Answer:** 30 (± 0)
 
-> ⚠️ The source prints the answer 65 (for both NTA and Resonance), but its own solution works out 30 %. The printed answer 65 is kept; the key needs checking.
+> ⚠️ The source prints 65, but for a monobasic acid with α = 0.3, i = 1.3, so the observed freezing-point depression is 30% more than the expected value, as its own working shows. 'Freezing point' in the question means the depression of freezing point; the answer is 30.
 
 **Solution:**
 

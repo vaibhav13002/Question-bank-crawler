@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeemain-2023-01-29-s1-mat-q74": "Statements A and B are printed identically (both Im(z1) > 0 and Im(z2) > 0). The solution shows that only opposite signs are possible, which does not match the printed key (B and C) unless statement B was meant to be the opposite-sign case (Im(z1) < 0 and Im(z2) > 0). Kept as printed.",
-  "jeemain-2023-01-29-s1-mat-q76": "Resonance says NTA's answer 1/6 is wrong (it counts repeated arrangements) and marks the question Bonus, without giving a numeric value; its own expression is not evaluated and does not match any option."
+  "jeemain-2023-01-29-s1-mat-q74": "Statement B was printed identical to A; restored it to Im(z1) < 0 and Im(z2) > 0, the missing sign case. From x2 = -x1 and x1x2 = y1y2 we get y1y2 = -x1² < 0 (x1 = 0 would make one number zero), so the imaginary parts have opposite signs: B and C.",
+  "jeemain-2023-01-29-s1-mat-q76": "No option is correct: P(at least 3 correct) = 1 - (D15 + 15D14 + 105D13)/15! ≈ 0.0803 (about 1 - 2.5/e). NTA's 1/6 = 15C3·12!/15! counts arrangements with more than 3 matches several times."
  },
  "pages": {
   "jeemain-2023-01-29-s1-mat-q61": 2,

@@ -291,15 +291,15 @@ q(56, "Current Electricity",
 at(14)
 
 q(57, "Ray Optics and Optical Instruments",
-  p(r"A fish rising vertically upward with a uniform velocity of 8 ms<sup>&minus;1</sup>, observes that a bird is diving vertically downward towards the fish with the velocity of 12 ms<sup>&minus;1</sup>. If the refractive index of water is, then the actual velocity of the diving bird to pick the fish, will be __________ms<sup>&minus;1</sup>"),
+  p(r"A fish rising vertically upward with a uniform velocity of 8 ms<sup>&minus;1</sup>, observes that a bird is diving vertically downward towards the fish with the velocity of 12 ms<sup>&minus;1</sup>. If the refractive index of water is \(\frac{4}{3}\), then the actual velocity of the diving bird to pick the fish, will be __________ms<sup>&minus;1</sup>"),
   [],
   {"value": 3, "tolerance": 0},
   p(r"\(v = v_{Fish} + \frac{(v_{Bird})\mu_{water}}{\mu_{air}}\)",
     r"\(12 = 8 + (v_{Bird})\frac{4}{3}\)",
     r"\(4 = (v_{Bird})\frac{4}{3}\)",
     r"\(v_{Bird} = 3\) m/s"),
-  status="NEEDS_REVIEW",
-  note="The refractive index of water is missing from the printed question (it reads \"refractive index of water is, then\"). The working uses 4/3, which gives the printed answer 3.")
+  key='Verified on review (NTA key: 3, Resonance: 3)',
+  note='The source drops the refractive index of water from the question (it reads "refractive index of water is, then"); it has been restored as 4/3, the value the printed working uses. With it, 8 + (4/3)v = 12 gives v = 3 m/s.')
 
 q(58, "System of Particles and Rotational Motion",
   p(r"A solid sphere is rolling on a horizontal plane without slipping. If the ratio of angular momentum about axis of rotation of the sphere to the total energy of moving sphere is \(\pi : 22\), then, the value of its angular speed will be _______rad/s."),

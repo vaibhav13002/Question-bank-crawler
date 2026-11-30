@@ -1,9 +1,9 @@
 {
  "notes": {
-  "jeemain-2023-04-15-s1-phy-q32": "NTA's answer is (1), but Resonance's own answer is Bonus: the question does not say whether the average kinetic energy is the total or only the translational part, and the working gives 5/3 for the total and 1 for the translational part.",
+  "jeemain-2023-04-15-s1-phy-q32": "Resonance marks it Bonus because the question does not say whether translational or total kinetic energy is meant. The total-energy ratio, (3/2)kT/(5/2)kT = 3/5, is not an option, while the average translational kinetic energy per molecule, (3/2)kT, is the same for both gases, so the ratio is 1 (option 1).",
   "jeemain-2023-04-15-s1-phy-q45": "The printed working takes b = +1/2 from 'b = ±1/2'; only b = 1/2 satisfies T^-1 = T^-2b.",
   "jeemain-2023-04-15-s1-phy-q51": "The expected answer is in degrees (30).",
-  "jeemain-2023-04-15-s1-phy-q60": "The question prints the surface tension as 0.0075 N/m, but the working (and the answer 1150 Pa) use 0.075 N/m. With 0.0075 the answer would be 1015 Pa."
+  "jeemain-2023-04-15-s1-phy-q60": "The source prints the surface tension as 0.0075 N/m, but both keys and the working use 0.075 N/m (2T/r = 150 Pa, rho g h = 1000 Pa, total 1150 Pa); the question text has been corrected to 0.075 N/m."
  },
  "pages": {
   "jeemain-2023-04-15-s1-phy-q31": 2,

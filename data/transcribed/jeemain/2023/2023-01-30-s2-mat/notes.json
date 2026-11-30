@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeemain-2023-01-30-s2-mat-q62": "Options (2) and (4) are printed as \"a + √2a + c = 1\" and \"a + b + √2a = 1\"; the working gives a + √2b + c = 1, which is what option (2) is meant to be (option (4) is probably a + b + √2c = 1).",
-  "jeemain-2023-01-30-s2-mat-q66": "Options (2) and (3) are equal (both give tan^-1(2022) - pi/4, as the solution shows). NTA's key is option 2; Resonance gives (2, 3)."
+  "jeemain-2023-01-30-s2-mat-q62": "The source prints options 2 and 4 as a + sqrt2 a + c = 1 and a + b + sqrt2 a = 1; restored to a + sqrt2 b + c = 1 and a + b + sqrt2 c = 1. The normal has direction ratios 1, sqrt2, 1, so the plane is a + sqrt2 b + c = 1, option 2.",
+  "jeemain-2023-01-30-s2-mat-q66": "The sum telescopes to tan^-1(2022) - pi/4 (option 3), which equals pi/4 - cot^-1(2022) (option 2), so both are accepted."
  },
  "pages": {
   "jeemain-2023-01-30-s2-mat-q61": 2,

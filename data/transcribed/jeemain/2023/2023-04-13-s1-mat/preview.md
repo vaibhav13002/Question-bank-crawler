@@ -369,18 +369,18 @@ $\Rightarrow I = 0 - \ell n\frac{3^3}{2^3 \cdot 4} = \ell n\frac{32}{27}$
 
 ---
 
-## Q11 · Relations and Functions · NEEDS_REVIEW · PDF page 8
+## Q11 · Relations and Functions · BONUS · PDF page 8
 
 For $x \in R$, two real valued functions $f(x)$ and $g(x)$ are such that, $g(x) = \sqrt{x} + 1$ and $fog(x) = x + 3 - \sqrt{x}$. Then $f(0)$ is equal to
 
-- **(A)** 1
-- **(B)** 0
+- **(A)** 1 ✅
+- **(B)** 0 ✅
 - **(C)** 5 ✅
-- **(D)** -3
+- **(D)** -3 ✅
 
-**Answer:** C
+**Answer:** A, B, C, D
 
-> ⚠️ NTA's answer is option 3 (value 5), but Resonance marks the question Bonus: the working shows f is defined only for t >= 1, so f(0) is not defined. The NTA answer is kept here.
+> ⚠️ g(x) = sqrt(x) + 1 only takes values >= 1, so fog fixes f only on [1, infinity) and f(0) is not determined: writing f(t) = (t - 1)^2 - |t - 1| + 3 gives f(0) = 3, writing (t - 1)^2 - (t - 1) + 3 gives 5 (NTA's key). The question is flawed, as Resonance says.
 
 **Solution:**
 

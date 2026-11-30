@@ -55,8 +55,8 @@ q(65, "Polymers",
   p("(i) Formation of high density polythene uses Ziegler-Natta catalyst.",
     "(ii) Phenol formaldehyde resin is highly branched.",
     "(iii) Nylon-6,6 is formed by Hexamethylenediamine and adipic acid and it has inter molecular H-bonding due to amide group."),
-  status="NEEDS_REVIEW",
-  note="The options refer to items C-IV and D-I/II/III, but the printed lists have only A-C and I-III (a row D and an item IV are missing from the source). The printed working does not map to the options. NTA's answer (1) is used.")
+  status='NEEDS_REVIEW',
+  note="The source's lists are incomplete: List I has only A-C and List II only I-III, while the options use a fourth pair (D and IV); the printed working mentions high density polythene (Ziegler-Natta) and phenol-formaldehyde resin, probably the missing items. Copy the full lists from the NTA paper and check the answer. From the printed items, A (weak forces) - III (neoprene) and B (H-bonding) - I (nylon-6,6) fit only option 1, NTA's key.")
 
 at(3)
 
@@ -180,9 +180,9 @@ q(77, "Electrochemistry",
     r"R.P. is in order \(\mathrm{Cl_2 \gt Br_2 \gt I_2}\)",
     "O.P. is reverse in order",
     r"So, \(\mathrm{I^-}\) and \(\mathrm{Br^-}\) ion will get oxidised."),
-  status="NEEDS_REVIEW",
+  status='NEEDS_REVIEW',
   key="NTA answer as quoted by Resonance (Resonance's working indicates option 2)",
-  note="NTA's answer is option (1) (I- only), but the printed working concludes that I- and Br- ions will get oxidised, which is option (2). NTA's answer is used.")
+  note="On standard potentials, O2/H2O in acid (1.23 V) lies above Br2/Br- (1.09 V) and I2/I- (0.54 V), so both Br- and I- can be oxidised (option 2, as the printed working concludes); NTA's key, option 1 (I- only), follows NCERT, which cites only the oxidation of I- by O2. Check NTA's final answer key; best answer on the potentials: option 2.")
 
 q(78, "Thermodynamics",
   p("What happens when methane undergoes combustion in system A and B respectively?",

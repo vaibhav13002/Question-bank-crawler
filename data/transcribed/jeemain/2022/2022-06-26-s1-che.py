@@ -128,10 +128,10 @@ q(12, "Environmental Chemistry",
   p("Polar stratospheric clouds facilitate the formation of :"),
   opts(r"\(\mathrm{ClONO_2}\)", "HOCl", "ClO", r"\(\mathrm{CH_4}\)"),
   ["B"],
-  p("Polar stratospheric clouds (PSCs) surfaces act as catalysts that convert more benign forms of human-made chlorine into active free radicals (for example ClO, chlorine monoxide). During the return of spring sunlight these radicals destroy many ozone molecules in a series of chain reactions."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option C)",
-  note="The source prints \"NTA answer is (B), Reso answer is (C)\". NTA's answer (B) is used. The printed solution (PSCs convert chlorine reservoirs into ClO radicals) supports Resonance's option C.")
+  p(r"On the surface of polar stratospheric clouds, chlorine nitrate is hydrolysed to hypochlorous acid: \(\mathrm{ClONO_2 + H_2O \to HOCl + HNO_3}\) (and \(\mathrm{ClONO_2 + HCl \to Cl_2 + HNO_3}\)).",
+    "Polar stratospheric clouds (PSCs) surfaces act as catalysts that convert more benign forms of human-made chlorine into active free radicals (for example ClO, chlorine monoxide). During the return of spring sunlight these radicals destroy many ozone molecules in a series of chain reactions."),
+  key="Verified on review (NTA key as quoted by Resonance: option 2; Resonance: option 3)",
+  note="Resonance's own answer was C (ClO). What the cloud surfaces help form is HOCl: chlorine nitrate is hydrolysed on them to hypochlorous acid (NCERT), and ClO forms only later when sunlight splits HOCl and Cl2. So B, NTA's answer, is right; a line on this has been added before the printed working.")
 
 at(7)
 
@@ -197,7 +197,7 @@ q(17, "Amines",
   p("Enamine form is more stable due to intramolecular hydrogen bonding."),
   status="NEEDS_REVIEW",
   key="NTA answer as quoted by Resonance (Resonance's own answer: option B)",
-  note="The source prints \"NTA answer is (C), Reso answer is (B)\". NTA's answer (C) is used.")
+  note="Still open: NTA's key is C and Resonance's own answer is B, and the only printed reasoning ('enamine form is more stable due to intramolecular hydrogen bonding') does not say which drawing allows it; the four stereo drawings (pages 9-10) are too ambiguous to settle it with confidence. Check the NTA final key for 26 Jun 2022 Shift 1 Chemistry Q17 and set the answer to it (C is kept for now).")
 
 at(10)
 

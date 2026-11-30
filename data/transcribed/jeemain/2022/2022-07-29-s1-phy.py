@@ -255,7 +255,7 @@ q(21, "Motion in a Plane",
     r"\(\theta = 15^\circ\) and \(\theta = 75^\circ\) is also possible, so both \(15^\circ\) and \(75^\circ\) are the correct answer"),
   status="NEEDS_REVIEW",
   key="NTA answer as quoted by Resonance (Resonance's own answer: 15 and 75 degrees both correct)",
-  note="NTA's answer is 15, but Resonance says 15 degrees and 75 degrees are both correct (the same range is obtained at both angles), so a numeric answer of 15 alone may mark 75 wrong.")
+  note="Verified: sin 2θ = 1/2 gives both 15° and 75°, and the question does not pick one, so both are correct; NTA's key is 15. A numeric answer can hold only one value, so a human must decide: keep 15 (NTA) and accept that 75 will be marked wrong, or reword the question to ask for the smaller angle (answer 15), or mark it BONUS.")
 
 q(22, "Gravitation",
   p(r"If the acceleration due to gravity experienced by a point mass at a height h above the surface of earth is same as that of the acceleration due to gravity at a depth \(\alpha h\) (\(h \ll R_e\)) from earth surface. The value of \(\alpha\) will be __________.",

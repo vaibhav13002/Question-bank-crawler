@@ -165,9 +165,10 @@ q(49, "Environmental Chemistry",
 q(50, "The Solid State",
   p(r"A cubic solid is made up of two elements X and Y. Atoms of X are present on every alternate corner and one at the center of cube. Y is at \(\frac{1}{3}\)rd of the total faces. The empirical formula of the compound is"),
   opts(r"\(\mathrm{X_2Y_{1.5}}\)", r"\(\mathrm{X_{2.5}Y}\)", r"\(\mathrm{XY_{2.5}}\)", r"\(\mathrm{X_{1.5}Y_2}\)"),
-  ["B"], p(r"X = \(4 \times \frac{1}{8}\) [corner] + 1 [body centre] = \(\frac{1}{2} + 1 = \frac{3}{2}\)", r"Y = \(\frac{1}{3} \times 6\) [face centre] \(\times \frac{1}{2} = 1\)", r"Formula \(\Rightarrow \mathrm{X_{3/2}Y_1 = X_{1.5}Y_1}\)"), status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note=r"NTA's key is option 2; Resonance marks it Bonus. The working gives \(\mathrm{X_{1.5}Y_1}\), which matches none of the options. NTA's answer kept.")
+  ["A", "B", "C", "D"], p(r"X = \(4 \times \frac{1}{8}\) [corner] + 1 [body centre] = \(\frac{1}{2} + 1 = \frac{3}{2}\)", r"Y = \(\frac{1}{3} \times 6\) [face centre] \(\times \frac{1}{2} = 1\)", r"Formula \(\Rightarrow \mathrm{X_{3/2}Y_1 = X_{1.5}Y_1}\)"),
+  status="BONUS",
+  key="Bonus on review (NTA's answer as quoted by Resonance: option 2; Resonance: Bonus)",
+  note="No option is correct: X = 4 × 1/8 + 1 = 3/2 and Y = 2 faces × 1/2 = 1, so the formula is X1.5Y (X3Y2), which none of the options gives; NTA's option 2 (X2.5Y) does not follow.")
 
 q(51, "Equilibrium",
   p(r"A litre of buffer solution contains 0.1 mole of each of \(\mathrm{NH_3}\) and \(\mathrm{NH_4Cl}\). On the addition of 0.02 mole of HCl by dissolving. gaseous HCl, the pH of the solution is found to be _______ \(\times 10^{-3}\) (Nearest integer)",

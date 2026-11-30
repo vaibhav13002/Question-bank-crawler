@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeemain-2023-02-01-s2-phy-q6": "The printed solution uses time values (0.1, 0.2) that do not match the figure (1.0 s and 2.0 s) and does not match the printed answer. From the figure the areas are (a) 0.25, (b) 1.0, (c) 0.375, (d) 0.5 N s, so figure (b) = option (1), which is the printed answer.",
-  "jeemain-2023-02-01-s2-phy-q21": "The source gives 'NTA Ans is 50 & Reso Ans. is 67 or 200'. NTA's answer 50 is used; Resonance's two solutions give 67 (K = 200/3) and 200.",
+  "jeemain-2023-02-01-s2-phy-q6": "The printed working used time values (0.1, 0.2) that do not match the figure; it was redone with the figure's values: areas (a) 0.25, (b) 1.0, (c) 0.375, (d) 0.5 N s, so figure (b), option 1.",
+  "jeemain-2023-02-01-s2-phy-q21": "Still open: 'energy of the block at x = 5 cm' is ambiguous. Read as the total energy of the oscillation (amplitude 10 cm), 1/2 k (0.1)^2 = 0.25 gives k = 50 (NTA's key, and the only exact integer); read as the kinetic energy at x = 5 cm, k = 200/3 = 67. Recommend accepting NTA's 50 unless NTA's final key says otherwise.",
   "jeemain-2023-02-01-s2-phy-q28": "The printed working leaves out the 600 turns in the last line, but its result 44 V is correct with N = 600."
  },
  "pages": {

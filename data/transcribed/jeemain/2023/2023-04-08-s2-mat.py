@@ -141,11 +141,12 @@ q(9, "Integrals",
        r"\(\left(\frac{x}{2}\right)^x \log_2\left(\frac{2}{x}\right)^x + C\)",
        r"\(\left(\frac{x}{2}\right)^x + \left(\frac{2}{x}\right)^x\)",
        r"\(\left(\frac{x}{2}\right)^x \log_2\left(\frac{x}{2}\right)^x\)"),
-  ["A"],
-  None,
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="Resonance prints NTA Ans. (1) but its own answer is 'Bonus', and gives no solution. Answer entered is NTA's (option 1).")
+  ["A", "B", "C", "D"],
+  p(r"\(\frac{d}{dx}\left[\left(\frac{x}{2}\right)^x - \left(\frac{2}{x}\right)^x\right] = \left(\frac{x}{2}\right)^x\left(\ln\frac{x}{2} + 1\right) - \left(\frac{2}{x}\right)^x\left(\ln\frac{2}{x} - 1\right) = \left[\left(\frac{x}{2}\right)^x + \left(\frac{2}{x}\right)^x\right]\ln\frac{ex}{2}\)",
+    r"This is not \(\left[\left(\frac{x}{2}\right)^x + \left(\frac{2}{x}\right)^x\right]\log_2 x\), and options (2), (3), (4) do not differentiate to it either, so no option is correct."),
+  status="BONUS",
+  key="Bonus on review (NTA key: option 1, Resonance: Bonus)",
+  note="Option 1 differentiates to ((x/2)^x + (2/x)^x) ln(ex/2), not ((x/2)^x + (2/x)^x) log2 x, and no other option works (checked numerically), so no option is correct as printed. A short working showing this has been added.")
 
 q(10, "Matrices",
   p(r"If \(A = \begin{bmatrix} 1 & 5 \\ \lambda & 10 \end{bmatrix}\), \(A^{-1} = \alpha A + \beta I\) and \(\alpha + \beta = -2\), then \(4\alpha^2 + \beta^2 + \lambda^2\) is equal to :"),
@@ -451,14 +452,13 @@ at(17)
 q(29, "Relations and Functions",
   p(r"Let \(R = \{a, b, c, d, e\}\) and \(S = \{1, 2, 3, 4\}\). Total number of onto functions \(f : R \to S\) such that \(f(a) \ne 1\), is equal to ______."),
   [],
-  {"value": 384, "tolerance": 0},
+  {"value": 180, "tolerance": 0},
   p(r"If \(f(a) \ne 1\)",
     r"For \(a\) [remaining 4 to all 4 + remaining 4 to remaining 3]",
     r"\({}^3C_1\left[4! + \frac{4!}{2!\,2!} \times 3!\right]\)",
     r"\(3 \times (24 + 36) = 180\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 180)",
-  note="NTA's answer is 384 but Resonance's own answer is 180, and its working gives 180. Answer entered is NTA's (384); the printed solution contradicts it.")
+  key="Verified on review (NTA key: 384, Resonance: 180)",
+  note="There are 240 onto maps from 5 elements to 4, and by symmetry a quarter of them (60) have f(a) = 1, leaving 180, which matches Resonance's working (checked by full enumeration). NTA's 384 is wrong.")
 
 q(30, "Application of Integrals",
   p(r"Let the area enclosed by the lines \(x + y = 2\), \(y = 0\), \(x = 0\) and the curve \(f(x) = \min\left\lbrace x^2 + \frac{3}{4}, 1 + [x]\right\rbrace\) where \([\ ]\) denotes the greatest integer \(\le x\), be \(A\). Then the value of \(12A\) is ______."),

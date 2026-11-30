@@ -1,6 +1,6 @@
 # 8 Apr 2023 Shift 1 · Physics
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-08-s1/resonance_physics-v1.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-08-s1/resonance_physics-v1.pdf`
 
 
 ---
@@ -31,7 +31,7 @@ $= 39424 \times 10^5 = 3942.4 \times 10^6\ \mathrm{m^2} = 3942\ \mathrm{km^2}$
 
 ---
 
-## Q32 · Waves · NEEDS_REVIEW · PDF page 2
+## Q32 · Waves · OK · PDF page 2
 
 The engine of a train moving with speed 10 ms<sup>&minus;1</sup> towards a platform sounds a whistle at frequency 400 Hz. The frequency heard by a passenger inside the train is: (neglect air speed. Speed of sound in air = 330 ms<sup>&minus;1</sup>)
 
@@ -42,13 +42,13 @@ The engine of a train moving with speed 10 ms<sup>&minus;1</sup> towards a platf
 
 **Answer:** C
 
-> ⚠️ The printed working uses a source speed of 120 and a frequency of 300 Hz, which are not in the question, and ends at 464 Hz, which is not the keyed answer. The passenger is moving with the source, so the heard frequency is 400 Hz (option 3), as keyed by NTA and Resonance. Answer kept as printed; the solution does not match the question.
+> ⚠️ The printed working belonged to a different question (source speed 120, frequency 300 Hz, result 464 Hz) and has been replaced. The passenger moves with the source, so there is no relative motion and the frequency heard is 400 Hz (option 3).
 
 **Solution:**
 
-$f' = \frac{(V + V_W)}{(V + V_W) - V_S} \cdot f$
+$f' = \frac{V - V_O}{V - V_S} \cdot f$, with the observer (passenger) and the source (engine) both moving at 10 m/s in the same direction
 
-$= \frac{330 + 10}{330 + 10 - 120} \times 300 = \frac{340}{220} \times 300 = \frac{17}{11} \times 300 = \frac{5100}{11} = 464$ Hz
+$= \frac{330 - 10}{330 - 10} \times 400 = 400$ Hz
 
 
 ---
@@ -389,7 +389,7 @@ $\Rightarrow mg^1 = \frac{mg}{2} = \frac{400}{2} = 200$ N
 
 ---
 
-## Q47 · Mechanical Properties of Solids · NEEDS_REVIEW · PDF page 8
+## Q47 · Mechanical Properties of Solids · OK · PDF page 8
 
 An aluminium rod with Young's modulus $Y = 7.0 \times 10^{10}\ \mathrm{N/m^2}$ undergoes elastic strain of 0.04%. The energy per unit volume stored in the rod in SI unit is:
 
@@ -400,7 +400,7 @@ An aluminium rod with Young's modulus $Y = 7.0 \times 10^{10}\ \mathrm{N/m^2}$ u
 
 **Answer:** A
 
-> ⚠️ The printed working uses Y = 1.6 x 10^7 instead of the 7.0 x 10^10 given in the question and ends at 1.28 J/m^3, which is not any option. With Y = 7.0 x 10^10 the energy density is 5600 J/m^3 (option 1), as keyed by NTA and Resonance. Answer kept as printed; the solution does not match the question.
+> ⚠️ The printed working used Y = 1.6 x 10^7 instead of the given 7.0 x 10^10 and ended at 1.28 J/m^3; its last line has been corrected. With the given Y the energy density is 5600 J/m^3 (option 1).
 
 **Solution:**
 
@@ -408,7 +408,7 @@ PE per unit volume $= \frac{1}{2}$ stress $\times$ strain
 
 $= \frac{1}{2}\,y\,(\text{strain})^2$
 
-$= \frac{1}{2} \times 1.6 \times 10^7 \times (.0004)^2 = \frac{1}{2} \times 1.6 \times 10^7 \times 4 \times 4 \times 10^{-8} = 1.6 \times 8 \times 10^{-1} = 1.28\ \mathrm{J/m^3}$
+$= \frac{1}{2} \times 7.0 \times 10^{10} \times (0.0004)^2 = \frac{1}{2} \times 7.0 \times 10^{10} \times 16 \times 10^{-8} = 5600\ \mathrm{J/m^3}$
 
 
 ---
@@ -519,14 +519,14 @@ Two vertical parallel mirrors A and B are separated by 10 cm. A point object O i
 
 ---
 
-## Q53 · Magnetism and Matter · NEEDS_REVIEW · PDF page 10
+## Q53 · Magnetism and Matter · OK · PDF page 10
 
 The magnetic intensity at the center of a long current carrying solenoid is found to be $1.6 \times 10^3\ \mathrm{Am^{-1}}$. If the number of turns is 8 per cm, then the current flowing through the solenoid is \_\_\_\_\_\_ A.
 
 
-**Answer:** 5 (± 0)
+**Answer:** 2 (± 0)
 
-> ⚠️ The question data (H = 1.6 x 10^3 A/m, n = 8 per cm = 800 per m) give I = 2 A, not 5. The printed working substitutes H = 4 and gets 5.0 mA. Answer kept as printed (NTA and Resonance both 5); the question, working and key do not agree.
+> ⚠️ The source prints 5 as the answer, but its working substitutes H = 4 (not in the question) and gets 5.0 mA. With the given H = 1.6 x 10^3 A/m and n = 8 per cm = 800 per m, I = H/n = 2 A; the working has been corrected to this.
 
 **Solution:**
 
@@ -534,7 +534,7 @@ $B = \mu_0 nI$
 
 $nI = B/\mu_0 = H$
 
-$I = H/n = \frac{4}{8 \times 10^2} = 5.0$ mA
+$I = H/n = \frac{1.6 \times 10^3}{8 \times 10^2} = 2$ A
 
 
 ---

@@ -1,8 +1,8 @@
 {
  "notes": {
-  "jeemain-2023-02-01-s1-phy-q5": "The source keys option (4) (A-IV, B-II), but an AC generator works on electromagnetic induction (II) and a transformer on mutual induction (IV), which is option (2). The key is kept as printed; the answer is in doubt.",
+  "jeemain-2023-02-01-s1-phy-q5": "The printed key (4) pairs the AC generator with mutual induction, which is wrong; generator - electromagnetic induction, transformer - mutual induction, so the match is option 2. No solution is printed; a short one was added.",
   "jeemain-2023-02-01-s1-phy-q8": "The printed option (3) has v1v2v3 in both numerator and denominator, a source typo; it is not the keyed option, which is option (2).",
-  "jeemain-2023-02-01-s1-phy-q9": "The source keys option (2) (A-I, B-III, C-IV, D-II). By the standard facts (microwaves: klystron; gamma rays: radioactive decay; radio waves: acceleration of electrons in aerials; X-rays: inner shell electrons) the match is A-IV, B-I, C-II, D-III, which is option (3). The printed working '(A)→(P), (B)→(S), (C)→(R), (D)→Q' does not use these lists. The key is kept as printed; the answer is in doubt.",
+  "jeemain-2023-02-01-s1-phy-q9": "The printed key (2) is wrong: microwaves - klystron, gamma rays - radioactive decay, radio waves - electrons in aerials, X-rays - inner shell electrons, which is option 3. The printed working '(A)->(P), (B)->(S), ...' does not use these lists and was replaced.",
   "jeemain-2023-02-01-s1-phy-q23": "The printed working stops after E2/E1 = l2/l1; with l1 = 60 cm, l2 = 100 cm, E = 1.5 × 100/60 = 2.5 V, so x = 25 as keyed.",
   "jeemain-2023-02-01-s1-phy-q28": "The printed working has slips in the intermediate image distances (it writes the reciprocals as v), but the final length 32/3 cm and x = 32 agree with the key."
  },

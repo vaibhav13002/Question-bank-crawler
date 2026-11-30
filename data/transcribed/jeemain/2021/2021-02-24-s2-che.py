@@ -101,7 +101,7 @@ q(10, "Structure of Atom",
     r"(D) Coulombic force of attraction on the electron is \(\propto \dfrac{Z^3}{n^4}\)",
     "Choose the most appropriate answer from the options given below :"),
   opts("(A), (C) and (D) only", "(A) and (D) only", "(A) only", "(C) only"),
-  ["A"],
+  ["B"],
   p(r"(i) KE = \(-\)TE = \(13.6 \times \dfrac{Z^2}{n^2}\) eV",
     r"So, KE \(\propto \dfrac{Z^2}{n^2}\)",
     r"(ii) \(v = 2.188 \times 10^6 \times \dfrac{Z}{n}\) m/sec",
@@ -111,9 +111,8 @@ q(10, "Structure of Atom",
     r"(iv) Force (F) = \(\dfrac{kq_1 q_2}{r^2}\)",
     r"So, \(F \propto \left(\dfrac{Z^3}{n^4}\right)\)",
     "Note : Reso Ans. is (2) but NTA Ans. is (1)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 2)",
-  note="The source gives NTA's answer as option (1) and its own as option (2). Its working finds that (C) is proportional to Z^2/n^3, which does not match statement (C) as printed (Z^3/n^3), so the working supports option (2), but NTA's key (option 1) is used here.")
+  key="Verified on review (NTA answer as quoted by Resonance: option 1; Resonance: option 2)",
+  note="NTA (1) and Resonance (2) disagree. KE ∝ Z^2/n^2 (A true), vn ∝ Z (B false), frequency v/2πr ∝ Z^2/n^3, so (C) as printed with Z^3/n^3 is false, and force ∝ Z^3/n^4 (D true): (A) and (D) only, option 2.")
 
 at(6)
 

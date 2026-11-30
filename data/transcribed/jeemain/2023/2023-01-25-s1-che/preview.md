@@ -405,18 +405,18 @@ $\mathrm{O + O_2 \rightarrow O_3}$  (A = $\mathrm{O_2}$, B = $\mathrm{O_3}$)
 
 ---
 
-## Q50 · The Solid State · NEEDS_REVIEW · PDF page 9
+## Q50 · The Solid State · BONUS · PDF page 9
 
 A cubic solid is made up of two elements X and Y. Atoms of X are present on every alternate corner and one at the center of cube. Y is at $\frac{1}{3}$rd of the total faces. The empirical formula of the compound is
 
-- **(A)** $\mathrm{X_2Y_{1.5}}$
+- **(A)** $\mathrm{X_2Y_{1.5}}$ ✅
 - **(B)** $\mathrm{X_{2.5}Y}$ ✅
-- **(C)** $\mathrm{XY_{2.5}}$
-- **(D)** $\mathrm{X_{1.5}Y_2}$
+- **(C)** $\mathrm{XY_{2.5}}$ ✅
+- **(D)** $\mathrm{X_{1.5}Y_2}$ ✅
 
-**Answer:** B
+**Answer:** A, B, C, D
 
-> ⚠️ NTA's key is option 2; Resonance marks it Bonus. The working gives $\mathrm{X_{1.5}Y_1}$, which matches none of the options. NTA's answer kept.
+> ⚠️ No option is correct: X = 4 × 1/8 + 1 = 3/2 and Y = 2 faces × 1/2 = 1, so the formula is X1.5Y (X3Y2), which none of the options gives; NTA's option 2 (X2.5Y) does not follow.
 
 **Solution:**
 

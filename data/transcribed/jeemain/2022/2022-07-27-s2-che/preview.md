@@ -1,11 +1,11 @@
 # 27 Jul 2022 Shift 2 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-27-s2/resonance_Chemistry.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-27-s2/resonance_Chemistry.pdf`
 
 
 ---
 
-## Q1 · Structure of Atom · NEEDS_REVIEW · PDF page 2
+## Q1 · Structure of Atom · OK · PDF page 2
 
 The correct decreasing order of energy for the orbitals having, following set of quantum numbers :
 
@@ -19,18 +19,20 @@ The correct decreasing order of energy for the orbitals having, following set of
 
 is :
 
-- **(A)** (D) > (B) > (C) > (A)
-- **(B)** (B) > (D) > (C) > (A) ✅
+- **(A)** (D) > (B) > (C) > (A) ✅
+- **(B)** (B) > (D) > (C) > (A)
 - **(C)** (C) > (B) > (D) > (A)
 - **(D)** (B) > (C) > (D) > (A)
 
-**Answer:** B
+**Answer:** A
 
-> ⚠️ The printed answer is option B, (B) > (D) > (C) > (A), i.e. 4s > 3d > 3p > 3s. The solution's own order, 3d > 4s > 3p > 3s, is (D) > (B) > (C) > (A), which is option A. The key contradicts the solution.
+> ⚠️ The printed key (B, 4s > 3d) contradicts its own solution. By the (n + l) rule 3d (5) > 4s (4, higher n) > 3p (4) > 3s (3), which is (D) > (B) > (C) > (A), option A.
 
 **Solution:**
 
 Energy depends on $(n + l)$ so correct order $\Rightarrow$ 3d > 4s > 3p > 3s
+
+i.e. (D) > (B) > (C) > (A)
 
 
 ---
@@ -646,7 +648,7 @@ When a certain amount of solid A is dissolved in 100 g of water at $25^\circ$C t
 
 **Answer:** 3 (± 0)
 
-> ⚠️ The source prints "NTA answer (3), Resonance Answer (6)". NTA's answer, 3, is used. The printed solution gives 5.55, which rounds to 6, and so agrees with Resonance's answer, not NTA's.
+> ⚠️ Genuinely ambiguous; decide which convention to accept. Exact Raoult's law (P\_s = x\_water P0, so n\_solute = n\_water = 100/18) gives 5.56, i.e. 6 (Resonance, and the printed solution). The dilute-solution approximation that the question explicitly invokes (relative lowering = n\_solute/n\_water = 1/2) gives 2.78, i.e. 3 (NTA). 3 is kept as the intended answer; check NTA's final key for 27 Jul 2022 Shift 2 and, if it still says 3, keep 3 but replace the printed solution with the dilute-approximation working (or accept both).
 
 **Solution:**
 

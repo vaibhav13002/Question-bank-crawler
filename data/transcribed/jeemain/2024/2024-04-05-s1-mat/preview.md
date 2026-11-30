@@ -1,6 +1,6 @@
 # 5 Apr 2024 Shift 1 · Maths
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-05-s1/careerpoint_que_1733315938.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-05-s1/careerpoint_que_1733315938.pdf`
 
 
 ---
@@ -889,14 +889,14 @@ $\therefore 108 \cdot \frac{1}{2} = 54$
 
 ---
 
-## Q83 · Application of Integrals · NEEDS_REVIEW · PDF page 33
+## Q83 · Application of Integrals · OK · PDF page 33
 
 The area of one region enclosed by the parabolas $y = x^2 - 5x$ and $y = 7x - x^2$ is \_\_\_\_\_\_\_\_ .
 
 
-**Answer:** 198 (± 0)
+**Answer:** 72 (± 0)
 
-> ⚠️ The source prints its own answer 72 (which its working gives) and also 'NTA Ans. (198)'; NTA's answer 198 is used here as the key. The source does not explain 198.
+> ⚠️ The parabolas meet only at x = 0 and x = 6 and enclose one region of area ∫(12x - 2x²)dx from 0 to 6 = 72, as the printed working gives. The quoted NTA answer 198 does not fit the question as printed (it may belong to a different version), so 72 is used.
 
 **Solution:**
 

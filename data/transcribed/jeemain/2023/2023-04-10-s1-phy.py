@@ -316,12 +316,11 @@ q(59, "Work, Energy and Power",
   p(r"A closed circular tube of average radius 15 cm, whose inner walls are rough, is kept in vertical plane, A block of mass 1 kg fit inside the tube. The speed of block is 22 m/s, when it is introduced at the top of tube. After completing five oscillation, the block stops at the bottom region of tube. The work done by the tube on the block is __________J. (Given g = 10 m/s<sup>2</sup>).",
     img(59, 12, (475, 725, 730, 875), "a vertical circular tube of diameter 30 cm with a 1 kg block at the top moving with speed 22 m/s")),
   [],
-  {"value": 245, "tolerance": 0},
+  {"value": -245, "tolerance": 0},
   p(r"\(W_f + W_g = \frac{1}{2}M\left[v^2 - u^2\right]\)",
     r"\(W_f + 10 \times 0.3 = -\frac{1}{2} \times 484 \Rightarrow W_f = -245\) J"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: -245)",
-  note="NTA's key is 245 and Resonance's own answer is -245. The printed working gives W_f = -245 J, which is the work done by the tube on the block (the block loses energy), so the sign differs from NTA's. NTA's 245 is kept as the answer. The printed working reads 10 x 10.3 for the work of gravity; it should be 10 x 0.3 (g x height of 0.3 m), which has been corrected.")
+  key="Verified on review (NTA key: 245, Resonance: -245)",
+  note="The tube's normal force does no work, so the tube's work is the friction work: W = 0 - (1/2)(1)(22^2) - (1)(10)(0.3) = -245 J. It is negative because the block loses energy, so the answer is -245 (NTA's 245 drops the sign). The printed '10 x 10.3' was corrected to 10 x 0.3.")
 
 q(60, "System of Particles and Rotational Motion",
   p(r"If the earth suddenly shrinks to \(\frac{1}{64}\)th of its original volume with its mass remaining the same, the period of rotation of earth becomes \(\frac{24}{x}\) h. The value of x is __________."),

@@ -206,8 +206,8 @@ q(17, "Thermodynamics",
     r"\(\therefore W_{cycle} = 205\) J",
     "Note : Data is inconsistent in process AB.",
     "So needs to be challenged."),
-  status="NEEDS_REVIEW",
-  note="The source itself says the data is inconsistent in process AB (PV^3 = RT at 300 K does not give P = 20 at V = 2 and P = 10 at V = 4) and that the question needs to be challenged; its answer is option (2) 205 J.")
+  key="Verified on review (printed key: option 2)",
+  note="The data on AB are inconsistent (PV³ = RT at 300 K does not give the marked points), but the intended working, taking T = 300 K on AB for one mole, gives W_AB = 225 J, W_BC = -20 J, W_CA = 0, net 205 J, and only option (2) fits; the options are built from these numbers.")
 
 at(8)
 

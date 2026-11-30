@@ -1,6 +1,6 @@
 # 24 Feb 2021 Shift 2 · Maths
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-24-s2/resonance_Mathematics.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-24-s2/resonance_Mathematics.pdf`
 
 
 ---
@@ -631,14 +631,14 @@ $= \sum_{j=0}^{5} j^2 + 9j + 20 = 55 + 135 + 120 = 310$
 
 ---
 
-## Q23 · Conic Sections · NEEDS_REVIEW · PDF page 12
+## Q23 · Conic Sections · OK · PDF page 12
 
 Let a point P be such that its distance from the point $(5, 0)$ is thrice the distance of P from the point $(-5, 0)$. If the locus of the point P is a circle of radius r, then $4r^2$ is equal to \_\_\_\_\_\_.
 
 
 **Answer:** 56.25 (± 0)
 
-> ⚠️ The printed answer is (56), but the printed working gives 4r^2 = 225/4 = 56.25, so 56.25 is entered here. Check against the NTA key.
+> ⚠️ The printed answer (56) conflicts with its own working. The locus is x^2 + y^2 + (25/2)x + 25 = 0 with centre (-25/4, 0), so r^2 = 625/16 - 25 = 225/16 and 4r^2 = 56.25 exactly.
 
 **Solution:**
 
@@ -677,14 +677,14 @@ $k_{max} = 11$
 
 ---
 
-## Q25 · Conic Sections · NEEDS_REVIEW · PDF page 13
+## Q25 · Conic Sections · OK · PDF page 13
 
-If the area of the triangle formed by the positive x-axis, the normal and the tangent to the circle $(x - 2)^2 + (y - 3)^2 = 25$ at the point $(5, 7)$ is A, then 24A equal to \_\_\_\_\_\_.
+If the area of the triangle formed by the x-axis, the normal and the tangent to the circle $(x - 2)^2 + (y - 3)^2 = 25$ at the point $(5, 7)$ is A, then 24A equal to \_\_\_\_\_\_.
 
 
 **Answer:** 1225 (± 0)
 
-> ⚠️ The source prints the answer as '(1225) or BONUS'. The normal meets the x-axis at M(-1/4, 0), on the negative side, so 'positive x-axis' in the question is doubtful. 1225 is entered; decide whether this should be a bonus.
+> ⚠️ The question printed 'positive x-axis', but the normal meets the x-axis at M(-1/4, 0), on the negative side; the word 'positive' is removed. The triangle with vertices M(-1/4, 0), N(43/3, 0) and P(5, 7) has area (1/2)(175/12)(7) = 1225/24, so 24A = 1225.
 
 **Solution:**
 
@@ -717,7 +717,7 @@ $\Rightarrow 24A = 1225$
 
 ---
 
-## Q26 · Permutations and Combinations · NEEDS_REVIEW · PDF page 14
+## Q26 · Permutations and Combinations · BONUS · PDF page 14
 
 For integers n and r, let $\binom{n}{r} = \begin{cases} {}^nC_r, & \text{if } n \ge r \ge 0 \\ 0, & \text{otherwise} \end{cases}$
 
@@ -726,7 +726,7 @@ The maximum value of k for which the sum $\sum_{i=0}^{k}\binom{10}{i}\binom{15}{
 
 **Answer:** 12 (± 0)
 
-> ⚠️ The source prints the answer as '(12) or BONUS', but its own working ends with k\_max = 10. 12 is entered as printed; decide the answer or whether this should be a bonus.
+> ⚠️ Ill-posed: with the stated convention every term is defined, so the sum (= 25Ck + 25C(k+1) = 26C(k+1)) exists for every k and there is no maximum k; the source's working even stops at k = 10. 12 (the k at which the sum 26C(k+1) is greatest) is kept as the printed answer and every answer is to be accepted.
 
 **Solution:**
 

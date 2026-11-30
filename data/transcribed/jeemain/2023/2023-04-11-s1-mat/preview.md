@@ -1,6 +1,6 @@
 # 11 Apr 2023 Shift 1 · Maths
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-11-s1/resonance_mathematics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-11-s1/resonance_mathematics.pdf`
 
 
 ---
@@ -515,7 +515,7 @@ $= 2\left(\pi - \frac{8}{3}\right)$
 
 ---
 
-## Q15 · Complex Numbers and Quadratic Equations · NEEDS_REVIEW · PDF page 9
+## Q15 · Complex Numbers and Quadratic Equations · OK · PDF page 9
 
 Let $w_1$ be the point obtained by the rotation of $z_1 = 5 + 4i$ about the origin through a right angle in the anticlockwise direction, and $w_2$ be the point obtained by the rotation of $z_2 = 3 + 5i$ about the origin through a right angle in the clockwise direction. Then the principal argument of $w_1 - w_2$ is equal to
 
@@ -526,7 +526,7 @@ Let $w_1$ be the point obtained by the rotation of $z_1 = 5 + 4i$ about the orig
 
 **Answer:** C
 
-> ⚠️ The answer key is blank in the source (NTA and RESO both print an empty bracket). The answer is taken from the printed working, which gives pi - tan^{-1}(8/9), option (3); checked: w1 - w2 = -9 + 8i.
+> ⚠️ The source leaves both keys blank. w1 = i(5 + 4i) = -4 + 5i and w2 = -i(3 + 5i) = 5 - 3i, so w1 - w2 = -9 + 8i, which lies in the second quadrant; its principal argument is pi - tan^-1(8/9), option 3.
 
 **Solution:**
 

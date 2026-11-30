@@ -3,7 +3,7 @@
   "jeemain-2023-04-08-s2-phy-q47": "'Increased by eight times' is read as the new distance being 9 times the initial value, as the printed working does (new distance = 8 times the initial value would give a different answer).",
   "jeemain-2023-04-08-s2-phy-q48": "The printed working has slips ('a = 100/40 = 100/400 = 2.5') but the answer 0.25 is unaffected.",
   "jeemain-2023-04-08-s2-phy-q55": "The printed question asks for the ratio of the wavelengths of H_alpha and H_beta, but the printed working and answer (27) give lambda_beta/lambda_alpha = 27/20.",
-  "jeemain-2023-04-08-s2-phy-q56": "The printed answer is 25 (both NTA and Resonance), but the printed working gives 125 × 10⁻⁶ m/s, i.e. 125 in the units asked. The answer 25 is kept as printed."
+  "jeemain-2023-04-08-s2-phy-q56": "The source prints 25, but v_d = I/(neA) = 3.2/(8 x 10^28 x 1.6 x 10^-19 x 2 x 10^-6) = 1.25 x 10^-4 m/s = 125 x 10^-6 m/s, as its own working shows. The answer is 125."
  },
  "pages": {
   "jeemain-2023-04-08-s2-phy-q31": 2,

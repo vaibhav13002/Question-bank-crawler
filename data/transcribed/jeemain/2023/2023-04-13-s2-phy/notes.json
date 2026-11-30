@@ -1,11 +1,11 @@
 {
  "notes": {
-  "jeemain-2023-04-13-s2-phy-q32": "NTA and Resonance both print option (1), positive z-axis, as the answer. But the printed working says the wave travels along E x B, and with E along -z and B along +x, E x B = (-k) x i = -j, the negative y-axis (option 3). The printed answer (A) is kept.",
-  "jeemain-2023-04-13-s2-phy-q37": "The PDF prints no question statement for Q37, only the two input waveforms and four output waveforms. The working uses the NAND truth table, so the question is presumably 'the output of a NAND gate for the given inputs is'. The printed answer (1) is kept.",
-  "jeemain-2023-04-13-s2-phy-q40": "NTA and Resonance both print option (3), 2 : 3, as the answer. But the printed working gives g_B/g_A = 3/4, which is option (4) 3 : 4. The printed answer (C) is kept.",
-  "jeemain-2023-04-13-s2-phy-q44": "The question lists only statements (A) to (D), but options (2) and (4) refer to a statement (E) that is not printed. NTA and Resonance both print option (2), B and E only. The printed working (force along negative y, circular path) matches statements B and D, which is option (3). The printed answer (B) is kept.",
+  "jeemain-2023-04-13-s2-phy-q32": "Both keys give option (1), positive z-axis, but a wave cannot travel along its own electric field. The direction of propagation is along E x B = (-k) x i = -j, the negative y-axis (option 3); this final step has been added to the working.",
+  "jeemain-2023-04-13-s2-phy-q37": "The source prints no question statement for Q37, only the input waveforms A and B and four output waveforms, so the gate (or circuit) is unknown and the answer cannot be checked. Copy the full question from the NTA paper (Resonance's working assumes a NAND gate) and check that output (1), the key in both sources, is right for it.",
+  "jeemain-2023-04-13-s2-phy-q40": "Both keys give option (3), 2 : 3, but g = (4/3)(pi)G(rho)R gives g_B/g_A = (1/2)(1.5) = 3/4, so the ratio is 3 : 4 (option 4), as the printed working itself shows.",
+  "jeemain-2023-04-13-s2-phy-q44": "The keys give option (2), B and E only, but the question as printed has no statement E. With the printed statements, the force -e(v x B) on the electron is along -y (B true) and it moves on a circle (D true), so the answer is option (3), B and D only, which the printed working supports.",
   "jeemain-2023-04-13-s2-phy-q45": "In the PDF, option (1) is printed with a stray extra 'P0 (4)' before the expression; it is read as P0(4)^(1/gamma).",
-  "jeemain-2023-04-13-s2-phy-q51": "The question asks for the charge in microcoulombs and the key is 60, but the printed working ends with 60 mC (and 2NBA/R = 2 x 100 x 1.5 x 24e-4 / 12 = 0.06 C = 60 mC = 60000 microcoulomb). The printed answer 60 is kept.",
+  "jeemain-2023-04-13-s2-phy-q51": "The source asks for the charge in microcoulombs, but q = 2NBA/R = 2 x 100 x 1.5 x 24 x 10^-4 / 12 = 0.06 C = 60 mC, so the key 60 is in millicoulombs; the unit in the question has been corrected to mC and the arithmetic added to the working.",
   "jeemain-2023-04-13-s2-phy-q52": "The printed working gives the unit of the answer as rad/m^2; it should be rad/s^2. The value 15 is unaffected."
  },
  "pages": {

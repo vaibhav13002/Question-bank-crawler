@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2024-01-29-s1-phy-q14": "Career Point gives no answer (None). Area of triangle ABC = ½ × 4 m³ × 4000 dyne/cm² = 8000 × 0.1 = 800 J, not among the options; NTA's final key status for this question not confirmed (likely bonus).",
+  "jeemain-2024-01-29-s1-phy-q14": "No option is correct: W(A to B) = 6000 × 4 × 0.1 = 2400 J and W(B to C) = -4000 × 4 × 0.1 = -1600 J (1 dyne/cm² = 0.1 Pa), so the total is 800 J, which is not among the options.",
   "jeemain-2024-01-29-s1-phy-q17": "Solution corrected: source writes C/L as 10^-2/(64 × 10^-4); C/L = 10^-4/(6.4 × 10^-3) = 1/64."
  },
  "pages": {

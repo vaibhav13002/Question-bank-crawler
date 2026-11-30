@@ -419,14 +419,11 @@ q(29, "Conic Sections",
 q(30, "Permutations and Combinations",
   p(r"The number of ways of giving 20 distinct oranges to 3 children such that each child gets at least one orange is _________"),
   [],
-  {"value": 171, "tolerance": 0},
-  p(r"\(x_1 + x_2 + x_3 = 20\)",
-    r"let \(x_1 = 1 + t_1,\ x_2 = 1 + t_2,\ x_3 = 1 + t_3\)",
-    r"when \(t_1, t_2, t_3 \in \{0, 1, 2, \ldots\ldots 17\}\)",
-    r"\(t_1 + t_2 + t_3 = 17\)--------(1)",
-    "So number of such distribution is equal to number of non-negative integral solutions of equation (1)",
-    r"So required solution \(= {}^{17 + 3 - 1}C_{3-1} = {}^{19}C_2\)"),
-  status="NEEDS_REVIEW",
-  note="The question says the 20 oranges are distinct, but the printed working counts them as identical (non-negative solutions of t1 + t2 + t3 = 17, giving 19C2 = 171). For distinct oranges the count would be 3^20 - 3 * 2^20 + 3. Answer entered is the one printed (NTA and Resonance both give 171).")
+  {"value": 3483638676, "tolerance": 0},
+  p("Each orange can go to any of the 3 children: \\(3^{20}\\) ways in all.",
+    r"Remove the distributions in which some child gets nothing (inclusion-exclusion):",
+    r"\(3^{20} - {}^3C_1\,2^{20} + {}^3C_2\,1^{20} = 3486784401 - 3145728 + 3 = 3483638676\)"),
+  key='Verified on review (NTA and Resonance as printed: 171)',
+  note='The printed answer 171 = 19C2 treats the oranges as identical, but the question says distinct. For distinct oranges each child getting at least one: 3^20 - 3 x 2^20 + 3 = 3483638676. The working was replaced accordingly.')
 
 paper.save()

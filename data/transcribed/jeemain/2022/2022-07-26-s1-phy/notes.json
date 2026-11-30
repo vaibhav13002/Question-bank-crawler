@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeemain-2022-07-26-s1-phy-q1": "NTA's answer is (C) 3120 N, but Resonance's own answer is (A) 3360 N, which is what its working gives if m2 stays in contact with M (2840 N if it does not). The question does not say.",
-  "jeemain-2022-07-26-s1-phy-q25": "NTA's answer is 60, but Resonance's own answer is Bonus: it says the voltage of the conducting foil with respect to the lower plate of the capacitor is 60 V, and that the question asked is not clear (which plate the foil's voltage is measured from).",
+  "jeemain-2022-07-26-s1-phy-q1": "In the figure m2 hangs against M's right face, so it shares M's horizontal acceleration A. For m2: T - 200 = 20 × 2, T = 240 N; m1 moves back relative to M at 2 m/s², so T = 10(A - 2) gives A = 26 m/s² and F = 100A + 20A + 10(A - 2) = 3360 N, option A. NTA's 3120 N (= 130 × 24) ignores m1's motion relative to M. The working's alternative for m2 not touching M (2840 N) has been replaced by a remark on the figure.",
+  "jeemain-2022-07-26-s1-phy-q25": "Resonance called it bonus because the question does not say from which point the foil's voltage is measured. With the battery's negative terminal (the lower plate) at zero, the usual convention, the layers are capacitors in series with C1 : C2 = 6 : 4, the lower layer takes 60 V and the foil is at 60 V, NTA's answer. The working's last step has been completed.",
   "jeemain-2022-07-26-s1-phy-q28": "The printed working ends 'R = 10 m'; the unit is cm (the question asks for cm and the working gives 1/f = 0.1 cm^-1).",
   "jeemain-2022-07-26-s1-phy-q30": "The printed working reads 'Voltage across zener diode = 40 volt' and 'I(40 kΩ) = 40'; these are typos for 60 V and 10 kΩ, as the rest of the working uses."
  },

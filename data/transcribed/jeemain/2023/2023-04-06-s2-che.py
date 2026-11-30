@@ -149,8 +149,8 @@ q(76, "Coordination Compounds",
        "Potassium trioxalatocobalt(III)", "Potassium trioxalatocobaltate(III)"),
   ["D"],
   p("Theory Based"),
-  status="NEEDS_REVIEW",
-  note="NTA's answer is option 4, but option 2 (Potassium tris(oxalato)cobaltate(III)) is the IUPAC-style name for the same complex. Printed as the source gives it.")
+  key="Verified on review (NTA key: option 4)",
+  note="The complex anion takes the -ate ending (cobaltate), which rules out options 1 and 3. Option 4 is the name in the NCERT style used for JEE (as in potassium trioxalatoaluminate(III)); the bis/tris form of option 2 is only an alternative style, so the NTA key is kept.")
 
 at(7)
 
@@ -210,18 +210,18 @@ q(83, "Equilibrium",
     r"\(\mathrm{[PCl_3]_{eq}}\) = 0.2 mol \(\mathrm{L^{-1}}\), \(\mathrm{[Cl_2]_{eq}}\) = 0.1 mol \(\mathrm{L^{-1}}\), \(\mathrm{[PCl_5]_{eq}}\) = 0.40 mol \(\mathrm{L^{-1}}\)",
     r"If 0.2 mol of \(\mathrm{Cl_2}\) is added at the same temperature, the equilibrium concentrations of \(\mathrm{PCl_5}\) is ____________ \(\times 10^{-2}\) mol \(\mathrm{L^{-1}}\)",
     r"Given: \(K_c\) for the reaction at 298 K is 20"),
-  [], {"value": 48, "tolerance": 0},
+  [], {"value": 48.6, "tolerance": 0.6},
   p(r"\(\mathrm{PCl_3(g) + Cl_2(g) \rightleftharpoons PCl_5(g)}\)",
     "At equilibrium: 0.2 mol/L, 0.1 mol/L, 0.4 mol/L",
-    "New equilibrium: (0.1 − x), (0.3 − x), (0.4 + x)",
-    r"\(K_c = \frac{0.4}{0.2 \times 0.1} = \frac{0.4 + x}{(0.1 - x)(0.3 - x)}\)",
-    r"\(20 = \frac{0.4 + x}{(0.1 - x)(0.3 - x)}\)",
-    r"\((2 - 20x)(6 - 20x) = 0.4 + x\)",
-    r"\(12 - 120x - 40x + 40x^2 = 0.4 + x\)",
-    r"\(40x^2 - 159x + 11.6 = 0\)",
-    r"\(x = 0.48\)"),
-  status="NEEDS_REVIEW",
-  note="The working's final step 'x = 0.48' is inconsistent: x = 0.48 exceeds 0.1, and the quadratic gives x ≈ 0.074, i.e. [PCl5] ≈ 0.474 mol/L (about 47 × 10^-2). NTA's answer 48 is kept as printed.")
+    "New equilibrium: (0.2 − x), (0.3 − x), (0.4 + x)",
+    r"\(K_c = \frac{0.4}{0.2 \times 0.1} = \frac{0.4 + x}{(0.2 - x)(0.3 - x)}\)",
+    r"\(20 = \frac{0.4 + x}{(0.2 - x)(0.3 - x)}\)",
+    r"\(20(0.06 - 0.5x + x^2) = 0.4 + x\)",
+    r"\(20x^2 - 11x + 0.8 = 0\)",
+    r"\(x = \frac{11 - \sqrt{57}}{40} = 0.086\) (the other root, 0.46, is more than 0.2)",
+    r"\(\mathrm{[PCl_5]} = 0.4 + 0.086 = 0.486\ \mathrm{mol\ L^{-1}} \approx 48.6 \times 10^{-2}\ \mathrm{mol\ L^{-1}}\)"),
+  key="Verified on review (NTA key: 48)",
+  note="The printed working took [PCl3] as 0.1 instead of 0.2 and ended at x = 0.48; this has been corrected. Taking the volume as 1 L, [PCl5] = 0.486 mol/L = 48.6 x 10^-2, so 48 (NTA, truncated) and 49 (rounded) are both accepted.")
 
 q(84, "Solutions",
   p("Consider the following pairs of solution which will be isotonic at the same temperature. The number of pairs of solutions is/are ____________",
@@ -284,7 +284,7 @@ q(88, "Amines",
     img(88, 10, (170, 500, 960, 680), "five primary amines: the ortho, meta and para methylbenzylamines (CH2NH2 and CH3 on the ring), 2-phenylethylamine C6H5CH2CH2NH2, and 1-phenylethylamine C6H5CH(NH2)CH3 (R+S)")),
   status="NEEDS_REVIEW",
   key="NTA answer as quoted by Resonance (Resonance's own answer: 6)",
-  note="NTA's answer is 5; Resonance's own answer is 6 (it counts the R and S forms of 1-phenylethylamine separately). The NTA answer is used.")
+  note="Check how the official answer counts enantiomers. Gabriel synthesis needs NH2 on an sp3 carbon: o-, m-, p-methylbenzylamine, 2-phenylethylamine and 1-phenylethylamine give 5 structures (NTA's 5); counting the R and S forms of 1-phenylethylamine separately gives 6 (Resonance). Best answer: 5, the NTA key; switch to 6 only if the final NTA key says 6.")
 
 q(89, "The Solid State",
   p("Number of crystal systems from the following where body centred unit cell can be found, is ____________",

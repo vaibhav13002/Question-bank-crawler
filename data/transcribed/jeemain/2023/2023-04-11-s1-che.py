@@ -239,7 +239,7 @@ q(87, "Alcohols, Phenols and Ethers",
     "Number of hyper conjugative structures are 4"),
   status="NEEDS_REVIEW",
   key="NTA answer as quoted by Resonance (Resonance's own answer: 4)",
-  note="The source prints NTA's answer 7 and Resonance's own answer 4 (its solution counts 4). NTA's answer 7 is kept; the key needs checking.")
+  note="Check the structure in the official paper and the final NTA key. With the structure as printed (Me on the ring-fusion carbon, OH on the next carbon), the secondary cation undergoes a methyl shift to the tertiary ring-fusion cation, whose neighbours carry 1 + 2 + 1 = 4 alpha-hydrogens, so 4 hyperconjugative structures (Resonance). No reasonable cation here gives NTA's 7. Best answer: 4; change the answer to 4 if the printed structure is confirmed.")
 
 q(88, "Equilibrium",
   p(r"A mixture of 1 mole of \(\mathrm{H_2O}\) and 1 mole of CO is taken in a 10 litre container and heated to 725K. At equilibrium 40% of water by mass reacts with carbon monoxide according to the equation: \(\mathrm{CO(g) + H_2O(g) \rightleftharpoons CO_2(g) + H_2(g)}\). The equilibrium constant \(K_c \times 10^2\) for the reaction is______. (Nearest integer)"),
@@ -255,10 +255,12 @@ q(89, "Thermodynamics",
     r"\(\Delta H_f^{\theta}(\mathrm{Fe_2O_3}) = -840\ \mathrm{kJ\ mol^{-1}}\)",
     r"Molar mass of Fe, Al and O are 56, 27 and 16 g \(\mathrm{mol^{-1}}\) respectively"),
   [], {"value": 4, "tolerance": 0},
-  p("ratio = 1 : 2 (not given that it is by mass or by mole)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="The source prints NTA's answer 4 and Resonance's own answer 'Bonus', because the question does not say whether the 1:2 ratio is by mass or by mole. NTA's answer 4 is kept; the key needs checking.")
+  p("ratio = 1 : 2 (not given that it is by mass or by mole)",
+    r"Taking the ratio by moles (the stoichiometric thermite mixture): \(\mathrm{Fe_2O_3 + 2Al \longrightarrow Al_2O_3 + 2Fe}\)",
+    r"\(\Delta H = -1700 - (-840) = -860\) kJ per (160 + 2 × 27) = 214 g of mixture",
+    r"Heat per gram \(= \frac{860}{214} = 4.02 \approx 4\) kJ"),
+  key="Verified on review (NTA key: 4, Resonance: Bonus)",
+  note="Resonance calls it Bonus because the 1:2 ratio is not said to be by mole or by mass. The natural reading is the mole ratio of the thermite reaction Fe2O3 + 2Al, which gives 860 kJ per 214 g = 4.02 kJ/g, so 4 (a working has been added). By mass it would be about 1.8.")
 
 q(90, "Chemical Kinetics",
   p(r"\(\mathrm{KClO_3 + 6FeSO_4 + 3H_2SO_4 \longrightarrow KCl + 3Fe_2(SO_4)_3 + 3H_2O}\)",

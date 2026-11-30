@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2023-01-25-s1-phy-q24": "Resonance's printed answer is 0, but its own working gives E = (2/k) sin(theta), so n = 2. Answer kept as printed."
+  "jeemain-2023-01-25-s1-phy-q24": "Resonance prints 0, but the work-energy theorem gives E = ∫2cos(kx)dx = (2/k) sin θ, as its own working shows, so n = 2."
  },
  "pages": {
   "jeemain-2023-01-25-s1-phy-q1": 2,

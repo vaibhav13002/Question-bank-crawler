@@ -205,12 +205,11 @@ q(22, "The Solid State",
 q(23, "Chemical Bonding and Molecular Structure",
   p(r"Amongst \(\mathrm{SF_4}\), \(\mathrm{XeF_4}\), \(\mathrm{CF_4}\) and \(\mathrm{H_2O}\), the number of species with two lone pairs of electrons is ____."),
   [],
-  {"value": 3, "tolerance": 0},
+  {"value": 2, "tolerance": 0},
   p("Compounds:",
     img(23, 11, (240, 600, 600, 1050), "structures with lone pairs: (i) XeF4, square planar with two lone pairs on Xe above and below the plane; (ii) H2O, bent with two lone pairs on O; (iii) SF4, see-saw shape with one lone pair on S; (iv) CF4, tetrahedral with no lone pair", level=215)),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 2)",
-  note="Resonance prints \"NTA answer is (3), Reso answer is (2)\". Its working shows two lone pairs on XeF4 and on H2O only (SF4 has one, CF4 none), which gives 2; NTA's key of 3 is used here.")
+  key="Verified on review (NTA key as quoted by Resonance: 3; Resonance: 2)",
+  note="Resonance quotes NTA's answer as 3, but the lone pairs on the central atom are XeF4 2, H2O 2, SF4 1 and CF4 0, so two species have two lone pairs; the answer is 2, as the printed working shows.")
 
 q(24, "Thermodynamics",
   p(r"A fish swimming in water body when taken out from the water body is covered with a film of water of weight 36 g. When it is subjected to cooking at 100 \(^\circ\)C, then the internal energy for vaporization in kJ \(\mathrm{mol^{-1}}\) is __________. [nearest integer]",

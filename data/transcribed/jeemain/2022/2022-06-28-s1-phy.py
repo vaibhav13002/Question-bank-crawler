@@ -40,7 +40,7 @@ q(4, "System of Particles and Rotational Motion",
   opts("A-II, B-I, C-IV, D-III", "(option not printed in the source)", "(option not printed in the source)", "(option not printed in the source)"),
   ["A"], None,
   status="NEEDS_REVIEW",
-  note="The PDF prints the question and its answer (A) but not the four options. Option A is worked out from the matching (A-II, B-I, C-IV, D-III), which agrees with the printed answer; options B, C and D are not available in the source and need to be filled in from the official paper.")
+  note="Options missing: the PDF prints the question and its answer (A) but not the options. The matching is verified: solid sphere about a tangent 2/5 + 1 = 7/5 MR^2 (II), hollow sphere 2/3 + 1 = 5/3 MR^2 (I), ring about a diameter 1/2 MR^2 (IV), disc about a diameter 1/4 MR^2 (III), i.e. A-II, B-I, C-IV, D-III. To finish: copy options B, C and D from the official paper (28 Jun 2022 Shift 1, Physics Q4) and check that A-II, B-I, C-IV, D-III is option A.")
 
 q(5, "Gravitation",
   p(r"Two planets A and B of equal mass are having their period of revolutions \(T_A\) and \(T_B\) such that \(T_A = 2T_B\). These planets are revolving in the circular orbits of radii \(r_A\) and \(r_B\) respectively. Which out of the following would be the correct relationship of their orbits?"),

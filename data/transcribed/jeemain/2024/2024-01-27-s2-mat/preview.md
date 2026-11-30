@@ -811,14 +811,14 @@ $\Rightarrow \alpha = 2$
 
 ---
 
-## Q83 · Complex Numbers and Quadratic Equations · NEEDS_REVIEW · PDF page 29
+## Q83 · Complex Numbers and Quadratic Equations · BONUS · PDF page 29
 
 Let the complex number $\alpha$ and $\frac{1}{\alpha}$ lie on the circles $|z - z_0|^2 = 4$ and $|z - z_0|^2 = 16$ respectively, where $z_0 = 1 + i$. Then, the value of $100|\alpha|^2$ is \_\_\_\_\_\_.
 
 
 **Answer:** 20 (± 0)
 
-> ⚠️ Key 20 (Career Point) comes from a conjugate slip: for z = 1/α the cross term is 2Re(α z0)/|α|², not 2Re(α z̄0)/|α|². With α = a + ib the two conditions are (a-1)²+(b-1)²=4 and a²+b²+(a-b)/7=1/14 (radius 2/7, centre distance ≈1.42 < 2-2/7), so the circles never meet and no α exists; question has no valid answer (source also notes this). Possible bonus.
+> ⚠️ No such α exists, so the question is flawed: for w = 1/α the cross term is 2Re(α z0)/|α|², not 2Re(α z̄0)/|α|² as the printed working takes. With α = a + ib the conditions are (a-1)²+(b-1)²=4 and a²+b²+(a-b)/7=1/14 (radius 2/7, centre distance ≈1.42 < 2-2/7), so the two circles never meet (the source also notes this). The printed value 20 is kept.
 
 **Solution:**
 

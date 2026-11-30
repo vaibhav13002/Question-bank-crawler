@@ -1,6 +1,6 @@
 # 29 Jun 2022 Shift 2 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-29-s2/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-29-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -123,7 +123,7 @@ For 2 hours coagulation value $= \left(\frac{72000 \times 2}{10}\right) = 1440$ 
 
 ---
 
-## Q6 · Classification of Elements and Periodicity in Properties · NEEDS_REVIEW · PDF page 4
+## Q6 · Classification of Elements and Periodicity in Properties · OK · PDF page 4
 
 Given below are two statements. One is labelled as <strong>Assertion A</strong> and the other is labelled as <strong>Reason R</strong>.
 
@@ -140,11 +140,13 @@ In the light of the above statements, choose the <em>correct</em> answer from th
 
 **Answer:** A
 
-> ⚠️ Resonance's solution says its own answer is (B) and NTA's is (A). The key shown is NTA's (A).
+> ⚠️ Resonance printed its own answer as B (R not the explanation) and NTA's as A, with no working. Oxygen's lower first ionization enthalpy is explained by exactly this extra electron-electron repulsion between the paired 2p electrons (NCERT's reason), so R explains A and the answer is A. A short working has been written in place of the key remark.
 
 **Solution:**
 
-Resonance is (B) NTA answer is (A)
+N ($2p^3$) has a stable half-filled 2p subshell. In O ($2p^4$) two of the four 2p electrons must share one orbital, and the increased electron-electron repulsion makes one of them easier to remove.
+
+So the first ionization enthalpy of O is lower than that of N, and R correctly explains A.
 
 
 ---
@@ -677,7 +679,7 @@ Only 2-Butanol is chiral with R or S configuration.
 
 ---
 
-## Q29 · Alcohols, Phenols and Ethers · NEEDS_REVIEW · PDF page 15
+## Q29 · Alcohols, Phenols and Ethers · OK · PDF page 15
 
 <img src="images/jeemain-2022-06-29-s2-che-q29/1.png" alt="cyclohexanol treated successively with (i) K2Cr2O7, (ii) C6H5MgBr, (iii) H2O, (iv) H+ and heat gives 'X', the major product">
 
@@ -686,13 +688,17 @@ the number of $sp^2$ hybridised carbon(s) in compound 'X' is \_\_\_\_.
 
 **Answer:** 8 (± 0)
 
-> ⚠️ The printed answer is 8, which fits the question's reagent C6H5MgBr (product 1-phenylcyclohexene: 6 + 2 sp2 carbons). The solution works with a CH3 group instead (1-methylcyclohexene) and says 2 sp2 carbons, contradicting the key.
+> ⚠️ The printed working (a reaction scheme) used a CH3 group instead of the question's C6H5MgBr, giving 1-methylcyclohexene and 2 sp2 carbons, which contradicts the key. It has been rewritten in words with C6H5: X is 1-phenylcyclohexene with 8 sp2 carbons, matching the key.
 
 **Solution:**
 
-<img src="images/jeemain-2022-06-29-s2-che-q29/2.png" alt="cyclohexanol is oxidised to cyclohexanone, which reacts with the Grignard reagent to give a tertiary alkoxide with a CH3 group, then the tertiary alcohol, then dehydrates to 1-methylcyclohexene">
+(i) $\mathrm{K_2Cr_2O_7}$ oxidises cyclohexanol to cyclohexanone.
 
-No. of $sp^2$ carbon are 2 in final product.
+(ii), (iii) $\mathrm{C_6H_5MgBr}$ adds to the C=O; hydrolysis gives the tertiary alcohol 1-phenylcyclohexan-1-ol.
+
+(iv) $\mathrm{H^+}$, heat dehydrates it to X = 1-phenylcyclohex-1-ene (the new C=C is conjugated with the ring).
+
+$sp^2$ carbons in X: 6 (benzene ring) + 2 (C=C) = 8
 
 
 ---

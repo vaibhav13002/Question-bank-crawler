@@ -234,10 +234,10 @@ q(74, "Three Dimensional Geometry",
     r"\(D = 0\)",
     r"\(c^2 - 4(3 + c) = 0\)",
     r"\(c^2 - 4c - 12 = 0\)",
-    r"\((c - 4)(c + 3) = 0\)",
-    r"\(c = 4\) (as \(c \gt 0\))"),
-  status="NEEDS_REVIEW",
-  note="The printed key is option (1) = 6, but the printed solution ends at c = 4 (option 2). The solution factorises c^2 - 4c - 12 wrongly; (c - 6)(c + 2) = 0 gives c = 6, so the key (option 1) is correct and the working is wrong.")
+    r"\((c - 6)(c + 2) = 0\)",
+    r"\(c = 6\) (as \(c \gt 0\))"),
+  key="Verified on review (printed key: option 1)",
+  note="The printed working factorised c^2 - 4c - 12 as (c - 4)(c + 3) and ended at c = 4 (option 2). The correct factorisation (c - 6)(c + 2) gives c = 6, matching the key (option A); the last two steps have been corrected.")
 
 q(75, "Vector Algebra",
   p(r"Let \(\vec{a} = \hat{i} + \hat{j} - \hat{k}\) and \(\vec{c} = 2\hat{i} - 3\hat{j} + 2\hat{k}\). then the number of vectors \(\vec{b}\) such that \(\vec{b} \times \vec{c} = \vec{a}\) and \(|\vec{b}| \in \{1, 2, \ldots, 10\}\) is :"),
@@ -387,8 +387,9 @@ q(86, "Application of Integrals",
     r"\(*\ A_1\) is",
     img(86, 36, (185, 210, 470, 415), "the region A1 without the above-x-axis restriction: between the two parabolas and below the two lines, extending downwards without bound, shaded grey", level=235),
     r"Which tends to infinity if not mentioned above x-axis"),
-  status="NEEDS_REVIEW",
-  note="The key is marked 6.00* in the source. The solution takes only the part of A_1 above the x-axis (as the source's own remark says, A_1 would otherwise be unbounded or larger), which the question does not state. Kept as printed, k = 6.")
+  status="BONUS",
+  key="Bonus on review (Career Point: 6.00*, starred)",
+  note="As printed, A1 is unbounded below: for negative y both |x| ≤ y^2 and |x| + 2y ≤ 8 hold over ever wider strips, so its area is infinite and no k works. Taking only the part above the x-axis, as the working does, gives area 40/3 and k = 6, which is kept as the value.")
 
 at(36)
 

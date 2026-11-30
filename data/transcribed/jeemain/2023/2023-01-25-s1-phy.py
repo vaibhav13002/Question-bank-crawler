@@ -277,15 +277,15 @@ q(24, "Work, Energy and Power",
   p(r"An object of mass 'm' initially at rest on a smooth horizontal plane starts moving under the action of force F = 2N. In the process of its linear motion, the angle \(\theta\) (as shown in figure) between the direction of force and horizontal varies as \(\theta = kx\), where k is a constant and x is the distance covered by the object from its initial position. The expression of kinetic energy of the object will be \(E = \frac{n}{k}\sin\theta\). The value of n is",
     img(24, 11, (440, 1150, 730, 1280), "block of mass m on a smooth horizontal surface acted on by a force F directed at angle theta above the horizontal")),
   [],
-  {"value": 0, "tolerance": 0},
+  {"value": 2, "tolerance": 0},
   p("FBD",
     img(24, 12, (270, 140, 500, 270), "free body diagram of the block: F at angle theta to the horizontal, with components F sin theta upwards and F cos theta along the horizontal"),
     r"\(w = -\int F \cdot dx\)",
     r"\(E = \frac{1}{2}mv^2 - 0 = \int_0^x F\cos\theta\,dx \Rightarrow E = 2\int_0^x F\cos(kx)\,dx\)",
     r"\(E = 2\left[\frac{\sin(kx)}{k}\right]_0^x = \frac{2}{k}\sin\theta\)",
     r"\(E = \frac{2}{k}\sin\theta\) So \(n = 2\)"),
-  status="NEEDS_REVIEW",
-  note="Resonance's printed answer is 0, but its own working gives E = (2/k) sin(theta), so n = 2. Answer kept as printed.")
+  key="Verified on review (Resonance's printed answer: 0)",
+  note="Resonance prints 0, but the work-energy theorem gives E = ∫2cos(kx)dx = (2/k) sin θ, as its own working shows, so n = 2.")
 
 q(25, "Alternating Current",
   p(r"An LCR series circuit of capacitance 62.5 nF and resistance of 50\(\Omega\), is connected to an A.C. source of frequency 2.0 kHz. For maximum value of amplitude of current in circuit, the value of inductance is ______ mH. (Take \(\pi^2 = 10\))"),

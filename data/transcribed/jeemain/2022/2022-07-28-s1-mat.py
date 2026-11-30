@@ -117,15 +117,15 @@ at(6)
 q(9, "Probability",
   p(r"Out of 60% female and 40% male candidates appearing in an exam, 60% candidates qualify it. The number of females qualifying the exam is twice the number of males qualifying it. A candidate is randomly chosen from the qualified candidates. The probability, that the chosen candidate is a female, is :"),
   opts(r"\(\frac{3}{4}\)", r"\(\frac{11}{16}\)", r"\(\frac{23}{32}\)", r"\(\frac{13}{16}\)"),
-  ["A"],
+  ["A", "B", "C", "D"],
   p(r"\(F \to \frac{3x}{5}\ \ m \to \frac{2x}{5}\)",
     r"Qualified \(= \frac{3x}{5}\)",
     r"\(M_Q = y,\ F_Q = 2y\)",
     r"\(y + 2y = \frac{3x}{5} \Rightarrow y = \frac{x}{5}\)",
     r"Required Probability \(= \frac{2y}{3x/5} = \frac{2}{3}\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="NTA's answer is (A) 3/4, but Resonance's working gives 2/3, which is not among the options, and Resonance marks the question as Bonus.")
+  status="BONUS",
+  key="Bonus on review (NTA answer as quoted by Resonance: option A; Resonance: Bonus)",
+  note="No option is correct: qualified = 60% of candidates with females twice males, so qualified females are 40% and males 20% of all candidates, and P(female | qualified) = 40/60 = 2/3, which is not among the options (NTA's 3/4 does not follow from the data).")
 
 q(10, "Differential Equations",
   p(r"If \(y = y(x),\ x \in (0, \pi/2)\) be the solution curve of the differential equation \((\sin^2 2x)\frac{dy}{dx} + (8\sin^2 2x + 2\sin 4x)y = 2e^{-4x}(2\sin 2x + \cos 2x)\), with \(y(\pi/4) = e^{-\pi}\), then \(y(\pi/6)\) is equal to :"),

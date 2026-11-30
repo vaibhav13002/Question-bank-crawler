@@ -145,7 +145,7 @@ q(46, "Equilibrium",
   p(r"\((\mathrm{pH})_1 = -\log C\)", r"\((\mathrm{pH})_2 = -\log 10^3 C = -[\log 10^3 + \log C]\)", r"\(= -3 - \log C\)",
     r"\((\mathrm{pH})_2 - (\mathrm{pH})_1 = -3\)", r"\(\Rightarrow\) Decreased by 3"),
   status="NEEDS_REVIEW",
-  note="The key is option 3 (increases by 3 units), but the printed working concludes 'Decreased by 3' (option 1). The question does not say whether [H+] rises or falls by the factor of 1000.")
+  note="The question does not say whether [H+] rises or falls by the factor of 1000, so both option (1) (decreases by 3, if [H+] rises) and option (3) (increases by 3, if it falls) can be right; the source's working ends with 'decreased by 3' while NTA and Resonance key option 3. Decide whether to keep NTA's option 3, accept both 1 and 3, or mark it bonus.")
 
 q(47, "Chemical Bonding and Molecular Structure",
   p("<strong>Statement I:</strong> Dipole moment is a vector quantity and by convention it is depicted by a small arrow with tail on the negative centre and head pointing towards the positive centre.",
@@ -155,8 +155,7 @@ q(47, "Chemical Bonding and Molecular Structure",
        "Statement I is incorrect but statement II is correct.", "Both Statement I and Statement II are incorrect."),
   ["B"], p("Theory Based"),
   status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 4)",
-  note="NTA's key is option 2; Resonance's own answer is option 4. NTA's answer kept.")
+  note="Check against NCERT Class 11, Chemical Bonding (dipole moment): it says the dipole is 'depicted by a small arrow with tail on the negative centre and head pointing towards the positive centre' (Statement I) and that the crossed arrow 'symbolises the direction of the shift of electron density' (Statement II), which would make both correct, option (1). NTA keys option 2 and Resonance option 4; NTA's option 2 kept until checked.")
 
 q(48, "Practical Chemistry",
   p(r"A chloride salt solution acidified with dil \(\mathrm{HNO_3}\) gives a curdy white precipitate, [A] on addition of \(\mathrm{AgNO_3}\). [A] on treatment with \(\mathrm{NH_4OH}\) gives a clear solution B. A and B are respectively."),
@@ -265,11 +264,11 @@ q(59, "Chemical Kinetics",
     "C. The time required for 10% completion is 25 times the time required for 90% completion.",
     r"D. The degree of dissociation is equal to \((1 - e^{-kt})\)",
     "E. The rate and the rate constant have the same unit."),
-  [], {"value": 2, "tolerance": 0},
-  p("(C & D)", "Statement 4 is correct",
+  [], {"value": 1, "tolerance": 0},
+  p("Only D is correct.", "A: a first order reaction never completes. B: half-life = 0.693/(4.6 × 10<sup>–3</sup>) ≈ 150 s. C: t<sub>90%</sub>/t<sub>10%</sub> = log 10 / log(10/9) = 1/0.04 = 25, so the 90% time is 25 times the 10% time, not the reverse. E: units differ (mol L<sup>–1</sup> s<sup>–1</sup> and s<sup>–1</sup>).", "D is correct:",
     r"\(C_t = C_o e^{-kt}\)", r"\(C_o \rightarrow C_o - C_t\)", r"\(1 \rightarrow \frac{C_o - C_t}{C_o}\)"),
-  status="NEEDS_REVIEW",
-  note="The key is 2 (statements C and D), but statement C as printed is false: the time for 90% completion is about 25 times the time for 10% completion, not the reverse. With C false, only D is correct (answer 1). NTA's key kept.")
+  key="Verified on review (NTA and Resonance key: 2)",
+  note="The key 2 counts statement C, but C as printed is reversed: with log 3 = 0.48 the time for 90% completion is 25 times that for 10%, not the other way round. A, B and E are false too, so only D is correct and the answer is 1; the solution is corrected.")
 
 q(60, "Coordination Compounds",
   p(r"Total number of moles of AgCl precipitated on addition of excess of \(\mathrm{AgNO_3}\) to one mole each of the following complexes \(\mathrm{[Co(NH_3)_4Cl_2]Cl}\), \(\mathrm{[Ni(H_2O)_6]Cl_2}\), \(\mathrm{[Pt(NH_3)_2Cl_2]}\) and \(\mathrm{[Pd(NH_3)_4]Cl_2}\) is ______ ."),

@@ -1,6 +1,6 @@
 # 24 Feb 2021 Shift 1 · Maths
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-24-s1/resonance_Mathematics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-24-s1/resonance_Mathematics.pdf`
 
 
 ---
@@ -467,9 +467,9 @@ $0 = 900 - 50\,e^{\frac{t_1}{2}}\ \ \therefore\ \ t_1 = 2\ln 18$
 
 ---
 
-## Q19 · Complex Numbers and Quadratic Equations · NEEDS_REVIEW · PDF page 10
+## Q19 · Complex Numbers and Quadratic Equations · OK · PDF page 10
 
-Let $p$ and $q$ be two positive numbers such that $p + q = 2$ and $p^4 + q^4 = 272$. Then $p$ and $q$ are roots of the equation:
+Let $p$ and $q$ be two numbers such that $p + q = 2$ and $p^4 + q^4 = 272$. Then $p$ and $q$ are roots of the equation:
 
 - **(A)** $x^2 - 2x + 136 = 0$
 - **(B)** $x^2 - 2x + 8 = 0$
@@ -478,7 +478,7 @@ Let $p$ and $q$ be two positive numbers such that $p + q = 2$ and $p^4 + q^4 = 2
 
 **Answer:** D
 
-> ⚠️ The source gives the answer as '(4) or BONUS': no positive real p, q satisfy both conditions (the roots of option (4) are imaginary), as the source's own note says. Option D is kept as the printed answer.
+> ⚠️ As printed ('two positive numbers') no such p, q exist: pq = 16 or -8, and pq = 16 gives imaginary roots while pq = -8 gives roots 4 and -2. The word 'positive' is removed from the question; then pq = 16 gives x^2 - 2x + 16 = 0, option D, the only option that fits (x^2 - 2x - 8 = 0 is not offered).
 
 **Solution:**
 

@@ -1,6 +1,6 @@
 # 24 Feb 2021 Shift 1 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-24-s1/resonance_Chemistry.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-24-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -214,11 +214,11 @@ with excess $\mathrm{Mg/Et_2O}$ (Et = $\mathrm{C_2H_5}$) is :
 - **(A)** <img src="images/jeemain-2021-02-24-s1-che-q9/2.png" alt="option 1: two CH3-CH2-CH-CH2-CH-CH3 chains joined through bonds between their CH carbons, a dimer">
 - **(B)** <img src="images/jeemain-2021-02-24-s1-che-q9/3.png" alt="option 2: the di-Grignard reagent CH3CH2-CH(MgBr)-CH2-CH(MgBr)-CH3"> ✅
 - **(C)** <img src="images/jeemain-2021-02-24-s1-che-q9/4.png" alt="option 3: two CH3-CH2-CH-CH2-CH-CH3 chains joined through their CH carbons, a larger dimeric product">
-- **(D)** <img src="images/jeemain-2021-02-24-s1-che-q9/5.png" alt="option 4: a cyclopropane ring bearing CH3 and CH2CH3 groups on two carbons (1-ethyl-2-methylcyclopropane)">
+- **(D)** <img src="images/jeemain-2021-02-24-s1-che-q9/5.png" alt="option 4: a cyclopropane ring bearing a CH3 group on each of two ring carbons (CH3-CH, CH2, CH-CH3: 1,2-dimethylcyclopropane)">
 
 **Answer:** B
 
-> ⚠️ The source's answer is option (2) (the di-Grignard reagent), but its own solution says the 1,3-dihalide undergoes internal Wurtz reaction to form a cyclopropane ring, which is option (4). The answer and the working disagree.
+> ⚠️ Decide between option 2 and option 4 against NTA's final key for 24 Feb 2021 Shift 1. The printed key is (2), the di-Grignard reagent (the literal 'first step' with excess Mg), but the printed solution argues an internal Wurtz reaction to a cyclopropane, option (4). Option 4 as drawn is 1,2-dimethylcyclopropane (5 carbons), while ring closure of this 6-carbon dibromide would give 1-ethyl-2-methylcyclopropane, so option 4 also has a carbon missing. Best answer: option 2 as printed (kept).
 
 **Solution:**
 
@@ -579,18 +579,18 @@ $= 1532$ sec $= 25.5$ minute $\approx 26$ min.
 
 ---
 
-## Q25 · Solutions · NEEDS_REVIEW · PDF page 10
+## Q25 · Solutions · OK · PDF page 10
 
-When 9.15 g of $\mathrm{ClCH_2COOH}$ is added to 500 mL of water, its freezing point drops by 0.5$^\circ$C. The dissociation constant of $\mathrm{ClCH_2COOH}$ is $x \times 10^{-3}$. The value of x is.........
+When 9.45 g of $\mathrm{ClCH_2COOH}$ is added to 500 mL of water, its freezing point drops by 0.5$^\circ$C. The dissociation constant of $\mathrm{ClCH_2COOH}$ is $x \times 10^{-3}$. The value of x is.........
 
 (Rounded off to the nearest integer)
 
 [$K_{f(H_2O)} = 1.86$ K kg $\mathrm{mol^{-1}}$]
 
 
-**Answer:** 34 (± 0)
+**Answer:** 36 (± 1)
 
-> ⚠️ The printed answer is (34) but the working ends with "so Ans. is 35". The working also uses 9.45 g where the question says 9.15 g.
+> ⚠️ The question printed 9.15 g, a misprint for 9.45 g (0.1 mol, molality 0.2, as the working uses); restored to 9.45 g. With α = 0.344 exactly, Ka = 0.2 × 0.344^2 / 0.656 = 0.0361, so x = 36; the working's last line rounded α to 0.34 and got 35, and is corrected. Tolerance 1 also accepts 35 from that rounding.
 
 **Solution:**
 
@@ -610,9 +610,9 @@ $\alpha = i - 1 = 1.344 - 1$, $\alpha = 0.344$
 
 $K_a = \dfrac{c\alpha^2}{1-\alpha}$
 
-$= \dfrac{0.2 \times 0.34 \times 0.34}{1 - 0.34} = 0.035 \approx 35 \times 10^{-3}$
+$= \dfrac{0.2 \times 0.344 \times 0.344}{1 - 0.344} = 0.036 = 36 \times 10^{-3}$
 
-so Ans. is 35
+so Ans. is 36
 
 
 ---

@@ -3,7 +3,7 @@
   "jeemain-2022-06-26-s2-che-q10": "The solution says BOD below 14 is polluted, which is the wrong way round (it should be above 14); the answer, B and C, is unaffected.",
   "jeemain-2022-06-26-s2-che-q16": "The solution's last product is printed as CH3CH=C(CN)COOH, a typo (the nitrile carbon is the C of the COOH and the C=C carries a methyl group); the key, option (1), is unaffected.",
   "jeemain-2022-06-26-s2-che-q19": "The solution calls option (2) a hydrocarbon chain; option B is actually sodium stearate, a soap. The key B is unaffected.",
-  "jeemain-2022-06-26-s2-che-q23": "Resonance prints \"NTA answer is (3), Reso answer is (2)\". Its working shows two lone pairs on XeF4 and on H2O only (SF4 has one, CF4 none), which gives 2; NTA's key of 3 is used here.",
+  "jeemain-2022-06-26-s2-che-q23": "Resonance quotes NTA's answer as 3, but the lone pairs on the central atom are XeF4 2, H2O 2, SF4 1 and CF4 0, so two species have two lone pairs; the answer is 2, as the printed working shows.",
   "jeemain-2022-06-26-s2-che-q24": "The solution writes \"\\(\\Delta H = \\Delta U = \\Delta n_g RT\\)\" (a typo for \\(\\Delta H = \\Delta U + \\Delta n_g RT\\)) and uses R = 8.314 where the question gives 8.31; the answer is unaffected.",
   "jeemain-2022-06-26-s2-che-q29": "The solution starts from \\(\\mathrm{[Co(H_2O)_6]^{3+}}\\) where the question has \\(\\mathrm{[Co(H_2O)_6]^{2+}}\\) (oxygen oxidises Co(II) to Co(III)); the answer is unaffected."
  },

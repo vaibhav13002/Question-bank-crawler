@@ -1,6 +1,6 @@
 # 11 Apr 2023 Shift 2 · Physics
 
-30 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-11-s2/resonance_physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-11-s2/resonance_physics.pdf`
 
 
 ---
@@ -29,18 +29,18 @@ $= 421$ Hz
 
 ---
 
-## Q32 · Electric Charges and Fields · NEEDS_REVIEW · PDF page 2
+## Q32 · Electric Charges and Fields · OK · PDF page 2
 
 A capacitor of capacitance C is charged to a potential V. The flux of the electric field through a closed surface enclosing the positive plate of the capacitor is :
 
-- **(A)** $\frac{CV}{2\varepsilon_0}$ ✅
+- **(A)** $\frac{CV}{2\varepsilon_0}$
 - **(B)** $\frac{2CV}{\varepsilon_0}$
 - **(C)** Zero
-- **(D)** $\frac{CV}{\varepsilon_0}$
+- **(D)** $\frac{CV}{\varepsilon_0}$ ✅
 
-**Answer:** A
+**Answer:** D
 
-> ⚠️ NTA and Resonance both print option (1), CV/(2 epsilon\_0), as the answer, but the printed working gives flux = CV/epsilon\_0, which is option (4). The printed answer (A) is kept.
+> ⚠️ The source prints option 1, CV/(2ε0), but by Gauss's law the flux through a closed surface around the positive plate is the enclosed charge CV over ε0, i.e. CV/ε0 (option 4), as its own working shows. CV/(2ε0) would be the flux of the plate's own field through one side only.
 
 **Solution:**
 
@@ -405,7 +405,7 @@ $\frac{\lambda_p}{\lambda_e} = \sqrt{\frac{m_e}{m_p}} = \sqrt{\frac{1}{1849}} = 
 
 ---
 
-## Q47 · Gravitation · NEEDS_REVIEW · PDF page 8
+## Q47 · Gravitation · OK · PDF page 8
 
 A space ship of mass $2 \times 10^4$ kg is launched into a circular orbit close to the earth surface. The additional velocity to be imparted to the space ship in the orbit to overcome the gravitational pull will be (if g = 10 $\mathrm{m/s^2}$ and radius of earth = 6400 km)
 
@@ -416,7 +416,7 @@ A space ship of mass $2 \times 10^4$ kg is launched into a circular orbit close 
 
 **Answer:** C
 
-> ⚠️ NTA's key is option (3), 8(sqrt2 - 1) km/s (from sqrt(gR) = 8 km/s with g = 10 and R = 6400 km). Resonance's own answer and working give option (2), 7.9(sqrt2 - 1) km/s. NTA's answer is used.
+> ⚠️ With the given g = 10 m/s^2 and R = 6400 km the orbital speed is sqrt(gR) = 8 km/s, so the extra speed is (sqrt2 - 1) x 8 km/s (option 3). Resonance used 11.2/sqrt2 = 7.9 km/s from the usual escape speed instead of the data given; a line with the given data has been added to the working.
 
 **Solution:**
 
@@ -429,6 +429,8 @@ Additional $= \sqrt{\frac{2GM}{R}} - \sqrt{\frac{GM}{R}}$
 $= (\sqrt{2} - 1)\sqrt{\frac{GM}{R}}$
 
 $= (\sqrt{2} - 1)\frac{11.2}{\sqrt{2}} = 7.9\,(\sqrt{2} - 1)$ km/s
+
+With the given data, $\sqrt{\frac{GM}{R}} = \sqrt{gR} = \sqrt{10 \times 6.4 \times 10^6} = 8 \times 10^3$ m/s, so the additional velocity is $8\,(\sqrt{2} - 1)$ km/s.
 
 
 ---
@@ -481,9 +483,9 @@ AND GATE
 
 ---
 
-## Q50 · Motion in a Plane · NEEDS_REVIEW · PDF page 10
+## Q50 · Motion in a Plane · OK · PDF page 10
 
-When vector $\vec{A} = 2\hat{i} + 3\hat{j} + 2\hat{k}$ is subtracted from vector $\vec{B}$, it gives a vector equal to $2\hat{j}$. Then the magnitude of vector $\vec{B}$ will be :
+When vector $\vec{B}$ is subtracted from vector $\vec{A} = 2\hat{i} + 3\hat{j} + 2\hat{k}$, it gives a vector equal to $2\hat{j}$. Then the magnitude of vector $\vec{B}$ will be :
 
 - **(A)** $\sqrt{6}$
 - **(B)** $\sqrt{5}$
@@ -492,7 +494,7 @@ When vector $\vec{A} = 2\hat{i} + 3\hat{j} + 2\hat{k}$ is subtracted from vector
 
 **Answer:** C
 
-> ⚠️ The question says A is subtracted from B (B - A = 2j), which gives B = 2i + 5j + 2k and |B| = sqrt33, which is not an option. The printed working uses A - B = 2j and gets 3. The printed answer 3 (option 3) is kept.
+> ⚠️ The source says 'A is subtracted from B' (B - A = 2j), which gives |B| = sqrt33, not an option; the key and working use A - B = 2j. The wording has been restored to 'B is subtracted from A', so B = 2i + j + 2k and |B| = 3 (option 3).
 
 **Solution:**
 
@@ -707,14 +709,14 @@ $= \sqrt{\frac{8 \times 10^{10} \times 3.2 \times 10^{-4}}{0.5 \times 8 \times 1
 
 ---
 
-## Q59 · Nuclei · NEEDS_REVIEW · PDF page 14
+## Q59 · Nuclei · OK · PDF page 14
 
-A nucleus disintegrates into two nuclear parts, in such a way that ratio of their nuclear sizes is $1 : 2^{2/3}$. Their respective speed have a ratio of n : 1. The value of n is \_\_\_\_\_\_\_.
+A nucleus disintegrates into two nuclear parts, in such a way that ratio of their nuclear sizes is $1 : 2^{1/3}$. Their respective speed have a ratio of n : 1. The value of n is \_\_\_\_\_\_\_.
 
 
 **Answer:** 2 (± 0)
 
-> ⚠️ The question prints the size ratio as 1 : 2^(2/3), but the working uses R2/R1 = 2^(1/3) to get 2 : 1. With 2^(2/3) the speed ratio would be 4. The printed answer 2 is kept.
+> ⚠️ The source printed the size ratio as 1 : 2^(2/3), but both keys and the working use 1 : 2^(1/3); the text has been restored to 2^(1/3). Then m2/m1 = (R2/R1)^3 = 2 and momentum conservation gives v1/v2 = 2, so n = 2 (with 2^(2/3) it would be 4).
 
 **Solution:**
 

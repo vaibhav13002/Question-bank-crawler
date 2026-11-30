@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2024-04-09-s2-phy-q5": "Bonus: E0 = (1/3 × 10^8) × 3.5 × 10^-7 = 11.66 V/m along z; none of the options (1.17 along y, 105 along z, 1.17 along z, 10.5 along y) matches.",
-  "jeemain-2024-04-09-s2-phy-q17": "The source itself says the data is inconsistent in process AB (PV^3 = RT at 300 K does not give P = 20 at V = 2 and P = 10 at V = 4) and that the question needs to be challenged; its answer is option (2) 205 J.",
+  "jeemain-2024-04-09-s2-phy-q17": "The data on AB are inconsistent (PV³ = RT at 300 K does not give the marked points), but the intended working, taking T = 300 K on AB for one mole, gives W_AB = 225 J, W_BC = -20 J, W_CA = 0, net 205 J, and only option (2) fits; the options are built from these numbers.",
   "jeemain-2024-04-09-s2-phy-q22": "The printed question says the time period is x/35 'x' (the unit s is missing); the solution takes the period as x/35 s and gets x = 22."
  },
  "pages": {

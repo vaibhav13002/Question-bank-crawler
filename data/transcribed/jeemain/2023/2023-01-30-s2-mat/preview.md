@@ -1,6 +1,6 @@
 # 30 Jan 2023 Shift 2 · Maths
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-30-s2/resonance_Mathematics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-30-s2/resonance_Mathematics.pdf`
 
 
 ---
@@ -51,18 +51,18 @@ $\Rightarrow [x] + [y]$ is even
 
 ---
 
-## Q62 · Vector Algebra · NEEDS_REVIEW · PDF page 2
+## Q62 · Vector Algebra · OK · PDF page 2
 
 A vector $\vec{v}$ in the first octant is inclined to the x-axis at $60^\circ$, to the y-axis at $45^\circ$ and to the z-axis at an acute angle. If a plane passing through the points $\left(\sqrt{2}, -1, 1\right)$ and (a, b, c) is normal to $\vec{v}$, then
 
 - **(A)** $\sqrt{2}a - b + c = 1$
-- **(B)** $a + \sqrt{2}a + c = 1$ ✅
+- **(B)** $a + \sqrt{2}b + c = 1$ ✅
 - **(C)** $\sqrt{2}a + b + c = 1$
-- **(D)** $a + b + \sqrt{2}a = 1$
+- **(D)** $a + b + \sqrt{2}c = 1$
 
 **Answer:** B
 
-> ⚠️ Options (2) and (4) are printed as "a + √2a + c = 1" and "a + b + √2a = 1"; the working gives a + √2b + c = 1, which is what option (2) is meant to be (option (4) is probably a + b + √2c = 1).
+> ⚠️ The source prints options 2 and 4 as a + sqrt2 a + c = 1 and a + b + sqrt2 a = 1; restored to a + sqrt2 b + c = 1 and a + b + sqrt2 c = 1. The normal has direction ratios 1, sqrt2, 1, so the plane is a + sqrt2 b + c = 1, option 2.
 
 **Solution:**
 
@@ -195,18 +195,18 @@ $= \lim_{h \to 0^+} 1 = 1$
 
 ---
 
-## Q66 · Inverse Trigonometric Functions · NEEDS_REVIEW · PDF page 4
+## Q66 · Inverse Trigonometric Functions · OK · PDF page 4
 
 Let $a_1 = 1, a_2, a_3, a_4, \ldots$ be consecutive natural number, then $\tan^{-1}\left(\frac{1}{1 + a_1 a_2}\right) + \tan^{-1}\left(\frac{1}{1 + a_2 a_3}\right) + \ldots + \tan^{-1}\left(\frac{1}{1 + a_{2021} a_{2022}}\right)$ is equal to
 
 - **(A)** $\cot^{-1}(2022) - \frac{\pi}{4}$
 - **(B)** $\frac{\pi}{4} - \cot^{-1}(2022)$ ✅
-- **(C)** $\tan^{-1}(2022) - \frac{\pi}{4}$
+- **(C)** $\tan^{-1}(2022) - \frac{\pi}{4}$ ✅
 - **(D)** $\frac{\pi}{4} - \tan^{-1}(2022)$
 
-**Answer:** B
+**Answer:** B, C
 
-> ⚠️ Options (2) and (3) are equal (both give tan^-1(2022) - pi/4, as the solution shows). NTA's key is option 2; Resonance gives (2, 3).
+> ⚠️ The sum telescopes to tan^-1(2022) - pi/4 (option 3), which equals pi/4 - cot^-1(2022) (option 2), so both are accepted.
 
 **Solution:**
 

@@ -1,6 +1,6 @@
 # 25 Jun 2022 Shift 1 · Chemistry
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-25-s1/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-25-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -517,14 +517,14 @@ $= \frac{-165 \times 10^3}{-550}$ = 300 K
 
 ---
 
-## Q25 · Some Basic Concepts of Chemistry · NEEDS_REVIEW · PDF page 13
+## Q25 · Some Basic Concepts of Chemistry · OK · PDF page 13
 
-1 L aqueous solution of $\mathrm{H_2SO_4}$ contains 0.02 m mol $\mathrm{H_2SO_4}$. 50% of this solution is diluted with deionized water to give 1 L solution (A). In solution (A), 0.01 m mol of $\mathrm{H_2SO_4}$ are added. Total m mols of $\mathrm{H_2SO_4}$ in the final solution is \_\_\_\_\_\_\_\_ $\times 10^3$ m mols.
+1 L aqueous solution of $\mathrm{H_2SO_4}$ contains 0.02 m mol $\mathrm{H_2SO_4}$. 50% of this solution is diluted with deionized water to give 1 L solution (A). In solution (A), 0.01 m mol of $\mathrm{H_2SO_4}$ are added. Total m mols of $\mathrm{H_2SO_4}$ in the final solution is \_\_\_\_\_\_\_\_ $\times 10^{-3}$ m mols.
 
 
-**Answer:** 15 (± 0)
+**Answer:** 20 (± 0)
 
-> ⚠️ The source prints "NTA answer is 15, but Reso answer is 20." The answer here is NTA's (15); the printed solution leads to 20.
+> ⚠️ Half the solution holds 0.01 mmol and 0.01 mmol more is added, so the final solution has 0.02 mmol = 20 x 10^-3 mmol; NTA's 15 does not follow from the data. The source prints the unit as x 10^3 m mols, a misprint for x 10^-3 that has been corrected in the question, and the working's 'moles'/'milimoles' have been corrected to m mols.
 
 **Solution:**
 
@@ -534,11 +534,9 @@ In 50% solution moles of $\mathrm{H_2SO_4}$ = 0.01
 
 Added moles of $\mathrm{H_2SO_4}$ = 0.01
 
-Total moles of $\mathrm{H_2SO_4}$ in resulting solution = 0.02
+Total m mols of $\mathrm{H_2SO_4}$ in resulting solution = 0.02
 
-= $20 \times 10^{-3}$ moles
-
-= 20 milimoles
+= $20 \times 10^{-3}$ m mols
 
 Ans 20
 
@@ -633,34 +631,34 @@ Rate = $-\frac{1}{\gamma_1}\frac{d[A]}{dt} = -\frac{1}{\gamma_2}\frac{d[B]}{dt} 
 
 ---
 
-## Q29 · Coordination Compounds · NEEDS_REVIEW · PDF page 15
+## Q29 · Coordination Compounds · OK · PDF page 15
 
 If $\mathrm{[Cu(H_2O)_4]^{2+}}$ absorbs a light of wavelength 600 nm for d-d transition, then the value of octahedral crystal field splitting energy for $\mathrm{[Cu(H_2O)_6]^{2+}}$ will be \_\_\_\_\_\_\_\_ $\times 10^{-21}$ J. [Nearest integer]
 
 (Given: $h = 6.63 \times 10^{-34}$ Js and $c = 3.08 \times 10^8$ ms$^{-1}$)
 
 
-**Answer:** 745 (± 0)
+**Answer:** 766 (± 0)
 
-> ⚠️ The printed answer is 745, but the printed solution (with c = 3.08 × 10^8 m/s as given) works out to about 766 × 10^-21 J. 745 follows from using c = 3 × 10^8 m/s. The answer key and the solution disagree.
+> ⚠️ With the given h and c = 3.08 x 10^8 m/s, the tetrahedral splitting is hc/lambda = 340.34 x 10^-21 J and the octahedral splitting is (9/4) x 340.34 = 765.8 x 10^-21 J, so the answer is 766 (taking the 4-coordinate complex as tetrahedral, as intended). The printed key 745 comes from c = 3 x 10^8 m/s and does not fit the given data.
 
 **Solution:**
 
 $\Delta_t = \frac{hc}{\lambda} = \left(\frac{6.63 \times 10^{-34} \times 3.08 \times 10^8}{600 \times 10^{-9}}\right) = 340.34 \times 10^{-21}$ J
 
-$\Delta_o = \frac{9}{4}\Delta_t = \frac{9}{4} \times 340.34 \times 10^{-21} = 765.765 \times 10^{-21} \approx 766 \times 10^{21}$ J
+$\Delta_o = \frac{9}{4}\Delta_t = \frac{9}{4} \times 340.34 \times 10^{-21} = 765.765 \times 10^{-21} \approx 766 \times 10^{-21}$ J
 
 
 ---
 
-## Q30 · Hydrocarbons · NEEDS_REVIEW · PDF page 15
+## Q30 · Hydrocarbons · OK · PDF page 15
 
 Number of grams of bromine that will completely react with 5.0 g of pent-1-ene is \_\_\_\_\_\_\_\_ $\times 10^{-2}$ g. (Atomic mass of Br = 80 g/mol) [Nearest integer]
 
 
-**Answer:** 1136 (± 0)
+**Answer:** 1143 (± 0)
 
-> ⚠️ The source prints "NTA Answer is 1136, Reso answer is 1142." The answer here is NTA's (1136); the printed solution gives 1142.
+> ⚠️ One mole of Br2 (160 g) adds to one mole of pent-1-ene (C5H10, 70 g/mol), so the mass is (5/70) x 160 = 11.4286 g = 1142.86 x 10^-2 g, which rounds to 1143. Neither NTA's 1136 nor Resonance's truncated 1142 is the nearest integer; the working's last step has been corrected.
 
 **Solution:**
 
@@ -670,6 +668,6 @@ Moles of $\mathrm{Br_2}$ = $\frac{5}{70}$
 
 Weight of $\mathrm{Br_2}$ = $\frac{5}{70} \times 160$
 
-= 11.42
+= 11.4286
 
-= $1142 \times 10^{-2}$ g.
+= $1142.86 \times 10^{-2}$ g $\approx 1143 \times 10^{-2}$ g.

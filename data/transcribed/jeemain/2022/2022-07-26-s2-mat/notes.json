@@ -1,12 +1,12 @@
 {
  "notes": {
-  "jeemain-2022-07-26-s2-mat-q4": "The key is disputed: NTA's answer is (B) but Resonance's own answer is (A). No solution is printed.",
+  "jeemain-2022-07-26-s2-mat-q4": "NTA's quoted key (B) and Resonance (A) disagree. The sum over all ordered pairs with i not equal to j is (2^n)^2 minus the sum of squares of the coefficients, which is option A; option B is half of that, the sum over i < j only. No solution was printed; a short one is added.",
   "jeemain-2022-07-26-s2-mat-q5": "No solution is printed, and Resonance's own answer is left blank; NTA's answer is used.",
   "jeemain-2022-07-26-s2-mat-q6": "No solution is printed, and Resonance's own answer is left blank; NTA's answer is used.",
-  "jeemain-2022-07-26-s2-mat-q13": "The options are missing from the source PDF; only the key (A) and the working are printed. The working gives 12, so the question is entered as a numerical answer. Restore the options if they are available.",
+  "jeemain-2022-07-26-s2-mat-q13": "Options are missing from the source PDF (only the key, option A, and the working are printed), so the question is entered as a numerical answer. The answer 12 is verified (circle on PQ as diameter: x^2 + y^2 - 4x + 2y - 13 = 0, so a = -2, b = 1, c = -13). To do: copy the four options from the official 26 Jul 2022 Shift 2 paper and make it an MCQ with the option equal to 12 (option A).",
   "jeemain-2022-07-26-s2-mat-q17": "The taxonomy has no Mathematical Reasoning chapter, so this question is filed under Sets.",
-  "jeemain-2022-07-26-s2-mat-q19": "The key is disputed: NTA's answer is (A) but Resonance's own answer is (D). No solution is printed.",
-  "jeemain-2022-07-26-s2-mat-q22": "The key is disputed: NTA's answer is 20 but Resonance's own answer is 2. No solution is printed.",
+  "jeemain-2022-07-26-s2-mat-q19": "NTA (A) and Resonance (D) disagree. Differentiating option A gives back the integrand exactly (checked at several x), while option D's derivative does not match, so A is correct.",
+  "jeemain-2022-07-26-s2-mat-q22": "The quoted NTA key (20) and Resonance (2) disagree. Solving gives a^2 + 2a - 8 = 0, so a = 2 or -4 and the largest value is 2; at a = 20 the distance is 15/sqrt(363), not sqrt(3). No solution was printed; a short one is added.",
   "jeemain-2022-07-26-s2-mat-q27": "No solution is printed, and Resonance's own answer is left blank; NTA's answer is used.",
   "jeemain-2022-07-26-s2-mat-q28": "The working prints the slope at x = 0 as -3/2; it is -1/2, as the tangent equation that follows uses. The answer is unaffected."
  },

@@ -196,7 +196,7 @@ at(9)
 q(74, "Complex Numbers and Quadratic Equations",
   p(r"For two non-zero complex numbers \(z_1\) and \(z_2\), if \(\mathrm{Re}(z_1 z_2) = 0\) and \(\mathrm{Re}(z_1 + z_2) = 0\), then which of the following are possible ?",
     r"A. \(\mathrm{Im}(z_1) \gt 0\) and \(\mathrm{Im}(z_2) \gt 0\)",
-    r"B. \(\mathrm{Im}(z_1) \gt 0\) and \(\mathrm{Im}(z_2) \gt 0\)",
+    r"B. \(\mathrm{Im}(z_1) \lt 0\) and \(\mathrm{Im}(z_2) \gt 0\)",
     r"C. \(\mathrm{Im}(z_1) \gt 0\) and \(\mathrm{Im}(z_2) \lt 0\)",
     r"D. \(\mathrm{Im}(z_1) \lt 0\) and \(\mathrm{Im}(z_2) \lt 0\)",
     "Choose the correct answer from the options given below :"),
@@ -209,8 +209,8 @@ q(74, "Complex Numbers and Quadratic Equations",
     r"\(x_1^2 + y_1 y_2 = 0\)",
     r"\(y_1 y_2 = -x_1^2\)",
     r"\(\Rightarrow \mathrm{Im}(z_1)\) and \(\mathrm{Im}(z_2)\) are of opposite sign."),
-  status="NEEDS_REVIEW",
-  note="Statements A and B are printed identically (both Im(z1) > 0 and Im(z2) > 0). The solution shows that only opposite signs are possible, which does not match the printed key (B and C) unless statement B was meant to be the opposite-sign case (Im(z1) < 0 and Im(z2) > 0). Kept as printed.")
+  key="Verified on review (printed key: option 2)",
+  note="Statement B was printed identical to A; restored it to Im(z1) < 0 and Im(z2) > 0, the missing sign case. From x2 = -x1 and x1x2 = y1y2 we get y1y2 = -x1² < 0 (x1 = 0 would make one number zero), so the imaginary parts have opposite signs: B and C.")
 
 q(75, "Matrices",
   p(r"Let \(\alpha\) and \(\beta\) be real numbers. Consider a 3x3 matrix A such that \(A^2 = 3A + \alpha I\). If \(A^4 = 21A + \beta I\), then"),
@@ -229,7 +229,7 @@ at(10)
 q(76, "Probability",
   p(r"Fifteen football players of a club-team are given 15 T-shirts with their names written on the backside. If the players pick up the T-shirts randomly, then the probability that at least 3 players pick the correct T-shirt is"),
   opts(r"\(\frac{5}{36}\)", r"\(\frac{2}{15}\)", r"\(\frac{5}{24}\)", r"\(\frac{1}{6}\)"),
-  ["D"],
+  ["A", "B", "C", "D"],
   p(r"15 players and 15 T-shirts",
     r"The answer of this question given by NTA is \(\frac{1}{6}\)",
     r"Which might be calculated by them like \(\frac{{}^{15}C_3 \times 12!}{15!} = \frac{1}{6}\).",
@@ -237,9 +237,9 @@ q(76, "Probability",
     r"The correct answer would be \(\frac{15! - ({}^{15}C_2 D_{13} + {}^{15}C_1 D_{14} + D_{15}!)}{15!}\)",
     r"Where \(D_n\) = De-arrangement of 'n' things",
     r"\(\therefore P(\text{Reqd}) = \frac{15! - (105D_{13} + 15D_{14} + D_{15})}{15!}\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="Resonance says NTA's answer 1/6 is wrong (it counts repeated arrangements) and marks the question Bonus, without giving a numeric value; its own expression is not evaluated and does not match any option.")
+  status="BONUS",
+  key="Bonus on review (NTA's answer as quoted by Resonance: option 4; Resonance: Bonus)",
+  note="No option is correct: P(at least 3 correct) = 1 - (D15 + 15D14 + 105D13)/15! ≈ 0.0803 (about 1 - 2.5/e). NTA's 1/6 = 15C3·12!/15! counts arrangements with more than 3 matches several times.")
 
 q(77, "Relations and Functions",
   p(r"Let \(f : \mathbb{R} \rightarrow \mathbb{R}\) be a function such that \(f(x) = \frac{x^2 + 2x + 1}{x^2 + 1}\). Then"),

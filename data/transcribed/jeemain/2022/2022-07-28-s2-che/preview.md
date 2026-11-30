@@ -1,6 +1,6 @@
 # 28 Jul 2022 Shift 2 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-28-s2/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-28-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -157,20 +157,20 @@ $\mathrm{I_2 + 10HNO_3 \longrightarrow 2HIO_3 + 10NO_2 + 4H_2O}$
 
 ---
 
-## Q8 · The d- and f-Block Elements · NEEDS_REVIEW · PDF page 5
+## Q8 · The d- and f-Block Elements · OK · PDF page 5
 
 Which of the following pair is not isoelectronic species?
 
 (At. no. Sm, 62; Er, 68; Yb, 70; Lu, 71; Eu, 63; Tb, 65; Tm, 69)
 
-- **(A)** $\mathrm{Sm^{2+}}$ and $\mathrm{Er^{3+}}$
+- **(A)** $\mathrm{Sm^{2+}}$ and $\mathrm{Er^{3+}}$ ✅
 - **(B)** $\mathrm{Yb^{2+}}$ and $\mathrm{Lu^{3+}}$
 - **(C)** $\mathrm{Eu^{2+}}$ and $\mathrm{Tb^{4+}}$
 - **(D)** $\mathrm{Tb^{2+}}$ and $\mathrm{Tm^{4+}}$ ✅
 
-**Answer:** D
+**Answer:** A, D
 
-> ⚠️ The source prints "NTA answer (D), Resonance answer (A, D)". By the configurations in its own solution, option A (Sm2+ 4f6, Er3+ 4f11) is also not isoelectronic. NTA's answer D is used.
+> ⚠️ Both options A and D are correct and both are accepted: Sm2+ has 60 electrons and Er3+ 65, and Tb2+ has 63 and Tm4+ 65, while the pairs in B (68, 68) and C (61, 61) are isoelectronic.
 
 **Solution:**
 
@@ -181,6 +181,8 @@ $\mathrm{_{70}Yb^{2+}}$ : $\mathrm{[_{54}Xe]4f^{14}}$; $\mathrm{_{71}Lu^{3+}}$ :
 $\mathrm{_{63}Eu^{2+}}$ : $\mathrm{[_{54}Xe]4f^{7}}$; $\mathrm{_{65}Tb^{4+}}$ : $\mathrm{[_{54}Xe]4f^{7}}$
 
 $\mathrm{_{65}Tb^{2+}}$ : $\mathrm{[_{54}Xe]4f^{9}}$; $\mathrm{_{69}Tm^{4+}}$ : $\mathrm{[_{54}Xe]4f^{11}}$
+
+So the pairs in options A and D are not isoelectronic.
 
 
 ---

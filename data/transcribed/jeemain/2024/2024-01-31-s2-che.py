@@ -277,7 +277,7 @@ q(54, "Chemical Bonding and Molecular Structure",
     r"\(q = 1.2 \times 10^{-10}\) esu",
     r"\(q = 1.2 \times 10^{-9} \times 10^{-1}\) esu"),
   status="NEEDS_REVIEW",
-  note="Source key 1.2 × 10^-9 is not an integer answer; q = μ/d = 1.2×10^-10 esu, which as a fraction of e (4.8×10^-10 esu) is 0.25 = 2.5×10^-1 (would round to 3, or 0 if read literally). NTA key not available to settle.")
+  note="Check NTA's final key for this numeric question and store that value. As printed, q = μ/d = 1.2×10^-10 esu = 0.0000000012 × 10^-1 esu, which rounds to 0; if 'fractional charge' means the fraction of the electronic charge, δ = 1.2×10^-10 / 4.8×10^-10 = 0.25 = 2.5 × 10^-1 (rounds to 3). Career Point's key 1.2×10^-9 is not an integer answer; it is kept until checked.")
 
 q(55, "Electrochemistry",
   p(r"The values of conductivity of some materials at 298.15 K in Sm<sup>–1</sup> are \(2.1 \times 10^3\), \(1.0 \times 10^{-16}\), \(1.2 \times 10\), 3.91, \(1.5 \times 10^{-2}\), \(1 \times 10^{-7}\), \(1.0 \times 10^3\). The number of conductors among the materials is _____."),

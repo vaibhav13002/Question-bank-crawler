@@ -1,16 +1,16 @@
 {
  "notes": {
   "jeemain-2022-07-25-s1-mat-q1": "The source's case headings C-IV and C-V say f(4) where f(3) is meant; kept as printed. The answer is unaffected.",
-  "jeemain-2022-07-25-s1-mat-q3": "NTA's answer is D but Resonance prints Bonus. NTA's answer is kept. No solution is printed.",
+  "jeemain-2022-07-25-s1-mat-q3": "The circles fail to meet for n = 1, 2, 3, 4 and again for every n ≥ 7 (the small circle lies inside the large one), so the set is infinite and none of 0, 2, 3, 4 is correct; NTA's option D (4) counts only n = 1 to 4. Marked bonus with all options accepted, as Resonance does; a solution has been written out (none was printed).",
   "jeemain-2022-07-25-s1-mat-q4": "In the printed working, theta = 0 and 4 pi are not in the open interval (0, 4 pi), so sin theta = 0 gives 3 values there and the total is 3 + 4 = 7, which is option (B); the source's closing line says \"9 values\". Both the option and the answer key are B, so the printed text is kept.",
   "jeemain-2022-07-25-s1-mat-q5": "The source's working has typos (n - 1 written as n + 1 inside the root in the first line; the limit is written n tends to alpha instead of infinity). Kept as printed; the answer is unaffected.",
-  "jeemain-2022-07-25-s1-mat-q14": "NTA's answer is D but Resonance prints C. NTA's answer is kept. No solution is printed.",
-  "jeemain-2022-07-25-s1-mat-q15": "NTA's answer is D but Resonance prints C. NTA's answer is kept. No solution is printed.",
+  "jeemain-2022-07-25-s1-mat-q14": "NTA's key is quoted as D (54) and Resonance's as C. Solving directly gives the plane x - y + 2z = 21 and d^2 = 64/6 = 32/3, option C; a solution has been written out (none was printed).",
+  "jeemain-2022-07-25-s1-mat-q15": "NTA's key is quoted as D and Resonance's as C. Solving directly: |c| = 6, the vector in (S1) is (a + c) × b = -b × b = 0, so (S1) reads -6 = 6(2√2 - 1), false; and cos C = 24/(12√6) = √(2/3), so (S2) is true. Only (S2) holds: option C. A solution has been written out (none was printed).",
   "jeemain-2022-07-25-s1-mat-q16": "In the first line of the working the source prints the substitution as 1/2 x 3/2 = 24 (the n is missing there); kept as printed. The answer is unaffected.",
   "jeemain-2022-07-25-s1-mat-q17": "In the printed working, the line for alpha = 5 says 1 but no value of beta from 1 to 6 satisfies 25 < 4 beta; the count is 6 + 5 + 4 + 2 = 17, which matches the answer. The working does not state the final sum. Kept as printed.",
   "jeemain-2022-07-25-s1-mat-q19": "The source writes the second triangle as PQR where triangle APQ is meant (tan 75 degrees is the angle at A for the whole tower PQ). Kept as printed; the answer is unaffected.",
   "jeemain-2022-07-25-s1-mat-q20": "In the printed working for C, the negation is written as ~(~p v ~q) where ~(~p v q) is meant. Kept as printed; the answer is unaffected.",
-  "jeemain-2022-07-25-s1-mat-q30": "NTA's answer is 3 but Resonance prints Bonus. NTA's answer is kept. No solution is printed."
+  "jeemain-2022-07-25-s1-mat-q30": "As printed (angle cos^-1 √(2/27) with the plane), sinθ = a/(3√(a^2 + 2)) would have to be 5/(3√3), which needs a^2/(a^2 + 2) = 25/3, impossible; hence Resonance's Bonus. The intended angle is sin^-1 √(2/27) (i.e. cos^-1 √(2/27) with the plane's normal), which gives a = 2 and the answer 3 as in NTA's key. The question text has been changed from cos^-1 to sin^-1 and a solution written out (none was printed)."
  },
  "pages": {
   "jeemain-2022-07-25-s1-mat-q1": 2,

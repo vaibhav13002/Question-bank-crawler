@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeemain-2022-06-24-s1-che-q19": "Resonance's key is (D) Penicillin G, as printed. Vancomycin is also a narrow-spectrum antibiotic (active only against Gram-positive bacteria), so option (A) could be argued as well; the printed key is kept.",
-  "jeemain-2022-06-24-s1-che-q30": "The printed key is 2, but the final structure drawn in the solution is a saturated cyclopentane (gem-dimethyl and isopropyl), which has no sp2 carbon; the working does not show the step (loss of H+) that would give two sp2 carbons. Key kept as printed."
+  "jeemain-2022-06-24-s1-che-q19": "Vancomycin is narrow-spectrum in clinical use, but NCERT, which the question follows, names vancomycin and ofloxacin as broad-spectrum antibiotics, and ampicillin is broad-spectrum too. Penicillin G is the narrow-spectrum one, so the answer is (D).",
+  "jeemain-2022-06-24-s1-che-q30": "Protonation gives a tertiary carbocation, the other C=C closes a five-membered ring, and the new tertiary carbocation loses H+ to give an alkene, so A has 2 sp2 carbons, the printed key. The printed figure ends with a saturated ring instead of this alkene; a line giving the deprotonation step has been added to the working."
  },
  "pages": {
   "jeemain-2022-06-24-s1-che-q1": 2,

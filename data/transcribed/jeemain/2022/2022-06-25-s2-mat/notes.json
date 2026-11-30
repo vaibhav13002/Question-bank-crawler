@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2022-06-25-s2-mat-q10": "The printed working uses the line \\(x - y = 0\\) and ends at \\(x^2 + 2xy - y^2 = 0\\), which is not an option. For the question's line \\(x + y = 0\\) the same steps give \\(h^2 - 2hk - k^2 = 0\\), i.e. \\(x^2 - y^2 = 2xy\\), option D (the key).",
-  "jeemain-2022-06-25-s2-mat-q16": "The printed solution ends at \\(\\frac{7}{2^{12}}\\) (option B), but both the NTA and Resonance keys say D, \\(\\frac{13}{2^{12}}\\). The key D is obtained when the face 32 (which appears twice) is given probability \\(\\frac{2}{32} = \\frac{1}{16}\\): \\(\\frac{1}{2^{12}} + 3 \\cdot \\frac{1}{8} \\cdot \\frac{1}{8} \\cdot \\frac{1}{16} = \\frac{13}{2^{12}}\\). The solution contradicts the key, so this question needs a person to check it.",
+  "jeemain-2022-06-25-s2-mat-q16": "The printed working gave the number 32 probability 1/32 and ended at 7/2^12 (option B). The face 32 appears twice, each with probability 1/32, so P(32) = 1/16 and the probability is 1/2^12 + 3/2^10 = 13/2^12, option D as both keys say; the last step has been corrected.",
   "jeemain-2022-06-25-s2-mat-q17": "The printed working has \\((p \\vee \\sim q)\\) in the second bracket; the negation of \\((\\sim p) \\vee q\\) is \\(p \\wedge \\sim q\\). The result is the same.",
   "jeemain-2022-06-25-s2-mat-q18": "The printed working is muddled: it also treats \\(k = -3\\), which the condition \\(k \\gt 0\\) rules out, and so lists a second point \\(P\\). Only \\(k = 5\\), \\(P = (-2, -6)\\), slope \\(\\frac{5}{2}\\) is valid, matching the key."
  },

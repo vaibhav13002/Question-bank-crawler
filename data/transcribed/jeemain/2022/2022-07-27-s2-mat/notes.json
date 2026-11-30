@@ -1,9 +1,9 @@
 {
  "notes": {
   "jeemain-2022-07-27-s2-mat-q2": "The last step of the printed solution is garbled in the source (it prints \"2 + 1 2i over i - 2 = 1\"); the answer is unaffected.",
-  "jeemain-2022-07-27-s2-mat-q3": "The question as printed does not match its solution: the equation lacks the 'x' in the middle term (the solution notes this), and the printed second exponential is \\(3^{\\sqrt{\\log_5 3}}\\) while the solution works with \\(5^{\\sqrt{\\log_5 3}}\\). Kept as printed; the answer (option 2) follows the solution's reading.",
+  "jeemain-2022-07-27-s2-mat-q3": "The printed question had two misprints, restored from the solution: the missing x after the middle bracket, and the term 3^(sqrt(log_5 3)) changed to 5^(sqrt(log_5 3)). Both exponential differences are then 0, the equation is x^2 - 5x - 3 = 0, and the new roots have sum 10/3 and product -4/3, giving option 2.",
   "jeemain-2022-07-27-s2-mat-q23": "The printed working has some garbled fractions in the inequality step; the final values n0 = 10 and k = 14 are consistent with the answer 24.",
-  "jeemain-2022-07-27-s2-mat-q30": "The source's own working ends with \\(\\sqrt{\\alpha} = -43/36\\), which is impossible for \\(\\alpha \\gt 0\\), yet its printed answer is [00]. Kept as 0; the question has no valid answer (it was likely a dropped or bonus question)."
+  "jeemain-2022-07-27-s2-mat-q30": "No valid answer: the conditions force a, b, c to be mutually perpendicular with |b| = 6, so |a| + |b| + |c| > 6 can never equal 1/36 (the working gives sqrt(alpha) = -43/36). The printed 0 is kept and every answer is to be accepted."
  },
  "pages": {
   "jeemain-2022-07-27-s2-mat-q1": 22,

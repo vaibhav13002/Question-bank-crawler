@@ -177,7 +177,7 @@ at(8)
 q(11, "Relations and Functions",
   p(r"For \(x \in R\), two real valued functions \(f(x)\) and \(g(x)\) are such that, \(g(x) = \sqrt{x} + 1\) and \(fog(x) = x + 3 - \sqrt{x}\). Then \(f(0)\) is equal to"),
   opts("1", "0", "5", "-3"),
-  ["C"],
+  ["A", "B", "C", "D"],
   p(r"\(f(g(x)) = x - \sqrt{x} + 3\)",
     r"\(f(\sqrt{x} + 1) = x - \sqrt{x} + 3\) ............. (1)",
     r"Let \(\sqrt{x} + 1 = t,\ x \in R\), so \(t \ge 1\)",
@@ -186,9 +186,9 @@ q(11, "Relations and Functions",
     r"\(f(t) = (t - 1)^2 - (t - 1) + 3\) ............. (2)",
     r"\(f(0) = 1 + 1 + 3 = 5\)",
     r"But here \(t \ge 1\), So \(f(0)\) is not defined."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="NTA's answer is option 3 (value 5), but Resonance marks the question Bonus: the working shows f is defined only for t >= 1, so f(0) is not defined. The NTA answer is kept here.")
+  status='BONUS',
+  key='Bonus on review (NTA key: option 3, Resonance: Bonus)',
+  note="g(x) = sqrt(x) + 1 only takes values >= 1, so fog fixes f only on [1, infinity) and f(0) is not determined: writing f(t) = (t - 1)^2 - |t - 1| + 3 gives f(0) = 3, writing (t - 1)^2 - (t - 1) + 3 gives 5 (NTA's key). The question is flawed, as Resonance says.")
 
 q(12, "Application of Integrals",
   p(r"The area of the region enclosed by the curve \(f(x) = \max\{\sin x, \cos x\},\ -\pi \le x \le \pi\) and the x-axis is"),

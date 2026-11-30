@@ -118,7 +118,7 @@ q(69, "Application of Derivatives",
 q(70, "Application of Integrals",
   p(r"The area bounded by the curve \(y = |x^2 - 9|\) and the line \(y = 3\) is"),
   opts(r"\(4(2\sqrt{3} + \sqrt{6} - 4)\)", r"\(4(4\sqrt{3} + \sqrt{6} - 4)\)", r"\(8(4\sqrt{3} + 3\sqrt{6} - 9)\)", r"\(8(4\sqrt{3} + \sqrt{6} - 9)\)"),
-  ["D"],
+  ["A", "B", "C", "D"],
   p(r"\(y = 3\) and \(y = |x^2 - 9|\)",
     r"Intersect in first quadrant at \(x = \sqrt{6}\) and \(x = \sqrt{12}\)",
     img(70, 21, (190, 810, 575, 1020), "graph of y = |x squared minus 9| and the line y = 3: the downward arch between x = -3 and 3 with peak 9 on the y-axis, and the upward branches beyond; the regions between the curve and the line y = 3 are shaded, including the cap of the arch above y = 3 and the small triangular pieces near x = -3 and x = 3; x = root 6, 3 and root 12 are marked on the axis"),
@@ -128,9 +128,9 @@ q(70, "Application of Integrals",
     r"\(= 2\left[4\sqrt{6} + (4\sqrt{6} - 9) + (8\sqrt{12} - 27)\right]\)",
     r"\(= 2\left[8\sqrt{6} + 16\sqrt{3} - 36\right]\)",
     r"\(= 8\left[2\sqrt{6} + 4\sqrt{3} - 9\right]\)"),
-  status="NEEDS_REVIEW",
-  key="Career Point prints the answer as (*), i.e. no option chosen (option D is the transcriber's reading, not the source's)",
-  note="Career Point's answer is \"(*)\" and its working ends at 8(2√6 + 4√3 − 9), which matches none of the options. Taking only the two small regions between the curve and y = 3 (leaving out the cap of the arch above y = 3) gives 8(4√3 + √6 − 9), option 4, so D is recorded; the intended answer is to be confirmed.")
+  status="BONUS",
+  key="Bonus on review (Career Point: (*), no option; option D is only the two lower pieces)",
+  note="The region bounded by y = |x^2 - 9| and y = 3 has three parts: the cap of the arch above y = 3 (area 8√6) and the two pieces below y = 3 near x = ±3 (together 8(4√3 + √6 − 9)). The whole bounded area, as the working finds, is 8(2√6 + 4√3 − 9) ≈ 22.6, which matches no option; option D counts only the two lower pieces. Marked bonus with all options accepted.")
 
 at(22)
 

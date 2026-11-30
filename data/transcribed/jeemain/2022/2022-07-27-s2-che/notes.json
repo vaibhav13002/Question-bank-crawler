@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeemain-2022-07-27-s2-che-q1": "The printed answer is option B, (B) > (D) > (C) > (A), i.e. 4s > 3d > 3p > 3s. The solution's own order, 3d > 4s > 3p > 3s, is (D) > (B) > (C) > (A), which is option A. The key contradicts the solution.",
-  "jeemain-2022-07-27-s2-che-q24": "The source prints \"NTA answer (3), Resonance Answer (6)\". NTA's answer, 3, is used. The printed solution gives 5.55, which rounds to 6, and so agrees with Resonance's answer, not NTA's.",
+  "jeemain-2022-07-27-s2-che-q1": "The printed key (B, 4s > 3d) contradicts its own solution. By the (n + l) rule 3d (5) > 4s (4, higher n) > 3p (4) > 3s (3), which is (D) > (B) > (C) > (A), option A.",
+  "jeemain-2022-07-27-s2-che-q24": "Genuinely ambiguous; decide which convention to accept. Exact Raoult's law (P_s = x_water P0, so n_solute = n_water = 100/18) gives 5.56, i.e. 6 (Resonance, and the printed solution). The dilute-solution approximation that the question explicitly invokes (relative lowering = n_solute/n_water = 1/2) gives 2.78, i.e. 3 (NTA). 3 is kept as the intended answer; check NTA's final key for 27 Jul 2022 Shift 2 and, if it still says 3, keep 3 but replace the printed solution with the dilute-approximation working (or accept both).",
   "jeemain-2022-07-27-s2-che-q28": "The solution labels H2O2 (open book structure) as \"planar\", which is a slip: its open-book shape is non-planar, and the answer, 6, counts it (non-planar: H2O2, PCl3, SF4, XeO3, PH4+, [Al(OH)4]-). The solution only works out some of the species."
  },
  "pages": {

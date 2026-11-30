@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2021-02-25-s2-phy-q1": "Resonance's answer is 'No option matching (JEE answer is (1))'. Its working gives 7v0^2/(10 g sin(theta)), which is not option (1), 10v0^2/(7 g sin(theta)), so the printed option is the inverse of the working.",
+  "jeemain-2021-02-25-s2-phy-q1": "Energy conservation for rolling, (1/2)mv0^2(1 + 2/5) = mgh, gives l = 7v0^2/(10 g sinθ). The source printed option 1 as 10v0^2/(7 g sinθ), the same expression with 7 and 10 swapped; option 1 is restored to 7v0^2/(10 g sinθ), matching NTA's answer (1).",
   "jeemain-2021-02-25-s2-phy-q21": "The paper prints its numerical-value questions as 1-10 again, after the single-choice 1-20; they are numbered 21-30 here so that no two questions share a number.",
   "jeemain-2021-02-25-s2-phy-q22": "The paper prints its numerical-value questions as 1-10 again, after the single-choice 1-20; they are numbered 21-30 here so that no two questions share a number. The given constant is printed as 4 pi epsilon_0 = 1/(9 x 10^9); the working uses 1/(4 pi epsilon_0) = 9 x 10^9, so the printed line should read 1/(4 pi epsilon_0) = 9 x 10^9 (answer unchanged).",
   "jeemain-2021-02-25-s2-phy-q23": "The paper prints its numerical-value questions as 1-10 again, after the single-choice 1-20; they are numbered 21-30 here so that no two questions share a number.",

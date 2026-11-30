@@ -163,7 +163,7 @@ q(10, "Application of Integrals",
     r"Line \(y = 1\) may or may not be the boundary of the region."),
   status="NEEDS_REVIEW",
   key="NTA answer as quoted by Career Point (Career Point's own region A1 gives a value that is in no option)",
-  note="Career Point prints the answer as 2*: it gives NTA's answer (option 2, area A2 = 1 + e - ln 2) but says the region the question describes is A1, whose area is not in any option.")
+  note="Decide between option 2 and Bonus; both computations are verified. The region enclosed by the three named curves (A1, between x = 0 and x = ln 2, which lies wholly above y = 1) has area (ln 2 + e^2) ln(ln 2 + e^2) - ln 2 - 2e^2 - 1 = 0.418, in no option. NTA's region A2 (bounded by the two curves and y = 1; x = ln 2 only touches its corner (ln 2, 1)) has area 1 + e - ln 2, option 2. Option 2 is kept; check NTA's final key for 28 Jul 2022 Shift 2: if it kept option 2, mark OK; if it dropped the question, mark BONUS.")
 
 at(27)
 
@@ -407,7 +407,7 @@ q(25, "Conic Sections",
 at(34)
 
 q(26, "Sequences and Series",
-  p(r"If \(\dfrac{6}{3^{12}} + \dfrac{10}{3^{11}} + \dfrac{20}{3^{10}} + \dfrac{40}{3^9} + \ldots + \dfrac{10240}{3} = 2^n \cdot m\), where m is odd, then \(m - n\) is equal to ........"),
+  p(r"If \(\dfrac{6}{3^{12}} + \dfrac{10}{3^{11}} + \dfrac{20}{3^{10}} + \dfrac{40}{3^9} + \ldots + \dfrac{10240}{3} = 2^n \cdot m\), where m is odd, then \(m \cdot n\) is equal to ........"),
   [],
   {"value": 12, "tolerance": 0},
   p(r"\(\dfrac{1}{3^{12}} + 5\left(\dfrac{2^0}{3^{12}} + \dfrac{2^1}{3^{11}} + \dfrac{2^2}{3^{10}} + \ldots + \dfrac{2^{11}}{3}\right) = 2^n \cdot m\)",
@@ -417,8 +417,8 @@ q(26, "Sequences and Series",
     r"\(\Rightarrow 2^n \cdot m = 2^{12}\)",
     r"\(\Rightarrow m = 1\) and \(n = 12\)",
     r"\(m \cdot n = 12\)"),
-  status="NEEDS_REVIEW",
-  note="The question asks for m - n, which would be 1 - 12 = -11, but the solution finds m = 1, n = 12 and gives m . n = 12, and the key is 12. The question was probably meant to ask for m . n.")
+  key="Verified on review (printed key: 12)",
+  note="The source prints 'm-n', a misprint for 'm.n' (the key 12 and the solution's last line are m . n); the question text is restored to m . n. The sum telescopes to exactly 2^12, so m = 1, n = 12 and m . n = 12.")
 
 q(27, "Trigonometric Functions",
   p(r"Let \(S = \left[-\pi, \dfrac{\pi}{2}\right) - \left[-\dfrac{\pi}{2}, -\dfrac{\pi}{4}, -\dfrac{3\pi}{4}, \dfrac{\pi}{4}\right]\). Then the number of elements in the set \(A = \{\theta \in S : \tan\theta(1 + \sqrt{5}\tan(2\theta)) = \sqrt{5} - \tan(2\theta)\}\) is .........."),

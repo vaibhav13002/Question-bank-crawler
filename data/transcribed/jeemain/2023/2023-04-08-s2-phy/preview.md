@@ -1,6 +1,6 @@
 # 8 Apr 2023 Shift 2 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-08-s2/resonance_physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-08-s2/resonance_physics.pdf`
 
 
 ---
@@ -549,14 +549,14 @@ $\frac{\lambda_\beta}{\lambda_\alpha} = \frac{3R}{16} \times \frac{36}{5R} = \fr
 
 ---
 
-## Q56 · Current Electricity · NEEDS_REVIEW · PDF page 8
+## Q56 · Current Electricity · OK · PDF page 8
 
 The number density of free electrons in copper is nearly $8 \times 10^{28}\ \mathrm{m^{-3}}$. A copper wire has its area of cross section= $2 \times 10^{-6}\ \mathrm{m^2}$ and is carrying a current of 3.2 A. The drift speed of the electrons is\_\_\_\_\_\_$\times 10^{-6}$
 
 
-**Answer:** 25 (± 0)
+**Answer:** 125 (± 0)
 
-> ⚠️ The printed answer is 25 (both NTA and Resonance), but the printed working gives 125 × 10⁻⁶ m/s, i.e. 125 in the units asked. The answer 25 is kept as printed.
+> ⚠️ The source prints 25, but v\_d = I/(neA) = 3.2/(8 x 10^28 x 1.6 x 10^-19 x 2 x 10^-6) = 1.25 x 10^-4 m/s = 125 x 10^-6 m/s, as its own working shows. The answer is 125.
 
 **Solution:**
 

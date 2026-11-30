@@ -11,7 +11,7 @@ body{font:15px/1.55 system-ui,sans-serif;max-width:900px;margin:24px auto;paddin
 img{max-width:100%;vertical-align:middle}
 </style></head><body>
 <h1>11 Apr 2023 Shift 2 · Maths</h1>
-<p>30 questions, 2 flagged for review (orange). Correct option in green. Source: data/raw/jeemain/2023/2023-04-11-s2/resonance_mathematics.pdf</p>
+<p>30 questions, 1 flagged for review (orange). Correct option in green. Source: data/raw/jeemain/2023/2023-04-11-s2/resonance_mathematics.pdf</p>
 <section class="q OK">
 <div class="meta"><b>Q1</b> · Determinants · MCQ_SINGLE · answer <b>A</b> · <b>OK</b> · PDF page 2</div>
 <p>If \(\begin{vmatrix} x + 1 & x & x \\ x & x + \lambda & x \\ x & x & x + \lambda^2 \end{vmatrix} = \frac{9}{8}(103x + 81)\), then \(\lambda, \frac{\lambda}{3}\) are the roots of the equation</p><div class="opt ok"><b>(A)</b> \(4x^2 - 24x + 27 = 0\)</div><div class="opt"><b>(B)</b> \(4x^2 - 24x - 27 = 0\)</div><div class="opt"><b>(C)</b> \(4x^2 + 24x + 27 = 0\)</div><div class="opt"><b>(D)</b> \(4x^2 + 24x - 27 = 0\)</div>
@@ -72,10 +72,10 @@ img{max-width:100%;vertical-align:middle}
 <p>If the letters of the word MATHS are permuted and all possible words so formed are arranged as in a dictionary with serial numbers, then the serial number of the word THAMS is</p><div class="opt ok"><b>(A)</b> 103</div><div class="opt"><b>(B)</b> 102</div><div class="opt"><b>(C)</b> 104</div><div class="opt"><b>(D)</b> 101</div>
 
 <details open><summary>Solution</summary><p>Words beginning with A, H, M, S: \(4 \times 4! = 96\)</p><p>Words beginning with T, then A: \(3! = 6\)</p><p>Then the word THAMS itself: 1</p><p>Serial number \(= 96 + 6 + 1 = 103\)</p></details>
-</section><section class="q NEEDS_REVIEW">
-<div class="meta"><b>Q13</b> · Differential Equations · MCQ_SINGLE · answer <b>B</b> · <b>NEEDS_REVIEW</b> · PDF page 7</div>
-<p>Let \(y = y(x)\) be the solution of the differential equation</p><p>\(\frac{dy}{dx} + \frac{5}{x(x^5 + 1)}y = \frac{(x^2 + 1)^2}{x^7}\), \(x > 0\). If \(y(1) = 2\), then \(y(2)\) is equal to</p><div class="opt"><b>(A)</b> \(\frac{697}{128}\)</div><div class="opt ok"><b>(B)</b> \(\frac{693}{128}\)</div><div class="opt"><b>(C)</b> \(\frac{679}{128}\)</div><div class="opt"><b>(D)</b> \(\frac{637}{128}\)</div>
-<div class="note">The question prints the right-hand side as (x^2 + 1)^2 / x^7, but the working integrates (1 + x^5)^2 / x^7 and only that gives the key 693/128, so the question probably should read (x^5 + 1)^2. Typed as printed.</div>
+</section><section class="q OK">
+<div class="meta"><b>Q13</b> · Differential Equations · MCQ_SINGLE · answer <b>B</b> · <b>OK</b> · PDF page 7</div>
+<p>Let \(y = y(x)\) be the solution of the differential equation</p><p>\(\frac{dy}{dx} + \frac{5}{x(x^5 + 1)}y = \frac{(x^5 + 1)^2}{x^7}\), \(x > 0\). If \(y(1) = 2\), then \(y(2)\) is equal to</p><div class="opt"><b>(A)</b> \(\frac{697}{128}\)</div><div class="opt ok"><b>(B)</b> \(\frac{693}{128}\)</div><div class="opt"><b>(C)</b> \(\frac{679}{128}\)</div><div class="opt"><b>(D)</b> \(\frac{637}{128}\)</div>
+<div class="note">The source printed the right-hand side as (x^2 + 1)^2/x^7; restored to (x^5 + 1)^2/x^7, which the working integrates and which gives the keyed value. With I.F. = x^5/(1 + x^5), y x^5/(1 + x^5) = -1/x + x^4/4 + 7/4, so y(2) = (21/4)(33/32) = 693/128 (option 2).</div>
 <details open><summary>Solution</summary><p>I.F. \(= e^{\int \frac{5}{x(1 + x^5)}dx}\)</p><p>\(e^{\int \frac{5}{x^6\left(\frac{1}{x^5} + 1\right)}dx}\)</p><p>Put \(\frac{1}{x^5} + 1 = t\)</p><p>\(\frac{-5}{x^6}dx = dt\)</p><p>\(e^{\int \frac{-dt}{t}} = e^{-\ln t} = \frac{1}{t}\)</p><p>\(= \frac{x^5}{1 + x^5}\)</p><p>Solution is \(y\left(\frac{x^5}{1 + x^5}\right) = \int \frac{x^5}{1 + x^5} \cdot \frac{(1 + x^5)^2}{x^7}dx + c\)</p><p>\(y\left(\frac{x^5}{1 + x^5}\right) = \frac{-1}{x} + \frac{x^4}{4} + c\)</p><p>Now \(y(1) = 2\) then \(\frac{2}{2} = \frac{-1}{1} + \frac{1}{4} + c\)</p><p>\(c = 2 - \frac{1}{4} = \frac{7}{4}\)</p><p>Now \(y(2) = \left(\frac{-1}{2} + 4 + \frac{7}{4}\right)\frac{33}{32} = \frac{693}{128}\)</p></details>
 </section><section class="q OK">
 <div class="meta"><b>Q14</b> · Binomial Theorem · MCQ_SINGLE · answer <b>B</b> · <b>OK</b> · PDF page 8</div>
@@ -107,10 +107,10 @@ img{max-width:100%;vertical-align:middle}
 <p>If the system of linear equations</p><p>\(7x + 11y + \alpha z = 13\)</p><p>\(5x + 4y + 7z = \beta\)</p><p>\(175x + 194y + 57z = 361\)</p><p>has infinitely many solutions, then \(\alpha + \beta + 2\) is equal to:</p><div class="opt"><b>(A)</b> 3</div><div class="opt ok"><b>(B)</b> 4</div><div class="opt"><b>(C)</b> 6</div><div class="opt"><b>(D)</b> 5</div>
 <div class="note">In the printed working the line &quot;1034 - 7910 = 27\(\alpha\)&quot; drops a zero (the terms are 10340 and 270\(\alpha\)); the next line, \(\alpha = -243/27 = -9\), is correct and the answer is unaffected.</div>
 <details open><summary>Solution</summary><p>For infinitely many solution</p><p>\(D = \begin{vmatrix} 7 & 11 & \alpha \\ 5 & 4 & 7 \\ 175 & 194 & 57 \end{vmatrix} = 0\)</p><p>\(7(228 - 1358) - 11(285 - 1225) + \alpha(970 - 700) = 0\)</p><p>\(-7 \times 1130 + 11 \times 940 + \alpha \times 270 = 0\)</p><p>\(1034 - 7910 = 27\alpha\)</p><p>\(\frac{-243}{27} = \alpha\)</p><p>\(\alpha = -9\)</p><p>Also \(D_x = \begin{vmatrix} 13 & 11 & -9 \\ \beta & 4 & 7 \\ 361 & 194 & 57 \end{vmatrix} = 0\)</p><p>\(\beta = 11\)</p></details>
-</section><section class="q NEEDS_REVIEW">
-<div class="meta"><b>Q20</b> · Binomial Theorem · MCQ_SINGLE · answer <b>A</b> · <b>NEEDS_REVIEW</b> · PDF page 10</div>
-<p>If the \(1011^{\text{th}}\) term from the end in the binominal expansion of \(\left(\frac{4x}{5} - \frac{5}{2x}\right)^{2022}\) is 1024 times \(1011^{\text{th}}\) term from the beginning, then \(|x|\) is equal to</p><div class="opt ok"><b>(A)</b> 10</div><div class="opt"><b>(B)</b> 8</div><div class="opt"><b>(C)</b> 15</div><div class="opt"><b>(D)</b> 12</div>
-<div class="note">NTA&#x27;s answer is option (1) 10; Resonance&#x27;s answer is Bonus. NTA&#x27;s key is used here. The printed working ends at |x| = 5/16, which matches none of the options.</div>
+</section><section class="q BONUS">
+<div class="meta"><b>Q20</b> · Binomial Theorem · MCQ_SINGLE · answer <b>A, B, C, D</b> · <b>BONUS</b> · PDF page 10</div>
+<p>If the \(1011^{\text{th}}\) term from the end in the binominal expansion of \(\left(\frac{4x}{5} - \frac{5}{2x}\right)^{2022}\) is 1024 times \(1011^{\text{th}}\) term from the beginning, then \(|x|\) is equal to</p><div class="opt ok"><b>(A)</b> 10</div><div class="opt ok"><b>(B)</b> 8</div><div class="opt ok"><b>(C)</b> 15</div><div class="opt ok"><b>(D)</b> 12</div>
+<div class="note">The 1011th term from the end is T1013, and T1013 = 1024 T1011 gives (625/64)/x^4 = 1024, so |x| = 5/16, which is not an option. NTA&#x27;s 10 comes from the reverse condition (term from the beginning = 1024 times term from the end), which is not what the question says.</div>
 <details open><summary>Solution</summary><p>\(\left(\frac{4x}{5} - \frac{5}{2x}\right)^{2022}\)</p><p>\(T_{1011}\) from end \(= 1024\ T_{1011}^{\text{th}}\) term from beginning</p><p>\({}^{2022}C_{1010}\left(\frac{-5}{2x}\right)^{1012}\left(\frac{4x}{5}\right)^{1010} = 1024 \times {}^{2022}C_{1010}\left(\frac{4x}{5}\right)^{1012}\left(\frac{-5}{2x}\right)^{1010}\)</p><p>\(\left(\frac{5}{2x}\right)^2 = \left(\frac{4x}{5}\right)^2 \times 1024 \Rightarrow x^4 = \frac{25 \times 25}{4 \times 16 \times 1024} \Rightarrow |x| = \frac{5}{2^4} = \frac{5}{16}\)</p></details>
 </section><section class="q OK">
 <div class="meta"><b>Q21</b> · Conic Sections · NUMERIC · answer <b>116 (± 0)</b> · <b>OK</b> · PDF page 10</div>

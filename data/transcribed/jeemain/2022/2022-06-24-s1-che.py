@@ -217,8 +217,8 @@ q(19, "Chemistry in Everyday Life",
   opts("Vancomycin", "Ampicillin", "Ofloxacin", "Penicillin G"),
   ["D"],
   p("The range of bacteria or other microorganisms that are affected by a certain antibiotic is expressed as its spectrum of action. Antibiotics which kill or inhibit a wide range of Gram-positive and Gram-negative bacteria are said to be broad spectrum antibiotics. Those effective mainly against Gram-positive or Gram-negative bacteria are narrow spectrum antibiotics. If effective against a single organism or disease, they are referred to as limited spectrum antibiotics. Penicillin G has a narrow spectrum. Ampicillin and Amoxycillin are synthetic modifications of penicillins."),
-  status="NEEDS_REVIEW",
-  note="Resonance's key is (D) Penicillin G, as printed. Vancomycin is also a narrow-spectrum antibiotic (active only against Gram-positive bacteria), so option (A) could be argued as well; the printed key is kept.")
+  key='Verified on review (printed key: option D)',
+  note='Vancomycin is narrow-spectrum in clinical use, but NCERT, which the question follows, names vancomycin and ofloxacin as broad-spectrum antibiotics, and ampicillin is broad-spectrum too. Penicillin G is the narrow-spectrum one, so the answer is (D).')
 
 q(20, "Practical Chemistry",
   p(r"During the qualitative analysis of salt with cation \(y^{2+}\), addition of a reagent (X) to alkaline solution of the salt gives a bright red precipitate. The reagent (X) and the cation (\(y^{2+}\)) present respectively are :"),
@@ -335,8 +335,9 @@ q(30, "Hydrocarbons",
     r"2,7-Dimethyl-2,6-octadiene \(\xrightarrow{\mathrm{H^+}}\) A (Major Product)"),
   [],
   {"value": 2, "tolerance": 0},
-  p(img(30, 19, (180, 810, 990, 925), "2,7-dimethylocta-2,6-diene is protonated to a tertiary carbocation; the other C=C attacks it to close a five-membered ring, giving a ring cation, shown finally as a cyclopentane carrying a gem-dimethyl group and an isopropyl group", level=215)),
-  status="NEEDS_REVIEW",
-  note="The printed key is 2, but the final structure drawn in the solution is a saturated cyclopentane (gem-dimethyl and isopropyl), which has no sp2 carbon; the working does not show the step (loss of H+) that would give two sp2 carbons. Key kept as printed.")
+  p(img(30, 19, (180, 810, 990, 925), "2,7-dimethylocta-2,6-diene is protonated to a tertiary carbocation; the other C=C attacks it to close a five-membered ring, giving a ring cation, shown finally as a cyclopentane carrying a gem-dimethyl group and an isopropyl group", level=215),
+    r"The tertiary carbocation finally loses \(\mathrm{H^+}\) to give the alkene 1,1-dimethyl-2-(propan-2-ylidene)cyclopentane (the last structure should carry this C=C), which has 2 \(\mathrm{sp^2}\) carbon atoms."),
+  key='Verified on review (printed key: 2)',
+  note='Protonation gives a tertiary carbocation, the other C=C closes a five-membered ring, and the new tertiary carbocation loses H+ to give an alkene, so A has 2 sp2 carbons, the printed key. The printed figure ends with a saturated ring instead of this alkene; a line giving the deprotonation step has been added to the working.')
 
 paper.save()

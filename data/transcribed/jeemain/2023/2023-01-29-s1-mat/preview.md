@@ -1,6 +1,6 @@
 # 29 Jan 2023 Shift 1 · Maths
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-29-s1/resonance_Mathematics.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-29-s1/resonance_Mathematics.pdf`
 
 
 ---
@@ -429,13 +429,13 @@ $\therefore f(\beta) = \frac{5}{4}$
 
 ---
 
-## Q74 · Complex Numbers and Quadratic Equations · NEEDS_REVIEW · PDF page 9
+## Q74 · Complex Numbers and Quadratic Equations · OK · PDF page 9
 
 For two non-zero complex numbers $z_1$ and $z_2$, if $\mathrm{Re}(z_1 z_2) = 0$ and $\mathrm{Re}(z_1 + z_2) = 0$, then which of the following are possible ?
 
 A. $\mathrm{Im}(z_1) \gt 0$ and $\mathrm{Im}(z_2) \gt 0$
 
-B. $\mathrm{Im}(z_1) \gt 0$ and $\mathrm{Im}(z_2) \gt 0$
+B. $\mathrm{Im}(z_1) \lt 0$ and $\mathrm{Im}(z_2) \gt 0$
 
 C. $\mathrm{Im}(z_1) \gt 0$ and $\mathrm{Im}(z_2) \lt 0$
 
@@ -450,7 +450,7 @@ Choose the correct answer from the options given below :
 
 **Answer:** B
 
-> ⚠️ Statements A and B are printed identically (both Im(z1) > 0 and Im(z2) > 0). The solution shows that only opposite signs are possible, which does not match the printed key (B and C) unless statement B was meant to be the opposite-sign case (Im(z1) < 0 and Im(z2) > 0). Kept as printed.
+> ⚠️ Statement B was printed identical to A; restored it to Im(z1) < 0 and Im(z2) > 0, the missing sign case. From x2 = -x1 and x1x2 = y1y2 we get y1y2 = -x1² < 0 (x1 = 0 would make one number zero), so the imaginary parts have opposite signs: B and C.
 
 **Solution:**
 
@@ -501,18 +501,18 @@ $\therefore \alpha = -1$ and $\beta = -8$
 
 ---
 
-## Q76 · Probability · NEEDS_REVIEW · PDF page 10
+## Q76 · Probability · BONUS · PDF page 10
 
 Fifteen football players of a club-team are given 15 T-shirts with their names written on the backside. If the players pick up the T-shirts randomly, then the probability that at least 3 players pick the correct T-shirt is
 
-- **(A)** $\frac{5}{36}$
-- **(B)** $\frac{2}{15}$
-- **(C)** $\frac{5}{24}$
+- **(A)** $\frac{5}{36}$ ✅
+- **(B)** $\frac{2}{15}$ ✅
+- **(C)** $\frac{5}{24}$ ✅
 - **(D)** $\frac{1}{6}$ ✅
 
-**Answer:** D
+**Answer:** A, B, C, D
 
-> ⚠️ Resonance says NTA's answer 1/6 is wrong (it counts repeated arrangements) and marks the question Bonus, without giving a numeric value; its own expression is not evaluated and does not match any option.
+> ⚠️ No option is correct: P(at least 3 correct) = 1 - (D15 + 15D14 + 105D13)/15! ≈ 0.0803 (about 1 - 2.5/e). NTA's 1/6 = 15C3·12!/15! counts arrangements with more than 3 matches several times.
 
 **Solution:**
 

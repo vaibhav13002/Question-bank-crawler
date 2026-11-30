@@ -1,6 +1,6 @@
 # 26 Jun 2022 Shift 2 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-26-s2/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-26-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -459,14 +459,14 @@ $x = 3$
 
 ---
 
-## Q23 · Chemical Bonding and Molecular Structure · NEEDS_REVIEW · PDF page 11
+## Q23 · Chemical Bonding and Molecular Structure · OK · PDF page 11
 
 Amongst $\mathrm{SF_4}$, $\mathrm{XeF_4}$, $\mathrm{CF_4}$ and $\mathrm{H_2O}$, the number of species with two lone pairs of electrons is \_\_\_\_.
 
 
-**Answer:** 3 (± 0)
+**Answer:** 2 (± 0)
 
-> ⚠️ Resonance prints "NTA answer is (3), Reso answer is (2)". Its working shows two lone pairs on XeF4 and on H2O only (SF4 has one, CF4 none), which gives 2; NTA's key of 3 is used here.
+> ⚠️ Resonance quotes NTA's answer as 3, but the lone pairs on the central atom are XeF4 2, H2O 2, SF4 1 and CF4 0, so two species have two lone pairs; the answer is 2, as the printed working shows.
 
 **Solution:**
 

@@ -198,9 +198,10 @@ q(16, "Probability",
   ["D"],
   p(r"Given \(P(n) = \frac{1}{n}\)",
     r"Favourable cases \((16, 16, 16), (32, 8, 8), (8, 32, 8), (8, 8, 32)\)",
-    r"\(\text{Prob} = \left(\frac{1}{16} \times \frac{1}{16} \times \frac{1}{16}\right) + 3 \times \left(\frac{1}{8} \times \frac{1}{8} \times \frac{1}{32}\right) = \frac{1}{2^{12}} + \frac{3}{2^{11}} = \frac{7}{2^{12}}\)"),
-  status="NEEDS_REVIEW",
-  note=r"The printed solution ends at \(\frac{7}{2^{12}}\) (option B), but both the NTA and Resonance keys say D, \(\frac{13}{2^{12}}\). The key D is obtained when the face 32 (which appears twice) is given probability \(\frac{2}{32} = \frac{1}{16}\): \(\frac{1}{2^{12}} + 3 \cdot \frac{1}{8} \cdot \frac{1}{8} \cdot \frac{1}{16} = \frac{13}{2^{12}}\). The solution contradicts the key, so this question needs a person to check it.")
+    r"Each face marked 32 has probability \(\frac{1}{32}\) (the six probabilities \(\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \frac{1}{16} + \frac{1}{32} + \frac{1}{32}\) add up to 1), so \(P(32) = \frac{2}{32} = \frac{1}{16}\)",
+    r"\(\text{Prob} = \left(\frac{1}{16} \times \frac{1}{16} \times \frac{1}{16}\right) + 3 \times \left(\frac{1}{8} \times \frac{1}{8} \times \frac{1}{16}\right) = \frac{1}{2^{12}} + \frac{3}{2^{10}} = \frac{13}{2^{12}}\)"),
+  key="Verified on review (NTA and Resonance keys: option 4)",
+  note="The printed working gave the number 32 probability 1/32 and ended at 7/2^12 (option B). The face 32 appears twice, each with probability 1/32, so P(32) = 1/16 and the probability is 1/2^12 + 3/2^10 = 13/2^12, option D as both keys say; the last step has been corrected.")
 
 q(17, "Sets",
   p(r"The negation of the Boolean expression \(((\sim q) \wedge p) \Rightarrow ((\sim p) \vee q)\) is logically equivalent to :"),

@@ -1,6 +1,6 @@
 # 26 Jun 2022 Shift 1 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-26-s1/resonance_Chemistry.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-26-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -263,7 +263,7 @@ Red P on reaction with alkali gives hypophosphoric acid ($\mathrm{H_4P_2O_6}$)
 
 ---
 
-## Q12 · Environmental Chemistry · NEEDS_REVIEW · PDF page 6
+## Q12 · Environmental Chemistry · OK · PDF page 6
 
 Polar stratospheric clouds facilitate the formation of :
 
@@ -274,9 +274,11 @@ Polar stratospheric clouds facilitate the formation of :
 
 **Answer:** B
 
-> ⚠️ The source prints "NTA answer is (B), Reso answer is (C)". NTA's answer (B) is used. The printed solution (PSCs convert chlorine reservoirs into ClO radicals) supports Resonance's option C.
+> ⚠️ Resonance's own answer was C (ClO). What the cloud surfaces help form is HOCl: chlorine nitrate is hydrolysed on them to hypochlorous acid (NCERT), and ClO forms only later when sunlight splits HOCl and Cl2. So B, NTA's answer, is right; a line on this has been added before the printed working.
 
 **Solution:**
+
+On the surface of polar stratospheric clouds, chlorine nitrate is hydrolysed to hypochlorous acid: $\mathrm{ClONO_2 + H_2O \to HOCl + HNO_3}$ (and $\mathrm{ClONO_2 + HCl \to Cl_2 + HNO_3}$).
 
 Polar stratospheric clouds (PSCs) surfaces act as catalysts that convert more benign forms of human-made chlorine into active free radicals (for example ClO, chlorine monoxide). During the return of spring sunlight these radicals destroy many ozone molecules in a series of chain reactions.
 
@@ -388,7 +390,7 @@ Among the following structures, which will show the most stable enamine formatio
 
 **Answer:** C
 
-> ⚠️ The source prints "NTA answer is (C), Reso answer is (B)". NTA's answer (C) is used.
+> ⚠️ Still open: NTA's key is C and Resonance's own answer is B, and the only printed reasoning ('enamine form is more stable due to intramolecular hydrogen bonding') does not say which drawing allows it; the four stereo drawings (pages 9-10) are too ambiguous to settle it with confidence. Check the NTA final key for 26 Jun 2022 Shift 1 Chemistry Q17 and set the answer to it (C is kept for now).
 
 **Solution:**
 

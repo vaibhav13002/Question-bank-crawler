@@ -18,14 +18,14 @@ q(31, "Waves",
 q(32, "Electric Charges and Fields",
   p(r"A capacitor of capacitance C is charged to a potential V. The flux of the electric field through a closed surface enclosing the positive plate of the capacitor is :"),
   opts(r"\(\frac{CV}{2\varepsilon_0}\)", r"\(\frac{2CV}{\varepsilon_0}\)", "Zero", r"\(\frac{CV}{\varepsilon_0}\)"),
-  ["A"],
+  ["D"],
   p(img(32, 2, (170, 965, 420, 1170), "labelled 'closed surface': two vertical parallel capacitor plates, the left one carrying charge +CV and the right one carrying charge -CV; a closed surface (an oval) drawn around the left plate only"),
     "Charge on capacitor q = CV",
     "charge on positive plate will be q = +CV",
     r"So flux passing through the closed surface is \(\phi = \frac{q_{in}}{\varepsilon_0}\)",
     r"\(= \frac{CV}{\varepsilon_0}\)"),
-  status="NEEDS_REVIEW",
-  note="NTA and Resonance both print option (1), CV/(2 epsilon_0), as the answer, but the printed working gives flux = CV/epsilon_0, which is option (4). The printed answer (A) is kept.")
+  key="Verified on review (printed key: option 1 for both NTA and Resonance)",
+  note="The source prints option 1, CV/(2ε0), but by Gauss's law the flux through a closed surface around the positive plate is the enclosed charge CV over ε0, i.e. CV/ε0 (option 4), as its own working shows. CV/(2ε0) would be the flux of the plate's own field through one side only.")
 
 at(3)
 
@@ -179,10 +179,10 @@ q(47, "Gravitation",
     r"escape speed \(= \sqrt{\frac{2GM}{R}} = 11.2\) km/s",
     r"Additional \(= \sqrt{\frac{2GM}{R}} - \sqrt{\frac{GM}{R}}\)",
     r"\(= (\sqrt{2} - 1)\sqrt{\frac{GM}{R}}\)",
-    r"\(= (\sqrt{2} - 1)\frac{11.2}{\sqrt{2}} = 7.9\,(\sqrt{2} - 1)\) km/s"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 2)",
-  note="NTA's key is option (3), 8(sqrt2 - 1) km/s (from sqrt(gR) = 8 km/s with g = 10 and R = 6400 km). Resonance's own answer and working give option (2), 7.9(sqrt2 - 1) km/s. NTA's answer is used.")
+    r"\(= (\sqrt{2} - 1)\frac{11.2}{\sqrt{2}} = 7.9\,(\sqrt{2} - 1)\) km/s",
+    r"With the given data, \(\sqrt{\frac{GM}{R}} = \sqrt{gR} = \sqrt{10 \times 6.4 \times 10^6} = 8 \times 10^3\) m/s, so the additional velocity is \(8\,(\sqrt{2} - 1)\) km/s."),
+  key="Verified on review (NTA key: option 3, Resonance: option 2)",
+  note="With the given g = 10 m/s^2 and R = 6400 km the orbital speed is sqrt(gR) = 8 km/s, so the extra speed is (sqrt2 - 1) x 8 km/s (option 3). Resonance used 11.2/sqrt2 = 7.9 km/s from the usual escape speed instead of the data given; a line with the given data has been added to the working.")
 
 at(9)
 
@@ -208,7 +208,7 @@ q(49, "Semiconductor Electronics: Materials, Devices and Simple Circuits",
 at(10)
 
 q(50, "Motion in a Plane",
-  p(r"When vector \(\vec{A} = 2\hat{i} + 3\hat{j} + 2\hat{k}\) is subtracted from vector \(\vec{B}\), it gives a vector equal to \(2\hat{j}\). Then the magnitude of vector \(\vec{B}\) will be :"),
+  p(r"When vector \(\vec{B}\) is subtracted from vector \(\vec{A} = 2\hat{i} + 3\hat{j} + 2\hat{k}\), it gives a vector equal to \(2\hat{j}\). Then the magnitude of vector \(\vec{B}\) will be :"),
   opts(r"\(\sqrt{6}\)", r"\(\sqrt{5}\)", "3", r"\(\sqrt{13}\)"),
   ["C"],
   p(r"\(\vec{A} - \vec{B} = 2\hat{j}\)",
@@ -216,8 +216,8 @@ q(50, "Motion in a Plane",
     r"\(\vec{B} = 2\hat{i} + 3\hat{j} + 2\hat{k} - 2\hat{j}\)",
     r"\(\Rightarrow 2\hat{i} + \hat{j} + 2\hat{k}\)",
     r"\(|\vec{B}| = \sqrt{2^2 + 1 + 2^2} = 3\)"),
-  status="NEEDS_REVIEW",
-  note="The question says A is subtracted from B (B - A = 2j), which gives B = 2i + 5j + 2k and |B| = sqrt33, which is not an option. The printed working uses A - B = 2j and gets 3. The printed answer 3 (option 3) is kept.")
+  key="Verified on review (NTA key: option 3, Resonance: option 3)",
+  note="The source says 'A is subtracted from B' (B - A = 2j), which gives |B| = sqrt33, not an option; the key and working use A - B = 2j. The wording has been restored to 'B is subtracted from A', so B = 2i + j + 2k and |B| = 3 (option 3).")
 
 q(51, "Work, Energy and Power",
   p(r"A block of mass 5 kg starting from rest pulled up on a smooth incline plane making an angle of \(30^\circ\) with horizontal with an effective acceleration of 1 \(\mathrm{ms^{-2}}\). The power delivered by the pulling force at t = 10 s from the start is ____ W. [Use g = 10 \(\mathrm{ms^{-2}}\)] (Calculate the nearest integer value)"),
@@ -319,15 +319,15 @@ q(58, "Waves",
   note="The printed working has typing slips (a square root over '4 x strain' and 'P' written for the density rho); the formula is read as f = (1/2l) sqrt(Y x strain / rho), which gives the printed answer 80.")
 
 q(59, "Nuclei",
-  p(r"A nucleus disintegrates into two nuclear parts, in such a way that ratio of their nuclear sizes is \(1 : 2^{2/3}\). Their respective speed have a ratio of n : 1. The value of n is _______."),
+  p(r"A nucleus disintegrates into two nuclear parts, in such a way that ratio of their nuclear sizes is \(1 : 2^{1/3}\). Their respective speed have a ratio of n : 1. The value of n is _______."),
   [],
   {"value": 2, "tolerance": 0},
   p(r"\(P_i = P_f\)",
     r"\(0 = m_1v_1 - m_2v_2\)",
     r"\(m_1v_1 = m_2v_2\)",
     r"\(\frac{v_1}{v_2} = \frac{m_2}{m_1} = \left(\frac{R_2}{R_1}\right)^3 = \left(\frac{2^{1/3}}{1}\right)^3 = 2 : 1\)"),
-  status="NEEDS_REVIEW",
-  note="The question prints the size ratio as 1 : 2^(2/3), but the working uses R2/R1 = 2^(1/3) to get 2 : 1. With 2^(2/3) the speed ratio would be 4. The printed answer 2 is kept.")
+  key="Verified on review (NTA key: 2, Resonance: 2)",
+  note="The source printed the size ratio as 1 : 2^(2/3), but both keys and the working use 1 : 2^(1/3); the text has been restored to 2^(1/3). Then m2/m1 = (R2/R1)^3 = 2 and momentum conservation gives v1/v2 = 2, so n = 2 (with 2^(2/3) it would be 4).")
 
 at(15)
 

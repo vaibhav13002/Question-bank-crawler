@@ -1,6 +1,6 @@
 # 29 Jan 2023 Shift 2 · Maths
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-29-s2/resonance_Mathematics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-29-s2/resonance_Mathematics.pdf`
 
 
 ---
@@ -233,18 +233,18 @@ $\Rightarrow (a, c) \in R \Rightarrow$ transitive
 
 ---
 
-## Q67 · Sets · NEEDS_REVIEW · PDF page 5
+## Q67 · Sets · OK · PDF page 5
 
 The statement $B \Rightarrow ((\sim A) \vee B)$ is equivalent to :
 
-- **(A)** $A \Rightarrow (A \Leftrightarrow B)$ ✅
-- **(B)** $B \Rightarrow (A \Rightarrow B)$
-- **(C)** $B \Rightarrow ((\sim A) \Rightarrow B)$
-- **(D)** $A \Rightarrow ((\sim A) \Rightarrow B)$
+- **(A)** $A \Rightarrow (A \Leftrightarrow B)$
+- **(B)** $B \Rightarrow (A \Rightarrow B)$ ✅
+- **(C)** $B \Rightarrow ((\sim A) \Rightarrow B)$ ✅
+- **(D)** $A \Rightarrow ((\sim A) \Rightarrow B)$ ✅
 
-**Answer:** A
+**Answer:** B, C, D
 
-> ⚠️ The source prints NTA's answer as option (1) and its own answer as option (2) or (3) or (4). The statement is a tautology, as are options (2), (3) and (4); option (1) is not, so NTA's key looks wrong. Check against NTA's official key.
+> ⚠️ B => (~A v B) is a tautology, and options 2, 3 and 4 are tautologies too, so all three are accepted. Option 1 is false when A is true and B is false, so NTA's key (1) is wrong.
 
 **Solution:**
 
@@ -839,14 +839,14 @@ Four digit integer divisible by 2 but not divisible by 3 $\Rightarrow 4500 - 150
 
 ---
 
-## Q83 · Matrices · NEEDS_REVIEW · PDF page 15
+## Q83 · Matrices · OK · PDF page 15
 
-Let A be a symmetric matrix such that $|A| = 2$ and $\begin{bmatrix} 2 & 1 \\ 3 & \frac{1}{2} \end{bmatrix}A = \begin{bmatrix} 1 & 2 \\ \alpha & \beta \end{bmatrix}$. If the sum of the diagonal elements of A is s, then $\frac{\beta s}{\alpha^2}$ is equal to
+Let A be a symmetric matrix such that $|A| = 2$ and $\begin{bmatrix} 2 & 1 \\ 3 & \frac{3}{2} \end{bmatrix}A = \begin{bmatrix} 1 & 2 \\ \alpha & \beta \end{bmatrix}$. If the sum of the diagonal elements of A is s, then $\frac{\beta s}{\alpha^2}$ is equal to
 
 
 **Answer:** 5 (± 0)
 
-> ⚠️ As printed, the question's first matrix has 1/2 in its last entry, but the printed working uses 3/2 (and only 3/2 gives the key 5; with 1/2 the same steps give alpha = 2, beta = 0 and the value 0). The question text is kept as printed. Check against NTA's official paper.
+> ⚠️ The source prints the last entry of the first matrix as 1/2; restored to 3/2, which the printed working uses and which gives the key (with 1/2 the value would be 0). With 3/2, row 2 of the product is 3/2 times row 1, so alpha = 3/2, beta = 3, and a = 3/4, b = -1/2, d = 3, s = 15/4, giving 5.
 
 **Solution:**
 

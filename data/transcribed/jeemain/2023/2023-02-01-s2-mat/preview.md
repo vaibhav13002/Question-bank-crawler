@@ -1,6 +1,6 @@
 # 1 Feb 2023 Shift 2 · Maths
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-02-01-s2/resonance_Mathematics.pdf`
+30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-02-01-s2/resonance_Mathematics.pdf`
 
 
 ---
@@ -857,30 +857,32 @@ Hence sum of common AP = 321
 
 ---
 
-## Q87 · Integrals · NEEDS_REVIEW · PDF page 14
+## Q87 · Integrals · OK · PDF page 14
 
 If $\int_0^{\pi} \frac{5^{\cos x}\left(1 + \cos x \cos 3x + \cos^2 x + \cos^3 x \cos 3x\right)}{1 + 5^{\cos x}}dx = \frac{k\pi}{16}$, then k is equal to
 
 
 **Answer:** 13 (± 0)
 
-> ⚠️ The answer key says 13 but the printed working ends with k = 26 (the working also has arithmetic slips: a factor 2 is carried wrongly and 3π/2 becomes 3π/4). Computing directly, the integral equals 13π/16, so k = 13, which matches the key. Working printed as is.
+> ⚠️ The printed working ended with k = 26 because it lost the factor 1/2 from the x -> pi - x step; that step and the following lines were corrected. Direct evaluation gives I = 13pi/16, so k = 13, the printed key.
 
 **Solution:**
 
 $I = \int_0^{\pi} \frac{5^{\cos x}\left(1 + \cos x \cos 3x + \cos^2 x + \cos^3 x \cos 3x\right)}{1 + 5^{\cos x}}dx$
 
-$= 2\int_0^{\pi/2}\left(1 + \cos x \cos 3x + \cos^2 x + \cos^3 x \cos 3x\right)dx$
+Using $x \to \pi - x$ and adding: $2I = \int_0^{\pi}\left(1 + \cos x \cos 3x + \cos^2 x + \cos^3 x \cos 3x\right)dx = 2\int_0^{\pi/2}\left(1 + \cos x \cos 3x + \cos^2 x + \cos^3 x \cos 3x\right)dx$
 
-$= \int_0^{\pi/2} 2 + \cos 4x + \cos 2x + 1 + \cos 2x + 2\cos 3x\left(\frac{\cos 3x + 3\cos x}{4}\right)dx$
+$\Rightarrow I = \int_0^{\pi/2}\left(1 + \cos x \cos 3x + \cos^2 x + \cos^3 x \cos 3x\right)dx$
 
-$= \int_0^{\pi/2} 3\,dx + 0 + 0 + 0 + \int_0^{\pi/2}\frac{1}{2}(\cos^2 3x + 3\cos x \cos 3x)dx$
+$= \frac{1}{2}\int_0^{\pi/2}\left(2 + \cos 4x + \cos 2x + 1 + \cos 2x + 2\cos 3x\left(\frac{\cos 3x + 3\cos x}{4}\right)\right)dx$
 
-$= \frac{3\pi}{2} + \frac{1}{4}\int_0^{\pi/2}(1 + \cos 6x + 3(\cos 4x + \cos 2x))dx$
+$= \frac{1}{2}\int_0^{\pi/2} 3\,dx + 0 + 0 + 0 + \frac{1}{4}\int_0^{\pi/2}(\cos^2 3x + 3\cos x \cos 3x)dx$
 
-$= \frac{3\pi}{4} + \frac{1}{4} \cdot \frac{\pi}{2} = \frac{13\pi}{8} = \frac{k\pi}{16}$
+$= \frac{3\pi}{4} + \frac{1}{8}\int_0^{\pi/2}(1 + \cos 6x + 3(\cos 4x + \cos 2x))dx$
 
-$\Rightarrow k = 26$
+$= \frac{3\pi}{4} + \frac{1}{8} \cdot \frac{\pi}{2} = \frac{13\pi}{16} = \frac{k\pi}{16}$
+
+$\Rightarrow k = 13$
 
 
 ---

@@ -502,7 +502,7 @@ Two cells are connected between points A and B as shown. Cell 1 has emf of 12 V 
 
 **Answer:** 1 (± 0)
 
-> ⚠️ The printed answer is 1 but the working gives 5/3 = 1.67 A (the key looks like 1.67 rounded to an integer). Kept as printed.
+> ⚠️ Check the cell polarities in NTA's official figure. If the two cells aid each other (as the source's working takes and the printed figure seems to show), E = 10 V, r = 2 Ω and I = 5/3 ≈ 1.67 A (rounds to 2); if they oppose, E = (4 - 1)/(1/2) = 6 V and I = 6/6 = 1 A, matching the printed key 1. Key 1 kept until checked.
 
 **Solution:**
 

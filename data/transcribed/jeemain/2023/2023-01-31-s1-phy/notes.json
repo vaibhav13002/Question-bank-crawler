@@ -1,8 +1,8 @@
 {
  "notes": {
-  "jeemain-2023-01-31-s1-phy-q13": "Options (2) and (3) are printed identically in the source; key (2) kept as printed.",
+  "jeemain-2023-01-31-s1-phy-q13": "Options 2 and 3 are printed identically in the source, both R/sqrt(X_L X_C), which is dimensionless (R, X_L and X_C are all in ohm), so both are accepted. Options 1 (ohm^3) and 4 (frequency x ohm) are not dimensionless.",
   "jeemain-2023-01-31-s1-phy-q16": "The working uses h = 6.63e-34 Js while the question gives h = 6e-34 Js; the conclusion (gamma rays) is the same either way.",
-  "jeemain-2023-01-31-s1-phy-q26": "Resonance's answer is 10, but its own working gives K.E. = 7000 J = 7 kJ. Key kept as printed."
+  "jeemain-2023-01-31-s1-phy-q26": "The printed key 10 is wrong; its own working gives 7. v^2 = 2^2 + 2 x 2 x 6 = 28, so K.E. = 1/2 x 500 x 28 = 7000 J = 7 kJ."
  },
  "pages": {
   "jeemain-2023-01-31-s1-phy-q1": 2,

@@ -1,6 +1,6 @@
 # 8 Apr 2023 Shift 1 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-08-s1/resonance_chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-08-s1/resonance_chemistry.pdf`
 
 
 ---
@@ -525,14 +525,14 @@ Ans. [$82^\circ$C]
 
 ---
 
-## Q82 · Some Basic Concepts of Chemistry · NEEDS_REVIEW · PDF page 10
+## Q82 · Some Basic Concepts of Chemistry · OK · PDF page 10
 
-0.5 g of an organic compound (X) with 60% carbon will produce \_\_\_\_\_\_\_\_\_\_\_\_ x 10<sup>−</sup> g of $\mathrm{CO_2}$ on complete combustion.
+0.5 g of an organic compound (X) with 60% carbon will produce \_\_\_\_\_\_\_\_\_\_\_\_ x 10<sup>−1</sup> g of $\mathrm{CO_2}$ on complete combustion.
 
 
 **Answer:** 11 (± 0)
 
-> ⚠️ The exponent of 10 in the question is cut off in the source ('x 10<sup>−</sup> g'). The answer 11 matches 1.1 g only if the unit is x 10<sup>−1</sup> g.
+> ⚠️ The exponent of 10 was cut off in the source ('x 10^- g'); restored to x 10^-1 g. 0.5 g with 60% carbon has 0.3 g C, giving 0.3 x 44/12 = 1.1 g CO2 = 11 x 10^-1 g.
 
 **Solution:**
 

@@ -1,6 +1,6 @@
 # 6 Apr 2023 Shift 2 · Chemistry
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-06-s2/resonance_chemistry.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-06-s2/resonance_chemistry.pdf`
 
 
 ---
@@ -355,7 +355,7 @@ Lead nitrate is soluble salt and colourless.
 
 ---
 
-## Q76 · Coordination Compounds · NEEDS_REVIEW · PDF page 6
+## Q76 · Coordination Compounds · OK · PDF page 6
 
 The IUPAC name of $\mathrm{K_3[Co(C_2O_4)_3]}$ is :
 
@@ -366,7 +366,7 @@ The IUPAC name of $\mathrm{K_3[Co(C_2O_4)_3]}$ is :
 
 **Answer:** D
 
-> ⚠️ NTA's answer is option 4, but option 2 (Potassium tris(oxalato)cobaltate(III)) is the IUPAC-style name for the same complex. Printed as the source gives it.
+> ⚠️ The complex anion takes the -ate ending (cobaltate), which rules out options 1 and 3. Option 4 is the name in the NCERT style used for JEE (as in potassium trioxalatoaluminate(III)); the bis/tris form of option 2 is only an alternative style, so the NTA key is kept.
 
 **Solution:**
 
@@ -505,7 +505,7 @@ Among the following, the number of compounds which will give positive iodoform r
 
 ---
 
-## Q83 · Equilibrium · NEEDS_REVIEW · PDF page 8
+## Q83 · Equilibrium · OK · PDF page 8
 
 The equilibrium composition for the reaction $\mathrm{PCl_3 + Cl_2 \rightleftharpoons PCl_5}$ at 298 K is given below :
 
@@ -516,9 +516,9 @@ If 0.2 mol of $\mathrm{Cl_2}$ is added at the same temperature, the equilibrium 
 Given: $K_c$ for the reaction at 298 K is 20
 
 
-**Answer:** 48 (± 0)
+**Answer:** 48.6 (± 0.6)
 
-> ⚠️ The working's final step 'x = 0.48' is inconsistent: x = 0.48 exceeds 0.1, and the quadratic gives x ≈ 0.074, i.e. [PCl5] ≈ 0.474 mol/L (about 47 × 10^-2). NTA's answer 48 is kept as printed.
+> ⚠️ The printed working took [PCl3] as 0.1 instead of 0.2 and ended at x = 0.48; this has been corrected. Taking the volume as 1 L, [PCl5] = 0.486 mol/L = 48.6 x 10^-2, so 48 (NTA, truncated) and 49 (rounded) are both accepted.
 
 **Solution:**
 
@@ -526,19 +526,19 @@ $\mathrm{PCl_3(g) + Cl_2(g) \rightleftharpoons PCl_5(g)}$
 
 At equilibrium: 0.2 mol/L, 0.1 mol/L, 0.4 mol/L
 
-New equilibrium: (0.1 − x), (0.3 − x), (0.4 + x)
+New equilibrium: (0.2 − x), (0.3 − x), (0.4 + x)
 
-$K_c = \frac{0.4}{0.2 \times 0.1} = \frac{0.4 + x}{(0.1 - x)(0.3 - x)}$
+$K_c = \frac{0.4}{0.2 \times 0.1} = \frac{0.4 + x}{(0.2 - x)(0.3 - x)}$
 
-$20 = \frac{0.4 + x}{(0.1 - x)(0.3 - x)}$
+$20 = \frac{0.4 + x}{(0.2 - x)(0.3 - x)}$
 
-$(2 - 20x)(6 - 20x) = 0.4 + x$
+$20(0.06 - 0.5x + x^2) = 0.4 + x$
 
-$12 - 120x - 40x + 40x^2 = 0.4 + x$
+$20x^2 - 11x + 0.8 = 0$
 
-$40x^2 - 159x + 11.6 = 0$
+$x = \frac{11 - \sqrt{57}}{40} = 0.086$ (the other root, 0.46, is more than 0.2)
 
-$x = 0.48$
+$\mathrm{[PCl_5]} = 0.4 + 0.086 = 0.486\ \mathrm{mol\ L^{-1}} \approx 48.6 \times 10^{-2}\ \mathrm{mol\ L^{-1}}$
 
 
 ---
@@ -664,7 +664,7 @@ Number of isomeric aromatic amines with molecular formula $\mathrm{C_8H_{11}N}$,
 
 **Answer:** 5 (± 0)
 
-> ⚠️ NTA's answer is 5; Resonance's own answer is 6 (it counts the R and S forms of 1-phenylethylamine separately). The NTA answer is used.
+> ⚠️ Check how the official answer counts enantiomers. Gabriel synthesis needs NH2 on an sp3 carbon: o-, m-, p-methylbenzylamine, 2-phenylethylamine and 1-phenylethylamine give 5 structures (NTA's 5); counting the R and S forms of 1-phenylethylamine separately gives 6 (Resonance). Best answer: 5, the NTA key; switch to 6 only if the final NTA key says 6.
 
 **Solution:**
 

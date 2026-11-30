@@ -1,6 +1,6 @@
 # 10 Apr 2023 Shift 1 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-10-s1/resonance_physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-10-s1/resonance_physics.pdf`
 
 
 ---
@@ -705,16 +705,16 @@ $\theta = 30^\circ$
 
 ---
 
-## Q59 · Work, Energy and Power · NEEDS_REVIEW · PDF page 12
+## Q59 · Work, Energy and Power · OK · PDF page 12
 
 A closed circular tube of average radius 15 cm, whose inner walls are rough, is kept in vertical plane, A block of mass 1 kg fit inside the tube. The speed of block is 22 m/s, when it is introduced at the top of tube. After completing five oscillation, the block stops at the bottom region of tube. The work done by the tube on the block is \_\_\_\_\_\_\_\_\_\_J. (Given g = 10 m/s<sup>2</sup>).
 
 <img src="images/jeemain-2023-04-10-s1-phy-q59/1.png" alt="a vertical circular tube of diameter 30 cm with a 1 kg block at the top moving with speed 22 m/s">
 
 
-**Answer:** 245 (± 0)
+**Answer:** -245 (± 0)
 
-> ⚠️ NTA's key is 245 and Resonance's own answer is -245. The printed working gives W\_f = -245 J, which is the work done by the tube on the block (the block loses energy), so the sign differs from NTA's. NTA's 245 is kept as the answer. The printed working reads 10 x 10.3 for the work of gravity; it should be 10 x 0.3 (g x height of 0.3 m), which has been corrected.
+> ⚠️ The tube's normal force does no work, so the tube's work is the friction work: W = 0 - (1/2)(1)(22^2) - (1)(10)(0.3) = -245 J. It is negative because the block loses energy, so the answer is -245 (NTA's 245 drops the sign). The printed '10 x 10.3' was corrected to 10 x 0.3.
 
 **Solution:**
 

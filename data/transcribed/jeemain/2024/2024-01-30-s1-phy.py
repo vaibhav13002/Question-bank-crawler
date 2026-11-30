@@ -25,14 +25,14 @@ q(3, "Thermodynamics",
   p(r"Two thermodynamical processes are shown in the figure. The molar heat capacity for process A and B are C<sub>A</sub> and C<sub>B</sub>. The molar heat capacity at constant pressure and constant volume are represented by C<sub>P</sub> and C<sub>V</sub>, respectively. Choose the correct statement.",
     img(3, 1, (505, 952, 712, 1115), "log P versus log V graph: straight line A through O at angle tan^-1 γ and straight line B through O at 45°, both rising")),
   opts(r"\(C_A \gt C_P \gt C_V\)", r"\(C_B = \infty,\ C_A = 0\)", r"\(C_A = 0\) and \(C_B = \infty\)", r"\(C_P \gt C_V \gt C_A = C_B\)"),
-  ["B", "C"],
+  ["A", "B", "C", "D"],
   p(r"Process \(PV^{-x}\) = constant, where x is the slope of the log P - log V line; \(C = C_V + \frac{R}{1 + x}\)",
     r"For A, \(x = \gamma\), \(C_A = C_V + \frac{R}{\gamma + 1}\)",
     r"For B, \(x = 1\), \(C_B = C_V + \frac{R}{2}\)",
     "None of the options are matching."),
-  status="NEEDS_REVIEW",
-  key="Career Point's answer: None",
-  note="Solution corrected: source had swapped the slopes of A and B. As drawn (positive slopes γ and 1) no option matches; options (2) and (3) are the same statement (intended reading: A adiabatic C=0, B isothermal C=∞), stored both; NTA's final key not available in source.")
+  status="BONUS",
+  key="Bonus on review (Career Point: no option correct)",
+  note="As drawn both lines have positive slope (PV^-γ and PV^-1 = constant), so C_A = C_V + R/(γ+1) and C_B = C_V + R/2 and no option is correct. The intended reading (A adiabatic, C_A = 0; B isothermal, C_B = ∞) is printed twice, as options (2) and (3), so the question is flawed either way.")
 
 at(2)
 

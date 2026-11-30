@@ -3,7 +3,7 @@
   "jeemain-2023-04-08-s1-che-q65": "The source prints NTA (4) and leaves Resonance's own answer blank; NTA's answer is used.",
   "jeemain-2023-04-08-s1-che-q67": "The solution's scheme shows LiAlH4 over the arrow, while the question and the text of the solution say LiBH4; the scheme draws the product with OH on the ring and COOH retained (a drawing slip: the intended product is the ester reduced to the alcohol with the acid retained, matching option (1)). The answer is unaffected.",
   "jeemain-2023-04-08-s1-che-q69": "The solution says Butane-2-ol although the question is about butan-1-ol; the reasoning and the answer are unaffected.",
-  "jeemain-2023-04-08-s1-che-q82": "The exponent of 10 in the question is cut off in the source ('x 10<sup>−</sup> g'). The answer 11 matches 1.1 g only if the unit is x 10<sup>−1</sup> g.",
+  "jeemain-2023-04-08-s1-che-q82": "The exponent of 10 was cut off in the source ('x 10^- g'); restored to x 10^-1 g. 0.5 g with 60% carbon has 0.3 g C, giving 0.3 x 44/12 = 1.1 g CO2 = 11 x 10^-1 g.",
   "jeemain-2023-04-08-s1-che-q87": "The question says the hydrocarbon gives one mole each of 'ethanol' and propanone; the solution shows ethanal (CH3CHO) as the product, so 'ethanol' is a source error. The answer 70 is unaffected.",
   "jeemain-2023-04-08-s1-che-q90": "The solution uses the letters p and q where the question has y and z; the values m = 3, n = 1, y = 6, z = 1 give 11."
  },

@@ -264,13 +264,14 @@ q(82, "Aldehydes, Ketones and Carboxylic Acids",
 q(83, "Thermodynamics",
   p(r"One mole of an ideal gas at 350K is in a 2.0 L vessel of thermally conducting walls, which are in contact with the surroundings. It undergoes isothermal reversible expansion from 2.0L to 3.0L against a constant pressure of 4 atm. The change in entropy of the surroundings (\(\Delta S\)) is_______\(\mathrm{JK^{-1}}\) (Nearest integer)",
     r"Given: R= 8.314 J \(\mathrm{K^{-1}\,mol^{-1}}\). (Challengeble)"),
-  [], {"value": 3, "tolerance": 0},
+  [], {"value": -3, "tolerance": 0},
   p(r"\(\Delta S_{Surr} = \dfrac{-P_{ext}(V_2 - V_1)}{T}\)",
     r"\(\Delta S_{Surr} = \dfrac{-4(3-2) \times 101.3}{350}\)",
-    r"\(= -1.157\) J"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: -2)",
-  note="The source prints NTA's answer 3 and Resonance's own answer -2, and its working gives -1.157 J, which matches neither. NTA's answer 3 is kept; the key needs checking.")
+    r"\(= -1.157\) J",
+    r"For a reversible isothermal expansion instead, \(\Delta S_{Surr} = -\Delta S_{sys} = -nR\ln\frac{V_2}{V_1} = -8.314 \times \ln 1.5 = -3.37\ \mathrm{JK^{-1}}\)"),
+  status='BONUS',
+  key='Bonus on review (NTA key: 3, Resonance: -2)',
+  note="The question is self-contradictory: a reversible isothermal expansion cannot take place against a constant external pressure of 4 atm. Read as reversible, the surroundings' entropy change is -nR ln 1.5 = -3.37, about -3; read as expansion against 4 atm, it is -405.3/350 = -1.16, about -1. Neither gives NTA's +3 or Resonance's -2. The value -3 is kept as the closest to the intended (reversible) reading; a line for that case has been added to the working.")
 
 at(13)
 

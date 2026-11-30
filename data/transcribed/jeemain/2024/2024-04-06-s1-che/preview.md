@@ -1,6 +1,6 @@
 # 6 Apr 2024 Shift 1 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-06-s1/careerpoint_que_1733315959.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-06-s1/careerpoint_que_1733315959.pdf`
 
 
 ---
@@ -697,7 +697,7 @@ $$
 
 ---
 
-## Q58 · Hydrocarbons · NEEDS_REVIEW · PDF page 19
+## Q58 · Hydrocarbons · OK · PDF page 19
 
 The major products from the following reaction sequence are product A and product B.
 
@@ -708,11 +708,17 @@ The total sum of $\pi$ electrons in product A and product B are \_\_\_\_\_\_(nea
 
 **Answer:** 8 (± 0)
 
-> ⚠️ The printed answer is 8, but the working does not support it: A has one C≡C (4 π electrons) and B is drawn as benzene (6 π electrons), which gives 10. Answer key kept as printed.
+> ⚠️ The answer 8 is right: A has one C≡C (4 π electrons) and B, from double dehydrobromination with alc. KOH, is cyclohexa-1,3-diene (4 π electrons), not benzene as the solution sketch suggests. Text lines added after the sketch to say so.
 
 **Solution:**
 
 <img src="images/jeemain-2024-04-06-s1-che-q58/2.png" alt="Working. Cyclohexene with Br2 gives 1,2-dibromocyclohexane; with HC triple bond C-CH2-O negative Na positive this gives (A), 2-bromocyclohexyl propargyl ether (ring carrying Br and O-CH2-C triple bond CH). Separately 1,2-dibromocyclohexane with alc KOH (3 eq) gives (B), drawn as benzene">
+
+A (2-bromocyclohexyl propargyl ether) has one C≡C: 4 π electrons.
+
+B is cyclohexa-1,3-diene (double dehydrobromination of 1,2-dibromocyclohexane), with two C=C: 4 π electrons.
+
+Total = 4 + 4 = 8
 
 
 ---

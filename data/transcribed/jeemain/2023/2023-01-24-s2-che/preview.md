@@ -1,6 +1,6 @@
 # 24 Jan 2023 Shift 2 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-24-s2/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-24-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -145,18 +145,18 @@ Total number of s-electrons = 10
 
 ---
 
-## Q37 · Coordination Compounds · NEEDS_REVIEW · PDF page 3
+## Q37 · Coordination Compounds · OK · PDF page 3
 
 Which of the following cannot be explained by crystal field theory ?
 
 - **(A)** Magnetic properties of trtansition metal complexes
-- **(B)** The order of spectrochemical series
+- **(B)** The order of spectrochemical series ✅
 - **(C)** Colour of metal complexes
-- **(D)** Stability of metal complexes ✅
+- **(D)** Stability of metal complexes
 
-**Answer:** D
+**Answer:** B
 
-> ⚠️ NTA's answer is option 4; Resonance's own answer is option 2 (the order of the spectrochemical series is explained by ligand field theory, not crystal field theory). NTA's answer kept.
+> ⚠️ Crystal field theory explains colour, magnetism and stability (through CFSE), but treating ligands as point charges it predicts anionic ligands to split most, while they lie at the weak end of the spectrochemical series; it cannot explain that order (NCERT). Answer option (2), not NTA's option (4).
 
 **Solution:**
 

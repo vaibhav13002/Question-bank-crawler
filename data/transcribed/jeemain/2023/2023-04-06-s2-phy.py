@@ -160,16 +160,16 @@ q(46, "Laws of Motion",
 q(47, "Electric Charges and Fields",
   p(r"A dipole comprises of two charged particles of identical magnitude q and opposite in nature. The mass 'm' of the positive charged particle is half of the mass of the negative charged particle. The two charges are separated by a distance '\(\ell\)'. If the dipole is placed in a uniform electric field '\(\vec{E}\)' in such a way that dipole axis makes a very small angle with the electric field '\(\vec{E}\)'. The angular frequency of the oscillations of the dipole when released is given by :"),
   opts(r"\(\sqrt{\frac{8qE}{m\ell}}\)", r"\(\sqrt{\frac{4qE}{m\ell}}\)", r"\(\sqrt{\frac{4qE}{3m\ell}}\)", r"\(\sqrt{\frac{8qE}{3m\ell}}\)"),
-  ["C"],
+  ["A", "B", "C", "D"],
   p(r"\(I_{cm} = \mu\ell^2\)",
     r"\(= \frac{m(2m)}{m + 2m}\ell^2 = \frac{2m\ell^2}{3}\)",
     r"\(-PE\sin\theta = I\alpha\)",
     r"\(\therefore\ \alpha = \frac{PE\theta}{I}\)",
     r"\(\therefore\ \omega = \sqrt{\frac{PE}{I}} = \sqrt{\frac{q\ell E}{\frac{2}{3}m\ell^2}} = \sqrt{\frac{3qE}{2m\ell}} = \sqrt{\frac{1.5qE}{m\ell}}\)",
-    r"Closest option will be (3) \(\sqrt{\frac{4qE}{3m\ell}} = \sqrt{\frac{1.33qE}{m\ell}}\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="NTA's answer is option (3). Resonance marks the question Bonus, because its working gives ω = √(1.5qE/mℓ), which matches no option; it calls option (3) the closest.")
+    r"This matches none of the options; option (3) \(\sqrt{\frac{4qE}{3m\ell}}\) would need the dipole to rotate about the midpoint of the charges instead of its centre of mass."),
+  status="BONUS",
+  key="Bonus on review (NTA key: option 3, Resonance: Bonus)",
+  note="In a uniform field the centre of mass stays at rest, so the dipole turns about it with I = (2/3)mℓ² and ω = √(3qE/2mℓ), which is none of the options. NTA's option (3) comes from taking the axis at the midpoint (I = 3mℓ²/4), which is wrong.")
 
 at(8)
 

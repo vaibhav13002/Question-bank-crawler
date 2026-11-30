@@ -293,20 +293,20 @@ As temperature increases, surface tension decreases. And [h ∝ surface tension]
 
 ---
 
-## Q14 · Thermodynamics · NEEDS_REVIEW · PDF page 4
+## Q14 · Thermodynamics · BONUS · PDF page 4
 
 A thermodynamic system is taken from an original state A to an intermediate state B by a linear process as shown in the figure. It's volume is then reduced to the original value from B to C by an isobaric process. The total work done by the gas from A to B and B to C would be:
 
 <img src="images/jeemain-2024-01-29-s1-phy-q14/1.png" alt="P-V graph: A at (3 m³, 8000 dyne/cm²) joined by a straight line to B at (7 m³, 4000 dyne/cm²), then isobaric B to C at (3 m³, 4000 dyne/cm²), and C up to A">
 
-- **(A)** 1200 J
-- **(B)** 2200 J
-- **(C)** 600 J
-- **(D)** 33800 J
+- **(A)** 1200 J ✅
+- **(B)** 2200 J ✅
+- **(C)** 600 J ✅
+- **(D)** 33800 J ✅
 
-**Answer:** 
+**Answer:** A, B, C, D
 
-> ⚠️ Career Point gives no answer (None). Area of triangle ABC = ½ × 4 m³ × 4000 dyne/cm² = 8000 × 0.1 = 800 J, not among the options; NTA's final key status for this question not confirmed (likely bonus).
+> ⚠️ No option is correct: W(A to B) = 6000 × 4 × 0.1 = 2400 J and W(B to C) = -4000 × 4 × 0.1 = -1600 J (1 dyne/cm² = 0.1 Pa), so the total is 800 J, which is not among the options.
 
 **Solution:**
 

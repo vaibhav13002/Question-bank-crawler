@@ -1,6 +1,6 @@
 # 24 Jan 2023 Shift 2 · Maths
 
-30 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-24-s2/resonance_Mathematics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-24-s2/resonance_Mathematics.pdf`
 
 
 ---
@@ -425,9 +425,9 @@ $f(1) = -2$, $f(2) = 2$, $f(3) = 12$
 
 ---
 
-## Q74 · Three Dimensional Geometry · NEEDS_REVIEW · PDF page 7
+## Q74 · Three Dimensional Geometry · OK · PDF page 7
 
-Let the plane containing the line of intersection of the planes $P_1 : x + (\lambda + 4)y + z = 1$ and $P_2 : 2x + y + z = 2$ pass through the points $(0, 1, 0)$ and $(1, 0, 1)$. Then the distance of the point $(2\lambda, \lambda, -\lambda)$
+Let the plane containing the line of intersection of the planes $P_1 : x + (\lambda + 4)y + z = 1$ and $P_2 : 2x + y + z = 2$ pass through the points $(0, 1, 0)$ and $(1, 0, 1)$. Then the distance of the point $(2\lambda, \lambda, -\lambda)$ from the plane $P_2$ is
 
 - **(A)** $5\sqrt{6}$
 - **(B)** $2\sqrt{6}$
@@ -436,7 +436,7 @@ Let the plane containing the line of intersection of the planes $P_1 : x + (\lam
 
 **Answer:** C
 
-> ⚠️ The question as printed breaks off after "the distance of the point (2λ, λ, -λ)": the plane it is measured from is missing. The solution measures the distance from the plane P2, which gives the keyed answer 3√6.
+> ⚠️ The question as printed breaks off after 'the distance of the point (2λ, λ, -λ)'; restored 'from the plane P2 is', the plane the solution uses. λ = -4 gives the point (-8, -4, 4) at distance 18/√6 = 3√6 from P2.
 
 **Solution:**
 
@@ -601,7 +601,7 @@ $= \frac{1}{|A|}|A|^2 = |A| = 12^{1/2} = 2\sqrt{3}$
 
 ---
 
-## Q80 · Determinants · NEEDS_REVIEW · PDF page 9
+## Q80 · Determinants · OK · PDF page 9
 
 If the system of equation
 
@@ -613,14 +613,14 @@ $8x + 4y - \lambda z = 9 + \mu$
 
 has infinitely many solution, then the ordered pair $(\lambda, \mu)$ is equal to:
 
-- **(A)** $\left(\frac{75}{5}, -\frac{21}{5}\right)$ ✅
+- **(A)** $\left(\frac{72}{5}, -\frac{21}{5}\right)$ ✅
 - **(B)** $\left(\frac{72}{5}, \frac{21}{5}\right)$
 - **(C)** $\left(-\frac{72}{5}, -\frac{21}{5}\right)$
 - **(D)** $\left(-\frac{72}{5}, \frac{21}{5}\right)$
 
 **Answer:** A
 
-> ⚠️ Option (1) is printed with 75/5 as the first entry, but the solution finds λ = 72/5 and keys option (1). The printed option is kept as it stands.
+> ⚠️ Option (1) is printed as (75/5, -21/5); restored to (72/5, -21/5), as the other options and the solution show. D = 5λ - 72 = 0 and D3 = -(5μ + 21) = 0 give λ = 72/5, μ = -21/5, and the third equation is then a combination of the first two.
 
 **Solution:**
 
@@ -857,14 +857,14 @@ $\Rightarrow a^2 = 432$
 
 ---
 
-## Q88 · Three Dimensional Geometry · NEEDS_REVIEW · PDF page 13
+## Q88 · Three Dimensional Geometry · OK · PDF page 13
 
-If the shortest between the line $\frac{x + \sqrt{6}}{2} = \frac{y - \sqrt{6}}{3} = \frac{z - \sqrt{6}}{4}$ and $\frac{x - \lambda}{3} = \frac{y - 2\sqrt{6}}{4} = \frac{z + 2\sqrt{6}}{5}$ is 6, then the square of all possible values of $\lambda$ is
+If the shortest distance between the lines $\frac{x + \sqrt{6}}{2} = \frac{y - \sqrt{6}}{3} = \frac{z - \sqrt{6}}{4}$ and $\frac{x - \lambda}{3} = \frac{y - 2\sqrt{6}}{4} = \frac{z + 2\sqrt{6}}{5}$ is 6, then the square of the sum of all possible values of $\lambda$ is
 
 
 **Answer:** 384 (± 0)
 
-> ⚠️ The question as printed asks for "the square of all possible values of λ" (and lacks the word "distance"). The keyed answer 384 is the square of the sum of the values, (8√6)^2, as the solution computes; the sum of the squares would be 624.
+> ⚠️ Restored the question to 'the shortest distance between the lines ... the square of the sum of all possible values of λ' (the source drops 'distance' and 'the sum of'); λ = 10√6 or -2√6, and (8√6)² = 384. The solution's last line said 'sum of square' and is corrected.
 
 **Solution:**
 
@@ -892,7 +892,7 @@ $\lambda = 10\sqrt{6}, -2\sqrt{6}$
 
 Sum of all values of $\lambda = 8\sqrt{6}$
 
-So, sum of square of these values of $\lambda = 384$
+So, square of the sum of these values of $\lambda = (8\sqrt{6})^2 = 384$
 
 
 ---
@@ -923,16 +923,16 @@ $\Rightarrow n = \frac{-6}{5}$, $n = 5$
 
 ---
 
-## Q90 · Trigonometric Functions · NEEDS_REVIEW · PDF page 14
+## Q90 · Trigonometric Functions · OK · PDF page 14
 
-Let $S = \lbrace\theta \in [0, 2\pi] : \tan(\pi\cos\theta) + \tan(\pi\sin\theta) = 0\rbrace$
+Let $S = \lbrace\theta \in [0, 2\pi) : \tan(\pi\cos\theta) + \tan(\pi\sin\theta) = 0\rbrace$
 
 Then $\sum_{\theta \in S} \sin^2\left(\theta + \frac{\pi}{4}\right)$ is equal to
 
 
 **Answer:** 2 (± 0)
 
-> ⚠️ The source prints no options for this question and keys "(2)", while its solution also ends at the value 2, so it is kept as a numeric question with answer 2. The working leaves out θ = 2π (which also satisfies the condition in [0, 2π]); counting it the sum would be 5/2.
+> ⚠️ The source prints the interval as [0, 2π) (half-open); the transcript had [0, 2π] and is corrected. S = {0, π/2, 3π/4, π, 3π/2, 7π/4}, and the sum is 4(1/2) + 2(0) = 2. No options are printed, so it is kept as a numeric question.
 
 **Solution:**
 

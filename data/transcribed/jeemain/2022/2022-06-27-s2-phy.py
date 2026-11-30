@@ -55,16 +55,17 @@ q(4, "Laws of Motion",
 at(4)
 
 q(5, "Laws of Motion",
-  p(r"A stone tide to a string of length L is whirled in a vertical circle with the other end of the string at the centre. At a certain instant of time, the stone is at its lowest position and has a speed \(u\). The magnitude of change in its velocity, as it reaches a position where the string is horizontal, is \(\sqrt{x(u^2 - gL)}\). The value of \(x\) is-"),
+  p(r"A stone tied to a string of length L is whirled in a vertical circle with the other end of the string at the centre. At a certain instant of time, the stone is at its lowest position and has a speed \(u\). The magnitude of change in its velocity, as it reaches a position where the string is horizontal, is \(\sqrt{x(u^2 - gL)}\). The value of \(x\) is-"),
   [],
   {"value": 2, "tolerance": 0},
   p(img(5, 4, (185, 500, 440, 700), "a vertical circle with its centre marked; the stone at the lowest point moves to the right with velocity u, and at the level of the centre (string horizontal, dashed) it has velocity v pointing upward"),
     r"\(-mgl = \frac{1}{2}mv^2 - \frac{1}{2}mu^2\)",
     r"\(v = \sqrt{u^2 - 2gl}\)",
-    r"\(|\Delta\vec{v}| = \sqrt{u^2 + u^2 - 2gl}\)"),
+    r"\(|\Delta\vec{v}| = \sqrt{u^2 + u^2 - 2gl}\)",
+    r"\(= \sqrt{2(u^2 - gL)}\), so \(x = 2\)"),
   status="NEEDS_REVIEW",
   key="Resonance: option B (options not printed)",
-  note="The PDF prints no options for this question; only 'Ans. B'. From the working, |Δv| = sqrt(2(u^2 - gL)), so x = 2, which is entered as a numeric answer. The options (and which value option B is) should be checked against the original paper.")
+  note="Options missing: the PDF prints only 'Ans. B'. The value is verified: at the horizontal position v^2 = u^2 - 2gL and v is perpendicular to u, so |Δv| = sqrt(u^2 + v^2) = sqrt(2(u^2 - gL)), x = 2 (entered as a numeric answer). To finish: copy the four options from the official paper (27 Jun 2022 Shift 2, Physics Q5), make it an MCQ and set the answer to the option equal to 2 (Resonance says option B). The typo 'tide' has been corrected to 'tied'.")
 
 q(6, "Gravitation",
   p(r"Four spheres each of mass \(m\) form a square of side \(d\) (as shown in figure). A fifth sphere of mass \(M\) is situated at the centre of square. The total gravitational potential energy of the system is :",
@@ -151,7 +152,7 @@ q(12, "Electric Charges and Fields",
     r"So \(\frac{F_q}{F} = \sqrt{3}\)"),
   status="NEEDS_REVIEW",
   key="Resonance: option D (options not printed)",
-  note="The PDF prints no options for this question; only 'Ans. D'. From the working the ratio is the square root of 3, entered as a numeric answer (1.7321). The options should be checked against the original paper.")
+  note="Options missing: the PDF prints only 'Ans. D'. The value is verified: the two Coulomb forces on a ball are equal (F) and 60° apart, so their resultant is √3 F and the ratio is √3 ≈ 1.732 (entered as a numeric answer). To finish: copy the four options from the official paper (27 Jun 2022 Shift 2, Physics Q12), make it an MCQ and set the answer to the option equal to √3 : 1 (Resonance says option D).")
 
 at(9)
 

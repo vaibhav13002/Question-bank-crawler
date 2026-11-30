@@ -1,6 +1,6 @@
 # 27 Jun 2022 Shift 1 · Maths
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-27-s1/careerpoint_que_1733313121.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-27-s1/careerpoint_que_1733313121.pdf`
 
 
 ---
@@ -483,7 +483,7 @@ $a^2 + b^2 = 15 + 16 = 31$
 
 ---
 
-## Q74 · Three Dimensional Geometry · NEEDS_REVIEW · PDF page 31
+## Q74 · Three Dimensional Geometry · OK · PDF page 31
 
 If two straight lines whose direction cosines are given by the relations $l + m - n = 0$, $3l^2 + m^2 + cnl = 0$ are parallel, then the positive value of c is :
 
@@ -494,7 +494,7 @@ If two straight lines whose direction cosines are given by the relations $l + m 
 
 **Answer:** A
 
-> ⚠️ The printed key is option (1) = 6, but the printed solution ends at c = 4 (option 2). The solution factorises c^2 - 4c - 12 wrongly; (c - 6)(c + 2) = 0 gives c = 6, so the key (option 1) is correct and the working is wrong.
+> ⚠️ The printed working factorised c^2 - 4c - 12 as (c - 4)(c + 3) and ended at c = 4 (option 2). The correct factorisation (c - 6)(c + 2) gives c = 6, matching the key (option A); the last two steps have been corrected.
 
 **Solution:**
 
@@ -518,9 +518,9 @@ $c^2 - 4(3 + c) = 0$
 
 $c^2 - 4c - 12 = 0$
 
-$(c - 4)(c + 3) = 0$
+$(c - 6)(c + 2) = 0$
 
-$c = 4$ (as $c \gt 0$)
+$c = 6$ (as $c \gt 0$)
 
 
 ---
@@ -813,14 +813,14 @@ $= 3 + 2 = 5$
 
 ---
 
-## Q86 · Application of Integrals · NEEDS_REVIEW · PDF page 35
+## Q86 · Application of Integrals · BONUS · PDF page 35
 
 Let $A_1 = \{(x, y) : |x| \leq y^2,\ |x| + 2y \leq 8\}$ and $A_2 = \{(x, y) : |x| + |y| \leq k\}$. If $27(\text{Area } A_1) = 5(\text{Area } A_2)$, then k is equal to $\_\_\_\_$.
 
 
 **Answer:** 6 (± 0)
 
-> ⚠️ The key is marked 6.00* in the source. The solution takes only the part of A\_1 above the x-axis (as the source's own remark says, A\_1 would otherwise be unbounded or larger), which the question does not state. Kept as printed, k = 6.
+> ⚠️ As printed, A1 is unbounded below: for negative y both |x| ≤ y^2 and |x| + 2y ≤ 8 hold over ever wider strips, so its area is infinite and no k works. Taking only the part above the x-axis, as the working does, gives area 40/3 and k = 6, which is kept as the value.
 
 **Solution:**
 

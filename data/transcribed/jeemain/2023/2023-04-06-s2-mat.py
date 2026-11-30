@@ -287,10 +287,10 @@ q(19, "Complex Numbers and Quadratic Equations",
     r"From (1) \(\Rightarrow x^2 - y^2 + \frac{b}{a}x = 1 \Rightarrow -y^2 = 1 \Rightarrow y^2 = -1 \Rightarrow y \in \phi\)",
     r"so \(z \in \phi\).",
     r"Case-II. if \(a = -b\)",
-    r"then from (1) \(\Rightarrow x^2 - y^2 - x = 1\) has infinite solutions"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Infinite)",
-  note="Resonance prints NTA Ans. (2), i.e. 0, but its own answer is 'Infinite', and its working (case a = -b gives x^2 - y^2 - x = 1, infinitely many solutions) contradicts 0. Answer entered is NTA's (option 2).")
+    r"then from (1) \(\Rightarrow x^2 - y^2 - x = 1\) has infinite solutions",
+    r"Infinitely many is not among the options, so the question intends \(a \ne -b\); then only Case-I applies and X is empty: the number of elements is 0."),
+  key="Verified on review (NTA key: option 2, Resonance: Infinite)",
+  note="For a = -b the set is infinite, but that is not an option; for every other pair a ≠ b the set is empty, so the intended answer is 0 (option 2). A closing line saying this has been added to the working.")
 
 q(20, "Conic Sections",
   p(r"If the tangents at the points P and Q on the circle \(x^2 + y^2 - 2x + y = 5\) meet at the point \(R\left(\frac{9}{4}, 2\right)\), then the area of the triangle PQR is:"),
@@ -305,16 +305,16 @@ q(20, "Conic Sections",
 at(11)
 
 q(21, "Integrals",
-  p(r"Let \(f(x) = \frac{x}{\left(1 + x^2\right)^{\frac{1}{n}}}, x \in R - \{-1\}, n \in N, n > 2\).",
+  p(r"Let \(f(x) = \frac{x}{\left(1 + x^n\right)^{\frac{1}{n}}}, x \in R - \{-1\}, n \in N, n > 2\).",
     r"If \(f^n(x) = (f \circ f \circ f \ldots\) upto \(n\) times\()(x)\), then \(\lim_{n \to \infty}\int_0^1 x^{n-2}\left(f^n(x)\right)dx\) is equal to ______."),
   [],
   {"value": 0, "tolerance": 0},
   p(r"\(f^n(x) = \frac{x}{\left(1 + nx^n\right)^{\frac{1}{n}}}\)",
-    r"\(\lim_{n \to \infty}\int_0^1 x^{n-2}\left(f^n(x)\right)dx = \lim_{n \to \infty}\int_0^1 \frac{x^{n-1}}{\left(1 + nx^n\right)^{\frac{1}{n}}}dx\) \(\quad (1 + nx^n = t \Rightarrow n^2 \cdot x^{n-1}dx = nt^{n-1}dt)\)",
+    r"\(\lim_{n \to \infty}\int_0^1 x^{n-2}\left(f^n(x)\right)dx = \lim_{n \to \infty}\int_0^1 \frac{x^{n-1}}{\left(1 + nx^n\right)^{\frac{1}{n}}}dx\) \(\quad (1 + nx^n = t^n \Rightarrow n^2 \cdot x^{n-1}dx = nt^{n-1}dt)\)",
     r"\(= \int_1^{(n+1)^{\frac{1}{n}}} \frac{t^{n-1}}{n \cdot t}dt = \left[\frac{t^{n-1}}{n(n-1)}\right]_1^{(n+1)^{\frac{1}{n}}}\) \(\quad = \lim_{n \to \infty}\frac{(n+1)^{\frac{n-1}{n}} - 1}{n(n-1)}\)",
     r"\(\lim_{n \to \infty}\frac{\frac{(n+1)}{(n+1)^{\frac{1}{n}}} - 1}{n(n-1)} = 0\)"),
-  status="NEEDS_REVIEW",
-  note="The question prints f(x) = x/(1 + x^2)^(1/n), but the working uses f^n(x) = x/(1 + n x^n)^(1/n), which is the composition of f(x) = x/(1 + x^n)^(1/n); the question as printed probably has a typo (x^2 for x^n). Kept as printed; the answer 0 is the same in NTA's and Resonance's lists.")
+  key="Verified on review (NTA key: 0, Resonance: 0)",
+  note="The source printed f(x) = x/(1 + x^2)^(1/n); restored to x/(1 + x^n)^(1/n), whose n-fold composition is the x/(1 + nx^n)^(1/n) used in the working (the substitution there is also corrected to 1 + nx^n = t^n). The answer is 0 either way, since 0 ≤ f^n(x) ≤ x on [0, 1] makes the integral at most 1/n.")
 
 q(22, "Statistics",
   p(r"If the mean and variance of the frequency distribution",

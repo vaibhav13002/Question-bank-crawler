@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2023-01-31-s2-mat-q81": "Resonance prints NTA Ans. 196 but its own answer and working give 204 (counting matrices with entries 0 to 4 and entry sum 3, 5, 7 or 11 gives 20 + 52 + 80 + 52 = 204). Answer entered is NTA's 196. The working prints a_23 in the sum where a_21 is meant.",
+  "jeemain-2023-01-31-s2-mat-q81": "NTA's 196 is wrong. With entries 0 to 4 and entry sum 3, 5, 7 or 11 (the primes in (2, 13)) there are 20 + 52 + 80 + 52 = 204 matrices (checked by direct count).",
   "jeemain-2023-01-31-s2-mat-q85": "Resonance prints NTA Ans. 98 and leaves its own answer blank; the working also gives 98."
  },
  "pages": {

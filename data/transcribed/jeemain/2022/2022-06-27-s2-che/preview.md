@@ -1,6 +1,6 @@
 # 27 Jun 2022 Shift 2 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-27-s2/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-27-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -621,7 +621,7 @@ pH = 11
 
 ---
 
-## Q27 · Electrochemistry · NEEDS_REVIEW · PDF page 16
+## Q27 · Electrochemistry · OK · PDF page 16
 
 For the reaction taking place in the cell:
 
@@ -634,7 +634,7 @@ The value of $\Delta_f G^\ominus$ is \_\_\_\_\_\_\_\_\_\_ kJ mol$^{-1}$. (in nea
 
 **Answer:** 51 (± 0)
 
-> ⚠️ The printed working writes -1 x 96500 x 0.5332 = 51453.8 (the sign is lost: the product is -51453.8 J) and gives the answer as 51, although -nFE would be about -51 kJ per mol. The sign of the key should be checked against NTA's key.
+> ⚠️ The printed working wrote -1 x 96500 x 0.5332 = +51453.8 J, dropping the sign. The cell reaction's ΔrG° is -51.45 kJ/mol; the ΔfG° asked can only be that of Ag+(aq) (it is zero for H+(aq), H2 and Ag), which is +51.45 kJ/mol, so 51 is right. The sign has been corrected and the last two steps added.
 
 **Solution:**
 
@@ -644,7 +644,13 @@ Cathode $\Rightarrow \mathrm{Ag^+} + e^- \longrightarrow \mathrm{Ag(s)}$
 
 $\frac{1}{2}\mathrm{H_2(g)} + \mathrm{Ag^+(aq)} \xrightarrow{n=1} \mathrm{H^+(aq)} + \mathrm{Ag(s)}$
 
-$\Delta G^\circ = -nFE^\circ_{cell} = -1 \times 96500 \times 0.5332 = 51453.8\ \mathrm{J\,mol^{-1}} = 51.4538\ \mathrm{kJ\,mol^{-1}}$
+$\Delta_r G^\circ = -nFE^\circ_{cell} = -1 \times 96500 \times 0.5332 = -51453.8\ \mathrm{J\,mol^{-1}} = -51.4538\ \mathrm{kJ\,mol^{-1}}$
+
+$\Delta_r G^\circ = \Delta_f G^\circ(\mathrm{H^+}) + \Delta_f G^\circ(\mathrm{Ag}) - \Delta_f G^\circ(\mathrm{Ag^+}) - \frac{1}{2}\Delta_f G^\circ(\mathrm{H_2}) = -\Delta_f G^\circ(\mathrm{Ag^+})$
+
+($\Delta_f G^\circ$ is zero for $\mathrm{H^+(aq)}$, $\mathrm{H_2(g)}$ and $\mathrm{Ag(s)}$)
+
+$\Delta_f G^\circ(\mathrm{Ag^+}) = +51.45\ \mathrm{kJ\,mol^{-1}} \approx 51$
 
 
 ---

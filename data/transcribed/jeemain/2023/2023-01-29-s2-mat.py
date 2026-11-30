@@ -111,12 +111,11 @@ q(66, "Relations and Functions",
 q(67, "Sets",
   p(r"The statement \(B \Rightarrow ((\sim A) \vee B)\) is equivalent to :"),
   opts(r"\(A \Rightarrow (A \Leftrightarrow B)\)", r"\(B \Rightarrow (A \Rightarrow B)\)", r"\(B \Rightarrow ((\sim A) \Rightarrow B)\)", r"\(A \Rightarrow ((\sim A) \Rightarrow B)\)"),
-  ["A"],
+  ["B", "C", "D"],
   p(r"\(B \rightarrow (\sim A \vee B) = B \rightarrow (A \rightarrow B) = \sim B \vee (\sim A \vee B) = t\)",
     r"Similarly \(B \Rightarrow ((\sim A) \Rightarrow B) = t\) and \(A \Rightarrow ((\sim A) \Rightarrow B) = t\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 2 or 3 or 4)",
-  note="The source prints NTA's answer as option (1) and its own answer as option (2) or (3) or (4). The statement is a tautology, as are options (2), (3) and (4); option (1) is not, so NTA's key looks wrong. Check against NTA's official key.")
+  key='Verified on review (NTA key as quoted by Resonance: option 1; Resonance: option 2, 3 or 4)',
+  note="B => (~A v B) is a tautology, and options 2, 3 and 4 are tautologies too, so all three are accepted. Option 1 is false when A is true and B is false, so NTA's key (1) is wrong.")
 
 at(6)
 
@@ -390,7 +389,7 @@ q(82, "Permutations and Combinations",
 at(15)
 
 q(83, "Matrices",
-  p(r"Let A be a symmetric matrix such that \(|A| = 2\) and \(\begin{bmatrix} 2 & 1 \\ 3 & \frac{1}{2} \end{bmatrix}A = \begin{bmatrix} 1 & 2 \\ \alpha & \beta \end{bmatrix}\). If the sum of the diagonal elements of A is s, then \(\frac{\beta s}{\alpha^2}\) is equal to"),
+  p(r"Let A be a symmetric matrix such that \(|A| = 2\) and \(\begin{bmatrix} 2 & 1 \\ 3 & \frac{3}{2} \end{bmatrix}A = \begin{bmatrix} 1 & 2 \\ \alpha & \beta \end{bmatrix}\). If the sum of the diagonal elements of A is s, then \(\frac{\beta s}{\alpha^2}\) is equal to"),
   [],
   {"value": 5, "tolerance": 0},
   p(r"\(A^T = A \Rightarrow\) So \(A = \begin{bmatrix} a & b \\ b & d \end{bmatrix}\)",
@@ -404,8 +403,8 @@ q(83, "Matrices",
     r"\(a = \frac{3}{4},\ \alpha = \frac{3}{2},\ b = -\frac{1}{2}\)",
     r"\(d = 3,\ \beta = 3\)",
     r"So \(\frac{\beta \times S}{\alpha^2} = 5\)"),
-  status="NEEDS_REVIEW",
-  note="As printed, the question's first matrix has 1/2 in its last entry, but the printed working uses 3/2 (and only 3/2 gives the key 5; with 1/2 the same steps give alpha = 2, beta = 0 and the value 0). The question text is kept as printed. Check against NTA's official paper.")
+  key='Verified on review (printed key: 5)',
+  note='The source prints the last entry of the first matrix as 1/2; restored to 3/2, which the printed working uses and which gives the key (with 1/2 the value would be 0). With 3/2, row 2 of the product is 3/2 times row 1, so alpha = 3/2, beta = 3, and a = 3/4, b = -1/2, d = 3, s = 15/4, giving 5.')
 
 q(84, "Conic Sections",
   p(r"A triangle is formed by the tangents at the point (2, 2) on the curves \(y^2 = 2x\) and \(x^2 + y^2 = 4x\), and the line \(x + y + 2 = 0\). If r is the radius of its circumcircle, then \(r^2\) is equal to............. ."),

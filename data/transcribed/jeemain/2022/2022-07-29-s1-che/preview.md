@@ -1,6 +1,6 @@
 # 29 Jul 2022 Shift 1 · Chemistry
 
-30 questions, 5 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-29-s1/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-29-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -119,18 +119,18 @@ Earthy and undesired materials present in the ore other then the desired metal i
 
 ---
 
-## Q6 · The d- and f-Block Elements · NEEDS_REVIEW · PDF page 4
+## Q6 · The d- and f-Block Elements · OK · PDF page 4
 
 The reaction of zinc with excess of aqueous alkali, evolves hydrogen gas and gives :
 
 - **(A)** $\mathrm{Zn(OH)_2}$
 - **(B)** ZnO
-- **(C)** $\mathrm{[Zn(OH)_4]^{2-}}$
+- **(C)** $\mathrm{[Zn(OH)_4]^{2-}}$ ✅
 - **(D)** $\mathrm{[ZnO_2]^{2-}}$ ✅
 
-**Answer:** D
+**Answer:** C, D
 
-> ⚠️ The source prints "NTA answer D, Resonance answer C & D". NTA's answer D is used; the solution argues that C is the best answer in aqueous medium.
+> ⚠️ Both C and D are accepted: they are the same zincate product, written as [Zn(OH)4]2- (the actual species in aqueous alkali) and as ZnO2^2- (NCERT's Na2ZnO2); Zn(OH)2 and ZnO dissolve in excess alkali and are wrong.
 
 **Solution:**
 
@@ -263,7 +263,7 @@ Both sodium chlorate and sodium arsenate behave as herbicide.
 
 ---
 
-## Q12 · Amines · NEEDS_REVIEW · PDF page 6
+## Q12 · Amines · OK · PDF page 6
 
 Which among the following is the strongest Bronsted base ?
 
@@ -274,7 +274,7 @@ Which among the following is the strongest Bronsted base ?
 
 **Answer:** D
 
-> ⚠️ The source prints "NTA answer D; Reso Answer B". NTA's answer D is used. The solution compares only the conjugate-acid pKa values of options D (11) and B (10.98).
+> ⚠️ NTA (D) and Resonance (B) disagree; Resonance's own working (conjugate-acid pKa 11 for quinuclidine against 10.98 for diethylamine) supports D. Quinuclidine's lone pair is held back by the rigid cage, so it is unhindered for protonation and is the strongest base; triethylamine (10.75) and the enamine are weaker.
 
 **Solution:**
 
@@ -383,7 +383,7 @@ Which among the following represent reagent ‘A’ ?
 
 ---
 
-## Q18 · Aldehydes, Ketones and Carboxylic Acids · NEEDS_REVIEW · PDF page 11
+## Q18 · Aldehydes, Ketones and Carboxylic Acids · OK · PDF page 11
 
 <img src="images/jeemain-2022-07-29-s1-che-q18/1.png" alt="4-aminobenzonitrile treated with (i) AlH(i-Bu)2 and (ii) H2O to give A, then with CH3CHO and dil. NaOH with heating to give B (major product)">
 
@@ -396,11 +396,15 @@ The product ‘B’ is :
 
 **Answer:** B
 
-> ⚠️ The printed solution does not match the question: it shows DIBAL-H giving the aldehyde but then continues with NH2OH, the oxime and a Beckmann rearrangement, whereas the question's second step is CH3CHO / dil. NaOH (aldol condensation), which gives option B, the printed answer.
+> ⚠️ The printed solution belonged to a different question (it continued with NH2OH and a Beckmann rearrangement); it is replaced with the working for this question. DIBAL-H gives 4-aminobenzaldehyde, and cross aldol condensation with CH3CHO gives 4-aminocinnamaldehyde, option B, the printed key.
 
 **Solution:**
 
-<img src="images/jeemain-2022-07-29-s1-che-q18/6.png" alt="the printed working: 4-aminobenzonitrile, DIBAL-H, 4-aminobenzaldehyde, NH2-OH, the oxime CH=N-OH, then P2O5 (Beckmann rearrangement) to the formamide NH-C(=O)-H">
+DIBAL-H reduces the nitrile to the aldehyde: A = $\mathrm{H_2N{-}C_6H_4{-}CHO}$ (4-aminobenzaldehyde).
+
+With $\mathrm{CH_3CHO}$ and dil. NaOH on heating, a cross aldol (Claisen-Schmidt) condensation follows: the enolate of $\mathrm{CH_3CHO}$ adds to the aromatic aldehyde and the aldol dehydrates.
+
+B = $\mathrm{H_2N{-}C_6H_4{-}CH{=}CH{-}CHO}$ (4-aminocinnamaldehyde)
 
 
 ---
@@ -469,14 +473,14 @@ Ans. 1000
 
 ---
 
-## Q22 · The Solid State · NEEDS_REVIEW · PDF page 13
+## Q22 · The Solid State · OK · PDF page 13
 
 Ionic radii of cation $\mathrm{A^+}$ and anion $\mathrm{B^-}$ are 102 and 181 pm respectively. These ions are allowed to crystallize into an ionic solid. This crystal has cubic close packing for $\mathrm{B^-}$. $\mathrm{A^+}$ is present in all octahedral voids. The edge length of the unit cell of the crystal AB is \_\_\_\_\_\_\_\_ pm. (Nearest Integer)
 
 
-**Answer:** 512 (± 0)
+**Answer:** 566 (± 0)
 
-> ⚠️ The source prints "NTA answer 512, Resonance answer 566". NTA's answer 512 is used; the printed solution gives 566.
+> ⚠️ NTA (512) and Resonance (566) disagree. 512 = 2√2 × 181 assumes the anions touch, but A+ (102 pm) is larger than an octahedral void (0.414 × 181 = 75 pm), so the cation-anion contact sets the edge: a = 2(102 + 181) = 566 pm.
 
 **Solution:**
 
@@ -669,14 +673,14 @@ Ans. 3
 
 ---
 
-## Q30 · Coordination Compounds · NEEDS_REVIEW · PDF page 16
+## Q30 · Coordination Compounds · OK · PDF page 16
 
 $\mathrm{[Fe(CN)_6]^{3-}}$ should be an inner orbital complex. Ignoring the pairing energy, the value of crystal field stabilization energy for this complex is ($-$) \_\_\_\_\_\_\_\_ $\Delta_o$. (Nearest integer)
 
 
 **Answer:** 2 (± 0)
 
-> ⚠️ The answer line prints "(1)" but the solution works out CFSE = −2.0 Δₒ and ends "Ans. (2)". The value 2, which matches the working, is used.
+> ⚠️ The answer line printed (1), contradicting the solution's Ans. (2). Fe3+ (3d5) with strong-field CN- is t2g5 eg0, so CFSE = 5 × (−0.4 Δo) = −2.0 Δo; the answer is 2.
 
 **Solution:**
 

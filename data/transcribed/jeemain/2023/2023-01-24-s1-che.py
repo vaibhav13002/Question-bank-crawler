@@ -136,9 +136,10 @@ q(46, "Organic Chemistry: Some Basic Principles and Techniques",
     img(46, 7, (170, 150, 960, 290), "four resonance structures of an aminodienal OHC-CH=CH-CH=CH-NH2: A has a positive charge on the carbon next to CHO and a negative charge on the carbon next to NH2; B has a negative charge on the carbon next to CHO and a positive charge on the carbon next to NH2; C has a positive charge on the carbonyl oxygen (H-C=O+) and a negative charge on the carbon next to NH2; D has a negative charge on the carbon next to CHO and a positive charge on nitrogen (=NH2+)"),
     "Choose the correct answer from the options given below:"),
   opts("D, C, A, B", "C, D, B, A", "D, C, B, A", "C, D, A, B"),
-  ["D"], None, status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: none of the given options is correct; it gives the order C < A < B < D)",
-  note="The source quotes NTA's key as option 4 (C, D, A, B) but says none of the options is correct, the correct order being C < A < B < D.")
+  ["A", "B", "C", "D"], None,
+  status="BONUS",
+  key="Bonus on review (NTA's answer as quoted by Resonance: option 4; Resonance: none correct)",
+  note="No option is correct: C (positive charge on a sextet oxygen) is least stable, then A (charges on the wrong ends), then B, and D (all octets complete, charges on N and next to CHO) is most stable, i.e. C < A < B < D, which none of the options gives.")
 
 q(47, "Hydrocarbons",
   p("In the following given reaction 'A' is",

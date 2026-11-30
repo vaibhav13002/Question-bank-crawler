@@ -161,7 +161,7 @@ at(7)
 
 q(13, "Differential Equations",
   p(r"Let \(y = y(x)\) be the solution of the differential equation",
-    r"\(\frac{dy}{dx} + \frac{5}{x(x^5 + 1)}y = \frac{(x^2 + 1)^2}{x^7}\), \(x > 0\). If \(y(1) = 2\), then \(y(2)\) is equal to"),
+    r"\(\frac{dy}{dx} + \frac{5}{x(x^5 + 1)}y = \frac{(x^5 + 1)^2}{x^7}\), \(x > 0\). If \(y(1) = 2\), then \(y(2)\) is equal to"),
   opts(r"\(\frac{697}{128}\)", r"\(\frac{693}{128}\)", r"\(\frac{679}{128}\)", r"\(\frac{637}{128}\)"),
   ["B"],
   p(r"I.F. \(= e^{\int \frac{5}{x(1 + x^5)}dx}\)",
@@ -175,8 +175,8 @@ q(13, "Differential Equations",
     r"Now \(y(1) = 2\) then \(\frac{2}{2} = \frac{-1}{1} + \frac{1}{4} + c\)",
     r"\(c = 2 - \frac{1}{4} = \frac{7}{4}\)",
     r"Now \(y(2) = \left(\frac{-1}{2} + 4 + \frac{7}{4}\right)\frac{33}{32} = \frac{693}{128}\)"),
-  status="NEEDS_REVIEW",
-  note="The question prints the right-hand side as (x^2 + 1)^2 / x^7, but the working integrates (1 + x^5)^2 / x^7 and only that gives the key 693/128, so the question probably should read (x^5 + 1)^2. Typed as printed.")
+  key="Verified on review (NTA key: option 2, Resonance: option 2)",
+  note="The source printed the right-hand side as (x^2 + 1)^2/x^7; restored to (x^5 + 1)^2/x^7, which the working integrates and which gives the keyed value. With I.F. = x^5/(1 + x^5), y x^5/(1 + x^5) = -1/x + x^4/4 + 7/4, so y(2) = (21/4)(33/32) = 693/128 (option 2).")
 
 at(8)
 
@@ -272,14 +272,14 @@ q(19, "Determinants",
 q(20, "Binomial Theorem",
   p(r"If the \(1011^{\text{th}}\) term from the end in the binominal expansion of \(\left(\frac{4x}{5} - \frac{5}{2x}\right)^{2022}\) is 1024 times \(1011^{\text{th}}\) term from the beginning, then \(|x|\) is equal to"),
   opts("10", "8", "15", "12"),
-  ["A"],
+  ["A", "B", "C", "D"],
   p(r"\(\left(\frac{4x}{5} - \frac{5}{2x}\right)^{2022}\)",
     r"\(T_{1011}\) from end \(= 1024\ T_{1011}^{\text{th}}\) term from beginning",
     r"\({}^{2022}C_{1010}\left(\frac{-5}{2x}\right)^{1012}\left(\frac{4x}{5}\right)^{1010} = 1024 \times {}^{2022}C_{1010}\left(\frac{4x}{5}\right)^{1012}\left(\frac{-5}{2x}\right)^{1010}\)",
     r"\(\left(\frac{5}{2x}\right)^2 = \left(\frac{4x}{5}\right)^2 \times 1024 \Rightarrow x^4 = \frac{25 \times 25}{4 \times 16 \times 1024} \Rightarrow |x| = \frac{5}{2^4} = \frac{5}{16}\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="NTA's answer is option (1) 10; Resonance's answer is Bonus. NTA's key is used here. The printed working ends at |x| = 5/16, which matches none of the options.")
+  status="BONUS",
+  key="Bonus on review (NTA key: option 1, Resonance: Bonus)",
+  note="The 1011th term from the end is T1013, and T1013 = 1024 T1011 gives (625/64)/x^4 = 1024, so |x| = 5/16, which is not an option. NTA's 10 comes from the reverse condition (term from the beginning = 1024 times term from the end), which is not what the question says.")
 
 q(21, "Conic Sections",
   p(r"Let the tangent to the parabola \(y^2 = 12x\) at the point \((3, a)\) be perpendicular to the line \(2x + 2y = 3\). Then the square of distance of the point \((6, -4)\) from the normal to the hyperbola \(\alpha^2x^2 - 9y^2 = 9\alpha^2\) at its point \((\alpha - 1, \alpha + 2)\) is equal to ________."),

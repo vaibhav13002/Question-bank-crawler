@@ -1,6 +1,6 @@
 # 6 Apr 2024 Shift 1 · Maths
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-06-s1/careerpoint_que_1733315959.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-06-s1/careerpoint_que_1733315959.pdf`
 
 
 ---
@@ -133,7 +133,7 @@ Correct standard deviation $= \sqrt{3.96}$
 
 ---
 
-## Q65 · Relations and Functions · NEEDS_REVIEW · PDF page 22
+## Q65 · Relations and Functions · OK · PDF page 22
 
 The function $f(x) = \frac{x^2 + 2x - 15}{x^2 - 4x + 9}$, $x \in \mathbb{R}$ is
 
@@ -144,7 +144,7 @@ The function $f(x) = \frac{x^2 + 2x - 15}{x^2 - 4x + 9}$, $x \in \mathbb{R}$ is
 
 **Answer:** C
 
-> ⚠️ Career Point's own key is Bonus (the codomain is not stated); it quotes NTA's answer as option 3. NTA's answer is used.
+> ⚠️ With domain R and, as usual when none is stated, codomain R, f is many-one (f(-5) = f(3) = 0) and its range is [-2, 8/5] ≠ R, so it is neither one-one nor onto (option 3). Career Point's Bonus rests only on the unstated codomain.
 
 **Solution:**
 

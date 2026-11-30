@@ -142,9 +142,9 @@ q(14, "Thermal Properties of Matter",
   ["C"],
   p(r"\(\frac{1}{4}\) kinetic energy of hammer is converted into heat. Which is transfer to the nail.",
     r"\(\frac{1}{4}\left(\frac{1}{2}M_{hammer} \times v^2\right) = M_{nail}\,s\,\Delta\theta\)",
-    r"\(\Delta\theta = \frac{1}{8}\frac{M_{hammer}}{M_{nail}}\frac{v^2}{s} = \frac{1 \times 1.5 \times (20)^2}{8 \times 0.1 \times 0.42} = \frac{1.5 \times 20 \times 20}{8 \times 100 \times 0.42} = \frac{15 \times 20 \times 20}{8 \times 42 \times 100} \times 100 = 17.85^\circ\)C"),
-  status="NEEDS_REVIEW",
-  note="The printed key is (3) 16.07 degrees C, which is correct for the data in the question: (1/4)(1/2)(1.5)(60)^2 = 675 J, divided by (100 g)(0.42) = 42 J per degree C, gives 16.07 degrees C. The printed working uses v = 20 m/s instead of 60 m/s and ends at 17.85 degrees C, which is not an option and does not match the key.")
+    r"\(\Delta\theta = \frac{1}{8}\frac{M_{hammer}}{M_{nail}}\frac{v^2}{s} = \frac{1.5 \times (60)^2}{8 \times 100 \times 0.42} = \frac{5400}{336} = 16.07^\circ\)C"),
+  key='Verified on review (printed key: option C)',
+  note="The printed working substitutes v = 20 m/s instead of the 60 m/s in the question and ends at 17.85 degrees C. With 60 m/s, (1/4)(1/2)(1.5)(60)^2 = 675 J and 675/(100 x 0.42) = 16.07 degrees C, option C; the working's last line has been corrected.")
 
 q(15, "Electrostatic Potential and Capacitance",
   p("If the charge on a capacitor is increased by 2 C, the energy stored in it increases by 44%. The original charge on the capacitor is (in C)"),
@@ -180,12 +180,11 @@ q(17, "Electromagnetic Waves",
   p("An electric bulb is rated as 200 W. What will be the peak magnetic field at 4 m distance produced by the radiations coming from this bulb? Consider this bulb as a point source with 3.5% efficiency."),
   opts(r"\(1.19 \times 10^{-8}\,T\)", r"\(1.71 \times 10^{-8}\,T\)", r"\(0.84 \times 10^{-8}\,T\)", r"\(3.36 \times 10^{-8}\,T\)"),
   ["B"],
-  p(r"Power of light = Power \(= 100 \times \frac{3.5}{100}\)",
-    r"\(I = \) Intensity \(= \frac{\text{Power}}{4\pi r^2} = \frac{3.5 \times 100}{100 \times 4\pi(4)^2}\ \mathrm{w/m^2} = 0.0173\ \mathrm{w/m^2}\)",
-    r"\(I = \frac{B_0^2 C}{2\mu_0}\); \(B_0 = \sqrt{\frac{I \times 2\mu_0}{C}}\); \(B_0 = 1.2 \times 10^{-8}\) T"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 1)",
-  note="Resonance prints both answers: NTA's is (2) and its own is (1). NTA's answer is used. Resonance's working takes the power as 100 W instead of the 200 W in the question, which gives 1.2 x 10^-8 T (option 1); with 200 W, 3.5% of it is 7 W and B0 = 1.71 x 10^-8 T (option 2), matching NTA.")
+  p(r"Power of light = Power \(= 200 \times \frac{3.5}{100} = 7\) W",
+    r"\(I = \) Intensity \(= \frac{\text{Power}}{4\pi r^2} = \frac{7}{4\pi(4)^2}\ \mathrm{w/m^2} = 0.0348\ \mathrm{w/m^2}\)",
+    r"\(I = \frac{B_0^2 C}{2\mu_0}\); \(B_0 = \sqrt{\frac{I \times 2\mu_0}{C}}\); \(B_0 = \sqrt{\frac{2 \times 4\pi \times 10^{-7} \times 0.0348}{3 \times 10^8}} = 1.71 \times 10^{-8}\) T"),
+  key='Verified on review (NTA key: option B, Resonance: option A)',
+  note="Resonance's working takes the bulb's power as 100 W instead of 200 W and gets option A. With 200 W, the radiated power is 7 W, I = 7/(4 pi x 16) = 0.0348 W/m^2 and B0 = sqrt(2 mu0 I/c) = 1.71 x 10^-8 T, NTA's option B; the working has been corrected to use 200 W.")
 
 at(10)
 

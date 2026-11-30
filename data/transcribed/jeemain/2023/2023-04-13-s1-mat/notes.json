@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2023-04-13-s1-mat-q11": "NTA's answer is option 3 (value 5), but Resonance marks the question Bonus: the working shows f is defined only for t >= 1, so f(0) is not defined. The NTA answer is kept here.",
+  "jeemain-2023-04-13-s1-mat-q11": "g(x) = sqrt(x) + 1 only takes values >= 1, so fog fixes f only on [1, infinity) and f(0) is not determined: writing f(t) = (t - 1)^2 - |t - 1| + 3 gives f(0) = 3, writing (t - 1)^2 - (t - 1) + 3 gives 5 (NTA's key). The question is flawed, as Resonance says.",
   "jeemain-2023-04-13-s1-mat-q18": "The printed working writes c as 2i - 4j + 4k in one line; c = 2i - j + 4k, and the sum d = 8i - 5j + 18k that follows is correct.",
   "jeemain-2023-04-13-s1-mat-q20": "The printed working writes the factorisation steps with cos^3 x in two places where cos^2 x is meant (4cos^3 x - 4cos^2 x - 3cos x + 3 = 0, then 4cos^2 x (cos x - 1) - 3 (cos x - 1) = 0); these are typed in corrected form."
  },

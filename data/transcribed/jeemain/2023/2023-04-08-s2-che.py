@@ -93,9 +93,8 @@ q(69, "Environmental Chemistry",
        r"\(\mathrm{\dot{C}l(g) + O_3(g) \longrightarrow Cl\dot{O}(g) + O_2(g)}\)"),
   ["A"],
   p(r"Formation of Ozone hole proceed with the decomposition of chlorofluorocarbons and formation of \(\mathrm{\dot{C}l}\) radical."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 4)",
-  note="NTA's answer is option 1; Resonance's own answer is option 4. The NTA answer is used.")
+  key="Verified on review (NTA key: option 1, Resonance: option 4)",
+  note="Options 2, 3 and 4 are the steps of ozone breakdown given in NCERT (CF2Cl2 photolysis, Cl + O3 → ClO + O2, ClO + O → Cl + O2). Option 1 (ClO → ClO2 + Cl, not even balanced) is not part of it, so the answer is option 1; Resonance's option 4 is a real step.")
 
 q(70, "Hydrocarbons",
   p("Major product 'P' formed in the following reaction is:",
@@ -261,7 +260,7 @@ q(83, "Structure of Atom",
 at(11)
 
 q(84, "Thermodynamics",
-  p(r"For complete combustion of ethane,",
+  p(r"For complete combustion of ethene,",
     r"\(\mathrm{C_2H_4(g) + 3O_2(g) \longrightarrow 2CO_2(g) + 2H_2O(l)}\)",
     r"the amount of heat produced as measured in bomb calorimeter is 1406 kJ \(\mathrm{mol^{-1}}\) at 300 K. The minimum value of \(T\Delta S\) needed to reach equilibrium is (–) __________ kJ. (Nearest integer)",
     r"Given : \(R = 8.3\ \mathrm{J\,K^{-1}\,mol^{-1}}\)"),
@@ -269,11 +268,11 @@ q(84, "Thermodynamics",
   p(r"For equilibrium \(\Delta G = 0\)",
     r"\(\Delta H - T\Delta S = 0\)",
     r"\(T\Delta S = \Delta H = \Delta E + \Delta n_g RT\)",
-    r"\(\Delta H = 1406 + [-2] \times 8.314 \times 10^{-3} \times 300\)",
-    "= 1401 kJ/mol"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 1401)",
-  note="NTA's answer is 1411; Resonance's own answer is 1401 (its working uses a sign of -2 for the gas-mole change, which gives 1401 with R = 8.314). The NTA answer is used. The question also says 'ethane' but writes the formula C2H4, as printed.")
+    r"\(\Delta E = -1406\) kJ/mol (heat is given out), \(\Delta n_g = 2 - 4 = -2\)",
+    r"\(\Delta H = -1406 + [-2] \times 8.3 \times 10^{-3} \times 300 = -1406 - 4.98\)",
+    r"= −1411 kJ/mol, so \(T\Delta S = -1411\) kJ"),
+  key="Verified on review (NTA key: 1411, Resonance: 1401)",
+  note="Resonance took ΔE as +1406 and got 1401; ΔE is -1406 kJ/mol, so ΔH = -1406 - 2(8.3 x 10^-3)(300) = -1411 kJ and the answer is 1411 (working corrected). The question said 'ethane' but its equation is for ethene (C2H4); 'ethane' has been changed to 'ethene'.")
 
 q(85, "Equilibrium",
   p(r"The solubility product of \(\mathrm{BaSO_4}\) is \(1\times10^{-10}\) at 298 K. The solubility of \(\mathrm{BaSO_4}\) in 0.1 M \(\mathrm{K_2SO_4}\)(aq) solution is ____________ \(\times 10^{-9}\ \mathrm{g\,L^{-1}}\) (nearest integer).",
@@ -304,13 +303,13 @@ at(12)
 q(88, "Coordination Compounds",
   p(r"The observed magnetic moment of the complex \(\mathrm{[Mn(NCS)_6]^{x-}}\) is 6.06 BM. The numerical value of x is ____________."),
   [], {"value": 4, "tolerance": 0},
-  p("On the basic magnetic moment number of unpaired electron = 6",
+  p(r"On the basis of the magnetic moment, the number of unpaired electrons = 5 (\(\sqrt{5(5 + 2)} = 5.92 \approx 6.06\) BM)",
     r"\(\mathrm{{}_{25}Mn}\) = 3d⁵ 4s²",
-    r"So \(\mathrm{Mn^{+1}}\) = 3d⁵ 4s¹",
-    r"\(\mathrm{[Mn(NCS)_6]^{x-}}\) \(\Rightarrow\) [(+1) + (−1)6] = −X",
-    r"So x = 5 ; complex is \(\mathrm{[Mn(NCS)_6]^{5-}}\)"),
-  status="NEEDS_REVIEW",
-  note="NTA and Resonance both give 4, but the printed working reaches x = 5 (it takes Mn as +1). A 6.06 BM moment means 5 unpaired electrons, i.e. Mn(II) (3d5), which gives x = 4. The working contradicts the answer; printed as the source gives it.")
+    r"So \(\mathrm{Mn^{2+}}\) = 3d⁵ (NCS⁻ is a weak-field ligand, so all five d electrons stay unpaired)",
+    r"\(\mathrm{[Mn(NCS)_6]^{x-}}\) \(\Rightarrow\) [(+2) + (−1)6] = −x",
+    r"So x = 4 ; complex is \(\mathrm{[Mn(NCS)_6]^{4-}}\)"),
+  key="Verified on review (NTA key: 4, Resonance: 4)",
+  note="The printed working took 6 unpaired electrons and Mn(+1) and reached x = 5, against its own key. 6.06 BM means 5 unpaired electrons, i.e. high-spin Mn(II) d5, so x = 4; the working has been corrected.")
 
 q(89, "Chemical Bonding and Molecular Structure",
   p(r"The number of species from the following carrying a single lone pair on central atom Xenon is ______ .",

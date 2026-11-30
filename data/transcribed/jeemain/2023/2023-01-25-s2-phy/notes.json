@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2023-01-25-s2-phy-q20": "The question prints the wavelength as 124.1 mm; the working uses 124.1 nm (energy 10 eV, transition D). Kept as printed.",
-  "jeemain-2023-01-25-s2-phy-q21": "The printed answer is 1 but the working gives 5/3 = 1.67 A (the key looks like 1.67 rounded to an integer). Kept as printed.",
+  "jeemain-2023-01-25-s2-phy-q21": "Check the cell polarities in NTA's official figure. If the two cells aid each other (as the source's working takes and the printed figure seems to show), E = 10 V, r = 2 Ω and I = 5/3 ≈ 1.67 A (rounds to 2); if they oppose, E = (4 - 1)/(1/2) = 6 V and I = 6/6 = 1 A, matching the printed key 1. Key 1 kept until checked.",
   "jeemain-2023-01-25-s2-phy-q27": "In the working I_1 is the sphere and I_2 the disc, so the ratio asked (disc to sphere) is I_2/I_1 = 5/7, giving x = 5 as printed; the working stops at I_1/I_2 = 7/5."
  },
  "pages": {

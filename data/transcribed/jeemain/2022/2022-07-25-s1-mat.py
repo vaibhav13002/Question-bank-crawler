@@ -34,11 +34,16 @@ at(3)
 q(3, "Complex Numbers and Quadratic Equations",
   p(r"For \(n \in \mathbf{N}\), let \(S_n = \{z \in \mathbf{C} : |z - 3 + 2i| = \frac{n}{4}\}\) and \(T_n = \{z \in \mathbf{C} : |z - 2 + 3i| = \frac{1}{n}\}\). Then the number of elements in the set \(\{n \in \mathbf{N} : S_n \cap T_n = \phi\}\) is :"),
   opts("0", "2", "3", "4"),
-  ["D"],
-  None,
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="NTA's answer is D but Resonance prints Bonus. NTA's answer is kept. No solution is printed.")
+  ["A", "B", "C", "D"],
+  p(r"\(S_n\): circle with centre \((3, -2)\) and radius \(\frac{n}{4}\); \(T_n\): circle with centre \((2, -3)\) and radius \(\frac{1}{n}\). Distance between the centres \(= \sqrt{2} \approx 1.414\).",
+    r"\(S_n \cap T_n = \phi\) when \(\frac{n}{4} + \frac{1}{n} \lt \sqrt{2}\) or \(\left|\frac{n}{4} - \frac{1}{n}\right| \gt \sqrt{2}\).",
+    r"\(n = 1, 2, 3, 4\): \(\frac{n}{4} + \frac{1}{n} = 1.25, 1, 1.08, 1.25 \lt \sqrt{2}\), so the circles are apart.",
+    r"\(n = 5, 6\): the circles meet.",
+    r"\(n \geq 7\): \(\frac{n}{4} - \frac{1}{n} \geq 1.61 \gt \sqrt{2}\), so \(T_n\) lies inside \(S_n\) without meeting it.",
+    "So the set is infinite, and none of the options is correct."),
+  status="BONUS",
+  key="Bonus on review (NTA key as quoted by Resonance: option 4; Resonance: Bonus)",
+  note="The circles fail to meet for n = 1, 2, 3, 4 and again for every n ≥ 7 (the small circle lies inside the large one), so the set is infinite and none of 0, 2, 3, 4 is correct; NTA's option D (4) counts only n = 1 to 4. Marked bonus with all options accepted, as Resonance does; a solution has been written out (none was printed).")
 
 q(4, "Determinants",
   p(r"The number of \(\theta \in (0, 4\pi)\) for which the system of linear equations",
@@ -153,11 +158,14 @@ at(8)
 q(14, "Three Dimensional Geometry",
   p(r"Let P be the plane containing the straight line \(\frac{x - 3}{9} = \frac{y + 4}{-1} = \frac{z - 7}{-5}\) and perpendicular to the plane containing the straight lines \(\frac{x}{2} = \frac{y}{3} = \frac{z}{5}\) and \(\frac{x}{3} = \frac{y}{7} = \frac{z}{8}\). If d is the distance of P from the point \((2, -5, 11)\), then \(d^2\) is equal to :"),
   opts(r"\(\frac{147}{2}\)", "96", r"\(\frac{32}{3}\)", "54"),
-  ["D"],
-  None,
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option C)",
-  note="NTA's answer is D but Resonance prints C. NTA's answer is kept. No solution is printed.")
+  ["C"],
+  p(r"Normal to the plane of \(\frac{x}{2} = \frac{y}{3} = \frac{z}{5}\) and \(\frac{x}{3} = \frac{y}{7} = \frac{z}{8}\): \((2, 3, 5) \times (3, 7, 8) = (-11, -1, 5)\)",
+    r"P contains the direction \((9, -1, -5)\) and, being perpendicular to that plane, the direction \((-11, -1, 5)\).",
+    r"Normal of P: \((9, -1, -5) \times (-11, -1, 5) = (-10, 10, -20) \parallel (1, -1, 2)\)",
+    r"P through \((3, -4, 7)\): \(x - y + 2z = 21\)",
+    r"\(d = \frac{|2 + 5 + 22 - 21|}{\sqrt{6}} = \frac{8}{\sqrt{6}}\), so \(d^2 = \frac{64}{6} = \frac{32}{3}\)"),
+  key="Verified on review (NTA key as quoted by Resonance: option 4; Resonance: option 3)",
+  note="NTA's key is quoted as D (54) and Resonance's as C. Solving directly gives the plane x - y + 2z = 21 and d^2 = 64/6 = 32/3, option C; a solution has been written out (none was printed).")
 
 at(9)
 
@@ -167,11 +175,14 @@ q(15, "Vector Algebra",
     r"(S2) : \(\angle ACB = \cos^{-1}\left(\sqrt{\frac{2}{3}}\right)\)",
     "Then"),
   opts("both (S1) and (S2) are true", "only (S1) is true", "only (S2) is true", "both (S1) and (S2) are false"),
-  ["D"],
-  None,
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option C)",
-  note="NTA's answer is D but Resonance prints C. NTA's answer is kept. No solution is printed.")
+  ["C"],
+  p(r"\(\vec{a} + \vec{b} + \vec{c} = \vec{0}\)",
+    r"\(|\vec{a}|^2 = |\vec{b} + \vec{c}|^2 \Rightarrow 72 = 12 + |\vec{c}|^2 + 24 \Rightarrow |\vec{c}| = 6\)",
+    r"(S1): \((\vec{a} \times \vec{b}) + (\vec{c} \times \vec{b}) = (\vec{a} + \vec{c}) \times \vec{b} = -\vec{b} \times \vec{b} = \vec{0}\), so the left side is \(0 - 6 = -6 \neq 6(2\sqrt{2} - 1)\): false.",
+    r"\(|\vec{c}|^2 = |\vec{a} + \vec{b}|^2 \Rightarrow 36 = 72 + 12 + 2\,\vec{a}\cdot\vec{b} \Rightarrow \vec{a}\cdot\vec{b} = -24\)",
+    r"(S2): \(\cos C = \frac{\overrightarrow{CA}\cdot\overrightarrow{CB}}{|\vec{a}||\vec{b}|} = \frac{-\vec{a}\cdot\vec{b}}{6\sqrt{2} \cdot 2\sqrt{3}} = \frac{24}{12\sqrt{6}} = \sqrt{\frac{2}{3}}\): true."),
+  key="Verified on review (NTA key as quoted by Resonance: option 4; Resonance: option 3)",
+  note="NTA's key is quoted as D and Resonance's as C. Solving directly: |c| = 6, the vector in (S1) is (a + c) × b = -b × b = 0, so (S1) reads -6 = 6(2√2 - 1), false; and cos C = 24/(12√6) = √(2/3), so (S2) is true. Only (S2) holds: option C. A solution has been written out (none was printed).")
 
 q(16, "Probability",
   p(r"If the sum and the product of mean and variance of a binomial distribution are 24 and 128 respectively, then the probability of one or two successes is :"),
@@ -334,12 +345,15 @@ q(29, "Conic Sections",
   None)
 
 q(30, "Three Dimensional Geometry",
-  p(r"The line of shortest distance between the lines \(\frac{x - 2}{0} = \frac{y - 1}{1} = \frac{z}{1}\) and \(\frac{x - 3}{2} = \frac{y - 5}{2} = \frac{z - 1}{1}\) makes an angle of \(\cos^{-1}\left(\sqrt{\frac{2}{27}}\right)\) with the plane P : \(ax - y - z = 0\), \((a \gt 0)\). If the image of the point \((1, 1, -5)\) in the plane P is \((\alpha, \beta, \gamma)\), then \(\alpha + \beta - \gamma\) is equal to ________."),
+  p(r"The line of shortest distance between the lines \(\frac{x - 2}{0} = \frac{y - 1}{1} = \frac{z}{1}\) and \(\frac{x - 3}{2} = \frac{y - 5}{2} = \frac{z - 1}{1}\) makes an angle of \(\sin^{-1}\left(\sqrt{\frac{2}{27}}\right)\) with the plane P : \(ax - y - z = 0\), \((a \gt 0)\). If the image of the point \((1, 1, -5)\) in the plane P is \((\alpha, \beta, \gamma)\), then \(\alpha + \beta - \gamma\) is equal to ________."),
   [],
   {"value": 3, "tolerance": 0},
-  None,
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="NTA's answer is 3 but Resonance prints Bonus. NTA's answer is kept. No solution is printed.")
+  p(r"Direction of the line of shortest distance: \((0, 1, 1) \times (2, 2, 1) = (-1, 2, -2)\)",
+    r"Angle \(\theta\) with the plane \(ax - y - z = 0\): \(\sin\theta = \frac{|-a - 2 + 2|}{3\sqrt{a^2 + 2}} = \frac{a}{3\sqrt{a^2 + 2}} = \sqrt{\frac{2}{27}}\)",
+    r"\(\Rightarrow 27a^2 = 18(a^2 + 2) \Rightarrow a^2 = 4 \Rightarrow a = 2\)",
+    r"Image of \((1, 1, -5)\) in \(2x - y - z = 0\): \(\frac{\alpha - 1}{2} = \frac{\beta - 1}{-1} = \frac{\gamma + 5}{-1} = \frac{-2(2 - 1 + 5)}{6} = -2\)",
+    r"\((\alpha, \beta, \gamma) = (-3, 3, -3)\), so \(\alpha + \beta - \gamma = -3 + 3 + 3 = 3\)"),
+  key="Verified on review (NTA key as quoted by Resonance: 3; Resonance: Bonus)",
+  note="As printed (angle cos^-1 √(2/27) with the plane), sinθ = a/(3√(a^2 + 2)) would have to be 5/(3√3), which needs a^2/(a^2 + 2) = 25/3, impossible; hence Resonance's Bonus. The intended angle is sin^-1 √(2/27) (i.e. cos^-1 √(2/27) with the plane's normal), which gives a = 2 and the answer 3 as in NTA's key. The question text has been changed from cos^-1 to sin^-1 and a solution written out (none was printed).")
 
 paper.save()

@@ -222,12 +222,11 @@ at(12)
 q(18, "Gravitation",
   p("Consider two satellites S<sub>1</sub> and S<sub>2</sub> with periods of revolution 1 hr. and 8 hr. respectively revolving around a planet in circular orbits. The ratio of angular velocity of satellite S<sub>1</sub> to the angular velocity of satellite S<sub>2</sub> is :"),
   opts("8 : 1", "2 : 1", "1 : 8", "1 : 4"),
-  ["B"],
+  ["A"],
   p(r"\(\omega_1 = \frac{2\pi}{T_1} = 2\pi\)",
     r"\(\omega_2 = \frac{2\pi}{T_2} = \frac{2\pi}{8} \Rightarrow \frac{\omega_1}{\omega_2} = 8\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 1)",
-  note="Resonance prints answer (1) and its working gives 8 : 1, but adds that the JEE (NTA) answer is (2), 2 : 1. NTA's answer is used here; the working supports option (1).")
+  key="Verified on review (NTA answer as quoted by Resonance: option 2; Resonance: option 1)",
+  note="Resonance quotes NTA's answer as (2), 2 : 1, but angular velocity is 2π/T, so ω1/ω2 = T2/T1 = 8/1, option 1 (2 : 1 would be the ratio of orbital speeds, not angular velocities).")
 
 q(19, "Thermal Properties of Matter",
   p(r"Each side of a box made of metal sheet in cubic shape is 'a' at room temperature 'T', the coefficient of linear expansion of the metal sheet is '\(\alpha\)'. The metal sheet is heated uniformly, by a small temperature \(\Delta T\), so that its new temperature is \(T + \Delta T\). Calculate the increase in the volume of the metal box."),
@@ -346,10 +345,9 @@ at(18)
 
 q(30, "Alternating Current",
   p(r"A resonance circuit having inductance and resistance \(2 \times 10^{-4}\) H and 6.28 \(\Omega\) respectively oscillates at 10 MHz frequency. The value of quality factor of this resonator is \((\pi = 3.14)\) :"),
-  [], {"value": 200, "tolerance": 0},
+  [], {"value": 2000, "tolerance": 0},
   p(r"\(q = \frac{\omega L}{R} = \frac{20\pi \times 2 \times 10^{-4} \times 10^6}{6.28} = 2000\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 2000)",
-  note=NUMNOTE.format(n=10, m=30) + " Resonance prints answer 2000 and its working gives 2000, but adds that the JEE (NTA) answer is 200. NTA's answer is used here.")
+  key="Verified on review (NTA answer as quoted by Resonance: 200; Resonance: 2000)",
+  note=NUMNOTE.format(n=10, m=30) + " Resonance quotes NTA's answer as 200, but Q = ωL/R = (2π × 10^7)(2 × 10^-4)/6.28 = 2000, which is the answer used.")
 
 paper.save()

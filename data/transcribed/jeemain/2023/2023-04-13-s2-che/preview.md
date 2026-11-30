@@ -132,7 +132,7 @@ Choose the correct answer from the options given below:
 
 **Answer:** A
 
-> ⚠️ The options refer to items C-IV and D-I/II/III, but the printed lists have only A-C and I-III (a row D and an item IV are missing from the source). The printed working does not map to the options. NTA's answer (1) is used.
+> ⚠️ The source's lists are incomplete: List I has only A-C and List II only I-III, while the options use a fourth pair (D and IV); the printed working mentions high density polythene (Ziegler-Natta) and phenol-formaldehyde resin, probably the missing items. Copy the full lists from the NTA paper and check the answer. From the printed items, A (weak forces) - III (neoprene) and B (H-bonding) - I (nylon-6,6) fit only option 1, NTA's key.
 
 **Solution:**
 
@@ -434,7 +434,7 @@ The correct group of halide ions which can be oxidised by oxygen in acidic mediu
 
 **Answer:** A
 
-> ⚠️ NTA's answer is option (1) (I- only), but the printed working concludes that I- and Br- ions will get oxidised, which is option (2). NTA's answer is used.
+> ⚠️ On standard potentials, O2/H2O in acid (1.23 V) lies above Br2/Br- (1.09 V) and I2/I- (0.54 V), so both Br- and I- can be oxidised (option 2, as the printed working concludes); NTA's key, option 1 (I- only), follows NCERT, which cites only the oxidation of I- by O2. Check NTA's final answer key; best answer on the potentials: option 2.
 
 **Solution:**
 

@@ -2,7 +2,7 @@
  "notes": {
   "jeemain-2023-04-13-s1-phy-q50": "The printed working rounds the masses and gets 4.65 MeV, which is not an option. With the masses as given (238.05079 - 234.04363 - 4.00260 = 0.00456 u, times 931.5) the energy is 4.25 MeV, which matches the printed answer (3).",
   "jeemain-2023-04-13-s1-phy-q55": "The printed working uses the time-constant factor loosely (e^(-t/2)); only the factor e^(-t/tau) = 1/2 at the maximum matters, and the result is unaffected. The exponent in the question prints as a (a = 2 in the working).",
-  "jeemain-2023-04-13-s1-phy-q57": "The refractive index of water is missing from the printed question (it reads \"refractive index of water is, then\"). The working uses 4/3, which gives the printed answer 3."
+  "jeemain-2023-04-13-s1-phy-q57": "The source drops the refractive index of water from the question (it reads \"refractive index of water is, then\"); it has been restored as 4/3, the value the printed working uses. With it, 8 + (4/3)v = 12 gives v = 3 m/s."
  },
  "pages": {
   "jeemain-2023-04-13-s1-phy-q31": 2,

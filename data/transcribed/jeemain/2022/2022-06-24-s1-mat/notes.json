@@ -1,10 +1,10 @@
 {
  "notes": {
   "jeemain-2022-06-24-s1-mat-q12": "The printed working has a slip: f'(x) on [1/2, 1] is written 4(x + 3) + cos 2x instead of 4x + 3 + cos 2x; the answer is unaffected.",
-  "jeemain-2022-06-24-s1-mat-q18": "Resonance prints \"(D) or (BONUS)\". Working it out, the domain is [-1/2, 1) U (2, infinity) minus {(3 + sqrt5)/2, (3 - sqrt5)/2, 3}; option D leaves x = 3 in (the fraction is undefined there), which is why a bonus was possible. NTA's answer D is kept.",
+  "jeemain-2022-06-24-s1-mat-q18": "The domain is [-1/2, 1) U (2, infinity) minus {(3 + sqrt5)/2, (3 - sqrt5)/2, 3}: x = 3 must also be removed because x^2 - 9 = 0 there. Option D leaves x = 3 in, so no option is exactly right. A solution has been added.",
   "jeemain-2022-06-24-s1-mat-q19": "The printed working omits 0, pi and -pi from the set S it writes down, but counts them in n(S) = 5 and in T; the answer is unaffected.",
-  "jeemain-2022-06-24-s1-mat-q20": "Option (D) is blank in the source PDF (its text is missing). The answer, option B, does not depend on it.",
-  "jeemain-2022-06-24-s1-mat-q25": "NTA's answer is 7 but Resonance prints 8. NTA's answer is kept. No working is printed."
+  "jeemain-2022-06-24-s1-mat-q20": "Option (D) is blank in the source PDF: copy its text from the NTA paper (most likely 4). The answer itself is verified: only the choices disjunction and implication make the statement a tautology, so the count is 2 (option B); a solution has been added.",
+  "jeemain-2022-06-24-s1-mat-q25": "f is continuous at x = -1 (both sides give 2), [4x^2 - 1] jumps at x = +-1/2, +-1/sqrt2, +-sqrt3/2 (6 points), and at x = 1 the left limit is 2 while f(1) = 3, so there are 7 points of discontinuity, NTA's answer. The source prints no working; a solution has been added."
  },
  "pages": {
   "jeemain-2022-06-24-s1-mat-q1": 2,

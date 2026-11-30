@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2022-06-25-s1-mat-q10": "The PDF prints only three options (A to C), but its solution works through four, (1) to (4); the fourth option is missing from the printed question (it appears to be \\(P(E_1' \\cap E_2) = P(E_1)\\cdot P(E_2)\\), the solution's (3)). The solution's (4), \\(P(E_1 \\cap E_2') = P(E_1)P(E_2)\\), is the printed option C, which matches the key.",
+  "jeemain-2022-06-25-s1-mat-q10": "The source prints only three options; the fourth, P(E1' n E2) = P(E1).P(E2), has been restored as option D from the printed working, which checks it as its (3). With P(E1) = 1/6 and P(E2) = 1/4, only P(E1 n E2') = 1/6 - 1/8 = 1/24 = P(E1)P(E2) holds, so the answer is C.",
   "jeemain-2022-06-25-s1-mat-q21": "NTA's final key for this question is Bonus; Resonance prints its own answer 147.5. No solution is printed.",
   "jeemain-2022-06-25-s1-mat-q22": "After Q29's answer, the PDF prints a second working for this question that omits the cases with a zero digit and totals 57; it contradicts the answer 63 (which the working above, and the key, give), so it is not reproduced."
  },

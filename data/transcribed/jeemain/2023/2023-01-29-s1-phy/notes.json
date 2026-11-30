@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2023-01-29-s1-phy-q19": "Item IV is printed as [M1 L1 T-2 A-1] in the question but the solution derives M1 L1 T-3 A-1, the dimensions of electric field; the answer is unaffected.",
-  "jeemain-2023-01-29-s1-phy-q20": "The question is cut off after 'when the temperature increases': the final temperature is not printed. The solution uses 36 °C (T2 = 273 + 36 K), which gives 278 kPa. Printed text kept."
+  "jeemain-2023-01-29-s1-phy-q20": "The question was cut off after 'when the temperature increases'; restored 'to 36 °C is', the temperature the solution uses. At constant volume P2 = 270 × 309/300 ≈ 278 kPa."
  },
  "pages": {
   "jeemain-2023-01-29-s1-phy-q1": 2,

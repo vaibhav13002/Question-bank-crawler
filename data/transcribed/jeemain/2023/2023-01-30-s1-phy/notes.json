@@ -1,8 +1,8 @@
 {
  "notes": {
-  "jeemain-2023-01-30-s1-phy-q10": "The p-t graph with regions a, b and c is not printed in the source, and the condition after 'If' is garbled ('(t3 – t2)t1', a relation sign is missing), so the question cannot be answered from what is printed. Printed text kept.",
-  "jeemain-2023-01-30-s1-phy-q22": "The source prints 'NTA Ans. 22 & Reso Ans 220'. NTA's answer 22 is used; Resonance's working gives 220 (2.20 mm).",
-  "jeemain-2023-01-30-s1-phy-q30": "The source prints 'NTA Answer 1 & Reso Answer is 1.5A'. NTA's answer 1 is used; Resonance's working gives 1.5 A."
+  "jeemain-2023-01-30-s1-phy-q10": "Still open: the p-t graph with regions a, b and c is not printed in the source, and the condition after 'If' is garbled (probably (t3 - t2) < t1). Get the figure from NTA's official paper and check the printed key, option 1 (c and b): force is the slope of the p-t graph, so the maximum is the steepest region and the minimum the flattest.",
+  "jeemain-2023-01-30-s1-phy-q22": "NTA's 22 cannot come from the data. LC = 0.5/100 = 0.005 mm, zero error +6 x 0.005 = +0.03 mm, reading 4 x 0.5 + 46 x 0.005 = 2.23 mm, diameter 2.20 mm = 220 x 10^-2 mm, as Resonance's working shows.",
+  "jeemain-2023-01-30-s1-phy-q30": "NTA's 1 does not fit the circuit. Node analysis (bottom at 0 V) gives x = 0, y = 3 V and I1 = 2 - 0.5 = 1.5 A, and the magnitude stays 1.5 A whichever way the two cells are taken to point."
  },
  "pages": {
   "jeemain-2023-01-30-s1-phy-q1": 2,

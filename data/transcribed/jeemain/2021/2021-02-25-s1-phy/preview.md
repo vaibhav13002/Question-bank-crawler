@@ -1,6 +1,6 @@
 # 25 Feb 2021 Shift 1 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-25-s1/resonance_Physics_v1.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-25-s1/resonance_Physics_v1.pdf`
 
 
 ---
@@ -641,14 +641,14 @@ $f = 15$ cm
 
 ---
 
-## Q24 · Electromagnetic Waves · NEEDS_REVIEW · PDF page 14
+## Q24 · Electromagnetic Waves · OK · PDF page 14
 
 A transmitting station releases waves of wavelength 960 m. A capacitor of 256 $\mu$F is used in the resonant circuit. The self inductance of coil necessary for resonance is \_\_\_\_\_\_$\times 10^{-8}$ H.
 
 
-**Answer:** 10 (± 0)
+**Answer:** 0.1 (± 0.005)
 
-> ⚠️ The paper numbers the numerical-value questions 1-10 again after the single-choice 1-20; this is its printed number 4, entered here as Q24 so that no two questions share a number. Also: the printed working's expression evaluates to about 1 x 10^-9 H (10 x 10^-10 H), not 10 x 10^-8 H, and it ends in 'Hz' instead of H; the printed answer 10 is kept.
+> ⚠️ The paper numbers the numerical-value questions 1-10 again after the single-choice 1-20; this is its printed number 4, entered here as Q24 so that no two questions share a number. The printed answer 10 (x 10^-8 H) does not follow from the data: L = λ^2/(4π^2 c^2 C) = 1.01 x 10^-9 H = 0.1 x 10^-8 H (exactly 0.1 with π^2 = 10). The printed working's last line (10 x 10^-8 'Hz') is corrected; the tolerance covers 0.100 to 0.101.
 
 **Solution:**
 
@@ -660,7 +660,7 @@ At resonance $\omega L = \frac{1}{\omega C}$
 
 $\Rightarrow L = \frac{1}{\omega^2 C} = \frac{960 \times 960}{4\pi^2 \times 9 \times 10^{16} \times 256 \times 10^{-6}}$
 
-$L = 10 \times 10^{-8}$ Hz
+$L = \frac{921600}{4\pi^2 \times 9 \times 10^{16} \times 2.56 \times 10^{-4}} \approx 1.01 \times 10^{-9}\ \text{H} = 0.1 \times 10^{-8}$ H
 
 
 ---

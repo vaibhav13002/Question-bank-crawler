@@ -259,8 +259,8 @@ q(25, "Chemical Bonding and Molecular Structure",
     r"\(\Delta H^\circ_f(\mathrm{NaBr}) = \Delta H_{IE}(\mathrm{Na}) + \Delta H_{eg}(\mathrm{Br}) + \Delta H_{LE}\)",
     r"\(\Delta H^\circ_f(\mathrm{NaBr}) = 495.8 - 325 - 728.4 = -557.6 = -5576 \times 10^{-1}\)",
     r"Note : In question \(\Delta H_{sub}(\mathrm{Na, S})\), \(\Delta H_{vap}(\mathrm{Br_2}, \ell)\) and \(\Delta H_{BDE}(\mathrm{Br_2, g})\) must be given, we solve this question with the help of given information which is not correct."),
-  status="NEEDS_REVIEW",
-  note="The source itself notes the question is incomplete: sublimation, vaporisation and bond dissociation enthalpies are missing, so the stated data does not give the enthalpy of formation. The key (5576) is obtained by using only the given values.")
+  key="Verified on review (printed answer: 5576)",
+  note="The source calls the question incomplete because the standard enthalpy of formation would also need the sublimation, vaporisation and bond dissociation enthalpies. But the question asks only for the energy of forming the ionic solid, and the given ionization enthalpy is for Na(g), so it means Na(g) + Br(g) to NaBr(s): 495.8 - 325.0 - 728.4 = -557.6 kJ/mol, i.e. 5576.")
 
 q(26, "Aldehydes, Ketones and Carboxylic Acids",
   p(r"\(\mathrm{CH \equiv CH \xrightarrow[\text{(2) CO, HCl, AlCl}_3]{\text{(1) Red hot Fe Tube, 873 K}}}\) Product",

@@ -252,14 +252,13 @@ q(26, "Equilibrium",
 
 q(27, "Electrochemistry",
   p(r"The amount of charge in F (Faraday) required to obtain one mole of iron from \(\mathrm{Fe_3O_4}\) is __________. (Nearest Integer)"),
-  [], {"value": 8, "tolerance": 0},
+  [], {"value": 3, "tolerance": 0},
   p(r"\(\mathrm{Fe_3O_4 \longrightarrow \overset{+2}{Fe}O + \overset{+3}{Fe_2}O_3}\)",
     r"\(\mathrm{Fe_3O_4 + 8H^+ + 8e^- \longrightarrow 3Fe + 4H_2O}\)",
     r"\(\dfrac{8}{3}\) mole of electrons for 1 mole of Fe",
     r"charge = \(\left(\dfrac{8}{3}\right)\) F = 2.67 F"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 3)",
-  note="The source prints \"NTA answer 8, Resonance answer 3\". Its own working gives 8/3 F = 2.67 F, which rounds to 3; NTA's answer 8 is used as the key.")
+  key="Verified on review (NTA key as quoted by Resonance: 8; Resonance: 3)",
+  note="NTA's 8 is the charge for one mole of Fe3O4 (which gives 3 mol of Fe). For one mole of iron, as asked, the charge is 8/3 F = 2.67 F, nearest integer 3, which is what the printed working gives.")
 
 q(28, "Chemical Kinetics",
   p(r"For a reaction \(\mathrm{A \rightarrow 2B + C}\) the half lives are 100 s and 50 s when the concentration of reactant A is 0.5 and 1.0 mol L\(^{-1}\) respectively. The order of the reaction is __________. (Nearest Integer)"),

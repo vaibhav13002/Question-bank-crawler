@@ -1,12 +1,12 @@
 {
  "notes": {
-  "jeemain-2023-04-11-s2-phy-q32": "NTA and Resonance both print option (1), CV/(2 epsilon_0), as the answer, but the printed working gives flux = CV/epsilon_0, which is option (4). The printed answer (A) is kept.",
-  "jeemain-2023-04-11-s2-phy-q47": "NTA's key is option (3), 8(sqrt2 - 1) km/s (from sqrt(gR) = 8 km/s with g = 10 and R = 6400 km). Resonance's own answer and working give option (2), 7.9(sqrt2 - 1) km/s. NTA's answer is used.",
-  "jeemain-2023-04-11-s2-phy-q50": "The question says A is subtracted from B (B - A = 2j), which gives B = 2i + 5j + 2k and |B| = sqrt33, which is not an option. The printed working uses A - B = 2j and gets 3. The printed answer 3 (option 3) is kept.",
+  "jeemain-2023-04-11-s2-phy-q32": "The source prints option 1, CV/(2ε0), but by Gauss's law the flux through a closed surface around the positive plate is the enclosed charge CV over ε0, i.e. CV/ε0 (option 4), as its own working shows. CV/(2ε0) would be the flux of the plate's own field through one side only.",
+  "jeemain-2023-04-11-s2-phy-q47": "With the given g = 10 m/s^2 and R = 6400 km the orbital speed is sqrt(gR) = 8 km/s, so the extra speed is (sqrt2 - 1) x 8 km/s (option 3). Resonance used 11.2/sqrt2 = 7.9 km/s from the usual escape speed instead of the data given; a line with the given data has been added to the working.",
+  "jeemain-2023-04-11-s2-phy-q50": "The source says 'A is subtracted from B' (B - A = 2j), which gives |B| = sqrt33, not an option; the key and working use A - B = 2j. The wording has been restored to 'B is subtracted from A', so B = 2i + j + 2k and |B| = 3 (option 3).",
   "jeemain-2023-04-11-s2-phy-q56": "The printed working has a stray division by 10 in the first line of the calculation (2 x 3.5 x 10^-2 / 10 ...); without it the arithmetic gives 26.4 x 10^-3, as printed, so the final answer 264 is unaffected. The page also shows a capacitor diagram here that belongs to Q57's working; it is not included.",
   "jeemain-2023-04-11-s2-phy-q57": "The printed working is loosely written and mixes capacitor labels (e.g. 'C_1' and 'C^6' in the equivalent-capacitance lines); the final answer 4 is unaffected.",
   "jeemain-2023-04-11-s2-phy-q58": "The printed working has typing slips (a square root over '4 x strain' and 'P' written for the density rho); the formula is read as f = (1/2l) sqrt(Y x strain / rho), which gives the printed answer 80.",
-  "jeemain-2023-04-11-s2-phy-q59": "The question prints the size ratio as 1 : 2^(2/3), but the working uses R2/R1 = 2^(1/3) to get 2 : 1. With 2^(2/3) the speed ratio would be 4. The printed answer 2 is kept."
+  "jeemain-2023-04-11-s2-phy-q59": "The source printed the size ratio as 1 : 2^(2/3), but both keys and the working use 1 : 2^(1/3); the text has been restored to 2^(1/3). Then m2/m1 = (R2/R1)^3 = 2 and momentum conservation gives v1/v2 = 2, so n = 2 (with 2^(2/3) it would be 4)."
  },
  "pages": {
   "jeemain-2023-04-11-s2-phy-q31": 2,

@@ -116,14 +116,13 @@ q(72, "Classification of Elements and Periodicity in Properties",
     r"D. \(\mathrm{Al_2O_3}\) and NO are examples of amphoteric oxides.",
     "Choose the most appropriate answer from the options given below:"),
   opts("B and D Only", "A, B, C and D", "A, B and D Only", "A, C and D Only"),
-  ["D"],
+  ["C"],
   p(r"Option (A): \(\Delta H_{eg}\) (kJ/mole): F = \(-328\), Cl = \(-349\). So option (A) is incorrect.",
     "Option (B): ionisation enthalpy always does not decrease in a group in periodic table (exception in Boron family and d-block groups). So option (B) is incorrect.",
     "Option (C): The electronegativity of an element depends upon the atoms bonded to it (Reference NCERT Class XI Topic periodic table Page no. 88). Option (C) is correct.",
     r"Option (D): \(\mathrm{Al_2O_3}\) is amphoteric but NO is neutral oxide so option 'D' is incorrect."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 3)",
-  note="The source prints NTA's answer (4) and Resonance's own answer (3). Resonance's solution finds A, B and D incorrect and C correct, which is option 3. NTA's answer 4 is kept; the key needs checking.")
+  key='Verified on review (NTA key: option 4, Resonance: option 3)',
+  note="NTA's key (A, C and D) treats statement C as incorrect, but NCERT states that the electronegativity of an element varies with the atom it is bonded to, so C is correct. A and D are plainly incorrect, and B fails as a general rule (Ga, Tl and the 5d metals are exceptions), so the only option that fits is (3), A, B and D.")
 
 at(8)
 
@@ -144,15 +143,14 @@ q(74, "Hydrogen",
     "In the light of the above statements, choose the most appropriate answer from the options given below:"),
   opts("Both the Statements I and II are incorrect", "Statement I is incorrect but Statement II is correct",
        "Statement I is correct but Statement II is incorrect", "Both the Statements I and II are correct"),
-  ["A"],
+  ["B"],
   p(r"S\(_1\) \(\Rightarrow\) Synthetic resins method is more efficient than zeolite process or Permutit process.",
     r"S\(_2\) \(\Rightarrow\) Synthetic resins method results soluble sodium salt with insoluble compound of \(\mathrm{Ca^{2+}}\) or \(\mathrm{Mg^{2+}}\).",
     r"\(\mathrm{2RNa(s) + M^{2+}(aq) \rightarrow R_2M(s) + 2Na^{+}(aq)}\)",
     "Reference NCERT Class XI Topic Hydrogen Page No. 284: hard water is softened by using synthetic cation exchangers. This method is more efficient than zeolite process. Cation exchange resins contain large organic molecule with -SO3H group and are water insoluble.",
     "So correct answer (2)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 2)",
-  note="The source prints NTA's answer (1) and Resonance's own answer (2); Resonance's solution finds Statement I incorrect and Statement II correct. NTA's answer 1 is kept; the key needs checking.")
+  key='Verified on review (NTA key: option 1, Resonance: option 2)',
+  note="Statement I is wrong: NCERT says the synthetic resin method is more efficient than the zeolite (permutit) process. Statement II is right: the RNa cation exchanger releases Na+ into the water (2RNa + M2+ -> R2M + 2Na+), giving soluble sodium salts. So the answer is option (2), not NTA's (1).")
 
 at(9)
 
@@ -169,16 +167,15 @@ q(75, "Amines",
 q(76, "The p-Block Elements",
   p("The incorrect statement from the following for borazine is:"),
   opts("It has electronic delocalization.", "It contains banana bonds.", "It is a cyclic compound.", "It can react with water."),
-  ["D"],
+  ["B"],
   p(r"Borazine \(\Rightarrow \mathrm{B_3N_3H_6}\)",
     "(i) The structure of borazine is similar to that of benzene, so it has electronic delocalization.",
     "(ii) It does not contain banana bonds.",
     "(iii) It is a cyclic compound.",
     "(iv) It reacts with water. Borazine decomposes slowly and is hydrolysed to \\(\\mathrm{NH_3}\\) and boric acid:",
     r"\(\mathrm{B_3N_3H_6 + 9H_2O \longrightarrow 3NH_3 + 3H_3BO_3 + 3H_2}\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 2)",
-  note="The source prints NTA's answer (4) and Resonance's own answer (2). Resonance's solution shows that borazine does not contain banana bonds and does react with water, which gives option 2. NTA's answer 4 is kept; the key needs checking.")
+  key='Verified on review (NTA key: option 4, Resonance: option 2)',
+  note="Borazine is cyclic, has delocalised pi electrons and is hydrolysed by water (to NH3, H3BO3 and H2), so statements 1, 3 and 4 are correct. It has no banana (3-centre) bonds, so the incorrect statement is option (2), not NTA's (4).")
 
 at(10)
 
@@ -206,14 +203,13 @@ q(79, "General Principles and Processes of Isolation of Elements",
   p("Which one of the following is most likely a mismatch?"),
   opts("Titanium - van Arkel Method", "Zinc - Liquation", "Copper - Electrolysis", "Nickel - Mond process"),
   ["B"],
-  p("All four options are correctly matched:",
-    "Titanium - Van Arkel Method.", "Zinc - Liquation.", "Copper - Electrolysis.", "Nickel - Mond process.",
+  p("The usual refining methods are:",
+    "Titanium - Van Arkel Method.", "Zinc - Distillation (liquation is used for low-melting metals such as tin).", "Copper - Electrolysis.", "Nickel - Mond process.",
     "Purification or refining of metals. Physical methods: (i) Liquation process: this process is used for the purification of the metal, which itself is readily fusible, but the impurities present in it are not, i.e., the impurities are infusible. In other words, the melting point of the metal to be purified should be lower than that of each of the impurities associated with the metal. This process is used for the purification of Sn and Zn. Example: purification of crude zinc. The crude zinc or the spelter is melted on the slopping hearth of a reverberatory furnace. Molten zinc flows down while the non-fusible impurities are left on the hearth.",
     "(ii) Fractional distillation process: this process is used to purify those metals which themselves are volatile and the impurities in them are nonvolatile and vice-versa. Zn, Cd and Hg are purified by this process.",
-    "Result: zinc can be refined using Liquation process, Fractional distillation process. So question must be \"Drop\"."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: drop the question)",
-  note="The source prints NTA's answer (2) and says Resonance's own answer is to drop the question, because all four pairs are correctly matched. NTA's answer 2 is kept; the key needs checking.")
+    "Result: liquation can be applied to zinc, but the standard method for zinc is distillation, so the pair most likely to be a mismatch is Zinc - Liquation."),
+  key='Verified on review (NTA key: option 2, Resonance: drop the question)',
+  note="Resonance argued that all four pairs are correct and the question should be dropped. NCERT gives liquation for low-melting metals such as tin and distillation for zinc, so Zinc - Liquation is the most likely mismatch, NTA's option (2). The first and last lines of the printed working have been corrected to reach this.")
 
 at(11)
 
@@ -294,9 +290,9 @@ q(87, "Equilibrium",
     r"\(K_{IP}\,[\mathrm{BaF_2}] = \mathrm{[Ba^{2+}][F^-]^2} = 2.5 \times 10^{-2} \times (10^{-2})^2 = 2.5 \times 10^{-6}\)",
     r"as \(K_{IP} > K_{SP}\) so precipitation occurs. As solution is super saturated so maximum possible value of \(K_{IP}\) is equal to \(K_{SP}\)",
     r"so \(\dfrac{\mathrm{[Ba^{2+}][F^-]^2}}{K_{SP}} = 1\)"),
-  status="NEEDS_REVIEW",
+  status='NEEDS_REVIEW',
   key="NTA answer as quoted by Resonance (Resonance's own answer: 1)",
-  note="The source prints NTA's answer 5 and Resonance's own answer 1 (its solution gives 1). NTA's answer 5 is kept; the key needs checking.")
+  note="Two readings are possible. The ionic product just after mixing, 0.025 x (0.01)^2 = 2.5 x 10^-6, divided by Ksp gives 5 (NTA's key); at equilibrium, after BaF2 precipitates, the product equals Ksp and the ratio is 1 (Resonance's working). Check NTA's final answer key for this question. Best answer: 5, since the question appears to test the ionic product on mixing.")
 
 q(88, "Alcohols, Phenols and Ethers",
   p("For the given reaction",
@@ -305,24 +301,23 @@ q(88, "Alcohols, Phenols and Ethers",
   [], {"value": 4, "tolerance": 0},
   p(img(88, 13, (170, 1215, 520, 1385), "protonation and loss of water gives a secondary carbocation next to the tert-butyl group; a methyl shift gives the tertiary carbocation; the first product shown is the alkene CH2=C(CH3)-CH(CH3)2, marked (d + l)", level=215),
     img(88, 14, (170, 125, 520, 490), "the remaining alkene products from the tertiary carbocation: (2) the tetrasubstituted alkene (CH3)2C=C(CH3)-CH(CH3)2 type, (3) the trisubstituted alkene (CH3)3C-CH=C(CH3)2 type, and (4) the alkene (CH3)3C-CH2-C(CH3)=CH2 type, each marked (1)", level=215)),
-  status="NEEDS_REVIEW",
+  status='NEEDS_REVIEW',
   key="NTA answer as quoted by Resonance (Resonance's own answer: 5)",
-  note="The source prints NTA's answer 4 and Resonance's own answer 5. Resonance's solution lists four alkene products from the tertiary carbocation (shown in its figures), which matches NTA's count of 4, but it prints 5 as its own answer.")
+  note="The tertiary carbocations (from a methyl shift and from a hydride shift of the secondary cation) give four different alkenes; one of them, CH2=C(CH3)-CH(CH3)-CH(CH3)2, is chiral and forms as a d/l pair. So the count is 4 if enantiomers are not counted separately (NTA) and 5 if they are (Resonance). Check NTA's final answer key; best answer: 4.")
 
 at(14)
 
 q(89, "States of Matter",
   p(r"A certain quantity of real gas occupies a volume of 0.15 \(\mathrm{dm^3}\) at 100 atm and 500 K when its compressibility factor is 1.07. Its volume at 300 atm and 300 K (when its compressibility factor is 1.4) is ____________ \(\times 10^{-4}\ \mathrm{dm^3}\) (Nearest integer)"),
-  [], {"value": 292, "tolerance": 0},
+  [], {"value": 393, "tolerance": 0},
   p("For real gas",
     r"\(PV = ZnRT\)",
     r"\(\dfrac{P_1V_1}{P_2V_2} = \dfrac{Z_1(nR)T_1}{Z_2(nR)T_2}\)",
     r"\(\Rightarrow \dfrac{100 \times 0.15}{300 \times V_2} = \dfrac{1.07 \times 500}{1.4 \times 300}\)",
-    r"\(V_2 = 392.5234\ \mathrm{dm^3}\)",
+    r"\(V_2 = 0.03925\ \mathrm{dm^3} = 392.5234 \times 10^{-4}\ \mathrm{dm^3}\)",
     "on rounding of the Nearest integer = 393"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 393)",
-  note="The source prints NTA's answer 292 and Resonance's own answer 393 (its solution gives 393). NTA's answer 292 is kept; the key needs checking.")
+  key='Verified on review (NTA key as printed: 292, Resonance: 393)',
+  note="The NTA answer printed by the source, 292, does not follow from the data: V2 = (100 x 0.15 x 1.4 x 300)/(300 x 1.07 x 500) = 0.03925 dm^3 = 392.5 x 10^-4 dm^3, so the answer is 393. The printed working's unit (392.5234 dm^3) has been corrected to x 10^-4 dm^3.")
 
 q(90, "Solutions",
   p(r"Solution of 12 g of non-electrolyte (A) prepared by dissolving it in 1000 mL of water exerts the same osmotic pressure as that of 0.05 M glucose solution at the same temperature. The empirical formula of A is \(\mathrm{CH_2O}\). The molecular mass of A is ________ g. (Nearest integer)"),

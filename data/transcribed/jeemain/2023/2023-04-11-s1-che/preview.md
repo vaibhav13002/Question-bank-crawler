@@ -1,6 +1,6 @@
 # 11 Apr 2023 Shift 1 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-11-s1/resonance_chemistry.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-11-s1/resonance_chemistry.pdf`
 
 
 ---
@@ -604,7 +604,7 @@ The number of hyper conjugation structures involved to stabilize carbocation for
 
 **Answer:** 7 (± 0)
 
-> ⚠️ The source prints NTA's answer 7 and Resonance's own answer 4 (its solution counts 4). NTA's answer 7 is kept; the key needs checking.
+> ⚠️ Check the structure in the official paper and the final NTA key. With the structure as printed (Me on the ring-fusion carbon, OH on the next carbon), the secondary cation undergoes a methyl shift to the tertiary ring-fusion cation, whose neighbours carry 1 + 2 + 1 = 4 alpha-hydrogens, so 4 hyperconjugative structures (Resonance). No reasonable cation here gives NTA's 7. Best answer: 4; change the answer to 4 if the printed structure is confirmed.
 
 **Solution:**
 
@@ -637,7 +637,7 @@ $K_c \times 100 = 44$
 
 ---
 
-## Q89 · Thermodynamics · NEEDS_REVIEW · PDF page 9
+## Q89 · Thermodynamics · OK · PDF page 9
 
 Solid fuel used in rocket is a mixture of $\mathrm{Fe_2O_3}$ and Al (in ratio 1:2). The heat evolved (kJ) per gram of the mixture is \_\_\_\_\_\_\_\_\_\_\_ (Nearest integer)
 
@@ -650,11 +650,17 @@ Molar mass of Fe, Al and O are 56, 27 and 16 g $\mathrm{mol^{-1}}$ respectively
 
 **Answer:** 4 (± 0)
 
-> ⚠️ The source prints NTA's answer 4 and Resonance's own answer 'Bonus', because the question does not say whether the 1:2 ratio is by mass or by mole. NTA's answer 4 is kept; the key needs checking.
+> ⚠️ Resonance calls it Bonus because the 1:2 ratio is not said to be by mole or by mass. The natural reading is the mole ratio of the thermite reaction Fe2O3 + 2Al, which gives 860 kJ per 214 g = 4.02 kJ/g, so 4 (a working has been added). By mass it would be about 1.8.
 
 **Solution:**
 
 ratio = 1 : 2 (not given that it is by mass or by mole)
+
+Taking the ratio by moles (the stoichiometric thermite mixture): $\mathrm{Fe_2O_3 + 2Al \longrightarrow Al_2O_3 + 2Fe}$
+
+$\Delta H = -1700 - (-840) = -860$ kJ per (160 + 2 × 27) = 214 g of mixture
+
+Heat per gram $= \frac{860}{214} = 4.02 \approx 4$ kJ
 
 
 ---

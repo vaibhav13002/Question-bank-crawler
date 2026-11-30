@@ -3,7 +3,7 @@
   "jeemain-2022-06-27-s2-che-q10": "The solution labels the Mn complexes the other way round to the question (it calls [Mn(CN)6]3- (c) and [MnCl6]3- (d)) and writes Mn4+ and 3d6 for the Mn3+ (3d4) high-spin complex; its unpaired-electron counts 5, 1, 2, 4 for A, B, D, C give the key B < D < C < A.",
   "jeemain-2022-06-27-s2-che-q20": "The printed working does not match the question: it treats the nitrate brown-ring test and sulphate with BaCl2 instead of the sulphite and nitrite of the question, and it repeats the numbering (i). The key D (A-IV, B-I, C-II, D-III) is consistent with the question.",
   "jeemain-2022-06-27-s2-che-q23": "The printed working is not consistent with the question: it makes A = Be3N2 and B = BeF2 (the real compounds are A = (NH4)2BeF4 and B = BeF2). Oxidation state of Be is +2 either way, matching the key 2.",
-  "jeemain-2022-06-27-s2-che-q27": "The printed working writes -1 x 96500 x 0.5332 = 51453.8 (the sign is lost: the product is -51453.8 J) and gives the answer as 51, although -nFE would be about -51 kJ per mol. The sign of the key should be checked against NTA's key.",
+  "jeemain-2022-06-27-s2-che-q27": "The printed working wrote -1 x 96500 x 0.5332 = +51453.8 J, dropping the sign. The cell reaction's ΔrG° is -51.45 kJ/mol; the ΔfG° asked can only be that of Ag+(aq) (it is zero for H+(aq), H2 and Ag), which is +51.45 kJ/mol, so 51 is right. The sign has been corrected and the last two steps added.",
   "jeemain-2022-06-27-s2-che-q29": "The source's question text before the graph (the statement introducing the graph) is cut off at the top of the page; only the graph and the final sentence are printed."
  },
  "pages": {

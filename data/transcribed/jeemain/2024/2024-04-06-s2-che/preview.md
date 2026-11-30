@@ -1,6 +1,6 @@
 # 6 Apr 2024 Shift 2 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-06-s2/careerpoint_que_1733315972.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-06-s2/careerpoint_que_1733315972.pdf`
 
 
 ---
@@ -571,7 +571,7 @@ The ratio of number of oxygen atoms to bromine atoms in the product Q is\_\_\_\_
 
 ---
 
-## Q55 · Organic Chemistry: Some Basic Principles and Techniques · NEEDS_REVIEW · PDF page 21
+## Q55 · Organic Chemistry: Some Basic Principles and Techniques · OK · PDF page 21
 
 Number of carbocation from the following that are not stabilized by hyperconjugation is ............
 
@@ -580,11 +580,15 @@ Number of carbocation from the following that are not stabilized by hyperconjuga
 
 **Answer:** 5 (± 0)
 
-> ⚠️ The figure of carbocations in the question is garbled (labels '(tert.-Butyl)' appear beside structures) and does not match the five structures drawn in the solution, so the count of 5 could not be checked against the figure.
+> ⚠️ In the question figure the structure with ⊕ flanked by the labels '(tert.-Butyl) (tert.-Butyl)' is the di-tert-butylmethyl cation, as in the solution. Of the seven, (tBu)2CH+, CH3+, the cyclopentadienyl cation, +CH2-O-CH3 and (CH3)2N-CH2+ have no α C-H, so 5 are not stabilized by hyperconjugation.
 
 **Solution:**
 
 <img src="images/jeemain-2024-04-06-s2-che-q55/2.png" alt="The solution's carbocations: a cation with the charge on a carbon bonded to two tert-butyl groups, CH3+, the cyclopentadienyl cation, +CH2-O-CH3 and a dimethylaminomethyl cation (CH3)2N-CH2+">
+
+These five have no C-H bond on a carbon next to the positive carbon, so they are not stabilized by hyperconjugation; the other two (the branched alkyl cation and the tert-butyl cation) are.
+
+Answer = 5
 
 
 ---

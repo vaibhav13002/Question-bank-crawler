@@ -69,11 +69,11 @@ q(5, "Surface Chemistry",
     "C. The entropy change is positive.",
     "D. The entropy change is negative."),
   opts("A and D only", "A and C only", "B and C only", "B and D only"),
-  ["A"],
+  ["C"],
   p(r"Micelle formation is spontaneous therefore \(\Delta S > 0\).",
     r"Micelle formation decrease stability of colloidal solution so enthalpy should be positive \(\Delta H > 0\)."),
   status="NEEDS_REVIEW",
-  note="The printed answer is option A (A and D), but the printed solution says the entropy change is positive and the enthalpy change is positive, which corresponds to statements B and C (option C). The question contradicts its solution; the key is kept as printed.")
+  note="Answer changed from the printed A to C pending a check. The printed key A (A and D: exothermic, entropy negative) contradicts its own working, which says ΔS > 0 and ΔH > 0 (B and C, option C). ΔS > 0 is certain (micelle formation is entropy-driven), which rules out options A and D; the choice between B ('A and C') and C ('B and C') turns on the sign of ΔH, which is small and is usually taught as positive. To finish: check the NTA final key for 25 Jul 2022 Shift 2 Chemistry Q5; if it is option 3 (B and C), mark this OK, and if it is option 2 (A and C), set the answer to B.")
 
 q(6, "Classification of Elements and Periodicity in Properties",
   p("The first ionization enthalpies of Be, B, N and O follow the order"),
@@ -229,9 +229,10 @@ q(22, "States of Matter",
   {"value": 1655, "tolerance": 0},
   p(r"\(V = 2\) L", r"\(n = \dfrac{11}{44} = \dfrac{1}{4}\) mole", r"\(P = 2 \times 10^6\ \mathrm{N/m^2}\)", r"\(PV = nRT\)",
     r"\(2 \times 10^6\ \dfrac{\mathrm{N}}{\mathrm{m^2}} \times 2 \times 10^{-3}\ \mathrm{m^3} = \dfrac{1}{4}\ \mathrm{mole} \times 8.3\ \dfrac{\mathrm{J}}{\mathrm{mol\,K}} \times T\)",
-    r"\(T = 1654.7 \approx 1655\)"),
-  status="NEEDS_REVIEW",
-  note="The question asks for the temperature in degrees Celsius, but the printed working and the answer 1655 are the temperature in kelvin (T = 1654.7 K, which is about 1382 degrees Celsius). The key is kept as printed.")
+    r"\(T = \dfrac{4000}{2.075} = 1927.7\) K",
+    r"\(t = 1927.7 - 273 = 1654.7\,^\circ\mathrm{C} \approx 1655\,^\circ\mathrm{C}\)"),
+  key="Verified on review (printed key: 1655)",
+  note="The printed working skipped a step: PV/(nR) gives T = 1927.7 K, and 1927.7 - 273 = 1654.7 °C ≈ 1655 °C, so the key 1655 is in degrees Celsius as asked. The missing step has been added.")
 
 q(23, "Structure of Atom",
   p("When the excited electron of a H atom from n = 5 drops to the ground state, the maximum number of emission lines observed are ____."),
@@ -241,7 +242,7 @@ q(23, "Structure of Atom",
     "So, maximum no. of spectral line = 4."),
   status="NEEDS_REVIEW",
   key="NTA answer as quoted by Resonance (Resonance's own answer: 4)",
-  note="The source prints \"NTA answer (10), Resonance answer (4)\". NTA's answer 10 is kept (the number of lines from all possible transitions in a sample of atoms); the printed working gives 4, for a single atom dropping step by step.")
+  note="Still open (NTA's 10 is kept for now). The question speaks of 'the excited electron of a H atom', i.e. one atom, which can give at most 4 lines (5 → 4 → 3 → 2 → 1); 10 = n(n - 1)/2 is the count for a sample of many atoms. To finish: check the NTA final key for 25 Jul 2022 Shift 2 Chemistry Q23; if it is 10, mark this OK with 10, otherwise set the value to 4 (the best answer for the wording as printed).")
 
 at(13)
 

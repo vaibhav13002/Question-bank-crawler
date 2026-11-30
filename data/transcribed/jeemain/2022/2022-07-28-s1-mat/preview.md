@@ -253,18 +253,18 @@ $\Rightarrow$ for $y \in \mathbf{N}$, $\alpha + 3 = 7k - 3$ or $7k + 4$ for $k \
 
 ---
 
-## Q9 · Probability · NEEDS_REVIEW · PDF page 6
+## Q9 · Probability · BONUS · PDF page 6
 
 Out of 60% female and 40% male candidates appearing in an exam, 60% candidates qualify it. The number of females qualifying the exam is twice the number of males qualifying it. A candidate is randomly chosen from the qualified candidates. The probability, that the chosen candidate is a female, is :
 
 - **(A)** $\frac{3}{4}$ ✅
-- **(B)** $\frac{11}{16}$
-- **(C)** $\frac{23}{32}$
-- **(D)** $\frac{13}{16}$
+- **(B)** $\frac{11}{16}$ ✅
+- **(C)** $\frac{23}{32}$ ✅
+- **(D)** $\frac{13}{16}$ ✅
 
-**Answer:** A
+**Answer:** A, B, C, D
 
-> ⚠️ NTA's answer is (A) 3/4, but Resonance's working gives 2/3, which is not among the options, and Resonance marks the question as Bonus.
+> ⚠️ No option is correct: qualified = 60% of candidates with females twice males, so qualified females are 40% and males 20% of all candidates, and P(female | qualified) = 40/60 = 2/3, which is not among the options (NTA's 3/4 does not follow from the data).
 
 **Solution:**
 

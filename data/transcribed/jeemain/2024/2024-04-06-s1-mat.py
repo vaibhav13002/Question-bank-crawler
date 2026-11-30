@@ -81,9 +81,8 @@ q(65, "Relations and Functions",
     r"\(y \in \left[-2, \frac{8}{5}\right]\) range",
     r"Note: If function is defined from \(f : R \rightarrow R\) then only correct answer is option (3).",
     r"\(\Rightarrow\) Bonus"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Career Point (Career Point's own answer: Bonus)",
-  note="Career Point's own key is Bonus (the codomain is not stated); it quotes NTA's answer as option 3. NTA's answer is used.")
+  key="Verified on review (NTA's answer as quoted by Career Point: option 3; Career Point: Bonus)",
+  note="With domain R and, as usual when none is stated, codomain R, f is many-one (f(-5) = f(3) = 0) and its range is [-2, 8/5] ≠ R, so it is neither one-one nor onto (option 3). Career Point's Bonus rests only on the unstated codomain.")
 
 at(23)
 

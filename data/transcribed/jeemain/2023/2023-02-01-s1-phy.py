@@ -56,10 +56,11 @@ q(5, "Alternating Current",
     "<tr><td>D. Sharpness of resonance</td><td>IV. Mutual induction</td></tr></table>",
     "Choose the <strong>correct</strong> answer from the options given below:"),
   opts("A-IV, B- III, C-I, D-II", "A-II, B- IV, C-I, D-III", "A-II, B- I, C-III, D-IV", "A-IV, B- II, C-I, D-III"),
-  ["D"],
-  None,
-  status="NEEDS_REVIEW",
-  note="The source keys option (4) (A-IV, B-II), but an AC generator works on electromagnetic induction (II) and a transformer on mutual induction (IV), which is option (2). The key is kept as printed; the answer is in doubt.")
+  ["B"],
+  p("An AC generator works on electromagnetic induction (A-II), a transformer on mutual induction (B-IV), resonance needs both L and C (C-I) and the sharpness of resonance is measured by the quality factor (D-III).",
+    "So A-II, B-IV, C-I, D-III."),
+  key='Verified on review (printed key: option 4)',
+  note='The printed key (4) pairs the AC generator with mutual induction, which is wrong; generator - electromagnetic induction, transformer - mutual induction, so the match is option 2. No solution is printed; a short one was added.')
 
 q(6, "Current Electricity",
   p("The equivalent resistance between A and B of the network shown in figure:",
@@ -106,10 +107,11 @@ q(9, "Electromagnetic Waves",
     "<tr><td>D. X-rays</td><td>IV. Klystron valve</td></tr></table>",
     "Choose the <strong>correct</strong> answer from the options given below:"),
   opts("A-I, B- II, C-III, D-IV", "A-I, B- III, C-IV, D-II", "A-IV, B- I, C-II, D-III", "A-IV, B- III, C-II, D-I"),
-  ["B"],
-  p(r"(A) \(\to\) (P), (B) \(\to\) (S), (C) \(\to\) (R), (D) \(\to\) Q"),
-  status="NEEDS_REVIEW",
-  note="The source keys option (2) (A-I, B-III, C-IV, D-II). By the standard facts (microwaves: klystron; gamma rays: radioactive decay; radio waves: acceleration of electrons in aerials; X-rays: inner shell electrons) the match is A-IV, B-I, C-II, D-III, which is option (3). The printed working '(A)→(P), (B)→(S), (C)→(R), (D)→Q' does not use these lists. The key is kept as printed; the answer is in doubt.")
+  ["C"],
+  p("Microwaves are produced by a klystron valve (A-IV), gamma rays by radioactive decay of nuclei (B-I), radio waves by rapid acceleration and deceleration of electrons in aerials (C-II) and X-rays by transitions of inner shell electrons (D-III).",
+    "So A-IV, B-I, C-II, D-III."),
+  key='Verified on review (printed key: option 2)',
+  note="The printed key (2) is wrong: microwaves - klystron, gamma rays - radioactive decay, radio waves - electrons in aerials, X-rays - inner shell electrons, which is option 3. The printed working '(A)->(P), (B)->(S), ...' does not use these lists and was replaced.")
 
 at(5)
 

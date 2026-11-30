@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2022-07-28-s2-che-q8": "The source prints \"NTA answer (D), Resonance answer (A, D)\". By the configurations in its own solution, option A (Sm2+ 4f6, Er3+ 4f11) is also not isoelectronic. NTA's answer D is used.",
+  "jeemain-2022-07-28-s2-che-q8": "Both options A and D are correct and both are accepted: Sm2+ has 60 electrons and Er3+ 65, and Tb2+ has 63 and Tm4+ 65, while the pairs in B (68, 68) and C (61, 61) are isoelectronic.",
   "jeemain-2022-07-28-s2-che-q25": "The source's working prints 1.664/0.864 = 1.8824; the quotient is actually about 1.93. It rounds to 2 either way, so the answer is unaffected."
  },
  "pages": {

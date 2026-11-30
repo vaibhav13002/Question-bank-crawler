@@ -1,6 +1,6 @@
 # 10 Apr 2023 Shift 2 · Maths
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-10-s2/resonance_mathematics.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-10-s2/resonance_mathematics.pdf`
 
 
 ---
@@ -109,18 +109,18 @@ $\sim p \wedge (p \wedge q)$
 
 ---
 
-## Q5 · Permutations and Combinations · NEEDS_REVIEW · PDF page 3
+## Q5 · Permutations and Combinations · OK · PDF page 3
 
 Eight persons are to be transported from city A to city B in three cars of different makes. If each car can accommodate at most three persons, then the number of ways, in which they can be transported, is
 
 - **(A)** 1120
-- **(B)** 1680
-- **(C)** 3360 ✅
+- **(B)** 1680 ✅
+- **(C)** 3360
 - **(D)** 560
 
-**Answer:** C
+**Answer:** B
 
-> ⚠️ NTA's answer is option (3) 3360; Resonance's answer and working give 1680 (option 2). NTA's key is used here; the printed working supports option (2).
+> ⚠️ With at most 3 per car the only split is 3, 3, 2: choose which car gets 2 (3 ways) and then 8!/(3! 3! 2!) = 560 assignments, giving 1680 (option 2, confirmed by enumeration). NTA's 3360 double counts.
 
 **Solution:**
 
@@ -373,7 +373,7 @@ $\Rightarrow (-\hat{i} + \hat{j} - \hat{k}) \cdot (\vec{c} \times \vec{d}) = 2[-
 
 ---
 
-## Q14 · Probability · NEEDS_REVIEW · PDF page 7
+## Q14 · Probability · OK · PDF page 7
 
 Let a die be rolled $n$ times. Let the probability of getting odd numbers seven times be equal to the probability of getting odd numbers nine times. If the probability of getting even numbers twice is $\frac{k}{2^{15}}$, then $k$ is equal to :
 
@@ -384,7 +384,7 @@ Let a die be rolled $n$ times. Let the probability of getting odd numbers seven 
 
 **Answer:** C
 
-> ⚠️ Option (2) is printed as the letter "B" (the number is unreadable in the source). The printed working ends with K = 16, which does not match the key (3) 60; the correct value is 16C2 / 2 = 60, so the key is right and the working's last step is wrong.
+> ⚠️ The printed working ended with K = 16; corrected to K = 16C2/2 = 60 (option 3), matching the key. Option (2) is printed only as the letter 'B' in the source; it is not the answer.
 
 **Solution:**
 
@@ -396,7 +396,7 @@ So $n = 16$
 
 So, Probability of getting even numbers twice $= {}^{16}C_2\left(\frac{1}{2}\right)^{16} = \frac{K}{2^{15}}$
 
-So $K = 16$.
+So $K = \frac{{}^{16}C_2}{2} = \frac{120}{2} = 60$.
 
 
 ---
@@ -683,14 +683,14 @@ for all values of $\lambda$ the given system of equations has no solution so $12
 
 ---
 
-## Q24 · Differential Equations · NEEDS_REVIEW · PDF page 13
+## Q24 · Differential Equations · BONUS · PDF page 13
 
 Let the tangent at any point P on a curve passing through the points $(1, 1)$ and $\left(\frac{1}{10}, 100\right)$, intersect positive x-axis and y-axis at the point A and B respectively. If $PA : PB = 1 : k$ and $y = y(x)$ is the solution of the differential equation $e^{\frac{dy}{dx}} = kx + \frac{k}{2},\ y(0) = k$, then $4y(1) - 5\log_e 3$ is equal to \_\_\_\_\_\_.
 
 
-**Answer:** 6 (± 0)
+**Answer:** 5.1 (± 0.1)
 
-> ⚠️ NTA's answer is 6 (highlighted in the source); Resonance's answer is 5. NTA's key is used here. The printed working gives 4 + ln 3, which is about 5.1.
+> ⚠️ The exact value is 4 + ln 3 ≈ 5.0986, which is not an integer, and the question does not ask for the nearest integer, so neither NTA's 6 nor Resonance's 5 is exact. Kept as a bonus with the value 4 + ln 3 ≈ 5.1.
 
 **Solution:**
 
@@ -728,7 +728,7 @@ $\therefore y(x) = \left(x + \frac{1}{2}\right)\ln(2x + 1) - x + 2 \Rightarrow 4
 
 Now $4y(1) - 5\ln 3 = 4 + \ln 3$
 
-Approximate value $= 5$
+$= 5.0986\ldots$, which is not an integer.
 
 
 ---

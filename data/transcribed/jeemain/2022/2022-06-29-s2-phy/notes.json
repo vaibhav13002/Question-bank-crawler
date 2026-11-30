@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2022-06-29-s2-phy-q5": "Only three options (A to C) are printed in the PDF; the fourth is missing from the source.",
-  "jeemain-2022-06-29-s2-phy-q11": "The key is (D) 500 m, but the working gives the new height h' = 500 m, so the height must be increased by 375 m (option C); the source's key and working disagree on what the question asks.",
+  "jeemain-2022-06-29-s2-phy-q11": "Resonance's key D (500 m) is the new height, not the increase asked for. Doubling the range needs h' = 4h = 500 m, so the tower must be raised by 375 m (option C); that last step has been added to the working.",
   "jeemain-2022-06-29-s2-phy-q17": "The PDF's printed question is cut off after 'with acceleration' and after 'floor of the'; the missing words ('a'. ... box.) are restored from the solution.",
   "jeemain-2022-06-29-s2-phy-q21": "The printed question is partly cut off at the right edge (the unit '× 10⁻² cm' is restored from the solution).",
   "jeemain-2022-06-29-s2-phy-q24": "The solution replaces the 600 ohm resistor of the question's figure with a second 500 ohm resistor in its first sketch, then correctly uses 400 ohm and 600 ohm in the final equivalent circuit; the answer 8 V is unaffected.",

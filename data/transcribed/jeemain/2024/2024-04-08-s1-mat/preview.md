@@ -1,6 +1,6 @@
 # 8 Apr 2024 Shift 1 · Maths
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-08-s1/careerpoint_que_1733315982.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2024/2024-04-08-s1/careerpoint_que_1733315982.pdf`
 
 
 ---
@@ -477,9 +477,9 @@ $\left|\text{Re}\left(\overline{z + 2}\right)\right| = \frac{2\sqrt{6}}{5}$
 
 ---
 
-## Q76 · Complex Numbers and Quadratic Equations · NEEDS_REVIEW · PDF page 27
+## Q76 · Complex Numbers and Quadratic Equations · OK · PDF page 27
 
-If the set $R = \{(a, b) ; a + 5b = 42,\ a, b \in \mathbb{N}\}$ has m elements and $\displaystyle\sum_{n=1}^{m}\left(1 + i^{n!}\right) = x + iy$, where $i = \sqrt{-1}$, then the value of $m + x + y$ is :
+If the set $R = \{(a, b) ; a + 5b = 42,\ a, b \in \mathbb{N}\}$ has m elements and $\displaystyle\sum_{n=1}^{m}\left(1 - i^{n!}\right) = x + iy$, where $i = \sqrt{-1}$, then the value of $m + x + y$ is :
 
 - **(A)** 8
 - **(B)** 12 ✅
@@ -488,7 +488,7 @@ If the set $R = \{(a, b) ; a + 5b = 42,\ a, b \in \mathbb{N}\}$ has m elements a
 
 **Answer:** B
 
-> ⚠️ The question has $1 + i^{n!}$ but the solution works with $1 - i^{n!}$, and the printed working has slips too. With the sign as printed in the question the sum is 11 + i and m + x + y = 20, which is not an option; the key (B, 12) matches only the solution's sign.
+> ⚠️ Restored the sum in the question from $1 + i^{n!}$ to $1 - i^{n!}$, as in the solution: with + the result is 20, not an option. With - the sum is 5 - i and m + x + y = 8 + 5 - 1 = 12.
 
 **Solution:**
 

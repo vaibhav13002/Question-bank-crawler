@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeemain-2024-04-05-s2-mat-q82": "The question prints the exponent of f(x) as +1/(1+x^2), but the solution uses f(x) = y(x) e^(-1/(1+x^2)) = x^2/2 (the integrating factor is e^(-1/(1+x^2))); the sign looks lost in print. Printed text kept. The solution figure labels the line 'y = x/4' where y = x + 4 is meant. Answer 18 agrees with the solution.",
-  "jeemain-2024-04-05-s2-mat-q86": "The denominator is printed as (1 - ax^2) but the solution uses (1 - ax)^2 (its factor a^2(x - 1/a)^2); with (1 - ax^2) the limit would not be a form of 0/0. Printed text kept. The answer 170 agrees with (1 - ax)^2."
+  "jeemain-2024-04-05-s2-mat-q82": "Restored the exponent in f(x) from +1/(1+x²) to -1/(1+x²): as printed f would be (x²/2)e^(2/(1+x²)), while the solution uses f = y·e^(-1/(1+x²)) = x²/2, which meets y = x + 4 at x = -2 and 4 and encloses area 18. The solution figure labels the line 'y = x/4' where y = x + 4 is meant.",
+  "jeemain-2024-04-05-s2-mat-q86": "Restored the denominator from (1 - ax²) to (1 - ax)², which the solution uses; as printed the denominator does not vanish at x = 1/a and the limit would be 0. With (1 - ax)² the limit is 136/a² = 153 + 17√17, so α + β = 170."
  },
  "pages": {
   "jeemain-2024-04-05-s2-mat-q61": 21,

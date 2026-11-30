@@ -259,18 +259,18 @@ So line always touches the given curve.
 
 ---
 
-## Q70 · Application of Integrals · NEEDS_REVIEW · PDF page 21
+## Q70 · Application of Integrals · BONUS · PDF page 21
 
 The area bounded by the curve $y = |x^2 - 9|$ and the line $y = 3$ is
 
-- **(A)** $4(2\sqrt{3} + \sqrt{6} - 4)$
-- **(B)** $4(4\sqrt{3} + \sqrt{6} - 4)$
-- **(C)** $8(4\sqrt{3} + 3\sqrt{6} - 9)$
+- **(A)** $4(2\sqrt{3} + \sqrt{6} - 4)$ ✅
+- **(B)** $4(4\sqrt{3} + \sqrt{6} - 4)$ ✅
+- **(C)** $8(4\sqrt{3} + 3\sqrt{6} - 9)$ ✅
 - **(D)** $8(4\sqrt{3} + \sqrt{6} - 9)$ ✅
 
-**Answer:** D
+**Answer:** A, B, C, D
 
-> ⚠️ Career Point's answer is "(*)" and its working ends at 8(2√6 + 4√3 − 9), which matches none of the options. Taking only the two small regions between the curve and y = 3 (leaving out the cap of the arch above y = 3) gives 8(4√3 + √6 − 9), option 4, so D is recorded; the intended answer is to be confirmed.
+> ⚠️ The region bounded by y = |x^2 - 9| and y = 3 has three parts: the cap of the arch above y = 3 (area 8√6) and the two pieces below y = 3 near x = ±3 (together 8(4√3 + √6 − 9)). The whole bounded area, as the working finds, is 8(2√6 + 4√3 − 9) ≈ 22.6, which matches no option; option D counts only the two lower pieces. Marked bonus with all options accepted.
 
 **Solution:**
 

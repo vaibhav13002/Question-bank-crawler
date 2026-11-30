@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2022-07-28-s1-mat-q5": "The source's working labels do not follow the option order (its first block is the case of option D, its third and fourth blocks are both labelled (C)); the answer (B) is correct.",
-  "jeemain-2022-07-28-s1-mat-q9": "NTA's answer is (A) 3/4, but Resonance's working gives 2/3, which is not among the options, and Resonance marks the question as Bonus.",
+  "jeemain-2022-07-28-s1-mat-q9": "No option is correct: qualified = 60% of candidates with females twice males, so qualified females are 40% and males 20% of all candidates, and P(female | qualified) = 40/60 = 2/3, which is not among the options (NTA's 3/4 does not follow from the data).",
   "jeemain-2022-07-28-s1-mat-q12": "The source prints the last step as 2/√2 + 2/2 = 2√2; it is typed as 2/√2 + 2/√2 so that it adds up.",
   "jeemain-2022-07-28-s1-mat-q18": "The printed question is cut off at the right edge of the page (\"g : R→\" and \"arithmetic progression wit\"); the missing words are completed."
  },

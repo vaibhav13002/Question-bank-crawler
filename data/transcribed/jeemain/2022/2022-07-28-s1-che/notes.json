@@ -2,7 +2,7 @@
  "notes": {
   "jeemain-2022-07-28-s1-che-q22": "The source's solution writes \"b =\" where it means d (density) in the second line.",
   "jeemain-2022-07-28-s1-che-q23": "The source writes the configuration of C2^- ending in (sigma 2pz)^2, which counts 14 electrons although C2^- has 13; it should be (sigma 2pz)^1. The magnetic character given (paramagnetic) and the answer are unaffected. Transcribed as printed.",
-  "jeemain-2022-07-28-s1-che-q29": "The source prints \"NTA Answer is 3, Reso Answer is 6\" and gives no solution. NTA's answer, 3, is used."
+  "jeemain-2022-07-28-s1-che-q29": "NTA (3) and Resonance (6) disagree. 'Relatively more stable' restricts the count to the N-bonded (isothiocyanato) form preferred by Cu2+; it has trans plus a cis enantiomeric pair, 3 isomers. No solution was printed; a short one is added."
  },
  "pages": {
   "jeemain-2022-07-28-s1-che-q1": 2,

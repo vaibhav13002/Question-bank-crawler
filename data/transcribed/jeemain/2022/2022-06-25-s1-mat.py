@@ -114,7 +114,8 @@ q(10, "Probability",
   p(r"Let \(E_1\) and \(E_2\) be two events such that the conditional probabilities \(P(E_1 | E_2) = \frac{1}{2}\), \(P(E_2 | E_1) = \frac{3}{4}\) and \(P(E_1 \cap E_2) = \frac{1}{8}\). Then :"),
   opts(r"\(P(E_1 \cap E_2) = P(E_1)\cdot P(E_2)\)",
        r"\(P(E_1' \cap E_2') = P(E_1')\cdot P(E_2)\)",
-       r"\(P(E_1 \cap E_2') = P(E_1)\cdot P(E_2)\)"),
+       r"\(P(E_1 \cap E_2') = P(E_1)\cdot P(E_2)\)",
+       r"\(P(E_1' \cap E_2) = P(E_1)\cdot P(E_2)\)"),
   ["C"],
   p(r"\(P(E_1 \cap E_2) = \frac{1}{8} = P(E_1)\,P\!\left(\frac{E_2}{E_1}\right) = P(E_2)\,P\!\left(\frac{E_1}{E_2}\right)\)",
     r"So \(\frac{1}{8} = P(E_1) \times \frac{3}{4}\)",
@@ -128,8 +129,8 @@ q(10, "Probability",
     r"\(P(\overline{E_1} \cap \overline{E_2}) \ne P(\overline{E_1})\,P(\overline{E_2})\)",
     r"(3) \(P(\overline{E_1} \cap E_2) = P(E_2) - P(E_1 \cap E_2) = \frac{1}{4} - \frac{1}{8} = \frac{1}{8} \ne P(E_1)\,P(E_2)\)",
     r"(4) \(P(E_1 \cap \overline{E_2}) = P(E_1) - P(E_1 \cap E_2) = \frac{1}{6} - \frac{1}{8} = \frac{1}{24} = P(E_1)\,P(E_2)\)"),
-  status="NEEDS_REVIEW",
-  note="The PDF prints only three options (A to C), but its solution works through four, (1) to (4); the fourth option is missing from the printed question (it appears to be \\(P(E_1' \\cap E_2) = P(E_1)\\cdot P(E_2)\\), the solution's (3)). The solution's (4), \\(P(E_1 \\cap E_2') = P(E_1)P(E_2)\\), is the printed option C, which matches the key.")
+  key='Verified on review (NTA key: option C, Resonance: option C)',
+  note="The source prints only three options; the fourth, P(E1' n E2) = P(E1).P(E2), has been restored as option D from the printed working, which checks it as its (3). With P(E1) = 1/6 and P(E2) = 1/4, only P(E1 n E2') = 1/6 - 1/8 = 1/24 = P(E1)P(E2) holds, so the answer is C.")
 
 at(8)
 

@@ -7,22 +7,22 @@ q, img, at = paper.q, paper.img, paper.at
 at(2)
 
 q(61, "Relations and Functions",
-  p(r"If the domain of the function \(f(x) = \frac{[x]}{1 + x^2}\), where \([x]\) is greatest integer \(\le x\), is \([2, 6]\), then its range is"),
+  p(r"If the domain of the function \(f(x) = \frac{[x]}{1 + x^2}\), where \([x]\) is greatest integer \(\le x\), is \([2, 6)\), then its range is"),
   opts(r"\(\left(\frac{5}{37}, \frac{2}{5}\right]\)",
        r"\(\left(\frac{5}{26}, \frac{2}{5}\right] - \left\lbrace\frac{9}{29}, \frac{27}{109}, \frac{18}{89}, \frac{9}{53}\right\rbrace\)",
        r"\(\left(\frac{5}{26}, \frac{2}{5}\right]\)",
        r"\(\left(\frac{5}{37}, \frac{2}{5}\right] - \left\lbrace\frac{9}{29}, \frac{27}{109}, \frac{18}{89}, \frac{9}{53}\right\rbrace\)"),
   ["A"],
   p(r"\(y = \frac{[x]}{1 + x^2} = \begin{cases} \frac{2}{1 + x^2} & ; \ 2 \le x < 3 \\ \frac{3}{1 + x^2} & ; \ 3 \le x < 4 \\ \frac{4}{1 + x^2} & ; \ 4 \le x < 5 \\ \frac{5}{1 + x^2} & ; \ 5 \le x < 6 \end{cases}\)",
-    r"Since, \(y = \frac{[x]}{1 + x^2}\) is decreasing.",
+    r"Since, \(y = \frac{[x]}{1 + x^2}\) is decreasing on each interval.",
     r"for range, \(f(2) = \frac{2}{5} = 0.4\)",
     r"\(f(3) = \frac{3}{10} = 0.3\)",
     r"\(f(4) = \frac{4}{17} = 0.23\)",
     r"\(f(5) = \frac{5}{26} = 0.19\)",
-    r"\(f(6) = \frac{5}{37} = 0.13\)",
+    r"\(\lim_{x \to 6^-} f(x) = \frac{5}{37} = 0.13\) (not attained)",
     r"So range of \(y \in \left(\frac{5}{37}, \frac{2}{5}\right]\)"),
-  status="NEEDS_REVIEW",
-  note="The printed working takes f(6) as 5/37 (the limit of 5/(1 + x^2) as x approaches 6); f(6) itself is 6/37. The answer key (1) is the same in NTA's and Resonance's lists.")
+  key='Verified on review (NTA and Resonance: option 1)',
+  note="The source prints the domain as [2, 6) (the transcript had [2, 6]); with [2, 6) the pieces (1/5, 2/5], (3/17, 3/10], (2/13, 4/17], (5/37, 5/26] overlap into (5/37, 2/5], option 1. The working's f(6) = 5/37 is corrected to the limit as x approaches 6.")
 
 q(62, "Probability",
   p(r"A bag contains 6 balls. Two balls are drawn from it at random and both are found to be black. The probability that the bag contains at least 5 black balls is"),
@@ -106,11 +106,10 @@ q(66, "Sets",
     r"(S2) \(((\sim p) \Rightarrow (\sim q)) \wedge ((\sim p) \vee q)\) is a contradiction.",
     "Then"),
   opts("both (S1) and (S2) are correct", "Only (S2) is correct", "Only (S1) is correct", "both (S1) and (S2) are wrong"),
-  ["A"],
+  ["C"],
   p(TT1, TT2),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 3)",
-  note="Resonance prints NTA Ans. (1) but its own answer is (3), and its truth table for (S2) ends T, F, F, T, so (S2) is not a contradiction and only (S1) is correct (option 3). Answer entered is NTA's (1). The first column of the first table is headed q (should be p) and its last column shows ∧ where the question has ∨; corrected in the working.")
+  key='Verified on review (NTA key as quoted by Resonance: option 1; Resonance: option 3)',
+  note="(S1) is a tautology, but (S2) simplifies to (p v ~q) ^ (~p v q) = p <=> q, which is true when p, q are both true, so it is not a contradiction. Only (S1) is correct, option 3; NTA's (1) is wrong.")
 
 q(67, "Three Dimensional Geometry",
   p(r"Let the shortest distance between the lines \(L : \frac{x - 5}{-2} = \frac{y - \lambda}{0} = \frac{z + \lambda}{1}, \lambda \ge 0\) and \(L1 : x + 1 = y - 1 = 4 - z\) be \(2\sqrt{6}\). If \((\alpha, \beta, \gamma)\) lies on L, then which of the following is NOT possible?"),

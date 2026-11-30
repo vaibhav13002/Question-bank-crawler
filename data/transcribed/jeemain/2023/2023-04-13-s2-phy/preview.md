@@ -1,6 +1,6 @@
 # 13 Apr 2023 Shift 2 · Physics
 
-30 questions, 5 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-13-s2/resonance_physics.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-13-s2/resonance_physics.pdf`
 
 
 ---
@@ -23,22 +23,24 @@ To radiate EM signal of wavelength $\lambda$ with high efficiency, the antennas 
 
 ---
 
-## Q32 · Electromagnetic Waves · NEEDS_REVIEW · PDF page 2
+## Q32 · Electromagnetic Waves · OK · PDF page 2
 
 In an electromagnetic wave, at an instant and at a particular position, the electric field is along the negative z-axis and magnetic field is along the positive x-axis. Then the direction of propagation of electromagnetic wave is :
 
-- **(A)** positive z-axis ✅
+- **(A)** positive z-axis
 - **(B)** positive y-axis
-- **(C)** negative y-axis
+- **(C)** negative y-axis ✅
 - **(D)** at $45^\circ$ angle from positive y-axis
 
-**Answer:** A
+**Answer:** C
 
-> ⚠️ NTA and Resonance both print option (1), positive z-axis, as the answer. But the printed working says the wave travels along E x B, and with E along -z and B along +x, E x B = (-k) x i = -j, the negative y-axis (option 3). The printed answer (A) is kept.
+> ⚠️ Both keys give option (1), positive z-axis, but a wave cannot travel along its own electric field. The direction of propagation is along E x B = (-k) x i = -j, the negative y-axis (option 3); this final step has been added to the working.
 
 **Solution:**
 
 Direction of propagation of EM wave will be in the direction of $\vec{E} \times \vec{B}$.
+
+$\vec{E} \times \vec{B} \propto (-\hat{k}) \times \hat{i} = -\hat{j}$, so the wave travels along the negative y-axis.
 
 
 ---
@@ -138,7 +140,7 @@ $\frac{1500\,d}{\lambda} = \frac{273}{373} \Rightarrow \lambda = 2049\,d$
 
 **Answer:** A
 
-> ⚠️ The PDF prints no question statement for Q37, only the two input waveforms and four output waveforms. The working uses the NAND truth table, so the question is presumably 'the output of a NAND gate for the given inputs is'. The printed answer (1) is kept.
+> ⚠️ The source prints no question statement for Q37, only the input waveforms A and B and four output waveforms, so the gate (or circuit) is unknown and the answer cannot be checked. Copy the full question from the NTA paper (Resonance's working assumes a NAND gate) and check that output (1), the key in both sources, is right for it.
 
 **Solution:**
 
@@ -199,18 +201,18 @@ F is max at $q = Q/2 = 10/2 = 5\,\mu$C
 
 ---
 
-## Q40 · Gravitation · NEEDS_REVIEW · PDF page 5
+## Q40 · Gravitation · OK · PDF page 5
 
 Two planets A and B of radii R and 1.5 R have densities $\rho$ and $\rho/2$ respectively. The ratio of acceleration due to gravity at the surface of B to A is :
 
 - **(A)** 2 : 1
 - **(B)** 4 : 3
-- **(C)** 2 : 3 ✅
-- **(D)** 3 : 4
+- **(C)** 2 : 3
+- **(D)** 3 : 4 ✅
 
-**Answer:** C
+**Answer:** D
 
-> ⚠️ NTA and Resonance both print option (3), 2 : 3, as the answer. But the printed working gives g\_B/g\_A = 3/4, which is option (4) 3 : 4. The printed answer (C) is kept.
+> ⚠️ Both keys give option (3), 2 : 3, but g = (4/3)(pi)G(rho)R gives g\_B/g\_A = (1/2)(1.5) = 3/4, so the ratio is 3 : 4 (option 4), as the printed working itself shows.
 
 **Solution:**
 
@@ -305,7 +307,7 @@ Reason R is false Option (3) is correct.
 
 ---
 
-## Q44 · Moving Charges and Magnetism · NEEDS_REVIEW · PDF page 6
+## Q44 · Moving Charges and Magnetism · OK · PDF page 6
 
 An electron is moving along the positive x-axis. If the uniform magnetic field is applied parallel to the negative z-axis, then
 
@@ -320,13 +322,13 @@ An electron is moving along the positive x-axis. If the uniform magnetic field i
 Choose the correct answer from the options given below :
 
 - **(A)** C and D only
-- **(B)** B and E only ✅
-- **(C)** B and D only
+- **(B)** B and E only
+- **(C)** B and D only ✅
 - **(D)** A and E only
 
-**Answer:** B
+**Answer:** C
 
-> ⚠️ The question lists only statements (A) to (D), but options (2) and (4) refer to a statement (E) that is not printed. NTA and Resonance both print option (2), B and E only. The printed working (force along negative y, circular path) matches statements B and D, which is option (3). The printed answer (B) is kept.
+> ⚠️ The keys give option (2), B and E only, but the question as printed has no statement E. With the printed statements, the force -e(v x B) on the electron is along -y (B true) and it moves on a circle (D true), so the answer is option (3), B and D only, which the printed working supports.
 
 **Solution:**
 
@@ -473,18 +475,18 @@ $\frac{I_{max.}}{I_{min.}} = \left(\frac{A_1 + A_2}{A_1 - A_2}\right)^2 = 9$
 
 ---
 
-## Q51 · Electromagnetic Induction · NEEDS_REVIEW · PDF page 8
+## Q51 · Electromagnetic Induction · OK · PDF page 8
 
-An insulated copper wire of 100 turns is wrapped around a wooden cylindrical core of the cross-sectional area 24 $\mathrm{cm^2}$. The two ends of the wire are connected to a resistor. The total resistance in the circuit is 12$\Omega$. If an externally applied uniform magnetic field in the core along its axis changes from 1.5 T in one direction to 1.5 T in the opposite direction, the charge flowing through a point in the circuit during the change of magnetic field will be \_\_\_\_ $\mu$C.
+An insulated copper wire of 100 turns is wrapped around a wooden cylindrical core of the cross-sectional area 24 $\mathrm{cm^2}$. The two ends of the wire are connected to a resistor. The total resistance in the circuit is 12$\Omega$. If an externally applied uniform magnetic field in the core along its axis changes from 1.5 T in one direction to 1.5 T in the opposite direction, the charge flowing through a point in the circuit during the change of magnetic field will be \_\_\_\_ mC.
 
 
 **Answer:** 60 (± 0)
 
-> ⚠️ The question asks for the charge in microcoulombs and the key is 60, but the printed working ends with 60 mC (and 2NBA/R = 2 x 100 x 1.5 x 24e-4 / 12 = 0.06 C = 60 mC = 60000 microcoulomb). The printed answer 60 is kept.
+> ⚠️ The source asks for the charge in microcoulombs, but q = 2NBA/R = 2 x 100 x 1.5 x 24 x 10^-4 / 12 = 0.06 C = 60 mC, so the key 60 is in millicoulombs; the unit in the question has been corrected to mC and the arithmetic added to the working.
 
 **Solution:**
 
-Charge flows $q = \left(\frac{\phi_1 - \phi_2}{R}\right) = \frac{2NBA}{R} = 60$ mC
+Charge flows $q = \left(\frac{\phi_1 - \phi_2}{R}\right) = \frac{2NBA}{R} = \frac{2 \times 100 \times 1.5 \times 24 \times 10^{-4}}{12} = 0.06$ C = 60 mC
 
 
 ---

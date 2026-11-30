@@ -236,7 +236,7 @@ q(21, "Current Electricity",
   p(r"\(E_{eq} = \frac{\frac{12}{3} + \frac{6}{6}}{\frac{1}{3} + \frac{1}{6}} = 10\) V \(\qquad r_{eq} = 2\ \Omega\)",
     r"\(I_{4\Omega} = \frac{10}{2 + 4} = \frac{5}{3}\) Amp. \(= 1.67\) Amp."),
   status="NEEDS_REVIEW",
-  note="The printed answer is 1 but the working gives 5/3 = 1.67 A (the key looks like 1.67 rounded to an integer). Kept as printed.")
+  note="Check the cell polarities in NTA's official figure. If the two cells aid each other (as the source's working takes and the printed figure seems to show), E = 10 V, r = 2 Ω and I = 5/3 ≈ 1.67 A (rounds to 2); if they oppose, E = (4 - 1)/(1/2) = 6 V and I = 6/6 = 1 A, matching the printed key 1. Key 1 kept until checked.")
 
 q(22, "Ray Optics and Optical Instruments",
   p("An object is placed on the principal axis of convex of focal length 10cm as shown. A plane mirror is placed on the other side of lens at a distance of 20cm. The image produced by the plane mirror is 5cm inside the mirror. The distance of the object from the lens is ______ cm.",

@@ -1,6 +1,6 @@
 # 26 Jul 2022 Shift 2 · Maths
 
-30 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-26-s2/resonance_Mathematics-v1.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-26-s2/resonance_Mathematics-v1.pdf`
 
 
 ---
@@ -91,22 +91,24 @@ $\text{Det}(A'BA) = 539$
 
 ---
 
-## Q4 · Binomial Theorem · NEEDS_REVIEW · PDF page 4
+## Q4 · Binomial Theorem · OK · PDF page 4
 
 $\displaystyle\sum_{\substack{i,j=0 \\ i \ne j}}^{n} {}^nC_i\,{}^nC_j$ is equal to
 
-- **(A)** $2^{2n} - {}^{2n}C_n$
-- **(B)** $2^{2n-1} - {}^{2n-1}C_{n-1}$ ✅
+- **(A)** $2^{2n} - {}^{2n}C_n$ ✅
+- **(B)** $2^{2n-1} - {}^{2n-1}C_{n-1}$
 - **(C)** $2^{2n} - \frac{1}{2}\,{}^{2n}C_n$
 - **(D)** $2^{n-1} + {}^{2n-1}C_n$
 
-**Answer:** B
+**Answer:** A
 
-> ⚠️ The key is disputed: NTA's answer is (B) but Resonance's own answer is (A). No solution is printed.
+> ⚠️ NTA's quoted key (B) and Resonance (A) disagree. The sum over all ordered pairs with i not equal to j is (2^n)^2 minus the sum of squares of the coefficients, which is option A; option B is half of that, the sum over i < j only. No solution was printed; a short one is added.
 
 **Solution:**
 
-*No solution in the source.*
+$\displaystyle\sum_{\substack{i,j=0 \\ i \ne j}}^{n} {}^nC_i\,{}^nC_j = \left(\sum_{i=0}^{n} {}^nC_i\right)^2 - \sum_{i=0}^{n} \left({}^nC_i\right)^2$
+
+$= 2^{2n} - {}^{2n}C_n$
 
 
 ---
@@ -336,7 +338,7 @@ Let the abscissae of the two points P and Q on a circle be the roots of $x^2 - 4
 
 **Answer:** 12 (± 0)
 
-> ⚠️ The options are missing from the source PDF; only the key (A) and the working are printed. The working gives 12, so the question is entered as a numerical answer. Restore the options if they are available.
+> ⚠️ Options are missing from the source PDF (only the key, option A, and the working are printed), so the question is entered as a numerical answer. The answer 12 is verified (circle on PQ as diameter: x^2 + y^2 - 4x + 2y - 13 = 0, so a = -2, b = 1, c = -13). To do: copy the four options from the official 26 Jul 2022 Shift 2 paper and make it an MCQ with the option equal to 12 (option A).
 
 **Solution:**
 
@@ -507,7 +509,7 @@ Let $X$ be a binomially distributed random variable with mean 4 and variance $\f
 
 ---
 
-## Q19 · Integrals · NEEDS_REVIEW · PDF page 13
+## Q19 · Integrals · OK · PDF page 13
 
 The integral $\displaystyle\int \frac{\left(1 - \frac{1}{\sqrt{3}}\right)(\cos x - \sin x)}{\left(1 + \frac{2}{\sqrt{3}}\sin 2x\right)}\,dx$ is equal to
 
@@ -518,7 +520,7 @@ The integral $\displaystyle\int \frac{\left(1 - \frac{1}{\sqrt{3}}\right)(\cos x
 
 **Answer:** A
 
-> ⚠️ The key is disputed: NTA's answer is (A) but Resonance's own answer is (D). No solution is printed.
+> ⚠️ NTA (A) and Resonance (D) disagree. Differentiating option A gives back the integrand exactly (checked at several x), while option D's derivative does not match, so A is correct.
 
 **Solution:**
 
@@ -575,18 +577,26 @@ $2^7 - 2^4 = 128 - 16 = 112$
 
 ---
 
-## Q22 · Three Dimensional Geometry · NEEDS_REVIEW · PDF page 15
+## Q22 · Three Dimensional Geometry · OK · PDF page 15
 
 The largest value of $a$, for which the perpendicular distance of the plane containing the lines $\vec{r} = (\hat{i} + \hat{j}) + \lambda(\hat{i} + a\hat{j} - \hat{k})$ and $\vec{r} = (\hat{i} + \hat{j}) + \mu(-\hat{i} + \hat{j} - a\hat{k})$ from the point $(2, 1, 4)$ is $\sqrt{3}$, is \_\_\_\_\_\_\_\_.
 
 
-**Answer:** 20 (± 0)
+**Answer:** 2 (± 0)
 
-> ⚠️ The key is disputed: NTA's answer is 20 but Resonance's own answer is 2. No solution is printed.
+> ⚠️ The quoted NTA key (20) and Resonance (2) disagree. Solving gives a^2 + 2a - 8 = 0, so a = 2 or -4 and the largest value is 2; at a = 20 the distance is 15/sqrt(363), not sqrt(3). No solution was printed; a short one is added.
 
 **Solution:**
 
-*No solution in the source.*
+Both lines pass through $(1, 1, 0)$. Normal to the plane: $(\hat{i} + a\hat{j} - \hat{k}) \times (-\hat{i} + \hat{j} - a\hat{k}) = (1 + a)\left((1 - a)\hat{i} + \hat{j} + \hat{k}\right)$
+
+Plane: $(1 - a)(x - 1) + (y - 1) + z = 0$
+
+Distance from $(2, 1, 4)$: $\frac{|(1 - a) + 4|}{\sqrt{(1 - a)^2 + 2}} = \sqrt{3}$
+
+$\Rightarrow (5 - a)^2 = 3(a^2 - 2a + 3) \Rightarrow a^2 + 2a - 8 = 0 \Rightarrow a = 2$ or $-4$
+
+Largest value of $a = 2$
 
 
 ---

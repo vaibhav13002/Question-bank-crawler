@@ -147,20 +147,20 @@ $= \frac{1}{2}\left[0 - {}^{100}C_{50}\right] = -\frac{1}{2}\,{}^{100}C_{50} = -
 
 ---
 
-## Q5 · Relations and Functions · NEEDS_REVIEW · PDF page 4
+## Q5 · Relations and Functions · BONUS · PDF page 4
 
 Let D be the domain of the function $f(x) = \sin^{-1}\left(\log_{3x}\left(\frac{6 + 2\log_3 x}{-5x}\right)\right)$.
 
 If the range of the function $g : D \to R$ defined by $g(x) = x - [x]$, ($[x]$ is the greatest integer function), is $(\alpha, \beta)$ then $\alpha^2 + \frac{5}{\beta}$ is equal to
 
-- **(A)** 136
-- **(B)** 45
-- **(C)** 46
+- **(A)** 136 ✅
+- **(B)** 45 ✅
+- **(C)** 46 ✅
 - **(D)** 135 ✅
 
-**Answer:** D
+**Answer:** A, B, C, D
 
-> ⚠️ NTA's answer is option (4); Resonance prints BONUS for this question and gives no solution. The answer is taken from NTA's key. The question as printed is also doubtful: the argument (6 + 2 log\_3 x)/(-5x) has a negative denominator for x > 0, so the domain D needs checking.
+> ⚠️ For the logarithm to exist, (6 + 2 log\_3 x)/(-5x) > 0, so x < 1/27; then -1 <= log\_3x(...) <= 1 gives D = [3^(-23/6), b] with b about 0.03663 (a root of a transcendental equation, just below 1/27). The range of g is this closed interval and alpha^2 + 5/beta is about 136.5, which matches no option; NTA's 135 comes from taking beta = 1/27 and alpha = 0.
 
 **Solution:**
 

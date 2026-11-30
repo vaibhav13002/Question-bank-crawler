@@ -11,10 +11,11 @@ q(1, "Structure of Atom",
     r"(A) \(n = 3,\ l = 0,\ m = 0\)", r"(B) \(n = 4,\ l = 0,\ m = 0\)",
     r"(C) \(n = 3,\ l = 1,\ m = 0\)", r"(D) \(n = 3,\ l = 2,\ m = 1\)", "is :"),
   opts("(D) > (B) > (C) > (A)", "(B) > (D) > (C) > (A)", "(C) > (B) > (D) > (A)", "(B) > (C) > (D) > (A)"),
-  ["B"],
-  p(r"Energy depends on \((n + l)\) so correct order \(\Rightarrow\) 3d > 4s > 3p > 3s"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is option B, (B) > (D) > (C) > (A), i.e. 4s > 3d > 3p > 3s. The solution's own order, 3d > 4s > 3p > 3s, is (D) > (B) > (C) > (A), which is option A. The key contradicts the solution.")
+  ["A"],
+  p(r"Energy depends on \((n + l)\) so correct order \(\Rightarrow\) 3d > 4s > 3p > 3s",
+    "i.e. (D) > (B) > (C) > (A)"),
+  key="Verified on review (printed key: option B)",
+  note="The printed key (B, 4s > 3d) contradicts its own solution. By the (n + l) rule 3d (5) > 4s (4, higher n) > 3p (4) > 3s (3), which is (D) > (B) > (C) > (A), option A.")
 
 q(2, "Chemical Bonding and Molecular Structure",
   p("Match List - I with List - II.", "<strong>List - I</strong>",
@@ -267,7 +268,7 @@ q(24, "Solutions",
     r"\[n_{solute} = \left(\frac{100}{18}\right) = 5.55\]"),
   status="NEEDS_REVIEW",
   key="NTA answer as quoted by Resonance (Resonance's own answer: 6)",
-  note="The source prints \"NTA answer (3), Resonance Answer (6)\". NTA's answer, 3, is used. The printed solution gives 5.55, which rounds to 6, and so agrees with Resonance's answer, not NTA's.")
+  note="Genuinely ambiguous; decide which convention to accept. Exact Raoult's law (P_s = x_water P0, so n_solute = n_water = 100/18) gives 5.56, i.e. 6 (Resonance, and the printed solution). The dilute-solution approximation that the question explicitly invokes (relative lowering = n_solute/n_water = 1/2) gives 2.78, i.e. 3 (NTA). 3 is kept as the intended answer; check NTA's final key for 27 Jul 2022 Shift 2 and, if it still says 3, keep 3 but replace the printed solution with the dilute-approximation working (or accept both).")
 
 q(25, "Chemical Kinetics",
   p(r"\(\mathrm{[A] \rightarrow [B]}\)", "Reactant &nbsp; Product",

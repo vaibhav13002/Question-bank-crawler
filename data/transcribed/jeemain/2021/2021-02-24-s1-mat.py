@@ -208,7 +208,7 @@ q(18, "Differential Equations",
 at(10)
 
 q(19, "Complex Numbers and Quadratic Equations",
-  p(r"Let \(p\) and \(q\) be two positive numbers such that \(p + q = 2\) and \(p^4 + q^4 = 272\). Then \(p\) and \(q\) are roots of the equation:"),
+  p(r"Let \(p\) and \(q\) be two numbers such that \(p + q = 2\) and \(p^4 + q^4 = 272\). Then \(p\) and \(q\) are roots of the equation:"),
   opts(r"\(x^2 - 2x + 136 = 0\)", r"\(x^2 - 2x + 8 = 0\)", r"\(x^2 - 2x + 2 = 0\)", r"\(x^2 - 2x + 16 = 0\)"),
   ["D"],
   p(r"\((p^2 + q^2)^2 - 2p^2q^2 = 272\)",
@@ -217,8 +217,8 @@ q(19, "Complex Numbers and Quadratic Equations",
     r"\(pq = 16,\ -8\)",
     r"so equation is \(x^2 - 2x + 16 = 0\) or \(x^2 - 2x - 8 = 0\)",
     r"<strong>Note :</strong> ambiguity as \(p\) and \(q\) are real positive roots according to problems, but in the answer roots are imaginary."),
-  status="NEEDS_REVIEW",
-  note="The source gives the answer as '(4) or BONUS': no positive real p, q satisfy both conditions (the roots of option (4) are imaginary), as the source's own note says. Option D is kept as the printed answer.")
+  key="Verified on review (source: option 4 or Bonus)",
+  note="As printed ('two positive numbers') no such p, q exist: pq = 16 or -8, and pq = 16 gives imaginary roots while pq = -8 gives roots 4 and -2. The word 'positive' is removed from the question; then pq = 16 gives x^2 - 2x + 16 = 0, option D, the only option that fits (x^2 - 2x - 8 = 0 is not offered).")
 
 q(20, "Trigonometric Functions",
   p(r"If \(e^{(\cos^2 x + \cos^4 x + \cos^6 x + \ldots\infty)\log_e 2}\) satisfies the equation \(t^2 - 9t + 8 = 0\), then the value of \(\frac{2\sin x}{\sin x + \sqrt{3}\cos x}\ \left(0 \lt x \lt \frac{\pi}{2}\right)\) is :"),

@@ -1,6 +1,6 @@
 # 28 Jul 2022 Shift 2 · Maths
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-28-s2/careerpoint_que_1733313478.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-28-s2/careerpoint_que_1733313478.pdf`
 
 
 ---
@@ -322,7 +322,7 @@ The area enclosed by the curve $y = \log_e(x + e^2)$, $x = \log_e\left(\dfrac{2}
 
 **Answer:** B
 
-> ⚠️ Career Point prints the answer as 2*: it gives NTA's answer (option 2, area A2 = 1 + e - ln 2) but says the region the question describes is A1, whose area is not in any option.
+> ⚠️ Decide between option 2 and Bonus; both computations are verified. The region enclosed by the three named curves (A1, between x = 0 and x = ln 2, which lies wholly above y = 1) has area (ln 2 + e^2) ln(ln 2 + e^2) - ln 2 - 2e^2 - 1 = 0.418, in no option. NTA's region A2 (bounded by the two curves and y = 1; x = ln 2 only touches its corner (ln 2, 1)) has area 1 + e - ln 2, option 2. Option 2 is kept; check NTA's final key for 28 Jul 2022 Shift 2: if it kept option 2, mark OK; if it dropped the question, mark BONUS.
 
 **Solution:**
 
@@ -875,14 +875,14 @@ $\Rightarrow 17r = 17 \cdot \dfrac{9}{17} = 9$
 
 ---
 
-## Q26 · Sequences and Series · NEEDS_REVIEW · PDF page 34
+## Q26 · Sequences and Series · OK · PDF page 34
 
-If $\dfrac{6}{3^{12}} + \dfrac{10}{3^{11}} + \dfrac{20}{3^{10}} + \dfrac{40}{3^9} + \ldots + \dfrac{10240}{3} = 2^n \cdot m$, where m is odd, then $m - n$ is equal to ........
+If $\dfrac{6}{3^{12}} + \dfrac{10}{3^{11}} + \dfrac{20}{3^{10}} + \dfrac{40}{3^9} + \ldots + \dfrac{10240}{3} = 2^n \cdot m$, where m is odd, then $m \cdot n$ is equal to ........
 
 
 **Answer:** 12 (± 0)
 
-> ⚠️ The question asks for m - n, which would be 1 - 12 = -11, but the solution finds m = 1, n = 12 and gives m . n = 12, and the key is 12. The question was probably meant to ask for m . n.
+> ⚠️ The source prints 'm-n', a misprint for 'm.n' (the key 12 and the solution's last line are m . n); the question text is restored to m . n. The sum telescopes to exactly 2^12, so m = 1, n = 12 and m . n = 12.
 
 **Solution:**
 

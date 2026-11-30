@@ -1,9 +1,9 @@
 {
  "notes": {
-  "jeemain-2023-04-06-s1-phy-q33": "Both NTA and Resonance key option (3) = 4, but for an electromagnetic wave the average electric and magnetic energy densities are equal (ratio 1, option 2). No solution is printed. Answer kept as printed; needs a decision.",
+  "jeemain-2023-04-06-s1-phy-q33": "Both printed keys give option 3 (= 4), but in an electromagnetic wave the average electric and magnetic energy densities are equal, so the ratio is 1, option 2. No solution is printed; a short one was added.",
   "jeemain-2023-04-06-s1-phy-q35": "The printed working ends with '= 4.33 Ω' although it computes the absolute error \\(\\Delta R\\) (about 0.26 Ω) before dividing by R = 6 Ω; the final 4.33 is the percentage error, as the question asks. The answer is unaffected.",
   "jeemain-2023-04-06-s1-phy-q48": "Printed option (1) reads '\\(\\nu_1 = \\nu_1\\)' where '\\(\\nu_2 = \\nu_1\\)' is evidently meant; it is not the keyed option.",
-  "jeemain-2023-04-06-s1-phy-q52": "The printed working takes the power as 60 W (the question says 60 kW) and gets 240, which would be in ohms; with 60 kW the load is 0.24 ohm, not 240 M\\(\\Omega\\). The question units and the keyed answer 240 do not agree. Answer kept as printed (NTA and Resonance both 240).",
+  "jeemain-2023-04-06-s1-phy-q52": "The source prints the unit as MOhm; restored to milliohm (mOhm), the only reading that gives the keyed 240: R = 120^2 / 60000 = 0.24 ohm = 240 mOhm. The working's 60 W was corrected to 60 kW.",
   "jeemain-2023-04-06-s1-phy-q55": "The printed working uses a0 = 5.3 × 10^-11 m and gets about 4.4 Å, whereas the question gives 0.51 Å (which gives 4.25 Å = 425 × 10^-12 m, the keyed answer). Answer unaffected."
  },
  "pages": {

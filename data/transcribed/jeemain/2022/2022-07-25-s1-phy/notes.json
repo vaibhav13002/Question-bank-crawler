@@ -1,11 +1,11 @@
 {
  "notes": {
   "jeemain-2022-07-25-s1-phy-q3": "The printed working is garbled (for example \\(\\theta = \\pi/R\\) and the factor \\(\\frac{1}{2}\\) in the root); it is kept as printed. The answer 47 m is correct: chord = 2R sin 67.5° with R = 80/π m.",
-  "jeemain-2022-07-25-s1-phy-q8": "Statement (D) as printed says \"at constant pressure\", which is wrong (pressure rises with temperature at constant volume); the solution itself says there is a mistake in option (D). NTA's key and Resonance's key are both (A) 'A and D only', which includes this faulty statement.",
+  "jeemain-2022-07-25-s1-phy-q8": "Statement (D) was printed as '... at constant pressure', which contradicts itself; the solution points out the mistake and both keys count (D) as true, so it has been restored to 'at constant volume'. Then (A) and (D) are true and (B), (C), (E) false, giving option A.",
   "jeemain-2022-07-25-s1-phy-q10": "The question says the charge goes from 0 to 5 C, while the graph axes and the solution use 5 µC (V = 2.5 V); the options show V in units of 10^6 V. Kept as printed; the key (A) is the straight line to 2.5.",
-  "jeemain-2022-07-25-s1-phy-q14": "The printed working uses 6.9 × 10⁻¹⁰ A for the current (the question says 6.9 µA), inserts an extra factor 2π and ends at 7.93 pF, which is not any option. The key (B) 50 pF is what the question's data give: C = I/(Vω) = 6.9×10⁻⁶/(230×600) = 50 pF.",
+  "jeemain-2022-07-25-s1-phy-q14": "The printed working used 6.9 × 10⁻¹⁰ A for the current and an extra factor 2π (ω is already given), ending at 7.93 pF. With the question's data C = I/(Vω) = 6.9 × 10⁻⁶/(230 × 600) = 50 pF, option B; those steps have been corrected.",
   "jeemain-2022-07-25-s1-phy-q26": "The printed working is incomplete and does not reach 45. The key is right: flux per unit area = ρR/(3ε0) = 2 × 6/(3 × 8.85×10⁻¹²) ≈ 4.5 × 10¹¹ = 45 × 10¹⁰ N/C.",
-  "jeemain-2022-07-25-s1-phy-q27": "The working ends with \"V0 = 1 V\" and a sketch with cells 5V0 and 4V0, which contradict the key and its own result εeq = 4 V. The key is 4 (NTA and Resonance), which is the equivalent emf of the three branches."
+  "jeemain-2022-07-25-s1-phy-q27": "The printed working ended with a stray 'V0 = 1 V' and a sketch with cells 5V0 and 4V0, which contradict its own result; these have been removed. With the positive plates facing the output, V0 = (2 + 4 + 6)/(1 + 1 + 1) = 4 V (Millman's theorem), matching the key."
  },
  "pages": {
   "jeemain-2022-07-25-s1-phy-q1": 2,

@@ -1,6 +1,6 @@
 # 12 Apr 2023 Shift 1 · Physics
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-12-s1/resonance_physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-12-s1/resonance_physics.pdf`
 
 
 ---
@@ -135,7 +135,7 @@ $V = \sqrt{\frac{GM}{r}}$ (Same for both the satellites)
 
 ---
 
-## Q37 · Alternating Current · NEEDS_REVIEW · PDF page 3
+## Q37 · Alternating Current · OK · PDF page 3
 
 Given below are two statements :
 
@@ -145,14 +145,14 @@ Given below are two statements :
 
 In the light of given statements, choose the most appropriate answer from the options given below.
 
-- **(A)** Both Statement I and Statement II are true.
-- **(B)** Statement I is incorrect but Statement II is true. ✅
+- **(A)** Both Statement I and Statement II are true. ✅
+- **(B)** Statement I is incorrect but Statement II is true.
 - **(C)** Both Statement I and Statement II are False.
 - **(D)** Statement I is correct but Statement II is false.
 
-**Answer:** B
+**Answer:** A
 
-> ⚠️ NTA's answer is option (2) but the printed working shows both statements true, which is option (1), Resonance's own answer. NTA's answer has been kept.
+> ⚠️ NTA's key gives option (2), but both statements are true: the current in a series LCR circuit rises to a maximum at resonance and then falls as the frequency increases, and the power factor at resonance is R/Z = 1. So the answer is option (1), as Resonance says.
 
 **Solution:**
 
@@ -237,20 +237,20 @@ $\eta = \le 26.8\%$
 
 ---
 
-## Q40 · Gravitation · NEEDS_REVIEW · PDF page 5
+## Q40 · Gravitation · OK · PDF page 5
 
 The ratio of escape velocity of a planet to the escape velocity of earth will be:
 
 Given: Mass of the planet is 16 times mass of earth and radius of the planet is 4 times the radius of earth.
 
-- **(A)** 2 : 1
+- **(A)** 2 : 1 ✅
 - **(B)** 1 : 4
-- **(C)** 4 : 1 ✅
+- **(C)** 4 : 1
 - **(D)** 1 : $\sqrt{2}$
 
-**Answer:** C
+**Answer:** A
 
-> ⚠️ NTA's answer is option (3), 4 : 1, but the printed working gives a ratio of 2, which is option (1), Resonance's own answer. NTA's answer has been kept.
+> ⚠️ NTA's key gives 4 : 1, but v = sqrt(2GM/R) gives v\_p/v\_e = sqrt(16 x 1/4) = 2, so the ratio is 2 : 1 (option 1), as the printed working shows.
 
 **Solution:**
 
@@ -495,22 +495,26 @@ so $\frac{U}{K} = \frac{x^2}{A^2 - x^2} = \frac{(A/2)^2}{A^2 - (A/2)^2} = \frac{
 
 ---
 
-## Q49 · Atoms · NEEDS_REVIEW · PDF page 8
+## Q49 · Atoms · OK · PDF page 8
 
 A 12.5 eV electron beam is used to bombard gaseous hydrogen at room temperature. The number of spectral lines emitted will be:
 
 - **(A)** 4
-- **(B)** 1 ✅
+- **(B)** 1
 - **(C)** 2
-- **(D)** 3
+- **(D)** 3 ✅
 
-**Answer:** B
+**Answer:** D
 
-> ⚠️ NTA's answer is option (2), 1 line; Resonance's own answer is Bonus. NTA's answer has been kept.
+> ⚠️ NTA's key gives 1 line and Resonance marks the question Bonus. A 12.5 eV electron can raise a hydrogen atom from n = 1 to n = 3 (12.09 eV) but not to n = 4 (12.75 eV), so 3 lines are emitted (option 4). The source prints no working; a solution has been added.
 
 **Solution:**
 
-*No solution in the source.*
+A hydrogen atom in the ground state can take at most 12.5 eV from an electron of the beam.
+
+$E_3 - E_1 = 13.6\left(1 - \frac{1}{9}\right) = 12.09$ eV $\lt$ 12.5 eV, while $E_4 - E_1 = 13.6\left(1 - \frac{1}{16}\right) = 12.75$ eV $\gt$ 12.5 eV
+
+So the atoms are excited up to n = 3, and the number of spectral lines emitted is $\frac{n(n - 1)}{2} = \frac{3 \times 2}{2} = 3$
 
 
 ---

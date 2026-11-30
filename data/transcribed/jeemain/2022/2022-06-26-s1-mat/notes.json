@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2022-06-26-s1-mat-q61": "The question prints \"f^6(6) = f^7(7)\"; the solution evaluates the sum f^6(6) + f^7(7), so the sign is typed as +.",
-  "jeemain-2022-06-26-s1-mat-q70": "Career Point's answer is \"(*)\" and its working ends at 8(2√6 + 4√3 − 9), which matches none of the options. Taking only the two small regions between the curve and y = 3 (leaving out the cap of the arch above y = 3) gives 8(4√3 + √6 − 9), option 4, so D is recorded; the intended answer is to be confirmed."
+  "jeemain-2022-06-26-s1-mat-q70": "The region bounded by y = |x^2 - 9| and y = 3 has three parts: the cap of the arch above y = 3 (area 8√6) and the two pieces below y = 3 near x = ±3 (together 8(4√3 + √6 − 9)). The whole bounded area, as the working finds, is 8(2√6 + 4√3 − 9) ≈ 22.6, which matches no option; option D counts only the two lower pieces. Marked bonus with all options accepted."
  },
  "pages": {
   "jeemain-2022-06-26-s1-mat-q61": 18,

@@ -1,6 +1,6 @@
 # 8 Apr 2023 Shift 2 · Chemistry
 
-30 questions, 3 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-08-s2/resonance_chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-08-s2/resonance_chemistry.pdf`
 
 
 ---
@@ -181,7 +181,7 @@ Carbolic acid = phenol
 
 ---
 
-## Q69 · Environmental Chemistry · NEEDS_REVIEW · PDF page 5
+## Q69 · Environmental Chemistry · OK · PDF page 5
 
 Which of these reactions is not a part of breakdown of ozone in stratosphere ?
 
@@ -192,7 +192,7 @@ Which of these reactions is not a part of breakdown of ozone in stratosphere ?
 
 **Answer:** A
 
-> ⚠️ NTA's answer is option 1; Resonance's own answer is option 4. The NTA answer is used.
+> ⚠️ Options 2, 3 and 4 are the steps of ozone breakdown given in NCERT (CF2Cl2 photolysis, Cl + O3 → ClO + O2, ClO + O → Cl + O2). Option 1 (ClO → ClO2 + Cl, not even balanced) is not part of it, so the answer is option 1; Resonance's option 4 is a real step.
 
 **Solution:**
 
@@ -619,9 +619,9 @@ orbital : number of radial node = (n−ℓ−1)
 
 ---
 
-## Q84 · Thermodynamics · NEEDS_REVIEW · PDF page 11
+## Q84 · Thermodynamics · OK · PDF page 11
 
-For complete combustion of ethane,
+For complete combustion of ethene,
 
 $\mathrm{C_2H_4(g) + 3O_2(g) \longrightarrow 2CO_2(g) + 2H_2O(l)}$
 
@@ -632,7 +632,7 @@ Given : $R = 8.3\ \mathrm{J\,K^{-1}\,mol^{-1}}$
 
 **Answer:** 1411 (± 0)
 
-> ⚠️ NTA's answer is 1411; Resonance's own answer is 1401 (its working uses a sign of -2 for the gas-mole change, which gives 1401 with R = 8.314). The NTA answer is used. The question also says 'ethane' but writes the formula C2H4, as printed.
+> ⚠️ Resonance took ΔE as +1406 and got 1401; ΔE is -1406 kJ/mol, so ΔH = -1406 - 2(8.3 x 10^-3)(300) = -1411 kJ and the answer is 1411 (working corrected). The question said 'ethane' but its equation is for ethene (C2H4); 'ethane' has been changed to 'ethene'.
 
 **Solution:**
 
@@ -642,9 +642,11 @@ $\Delta H - T\Delta S = 0$
 
 $T\Delta S = \Delta H = \Delta E + \Delta n_g RT$
 
-$\Delta H = 1406 + [-2] \times 8.314 \times 10^{-3} \times 300$
+$\Delta E = -1406$ kJ/mol (heat is given out), $\Delta n_g = 2 - 4 = -2$
 
-= 1401 kJ/mol
+$\Delta H = -1406 + [-2] \times 8.3 \times 10^{-3} \times 300 = -1406 - 4.98$
+
+= −1411 kJ/mol, so $T\Delta S = -1411$ kJ
 
 
 ---
@@ -709,26 +711,26 @@ $E^\ominus_{cell}$ is defined at constant temperature and 1 bar pressure.
 
 ---
 
-## Q88 · Coordination Compounds · NEEDS_REVIEW · PDF page 12
+## Q88 · Coordination Compounds · OK · PDF page 12
 
 The observed magnetic moment of the complex $\mathrm{[Mn(NCS)_6]^{x-}}$ is 6.06 BM. The numerical value of x is \_\_\_\_\_\_\_\_\_\_\_\_.
 
 
 **Answer:** 4 (± 0)
 
-> ⚠️ NTA and Resonance both give 4, but the printed working reaches x = 5 (it takes Mn as +1). A 6.06 BM moment means 5 unpaired electrons, i.e. Mn(II) (3d5), which gives x = 4. The working contradicts the answer; printed as the source gives it.
+> ⚠️ The printed working took 6 unpaired electrons and Mn(+1) and reached x = 5, against its own key. 6.06 BM means 5 unpaired electrons, i.e. high-spin Mn(II) d5, so x = 4; the working has been corrected.
 
 **Solution:**
 
-On the basic magnetic moment number of unpaired electron = 6
+On the basis of the magnetic moment, the number of unpaired electrons = 5 ($\sqrt{5(5 + 2)} = 5.92 \approx 6.06$ BM)
 
 $\mathrm{{}_{25}Mn}$ = 3d⁵ 4s²
 
-So $\mathrm{Mn^{+1}}$ = 3d⁵ 4s¹
+So $\mathrm{Mn^{2+}}$ = 3d⁵ (NCS⁻ is a weak-field ligand, so all five d electrons stay unpaired)
 
-$\mathrm{[Mn(NCS)_6]^{x-}}$ $\Rightarrow$ [(+1) + (−1)6] = −X
+$\mathrm{[Mn(NCS)_6]^{x-}}$ $\Rightarrow$ [(+2) + (−1)6] = −x
 
-So x = 5 ; complex is $\mathrm{[Mn(NCS)_6]^{5-}}$
+So x = 4 ; complex is $\mathrm{[Mn(NCS)_6]^{4-}}$
 
 
 ---

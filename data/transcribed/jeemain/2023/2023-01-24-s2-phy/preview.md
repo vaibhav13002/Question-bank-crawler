@@ -1,13 +1,13 @@
 # 24 Jan 2023 Shift 2 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-24-s2/resonance_Physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-24-s2/resonance_Physics.pdf`
 
 
 ---
 
-## Q1 · Motion in a Plane · NEEDS_REVIEW · PDF page 2
+## Q1 · Motion in a Plane · OK · PDF page 2
 
-If two vectors $\vec{P} = \hat{i} + 2m\hat{j} + m\hat{k}$ and $\vec{Q} = 4\hat{i} + 2\hat{j} + m\hat{k}$ are perpendicular to each other. Then, the value of m will be :
+If two vectors $\vec{P} = \hat{i} + 2m\hat{j} + m\hat{k}$ and $\vec{Q} = 4\hat{i} - 2\hat{j} + m\hat{k}$ are perpendicular to each other. Then, the value of m will be :
 
 - **(A)** $-1$
 - **(B)** 2 ✅
@@ -16,7 +16,7 @@ If two vectors $\vec{P} = \hat{i} + 2m\hat{j} + m\hat{k}$ and $\vec{Q} = 4\hat{i
 
 **Answer:** B
 
-> ⚠️ The question prints Q = 4i + 2j + mk, which gives (m + 2)^2 = 0, i.e. m = -2 (not an option). The key (option 2) and the working (4 - 4m + m^2 = 0) correspond to Q = 4i - 2j + mk, so a minus sign appears to be missing in the source.
+> ⚠️ Restored Q from 4i + 2j + mk to 4i - 2j + mk, as the working uses: as printed m = -2, not an option. With -2j, P·Q = 4 - 4m + m² = (m - 2)² = 0 gives m = 2.
 
 **Solution:**
 

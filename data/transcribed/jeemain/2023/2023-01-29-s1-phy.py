@@ -224,7 +224,7 @@ q(19, "Units and Measurement",
   note="Item IV is printed as [M1 L1 T-2 A-1] in the question but the solution derives M1 L1 T-3 A-1, the dimensions of electric field; the answer is unaffected.")
 
 q(20, "Kinetic Theory",
-  p(r"A bicycle tyre is filled with air having pressure of 270 kPa at \(27^\circ\)C. The approximate pressure of the air in the tyre when the temperature increases"),
+  p(r"A bicycle tyre is filled with air having pressure of 270 kPa at \(27^\circ\)C. The approximate pressure of the air in the tyre when the temperature increases to \(36^\circ\)C is"),
   opts("262 kPa", "270 kPa", "360 kPa", "278 kPa"),
   ["D"],
   p(r"\(PV = nRT\) (ideal gas equation)",
@@ -233,8 +233,8 @@ q(20, "Kinetic Theory",
     r"\(\frac{P_1}{P_2} = \frac{T_1}{T_2}\)",
     r"\(\frac{270\ \mathrm{kPa}}{P_2} = \frac{(273 + 27)\mathrm{K}}{(273 + 36)\mathrm{K}}\)",
     r"\(P_2 = (270\ \mathrm{kPa})\left(\frac{309}{300}\right) \approx 278\) kPa"),
-  status="NEEDS_REVIEW",
-  note="The question is cut off after 'when the temperature increases': the final temperature is not printed. The solution uses 36 °C (T2 = 273 + 36 K), which gives 278 kPa. Printed text kept.")
+  key="Verified on review (printed key: option 4)",
+  note="The question was cut off after 'when the temperature increases'; restored 'to 36 °C is', the temperature the solution uses. At constant volume P2 = 270 × 309/300 ≈ 278 kPa.")
 
 at(10)
 

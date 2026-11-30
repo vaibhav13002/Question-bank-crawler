@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2024-04-08-s1-che-q43": "The printed answer (B and D only) follows the solution, which labels A as non-aromatic although A is drawn as naphthalene, which is aromatic. Answer key kept as printed."
+  "jeemain-2024-04-08-s1-che-q43": "A is drawn with only four C=C and an sp3 CH2 (a dihydronaphthalene with no complete benzene ring), not naphthalene, so it is non-aromatic as the solution says. B (styrene) and D (a planar 4n+2 annulene) are aromatic, C ([10]annulene) is not: B and D only."
  },
  "pages": {
   "jeemain-2024-04-08-s1-che-q31": 10,

@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeemain-2023-04-12-s1-che-q73": "The solution's table lists [Fe(Cl)6]3- (weak field, CFSE 0) where the question has [Fe(CN)6]3-. The answer key (A-I, B-IV, C-II, D-III) fits the cyanide complex, which is low spin d5 with CFSE -2.0. The solution is kept as printed.",
-  "jeemain-2023-04-12-s1-che-q83": "The source prints NTA's answer 3 and Resonance's own answer -2, and its working gives -1.157 J, which matches neither. NTA's answer 3 is kept; the key needs checking."
+  "jeemain-2023-04-12-s1-che-q83": "The question is self-contradictory: a reversible isothermal expansion cannot take place against a constant external pressure of 4 atm. Read as reversible, the surroundings' entropy change is -nR ln 1.5 = -3.37, about -3; read as expansion against 4 atm, it is -405.3/350 = -1.16, about -1. Neither gives NTA's +3 or Resonance's -2. The value -3 is kept as the closest to the intended (reversible) reading; a line for that case has been added to the working."
  },
  "pages": {
   "jeemain-2023-04-12-s1-che-q61": 2,

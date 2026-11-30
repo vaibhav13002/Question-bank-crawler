@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2024-01-31-s2-che-q54": "Source key 1.2 × 10^-9 is not an integer answer; q = μ/d = 1.2×10^-10 esu, which as a fraction of e (4.8×10^-10 esu) is 0.25 = 2.5×10^-1 (would round to 3, or 0 if read literally). NTA key not available to settle."
+  "jeemain-2024-01-31-s2-che-q54": "Check NTA's final key for this numeric question and store that value. As printed, q = μ/d = 1.2×10^-10 esu = 0.0000000012 × 10^-1 esu, which rounds to 0; if 'fractional charge' means the fraction of the electronic charge, δ = 1.2×10^-10 / 4.8×10^-10 = 0.25 = 2.5 × 10^-1 (rounds to 3). Career Point's key 1.2×10^-9 is not an integer answer; it is kept until checked."
  },
  "pages": {
   "jeemain-2024-01-31-s2-che-q31": 10,

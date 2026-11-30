@@ -1,6 +1,6 @@
 # 26 Jul 2022 Shift 1 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-26-s1/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-26-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -625,14 +625,14 @@ $K' = \sqrt{5} \times 10^{-8} = 2.24 \times 10^{-8}$
 
 ---
 
-## Q27 · Electrochemistry · NEEDS_REVIEW · PDF page 15
+## Q27 · Electrochemistry · OK · PDF page 15
 
 The amount of charge in F (Faraday) required to obtain one mole of iron from $\mathrm{Fe_3O_4}$ is \_\_\_\_\_\_\_\_\_\_. (Nearest Integer)
 
 
-**Answer:** 8 (± 0)
+**Answer:** 3 (± 0)
 
-> ⚠️ The source prints "NTA answer 8, Resonance answer 3". Its own working gives 8/3 F = 2.67 F, which rounds to 3; NTA's answer 8 is used as the key.
+> ⚠️ NTA's 8 is the charge for one mole of Fe3O4 (which gives 3 mol of Fe). For one mole of iron, as asked, the charge is 8/3 F = 2.67 F, nearest integer 3, which is what the printed working gives.
 
 **Solution:**
 

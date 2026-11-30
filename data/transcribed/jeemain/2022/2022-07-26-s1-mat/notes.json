@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2022-07-26-s1-mat-q23": "The printed answer (NTA and Resonance) is 6963, but the printed solution works out to 21 × 333 = 6993, and 21 × 333 is indeed 6993. The printed key and the solution disagree."
+  "jeemain-2022-07-26-s1-mat-q23": "Both keys are printed as 6963, but the working and a direct check give 6993: the first 10 sets hold 1 + 3 + ... + 19 = 100 terms, so the 11th set runs from 3 × 101 = 303 to 3 × 121 = 363 with 21 terms, sum 21 × 333 = 6993."
  },
  "pages": {
   "jeemain-2022-07-26-s1-mat-q1": 2,

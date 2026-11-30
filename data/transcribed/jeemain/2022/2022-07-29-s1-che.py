@@ -54,7 +54,7 @@ at(4)
 q(6, "The d- and f-Block Elements",
   p("The reaction of zinc with excess of aqueous alkali, evolves hydrogen gas and gives :"),
   opts(r"\(\mathrm{Zn(OH)_2}\)", "ZnO", r"\(\mathrm{[Zn(OH)_4]^{2-}}\)", r"\(\mathrm{[ZnO_2]^{2-}}\)"),
-  ["D"],
+  ["C", "D"],
   p("Zinc dissolves in excess of aqueous alkali.",
     r"\(\mathrm{Zn + 2OH^- + 2H_2O \longrightarrow [Zn(OH)_4]^{2-} + H_2\uparrow}\) (tetrahydroxozincate(II) ion)",
     "However, this reaction in NCERT is given as",
@@ -62,9 +62,8 @@ q(6, "The d- and f-Block Elements",
     r"\(\mathrm{ZnO_2^{2-}}\) is anhydrous form of \(\mathrm{[Zn(OH)_4]^{2-}}\).",
     r"\(\mathrm{ZnO_2^{2-} + 2H_2O \rightleftharpoons [Zn(OH)_4]^{2-}}\)",
     r"So in aqueous medium best answer of this question is \(\mathrm{[Zn(OH)_4]^{2-}}\)."),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: options C and D)",
-  note="The source prints \"NTA answer D, Resonance answer C & D\". NTA's answer D is used; the solution argues that C is the best answer in aqueous medium.")
+  key="Verified on review (NTA answer as quoted by Resonance: option D; Resonance: options C and D)",
+  note="Both C and D are accepted: they are the same zincate product, written as [Zn(OH)4]2- (the actual species in aqueous alkali) and as ZnO2^2- (NCERT's Na2ZnO2); Zn(OH)2 and ZnO dissolve in excess alkali and are wrong.")
 
 q(7, "The s-Block Elements",
   p("Lithium nitrate and sodium nitrate, when heated separately, respectively, give :"),
@@ -120,9 +119,8 @@ q(12, "Amines",
   ["D"],
   p(r"\(\mathrm{p}K_a\) of conjugate acid of " + img(12, 6, (385, 895, 485, 1000), "quinuclidine", level=215) + " = 11",
     r"\(\mathrm{p}K_a\) of conjugate acid of " + img(12, 6, (385, 1010, 565, 1240), "diethylamine: N bearing H and two ethyl groups", level=215) + " = 10.98"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option B)",
-  note="The source prints \"NTA answer D; Reso Answer B\". NTA's answer D is used. The solution compares only the conjugate-acid pKa values of options D (11) and B (10.98).")
+  key="Verified on review (NTA answer as quoted by Resonance: option D; Resonance: option B)",
+  note="NTA (D) and Resonance (B) disagree; Resonance's own working (conjugate-acid pKa 11 for quinuclidine against 10.98 for diethylamine) supports D. Quinuclidine's lone pair is held back by the rigid cage, so it is unhindered for protonation and is the strongest base; triethylamine (10.75) and the enamine are weaker.")
 
 at(7)
 
@@ -191,9 +189,11 @@ q(18, "Aldehydes, Ketones and Carboxylic Acids",
    {"label": "C", "body": img(18, 11, (225, 865, 745, 965), "H2N-C6H4-CH2-N=CH-CH3", level=215)},
    {"label": "D", "body": img(18, 11, (225, 975, 700, 1086), "H2N-C6H4-C(=O)-N=CH-CHO", level=215)}],
   ["B"],
-  p(img(18, 11, (170, 1115, 940, 1265), "the printed working: 4-aminobenzonitrile, DIBAL-H, 4-aminobenzaldehyde, NH2-OH, the oxime CH=N-OH, then P2O5 (Beckmann rearrangement) to the formamide NH-C(=O)-H", level=215)),
-  status="NEEDS_REVIEW",
-  note="The printed solution does not match the question: it shows DIBAL-H giving the aldehyde but then continues with NH2OH, the oxime and a Beckmann rearrangement, whereas the question's second step is CH3CHO / dil. NaOH (aldol condensation), which gives option B, the printed answer.")
+  p(r"DIBAL-H reduces the nitrile to the aldehyde: A = \(\mathrm{H_2N{-}C_6H_4{-}CHO}\) (4-aminobenzaldehyde).",
+    r"With \(\mathrm{CH_3CHO}\) and dil. NaOH on heating, a cross aldol (Claisen-Schmidt) condensation follows: the enolate of \(\mathrm{CH_3CHO}\) adds to the aromatic aldehyde and the aldol dehydrates.",
+    r"B = \(\mathrm{H_2N{-}C_6H_4{-}CH{=}CH{-}CHO}\) (4-aminocinnamaldehyde)"),
+  key="Verified on review (printed key: option B)",
+  note="The printed solution belonged to a different question (it continued with NH2OH and a Beckmann rearrangement); it is replaced with the working for this question. DIBAL-H gives 4-aminobenzaldehyde, and cross aldol condensation with CH3CHO gives 4-aminocinnamaldehyde, option B, the printed key.")
 
 at(12)
 
@@ -228,11 +228,10 @@ at(13)
 
 q(22, "The Solid State",
   p(r"Ionic radii of cation \(\mathrm{A^+}\) and anion \(\mathrm{B^-}\) are 102 and 181 pm respectively. These ions are allowed to crystallize into an ionic solid. This crystal has cubic close packing for \(\mathrm{B^-}\). \(\mathrm{A^+}\) is present in all octahedral voids. The edge length of the unit cell of the crystal AB is ________ pm. (Nearest Integer)"),
-  [], {"value": 512, "tolerance": 0},
+  [], {"value": 566, "tolerance": 0},
   p(r"\(a = 2(r_+ + r_-)\)", r"\(a = 2(102 + 181)\)", r"\(a = 2(283)\)", r"\(a = 566\) pm"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: 566)",
-  note="The source prints \"NTA answer 512, Resonance answer 566\". NTA's answer 512 is used; the printed solution gives 566.")
+  key="Verified on review (NTA answer as quoted by Resonance: 512; Resonance: 566)",
+  note="NTA (512) and Resonance (566) disagree. 512 = 2√2 × 181 assumes the anions touch, but A+ (102 pm) is larger than an octahedral void (0.414 × 181 = 75 pm), so the cation-anion contact sets the edge: a = 2(102 + 181) = 566 pm.")
 
 q(23, "Structure of Atom",
   p(r"The minimum uncertainty in the speed of an electron in an one dimensional region of length \(2a_0\) (Where \(a_0\) = Bohr radius 52.9 pm) is ________ km \(\mathrm{s^{-1}}\).",
@@ -324,7 +323,7 @@ q(30, "Coordination Compounds",
     r"\(\mathrm{Fe^{+3}}\) \(3d^5\) (\(t_{2g}^5 e_g^0\)): three orbitals of \(t_{2g}\) holding 2, 2 and 1 electrons; \(e_g\) empty",
     r"CFSE = 5 (\(-0.4\Delta_o\)) = \(-2.0\ \Delta_o\)",
     "Ans. (2)"),
-  status="NEEDS_REVIEW",
-  note="The answer line prints \"(1)\" but the solution works out CFSE = −2.0 Δₒ and ends \"Ans. (2)\". The value 2, which matches the working, is used.")
+  key="Verified on review (printed answer line: 1; printed solution: 2)",
+  note="The answer line printed (1), contradicting the solution's Ans. (2). Fe3+ (3d5) with strong-field CN- is t2g5 eg0, so CFSE = 5 × (−0.4 Δo) = −2.0 Δo; the answer is 2.")
 
 paper.save()

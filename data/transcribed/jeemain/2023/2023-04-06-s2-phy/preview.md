@@ -363,18 +363,18 @@ $= 5\left(\frac{2\pi}{\pi}\right)^2(2) = 40$ N
 
 ---
 
-## Q47 · Electric Charges and Fields · NEEDS_REVIEW · PDF page 7
+## Q47 · Electric Charges and Fields · BONUS · PDF page 7
 
 A dipole comprises of two charged particles of identical magnitude q and opposite in nature. The mass 'm' of the positive charged particle is half of the mass of the negative charged particle. The two charges are separated by a distance '$\ell$'. If the dipole is placed in a uniform electric field '$\vec{E}$' in such a way that dipole axis makes a very small angle with the electric field '$\vec{E}$'. The angular frequency of the oscillations of the dipole when released is given by :
 
-- **(A)** $\sqrt{\frac{8qE}{m\ell}}$
-- **(B)** $\sqrt{\frac{4qE}{m\ell}}$
+- **(A)** $\sqrt{\frac{8qE}{m\ell}}$ ✅
+- **(B)** $\sqrt{\frac{4qE}{m\ell}}$ ✅
 - **(C)** $\sqrt{\frac{4qE}{3m\ell}}$ ✅
-- **(D)** $\sqrt{\frac{8qE}{3m\ell}}$
+- **(D)** $\sqrt{\frac{8qE}{3m\ell}}$ ✅
 
-**Answer:** C
+**Answer:** A, B, C, D
 
-> ⚠️ NTA's answer is option (3). Resonance marks the question Bonus, because its working gives ω = √(1.5qE/mℓ), which matches no option; it calls option (3) the closest.
+> ⚠️ In a uniform field the centre of mass stays at rest, so the dipole turns about it with I = (2/3)mℓ² and ω = √(3qE/2mℓ), which is none of the options. NTA's option (3) comes from taking the axis at the midpoint (I = 3mℓ²/4), which is wrong.
 
 **Solution:**
 
@@ -388,7 +388,7 @@ $\therefore\ \alpha = \frac{PE\theta}{I}$
 
 $\therefore\ \omega = \sqrt{\frac{PE}{I}} = \sqrt{\frac{q\ell E}{\frac{2}{3}m\ell^2}} = \sqrt{\frac{3qE}{2m\ell}} = \sqrt{\frac{1.5qE}{m\ell}}$
 
-Closest option will be (3) $\sqrt{\frac{4qE}{3m\ell}} = \sqrt{\frac{1.33qE}{m\ell}}$
+This matches none of the options; option (3) $\sqrt{\frac{4qE}{3m\ell}}$ would need the dipole to rotate about the midpoint of the charges instead of its centre of mass.
 
 
 ---

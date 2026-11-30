@@ -1,24 +1,24 @@
 # 25 Feb 2021 Shift 2 · Physics
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-25-s2/resonance_Physics_v2.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2021/2021-02-25-s2/resonance_Physics_v2.pdf`
 
 
 ---
 
-## Q1 · System of Particles and Rotational Motion · NEEDS_REVIEW · PDF page 2
+## Q1 · System of Particles and Rotational Motion · OK · PDF page 2
 
 A sphere of radius 'a' and mass 'm' rolls along a horizontal plane with constant speed $v_0$. It encounters an inclined plane at angle $\theta$ and climbs upward. Assuming that it rolls without slipping, how far up the sphere will travel?
 
 <img src="images/jeemain-2021-02-25-s2-phy-q1/1.png" alt="a sphere of radius a rolling to the right with speed v0 along a horizontal plane towards an incline of angle theta">
 
-- **(A)** $\frac{10v_0^2}{7g\sin\theta}$ ✅
+- **(A)** $\frac{7v_0^2}{10g\sin\theta}$ ✅
 - **(B)** $\frac{v_0^2}{2g\sin\theta}$
 - **(C)** $\frac{v_0^2}{5g\sin\theta}$
 - **(D)** $\frac{2}{5}\frac{v_0^2}{g\sin\theta}$
 
 **Answer:** A
 
-> ⚠️ Resonance's answer is 'No option matching (JEE answer is (1))'. Its working gives 7v0^2/(10 g sin(theta)), which is not option (1), 10v0^2/(7 g sin(theta)), so the printed option is the inverse of the working.
+> ⚠️ Energy conservation for rolling, (1/2)mv0^2(1 + 2/5) = mgh, gives l = 7v0^2/(10 g sinθ). The source printed option 1 as 10v0^2/(7 g sinθ), the same expression with 7 and 10 swapped; option 1 is restored to 7v0^2/(10 g sinθ), matching NTA's answer (1).
 
 **Solution:**
 

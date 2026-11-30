@@ -299,14 +299,14 @@ at(14)
 
 q(24, "Electromagnetic Waves",
   p(r"A transmitting station releases waves of wavelength 960 m. A capacitor of 256 \(\mu\)F is used in the resonant circuit. The self inductance of coil necessary for resonance is ______\(\times 10^{-8}\) H."),
-  [], {"value": 10, "tolerance": 0},
+  [], {"value": 0.1, "tolerance": 0.005},
   p(r"\(v = n\lambda\)",
     r"\(\Rightarrow n = \frac{V}{\lambda} = \frac{3 \times 10^8}{960}\)",
     r"At resonance \(\omega L = \frac{1}{\omega C}\)",
     r"\(\Rightarrow L = \frac{1}{\omega^2 C} = \frac{960 \times 960}{4\pi^2 \times 9 \times 10^{16} \times 256 \times 10^{-6}}\)",
-    r"\(L = 10 \times 10^{-8}\) Hz"),
-  status="NEEDS_REVIEW",
-  note=NUMNOTE.format(n=4, m=24) + " Also: the printed working's expression evaluates to about 1 x 10^-9 H (10 x 10^-10 H), not 10 x 10^-8 H, and it ends in 'Hz' instead of H; the printed answer 10 is kept.")
+    r"\(L = \frac{921600}{4\pi^2 \times 9 \times 10^{16} \times 2.56 \times 10^{-4}} \approx 1.01 \times 10^{-9}\ \text{H} = 0.1 \times 10^{-8}\) H"),
+  key="Verified on review (printed answer: 10)",
+  note=NUMNOTE.format(n=4, m=24) + " The printed answer 10 (x 10^-8 H) does not follow from the data: L = λ^2/(4π^2 c^2 C) = 1.01 x 10^-9 H = 0.1 x 10^-8 H (exactly 0.1 with π^2 = 10). The printed working's last line (10 x 10^-8 'Hz') is corrected; the tolerance covers 0.100 to 0.101.")
 
 q(25, "Laws of Motion",
   p(r"A small bob tied at one end of a thin string of length 1 m is describing a vertical circle so that the maximum and minimum tension in the string are in the ratio 5 : 1. The velocity of the bob at the highest position is ______m/s. (Take g = 10 m/s<sup>2</sup>)"),

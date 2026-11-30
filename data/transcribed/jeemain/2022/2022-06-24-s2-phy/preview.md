@@ -1,6 +1,6 @@
 # 24 Jun 2022 Shift 2 · Physics
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-24-s2/resonance_Physics-v1.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-24-s2/resonance_Physics-v1.pdf`
 
 
 ---
@@ -301,7 +301,7 @@ so $\theta_2 = 3\theta_1 = 3 \times 5 = 15$
 
 ---
 
-## Q14 · Thermal Properties of Matter · NEEDS_REVIEW · PDF page 8
+## Q14 · Thermal Properties of Matter · OK · PDF page 8
 
 A 100 g of iron nail is hit by a 1.5 kg hammer striking at a velocity of 60 $\mathrm{ms^{-1}}$. What will be the rise in the temperature of the nail if one fourth of energy of the hammer goes into heating the nail ?
 
@@ -314,7 +314,7 @@ A 100 g of iron nail is hit by a 1.5 kg hammer striking at a velocity of 60 $\ma
 
 **Answer:** C
 
-> ⚠️ The printed key is (3) 16.07 degrees C, which is correct for the data in the question: (1/4)(1/2)(1.5)(60)^2 = 675 J, divided by (100 g)(0.42) = 42 J per degree C, gives 16.07 degrees C. The printed working uses v = 20 m/s instead of 60 m/s and ends at 17.85 degrees C, which is not an option and does not match the key.
+> ⚠️ The printed working substitutes v = 20 m/s instead of the 60 m/s in the question and ends at 17.85 degrees C. With 60 m/s, (1/4)(1/2)(1.5)(60)^2 = 675 J and 675/(100 x 0.42) = 16.07 degrees C, option C; the working's last line has been corrected.
 
 **Solution:**
 
@@ -322,7 +322,7 @@ $\frac{1}{4}$ kinetic energy of hammer is converted into heat. Which is transfer
 
 $\frac{1}{4}\left(\frac{1}{2}M_{hammer} \times v^2\right) = M_{nail}\,s\,\Delta\theta$
 
-$\Delta\theta = \frac{1}{8}\frac{M_{hammer}}{M_{nail}}\frac{v^2}{s} = \frac{1 \times 1.5 \times (20)^2}{8 \times 0.1 \times 0.42} = \frac{1.5 \times 20 \times 20}{8 \times 100 \times 0.42} = \frac{15 \times 20 \times 20}{8 \times 42 \times 100} \times 100 = 17.85^\circ$C
+$\Delta\theta = \frac{1}{8}\frac{M_{hammer}}{M_{nail}}\frac{v^2}{s} = \frac{1.5 \times (60)^2}{8 \times 100 \times 0.42} = \frac{5400}{336} = 16.07^\circ$C
 
 
 ---
@@ -393,7 +393,7 @@ $KE = \frac{1}{2}mV^2 = \frac{q\rho R^2}{4\varepsilon_0}$
 
 ---
 
-## Q17 · Electromagnetic Waves · NEEDS_REVIEW · PDF page 9
+## Q17 · Electromagnetic Waves · OK · PDF page 9
 
 An electric bulb is rated as 200 W. What will be the peak magnetic field at 4 m distance produced by the radiations coming from this bulb? Consider this bulb as a point source with 3.5% efficiency.
 
@@ -404,15 +404,15 @@ An electric bulb is rated as 200 W. What will be the peak magnetic field at 4 m 
 
 **Answer:** B
 
-> ⚠️ Resonance prints both answers: NTA's is (2) and its own is (1). NTA's answer is used. Resonance's working takes the power as 100 W instead of the 200 W in the question, which gives 1.2 x 10^-8 T (option 1); with 200 W, 3.5% of it is 7 W and B0 = 1.71 x 10^-8 T (option 2), matching NTA.
+> ⚠️ Resonance's working takes the bulb's power as 100 W instead of 200 W and gets option A. With 200 W, the radiated power is 7 W, I = 7/(4 pi x 16) = 0.0348 W/m^2 and B0 = sqrt(2 mu0 I/c) = 1.71 x 10^-8 T, NTA's option B; the working has been corrected to use 200 W.
 
 **Solution:**
 
-Power of light = Power $= 100 \times \frac{3.5}{100}$
+Power of light = Power $= 200 \times \frac{3.5}{100} = 7$ W
 
-$I =$ Intensity $= \frac{\text{Power}}{4\pi r^2} = \frac{3.5 \times 100}{100 \times 4\pi(4)^2}\ \mathrm{w/m^2} = 0.0173\ \mathrm{w/m^2}$
+$I =$ Intensity $= \frac{\text{Power}}{4\pi r^2} = \frac{7}{4\pi(4)^2}\ \mathrm{w/m^2} = 0.0348\ \mathrm{w/m^2}$
 
-$I = \frac{B_0^2 C}{2\mu_0}$; $B_0 = \sqrt{\frac{I \times 2\mu_0}{C}}$; $B_0 = 1.2 \times 10^{-8}$ T
+$I = \frac{B_0^2 C}{2\mu_0}$; $B_0 = \sqrt{\frac{I \times 2\mu_0}{C}}$; $B_0 = \sqrt{\frac{2 \times 4\pi \times 10^{-7} \times 0.0348}{3 \times 10^8}} = 1.71 \times 10^{-8}$ T
 
 
 ---

@@ -1,6 +1,6 @@
 # 28 Jun 2022 Shift 1 · Maths
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-28-s1/careerpoint_que_1733313144.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-28-s1/careerpoint_que_1733313144.pdf`
 
 
 ---
@@ -403,7 +403,7 @@ $c^2 = a^2m^2 - b^2 = 8 \cdot 4 - 12 = 20$
 
 ---
 
-## Q74 · Conic Sections · NEEDS_REVIEW · PDF page 23
+## Q74 · Conic Sections · OK · PDF page 23
 
 If the tangents drawn at the points $O(0, 0)$ and $P(1 + \sqrt{5}, 2)$ on the circle $x^2 + y^2 - 2x - 4y = 0$ intersect at the point $Q$, then the area of the triangle $OPQ$ is equal to
 
@@ -414,7 +414,7 @@ If the tangents drawn at the points $O(0, 0)$ and $P(1 + \sqrt{5}, 2)$ on the ci
 
 **Answer:** C
 
-> ⚠️ The printed working ends with an area of 5(3 + √5)/2, which does not equal option 3, (5 + 3√5)/2. A direct check gives (5 + 3√5)/2, so the key is right and the printed working has an error.
+> ⚠️ The printed working's last step gave 5(3 + √5)/2 instead of (5 + 3√5)/2; corrected. A direct check (tangent at O: x + 2y = 0, tangent at P: x = 1 + √5, so Q = (1 + √5, -(1 + √5)/2) and area = ½(1 + √5)(5 + √5)/2) also gives (5 + 3√5)/2, option C.
 
 **Solution:**
 
@@ -440,7 +440,7 @@ $= \dfrac{40}{2\sqrt{5}(\sqrt{5} - 1)^2} = \dfrac{4\sqrt{5}}{6 - 2\sqrt{5}}$
 
 $= \dfrac{4\sqrt{5}(6 + 2\sqrt{5})}{16}$
 
-$= \dfrac{5(3 + \sqrt{5})}{2}$
+$= \dfrac{24\sqrt{5} + 40}{16} = \dfrac{5 + 3\sqrt{5}}{2}$
 
 
 ---

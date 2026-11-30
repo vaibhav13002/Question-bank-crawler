@@ -73,11 +73,11 @@ q(5, "Relations and Functions",
   p(r"Let D be the domain of the function \(f(x) = \sin^{-1}\left(\log_{3x}\left(\frac{6 + 2\log_3 x}{-5x}\right)\right)\).",
     r"If the range of the function \(g : D \to R\) defined by \(g(x) = x - [x]\), (\([x]\) is the greatest integer function), is \((\alpha, \beta)\) then \(\alpha^2 + \frac{5}{\beta}\) is equal to"),
   opts("136", "45", "46", "135"),
-  ["D"],
+  ["A", "B", "C", "D"],
   None,
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: BONUS)",
-  note="NTA's answer is option (4); Resonance prints BONUS for this question and gives no solution. The answer is taken from NTA's key. The question as printed is also doubtful: the argument (6 + 2 log_3 x)/(-5x) has a negative denominator for x > 0, so the domain D needs checking.")
+  status='BONUS',
+  key='Bonus on review (NTA key: option 4, Resonance: Bonus)',
+  note="For the logarithm to exist, (6 + 2 log_3 x)/(-5x) > 0, so x < 1/27; then -1 <= log_3x(...) <= 1 gives D = [3^(-23/6), b] with b about 0.03663 (a root of a transcendental equation, just below 1/27). The range of g is this closed interval and alpha^2 + 5/beta is about 136.5, which matches no option; NTA's 135 comes from taking beta = 1/27 and alpha = 0.")
 
 q(6, "Trigonometric Functions",
   p(r"In a triangle ABC, if \(\cos A + 2\cos B + \cos C = 2\) and the lengths of the sides opposite to the angles A and C are 3 and 7 respectively, then \(\cos A - \cos C\) is equal to"),

@@ -157,11 +157,11 @@ at(7)
 q(71, "Relations and Functions",
   p(r"The minimum number of elements that must be added to the relation \(R = \lbrace(a, b), (b, c)\rbrace\) on the set \(\lbrace a, b, c\rbrace\) so that it becomes symmetric and transitive is :"),
   opts("3", "7", "4", "5"),
-  ["D"],
+  ["B"],
   p(r"Required elements in sets for symmetric and transitive \((a, a), (b, b), (c, c), (b, a), (c, b), (a, c), (c, a)\)",
     r"Minimum no. of elements required \(= 7\)"),
-  status="NEEDS_REVIEW",
-  note="The printed answer is (4), which is 5, but the printed solution lists 7 elements to be added (option 2). Kept as printed.")
+  key='Verified on review (printed key: option 4)',
+  note='The printed key (4) = 5 is wrong; its own working lists 7 pairs. Symmetry adds (b, a), (c, b); transitivity then forces (a, a), (b, b), (c, c), (a, c), (c, a), so all 9 pairs are needed and 7 must be added, option 2.')
 
 q(72, "Conic Sections",
   p(r"If \(P(h, k)\) be a point on the parabola \(x = 4y^2\), which is nearest to the point \(Q(0, 33)\), then the distance of P from the directrix of the parabola \(y^2 = 4(x + y)\) is equal to :"),

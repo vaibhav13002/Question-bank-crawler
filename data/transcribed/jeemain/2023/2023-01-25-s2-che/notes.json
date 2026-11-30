@@ -2,11 +2,11 @@
  "notes": {
   "jeemain-2023-01-25-s2-che-q42": "The working lists Cs instead of Rb (Rb is the option); Na has the least negative potential in either case, so the key holds.",
   "jeemain-2023-01-25-s2-che-q45": "The working is headed '(2)' but describes 2-bromo-3-deuterobutane, which is option 3, the key.",
-  "jeemain-2023-01-25-s2-che-q46": "The key is option 3 (increases by 3 units), but the printed working concludes 'Decreased by 3' (option 1). The question does not say whether [H+] rises or falls by the factor of 1000.",
-  "jeemain-2023-01-25-s2-che-q47": "NTA's key is option 2; Resonance's own answer is option 4. NTA's answer kept.",
+  "jeemain-2023-01-25-s2-che-q46": "The question does not say whether [H+] rises or falls by the factor of 1000, so both option (1) (decreases by 3, if [H+] rises) and option (3) (increases by 3, if it falls) can be right; the source's working ends with 'decreased by 3' while NTA and Resonance key option 3. Decide whether to keep NTA's option 3, accept both 1 and 3, or mark it bonus.",
+  "jeemain-2023-01-25-s2-che-q47": "Check against NCERT Class 11, Chemical Bonding (dipole moment): it says the dipole is 'depicted by a small arrow with tail on the negative centre and head pointing towards the positive centre' (Statement I) and that the crossed arrow 'symbolises the direction of the shift of electron density' (Statement II), which would make both correct, option (1). NTA keys option 2 and Resonance option 4; NTA's option 2 kept until checked.",
   "jeemain-2023-01-25-s2-che-q51": "The working says 'I, II, III' but its numbering does not match the order of the figure; the compounds with the CH3CH(OH)- group in the figure are the 1-phenylpropan-2-ol, butan-2-ol and 1-cyclohexylpropan-2-ol, three in all, which matches the key.",
   "jeemain-2023-01-25-s2-che-q53": "The printed working omits the standard potential term (0.2 V); with it, 0.1115 = 0.2 − (0.059/2) log([M+]/[M3+]) gives a = 3, the key.",
-  "jeemain-2023-01-25-s2-che-q59": "The key is 2 (statements C and D), but statement C as printed is false: the time for 90% completion is about 25 times the time for 10% completion, not the reverse. With C false, only D is correct (answer 1). NTA's key kept."
+  "jeemain-2023-01-25-s2-che-q59": "The key 2 counts statement C, but C as printed is reversed: with log 3 = 0.48 the time for 90% completion is 25 times that for 10%, not the other way round. A, B and E are false too, so only D is correct and the answer is 1; the solution is corrected."
  },
  "pages": {
   "jeemain-2023-01-25-s2-che-q31": 2,

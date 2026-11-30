@@ -1,6 +1,6 @@
 # 1 Feb 2023 Shift 1 · Chemistry
 
-30 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-02-01-s1/resonance_Chemistry.pdf`
+30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-02-01-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -259,7 +259,7 @@ Fact from NCERT-XI (vol.-2) Pg. 405
 
 ---
 
-## Q42 · The s-Block Elements · NEEDS_REVIEW · PDF page 5
+## Q42 · The s-Block Elements · OK · PDF page 5
 
 Match List I with List II :
 
@@ -285,14 +285,14 @@ Match List I with List II :
 
 Choose the correct answer from the options given below:
 
-- **(A)** (A) - III, (B) - IV, (C) - II, (D) – I ✅
+- **(A)** (A) - III, (B) - IV, (C) - II, (D) – I
 - **(B)** (A) - III, (B) - II, (C) - IV, (D) – I
 - **(C)** (A) - I, (B) - IV, (C) - II, (D) – III
-- **(D)** (A) - II, (B) - IV, (C) - I, (D) - III
+- **(D)** (A) - II, (B) - IV, (C) - I, (D) - III ✅
 
-**Answer:** A
+**Answer:** D
 
-> ⚠️ The keyed option (1) pairs (A) with (III) and (C) with (II), which contradicts the printed working (slaked lime = Ca(OH)2, caustic soda = NaOH, washing soda = Na2CO3.10H2O, dead burnt plaster = CaSO4). The working leads to option (4): (A)-(II), (B)-(IV), (C)-(I), (D)-(III). The key is recorded as printed.
+> ⚠️ The printed key (1) contradicts the printed working: slaked lime Ca(OH)2 (II), dead burnt plaster CaSO4 (IV), caustic soda NaOH (I), washing soda Na2CO3.10H2O (III), which is option 4.
 
 **Solution:**
 
@@ -513,7 +513,7 @@ BeO is amphoteric. $\mathrm{BeSO_4}$, and $\mathrm{MgSO_4}$ are readily soluble 
 
 ---
 
-## Q50 · Hydrocarbons · NEEDS_REVIEW · PDF page 8
+## Q50 · Hydrocarbons · BONUS · PDF page 8
 
 But-2-yne is reacted separately with one mole of Hydrogen as shown below:
 
@@ -529,14 +529,14 @@ D. $\mathrm{Br_2}$ adds easily to B than A.
 
 Identify the incorrect statements from the options given below:
 
-- **(A)** A, C &amp; D only
-- **(B)** A and B only
+- **(A)** A, C &amp; D only ✅
+- **(B)** A and B only ✅
 - **(C)** B, C &amp; D only ✅
-- **(D)** B and C only
+- **(D)** B and C only ✅
 
-**Answer:** C
+**Answer:** A, B, C, D
 
-> ⚠️ Resonance marks this question Bonus, while NTA's key is option (3). Resonance's working ends 'The correct answer should be (C) and (D) only', which is not among the options, and its comparison table makes statements A, B and C true, which does not fit the question asking for the incorrect statements. The option printed as (3) is recorded as NTA's key.
+> ⚠️ A is cis-but-2-ene, B trans-but-2-ene. Statements A (cis is more soluble) and B (cis has higher b.p., lower m.p.) are true and C is false, so the incorrect set is C (with or without D), which no option gives; all options are accepted.
 
 **Solution:**
 
@@ -651,18 +651,18 @@ t = 15
 
 ---
 
-## Q55 · Equilibrium · NEEDS_REVIEW · PDF page 11
+## Q55 · Equilibrium · OK · PDF page 11
 
 (i) X(g) $\rightleftharpoons$ Y(g) + Z(g) &nbsp; $K_{p1}$ = 3
 
-(ii) A(g) $\rightleftharpoons$ 2B(g) &nbsp; $K_{p2}$ = 3
+(ii) A(g) $\rightleftharpoons$ 2B(g) &nbsp; $K_{p2}$ = 1
 
 If the degree of dissociation and initial concentration of both the reactants X(g) and A(g) are equal, then the ratio of the total pressure at equilibrium $\left(\frac{P_1}{P_2}\right)$ is equal to x : 1. The value of x is \_\_\_\_\_\_ (Nearest integer)
 
 
 **Answer:** 12 (± 0)
 
-> ⚠️ The question prints Kp2 = 3, but the working (and the key, 12) uses Kp2 = 1. With Kp2 = 3 as printed, P1/(4 P2) = Kp1/Kp2 = 1 and x would be 4. Question left as printed; the key is as printed.
+> ⚠️ The source prints Kp2 = 3; restored to Kp2 = 1, which the working and both keys (12) use (with 3 the answer would be 4). Kp1/Kp2 = P1/(4 P2) = 3, so P1/P2 = 12.
 
 **Solution:**
 
@@ -808,7 +808,7 @@ Number of isomeric compounds with molecular formula $\mathrm{C_9H_{10}O}$ which
 
 **Answer:** 2 (± 0)
 
-> ⚠️ NTA's key is 2 but Resonance's own answer is 12; its working lists 12 isomers (3 + 3 counted for o, m, p positions plus 6 others) without stating how the condition 'identical hydrogenation product' is applied.
+> ⚠️ Still open: the conditions are ambiguous and the working is incomplete. Resonance counts 12 aryl ethers but ignores unsaturated alcohols (e.g. cis/trans cinnamyl alcohol), which also fit (i)-(iii); NTA's 2 presumably reads (iv) as 'isomers giving one and the same C9H12O product'. Check NTA's final key and pick the reading it uses; best guess is NTA's 2.
 
 **Solution:**
 

@@ -47,20 +47,20 @@ $\lambda_{th} = \frac{hc}{\phi_0} = \frac{1240}{3}$ nm
 
 ---
 
-## Q3 · Thermodynamics · NEEDS_REVIEW · PDF page 1
+## Q3 · Thermodynamics · BONUS · PDF page 1
 
 Two thermodynamical processes are shown in the figure. The molar heat capacity for process A and B are C<sub>A</sub> and C<sub>B</sub>. The molar heat capacity at constant pressure and constant volume are represented by C<sub>P</sub> and C<sub>V</sub>, respectively. Choose the correct statement.
 
 <img src="images/jeemain-2024-01-30-s1-phy-q3/1.png" alt="log P versus log V graph: straight line A through O at angle tan^-1 γ and straight line B through O at 45°, both rising">
 
-- **(A)** $C_A \gt C_P \gt C_V$
+- **(A)** $C_A \gt C_P \gt C_V$ ✅
 - **(B)** $C_B = \infty,\ C_A = 0$ ✅
 - **(C)** $C_A = 0$ and $C_B = \infty$ ✅
-- **(D)** $C_P \gt C_V \gt C_A = C_B$
+- **(D)** $C_P \gt C_V \gt C_A = C_B$ ✅
 
-**Answer:** B, C
+**Answer:** A, B, C, D
 
-> ⚠️ Solution corrected: source had swapped the slopes of A and B. As drawn (positive slopes γ and 1) no option matches; options (2) and (3) are the same statement (intended reading: A adiabatic C=0, B isothermal C=∞), stored both; NTA's final key not available in source.
+> ⚠️ As drawn both lines have positive slope (PV^-γ and PV^-1 = constant), so C\_A = C\_V + R/(γ+1) and C\_B = C\_V + R/2 and no option is correct. The intended reading (A adiabatic, C\_A = 0; B isothermal, C\_B = ∞) is printed twice, as options (2) and (3), so the question is flawed either way.
 
 **Solution:**
 

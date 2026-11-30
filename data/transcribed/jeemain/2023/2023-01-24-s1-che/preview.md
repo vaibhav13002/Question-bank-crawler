@@ -353,7 +353,7 @@ The acids which contain P-H bond have strong reducing properties. Thus, $\mathrm
 
 ---
 
-## Q46 · Organic Chemistry: Some Basic Principles and Techniques · NEEDS_REVIEW · PDF page 7
+## Q46 · Organic Chemistry: Some Basic Principles and Techniques · BONUS · PDF page 7
 
 Increasing order of stability of the resonance structures is:
 
@@ -361,14 +361,14 @@ Increasing order of stability of the resonance structures is:
 
 Choose the correct answer from the options given below:
 
-- **(A)** D, C, A, B
-- **(B)** C, D, B, A
-- **(C)** D, C, B, A
+- **(A)** D, C, A, B ✅
+- **(B)** C, D, B, A ✅
+- **(C)** D, C, B, A ✅
 - **(D)** C, D, A, B ✅
 
-**Answer:** D
+**Answer:** A, B, C, D
 
-> ⚠️ The source quotes NTA's key as option 4 (C, D, A, B) but says none of the options is correct, the correct order being C < A < B < D.
+> ⚠️ No option is correct: C (positive charge on a sextet oxygen) is least stable, then A (charges on the wrong ends), then B, and D (all octets complete, charges on N and next to CHO) is most stable, i.e. C < A < B < D, which none of the options gives.
 
 **Solution:**
 

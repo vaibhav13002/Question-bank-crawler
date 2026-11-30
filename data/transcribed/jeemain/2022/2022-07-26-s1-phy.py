@@ -11,16 +11,14 @@ q(1, "Laws of Motion",
     "(Take g = 10 ms<sup>&minus;2</sup>)",
     img(1, 2, (413, 340, 832, 522), "a block M = 100 kg on a frictionless floor pushed by a force F from the left; block m1 = 10 kg rests on top of M and is joined by a string over a pulley at the top right corner of M to block m2 = 20 kg hanging beside the right face of M")),
   opts("3360 N", "3380 N", "3120 N", "3240 N"),
-  ["C"],
+  ["A"],
   p(r"\(F = 100A + 20A + 10(A - 2)\)",
     r"\(T - 200 = 20 \times 2 \Rightarrow T = 240\text{ N} = 10(A - 2)\)",
     r"\(A = 26\)",
     r"\(F = 2600 + 520 + 240 = 3360\)",
-    r"If \(m_2\) is not in contact with M then",
-    r"\(F = 100A + 10(A - 2) = 2840\) N"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option A)",
-  note="NTA's answer is (C) 3120 N, but Resonance's own answer is (A) 3360 N, which is what its working gives if m2 stays in contact with M (2840 N if it does not). The question does not say.")
+    r"(\(m_2\) hangs against the side face of M, as in the figure, so it moves horizontally with M; \(m_1\) slides back on M with \(2\ \mathrm{m\,s^{-2}}\).)"),
+  key="Verified on review (NTA key as quoted by Resonance: option 3; Resonance: option 1)",
+  note="In the figure m2 hangs against M's right face, so it shares M's horizontal acceleration A. For m2: T - 200 = 20 × 2, T = 240 N; m1 moves back relative to M at 2 m/s², so T = 10(A - 2) gives A = 26 m/s² and F = 100A + 20A + 10(A - 2) = 3360 N, option A. NTA's 3120 N (= 130 × 24) ignores m1's motion relative to M. The working's alternative for m2 not touching M (2840 N) has been replaced by a remark on the figure.")
 
 q(2, "Electromagnetic Waves",
   p(r"A radio can tune to any station in 6 MHz to 10 MHz band. The value of corresponding wavelength bandwidth will be :"),
@@ -272,10 +270,10 @@ q(25, "Electrostatic Potential and Capacitance",
   p(r"\(C_1 = \frac{3\varepsilon_0 A}{0.5\text{ mm}}\)",
     r"\(C_2 = \frac{4\varepsilon_0 A}{1\text{ mm}}\)",
     r"\(C_{eq} = \frac{C_1C_2}{C_1 + C_2} \Rightarrow q = \frac{C_1C_2\varepsilon}{C_1 + C_2}\)",
-    r"\(V_2 = \frac{C_1\varepsilon}{C_1 + C_2} = 60\)"),
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: Bonus)",
-  note="NTA's answer is 60, but Resonance's own answer is Bonus: it says the voltage of the conducting foil with respect to the lower plate of the capacitor is 60 V, and that the question asked is not clear (which plate the foil's voltage is measured from).")
+    r"\(V_2 = \frac{C_1\varepsilon}{C_1 + C_2} = \frac{6}{6 + 4} \times 100 = 60\) V",
+    r"Taking the lower plate (joined to the negative terminal) as zero, the foil is at 60 V."),
+  key="Verified on review (NTA key as quoted by Resonance: 60; Resonance: Bonus)",
+  note="Resonance called it bonus because the question does not say from which point the foil's voltage is measured. With the battery's negative terminal (the lower plate) at zero, the usual convention, the layers are capacitors in series with C1 : C2 = 6 : 4, the lower layer takes 60 V and the foil is at 60 V, NTA's answer. The working's last step has been completed.")
 
 at(16)
 

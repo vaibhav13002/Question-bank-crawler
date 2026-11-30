@@ -1,10 +1,10 @@
 {
  "notes": {
-  "jeemain-2023-04-06-s2-che-q76": "NTA's answer is option 4, but option 2 (Potassium tris(oxalato)cobaltate(III)) is the IUPAC-style name for the same complex. Printed as the source gives it.",
-  "jeemain-2023-04-06-s2-che-q83": "The working's final step 'x = 0.48' is inconsistent: x = 0.48 exceeds 0.1, and the quadratic gives x ≈ 0.074, i.e. [PCl5] ≈ 0.474 mol/L (about 47 × 10^-2). NTA's answer 48 is kept as printed.",
+  "jeemain-2023-04-06-s2-che-q76": "The complex anion takes the -ate ending (cobaltate), which rules out options 1 and 3. Option 4 is the name in the NCERT style used for JEE (as in potassium trioxalatoaluminate(III)); the bis/tris form of option 2 is only an alternative style, so the NTA key is kept.",
+  "jeemain-2023-04-06-s2-che-q83": "The printed working took [PCl3] as 0.1 instead of 0.2 and ended at x = 0.48; this has been corrected. Taking the volume as 1 L, [PCl5] = 0.486 mol/L = 48.6 x 10^-2, so 48 (NTA, truncated) and 49 (rounded) are both accepted.",
   "jeemain-2023-04-06-s2-che-q84": "The printed working shows a table of values (0.2/0.2, 0.2/0.1, 0.5/0.5, 0.8/0.8) that does not match the stated concentrations; the working here is computed from the question data and gives the same answer, 4.",
   "jeemain-2023-04-06-s2-che-q87": "The printed working ends with '= 278 kJ/Mole'; the sign is negative (the question asks for (–)____), so the working is written as -277.9 ≈ -278.",
-  "jeemain-2023-04-06-s2-che-q88": "NTA's answer is 5; Resonance's own answer is 6 (it counts the R and S forms of 1-phenylethylamine separately). The NTA answer is used."
+  "jeemain-2023-04-06-s2-che-q88": "Check how the official answer counts enantiomers. Gabriel synthesis needs NH2 on an sp3 carbon: o-, m-, p-methylbenzylamine, 2-phenylethylamine and 1-phenylethylamine give 5 structures (NTA's 5); counting the R and S forms of 1-phenylethylamine separately gives 6 (Resonance). Best answer: 5, the NTA key; switch to 6 only if the final NTA key says 6."
  },
  "pages": {
   "jeemain-2023-04-06-s2-che-q61": 2,

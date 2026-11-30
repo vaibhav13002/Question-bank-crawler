@@ -1,6 +1,6 @@
 # 31 Jan 2023 Shift 1 · Physics
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-31-s1/resonance_Physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-31-s1/resonance_Physics.pdf`
 
 
 ---
@@ -293,18 +293,18 @@ Magnetic field lines of earth cut in the case of conductor and develop eddy curr
 
 ---
 
-## Q13 · Alternating Current · NEEDS_REVIEW · PDF page 5
+## Q13 · Alternating Current · OK · PDF page 5
 
 If R, $X_L$, and $X_C$ represent resistance, inductive reactance and capacitive reactance. Then which of the following is dimensionless :
 
 - **(A)** $R X_L X_C$
 - **(B)** $\frac{R}{\sqrt{X_L X_C}}$ ✅
-- **(C)** $\frac{R}{\sqrt{X_L X_C}}$
+- **(C)** $\frac{R}{\sqrt{X_L X_C}}$ ✅
 - **(D)** $\nu R \frac{X_L}{X_C}$
 
-**Answer:** B
+**Answer:** B, C
 
-> ⚠️ Options (2) and (3) are printed identically in the source; key (2) kept as printed.
+> ⚠️ Options 2 and 3 are printed identically in the source, both R/sqrt(X\_L X\_C), which is dimensionless (R, X\_L and X\_C are all in ohm), so both are accepted. Options 1 (ohm^3) and 4 (frequency x ohm) are not dimensionless.
 
 **Solution:**
 
@@ -587,14 +587,14 @@ $\tan\theta = \frac{V_r}{V_m} = \frac{750}{1000} \Rightarrow V_r = \frac{75}{100
 
 ---
 
-## Q26 · Work, Energy and Power · NEEDS_REVIEW · PDF page 9
+## Q26 · Work, Energy and Power · OK · PDF page 9
 
 A lift of mass M = 500 kg is descending with speed of 2 ms<sup>-1</sup>. Its supporting cable begins to slip thus allowing it to fall with a constant acceleration of 2 ms<sup>-2</sup>. The kinetic energy of the lift at the end of fall through to a distance of 6 m will be\_\_\_\_\_\_\_ kJ.
 
 
-**Answer:** 10 (± 0)
+**Answer:** 7 (± 0)
 
-> ⚠️ Resonance's answer is 10, but its own working gives K.E. = 7000 J = 7 kJ. Key kept as printed.
+> ⚠️ The printed key 10 is wrong; its own working gives 7. v^2 = 2^2 + 2 x 2 x 6 = 28, so K.E. = 1/2 x 500 x 28 = 7000 J = 7 kJ.
 
 **Solution:**
 

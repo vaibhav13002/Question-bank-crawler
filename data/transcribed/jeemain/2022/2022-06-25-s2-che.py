@@ -72,7 +72,7 @@ q(6, "Classification of Elements and Periodicity in Properties",
   ["B"],
   p(r"Electron gain enthalpies (kJ \(\mathrm{mol^{-1}}\)): F \(-328\); Cl \(-349\); Te \(-190\); Po \(-174\)."),
   status="NEEDS_REVIEW",
-  note="The options printed for this question are the numerical options of Question 4 (1.0 x 10^-15, 2.7 x 10^-12, 3.2 x 10^-10, 4.2 x 10^-8) and do not fit it; the real options are not in the source. The key gives B, and the working shows the order Cl > F > Te > Po. The options need to be restored from the original paper.")
+  note="Options missing: the source prints Question 4's numerical options (1.0 x 10^-15 ... 4.2 x 10^-8) under this question, so the real options are not available. To finish: copy the four orders from the official paper (25 Jun 2022 Shift 2, Chemistry Q6) and set the answer to the option that reads Po < Te < F < Cl (Cl most negative, then F, Te, Po), which is what the working's values (F -328, Cl -349, Te -190, Po -174 kJ/mol) give; the key says this is option B.")
 
 at(5)
 
@@ -286,11 +286,11 @@ q(26, "The p-Block Elements",
     "The number of ionisable protons present in the product B is _________."),
   [],
   {"value": 2, "tolerance": 0},
-  p(r"\(\mathrm{PCl_5 + H_2O \longrightarrow POCl_3 + 2HCl}\)",
-    r"\(\mathrm{POCl_3 + 3H_2O \longrightarrow H_3PO_4 + 3HCl}\)",
-    "No. of ionisable hydrogen = 3"),
-  status="NEEDS_REVIEW",
-  note="The key is 2, but the working solves a different problem (it starts from PCl5 and POCl3, ending with H3PO4 and 3 ionisable hydrogens), so it contradicts the printed answer. Starting from PCl3 as in the question, the products are P(OH)Cl2 or H3PO3-type species, and H3PO3, which has 2 ionisable protons, is consistent with the key of 2.")
+  p(r"\(\mathrm{PCl_3}\) is hydrolysed step by step (one Cl replaced by OH in each step); overall \(\mathrm{PCl_3 + 3H_2O \longrightarrow H_3PO_3 + 3HCl}\), so B is \(\mathrm{H_3PO_3}\).",
+    r"\(\mathrm{H_3PO_3}\) is \(\mathrm{HP(O)(OH)_2}\): two P\(-\)OH groups and one P\(-\)H bond. Only the O\(-\)H hydrogens are ionisable (the acid is dibasic).",
+    "No. of ionisable protons = 2"),
+  key="Verified on review (printed key: 2)",
+  note="The printed working hydrolysed PCl5 (via POCl3 to H3PO4, 3 ionisable H), which is not the question; it has been replaced. PCl3 hydrolyses to H3PO3, which has 2 ionisable protons, matching the key 2.")
 
 q(27, "Coordination Compounds",
   p(r"Amongst \(\mathrm{FeCl_3 \cdot 3H_2O}\), \(\mathrm{K_3[Fe(CN)_6]}\) and \(\mathrm{[Co(NH_3)_6]Cl_3}\), the spin-only magnetic moment value of the inner-orbital complex that absorbs light at shortest wavelength is _________ B.M. [nearest integer]"),
@@ -319,9 +319,12 @@ q(29, "Biomolecules",
     "Glycine, Glycylalanine, Tripeptide, Biuret"),
   [],
   {"value": 2, "tolerance": 0},
-  p("Tripeptide, only species with peptide bond gives biureate test."),
-  note="The working says only the tripeptide gives the biuret test, which would make the count 1, but the printed answer is 2 (tripeptide and biuret itself, which has the two peptide-like -CO-NH- linkages); the working is loosely worded.",
-  status="NEEDS_REVIEW")
+  p("The biuret test needs at least two peptide (–CO–NH–) linkages.",
+    "Glycine (no peptide bond) and glycylalanine (a dipeptide, one peptide bond) give a negative test.",
+    "The tripeptide (two peptide bonds) and biuret itself (H₂N–CO–NH–CO–NH₂) give a positive test.",
+    "Number of compounds = 2"),
+  key="Verified on review (printed key: 2)",
+  note="The printed working ('Tripeptide, only species with peptide bond gives biureate test') counted only the tripeptide; biuret itself also gives the test, so the answer is 2 as keyed. The working has been completed accordingly.")
 
 q(30, "Some Basic Concepts of Chemistry",
   p(r"The neutralization occurs when 10 mL of 0.1M acid ‘A’ is allowed to react with 30 mL of 0.05 M base \(\mathrm{M(OH)_2}\). The basicity of the acid ‘A’ is _________. [M is a metal]"),

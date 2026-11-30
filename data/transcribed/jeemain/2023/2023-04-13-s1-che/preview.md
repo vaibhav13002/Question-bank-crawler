@@ -1,6 +1,6 @@
 # 13 Apr 2023 Shift 1 · Chemistry
 
-30 questions, 7 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-13-s1/resonance_chemistry.pdf`
+30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-13-s1/resonance_chemistry.pdf`
 
 
 ---
@@ -251,7 +251,7 @@ The products formed in the above reaction are
 
 ---
 
-## Q72 · Classification of Elements and Periodicity in Properties · NEEDS_REVIEW · PDF page 6
+## Q72 · Classification of Elements and Periodicity in Properties · OK · PDF page 6
 
 Which of the following statements are <strong>not</strong> correct?
 
@@ -267,12 +267,12 @@ Choose the most appropriate answer from the options given below:
 
 - **(A)** B and D Only
 - **(B)** A, B, C and D
-- **(C)** A, B and D Only
-- **(D)** A, C and D Only ✅
+- **(C)** A, B and D Only ✅
+- **(D)** A, C and D Only
 
-**Answer:** D
+**Answer:** C
 
-> ⚠️ The source prints NTA's answer (4) and Resonance's own answer (3). Resonance's solution finds A, B and D incorrect and C correct, which is option 3. NTA's answer 4 is kept; the key needs checking.
+> ⚠️ NTA's key (A, C and D) treats statement C as incorrect, but NCERT states that the electronegativity of an element varies with the atom it is bonded to, so C is correct. A and D are plainly incorrect, and B fails as a general rule (Ga, Tl and the 5d metals are exceptions), so the only option that fits is (3), A, B and D.
 
 **Solution:**
 
@@ -307,7 +307,7 @@ Both rings become aromatic, that is why it is the most polar compound.
 
 ---
 
-## Q74 · Hydrogen · NEEDS_REVIEW · PDF page 8
+## Q74 · Hydrogen · OK · PDF page 8
 
 Given below are two statements :
 
@@ -317,14 +317,14 @@ Given below are two statements :
 
 In the light of the above statements, choose the most appropriate answer from the options given below:
 
-- **(A)** Both the Statements I and II are incorrect ✅
-- **(B)** Statement I is incorrect but Statement II is correct
+- **(A)** Both the Statements I and II are incorrect
+- **(B)** Statement I is incorrect but Statement II is correct ✅
 - **(C)** Statement I is correct but Statement II is incorrect
 - **(D)** Both the Statements I and II are correct
 
-**Answer:** A
+**Answer:** B
 
-> ⚠️ The source prints NTA's answer (1) and Resonance's own answer (2); Resonance's solution finds Statement I incorrect and Statement II correct. NTA's answer 1 is kept; the key needs checking.
+> ⚠️ Statement I is wrong: NCERT says the synthetic resin method is more efficient than the zeolite (permutit) process. Statement II is right: the RNa cation exchanger releases Na+ into the water (2RNa + M2+ -> R2M + 2Na+), giving soluble sodium salts. So the answer is option (2), not NTA's (1).
 
 **Solution:**
 
@@ -361,18 +361,18 @@ The lactam (N-methylpyrrolidone) on hydrolysis with NaOH/$\mathrm{H_2O}$ gives $
 
 ---
 
-## Q76 · The p-Block Elements · NEEDS_REVIEW · PDF page 9
+## Q76 · The p-Block Elements · OK · PDF page 9
 
 The incorrect statement from the following for borazine is:
 
 - **(A)** It has electronic delocalization.
-- **(B)** It contains banana bonds.
+- **(B)** It contains banana bonds. ✅
 - **(C)** It is a cyclic compound.
-- **(D)** It can react with water. ✅
+- **(D)** It can react with water.
 
-**Answer:** D
+**Answer:** B
 
-> ⚠️ The source prints NTA's answer (4) and Resonance's own answer (2). Resonance's solution shows that borazine does not contain banana bonds and does react with water, which gives option 2. NTA's answer 4 is kept; the key needs checking.
+> ⚠️ Borazine is cyclic, has delocalised pi electrons and is hydrolysed by water (to NH3, H3BO3 and H2), so statements 1, 3 and 4 are correct. It has no banana (3-centre) bonds, so the incorrect statement is option (2), not NTA's (4).
 
 **Solution:**
 
@@ -441,7 +441,7 @@ Chlorophyll is complex of Mg
 
 ---
 
-## Q79 · General Principles and Processes of Isolation of Elements · NEEDS_REVIEW · PDF page 10
+## Q79 · General Principles and Processes of Isolation of Elements · OK · PDF page 10
 
 Which one of the following is most likely a mismatch?
 
@@ -452,15 +452,15 @@ Which one of the following is most likely a mismatch?
 
 **Answer:** B
 
-> ⚠️ The source prints NTA's answer (2) and says Resonance's own answer is to drop the question, because all four pairs are correctly matched. NTA's answer 2 is kept; the key needs checking.
+> ⚠️ Resonance argued that all four pairs are correct and the question should be dropped. NCERT gives liquation for low-melting metals such as tin and distillation for zinc, so Zinc - Liquation is the most likely mismatch, NTA's option (2). The first and last lines of the printed working have been corrected to reach this.
 
 **Solution:**
 
-All four options are correctly matched:
+The usual refining methods are:
 
 Titanium - Van Arkel Method.
 
-Zinc - Liquation.
+Zinc - Distillation (liquation is used for low-melting metals such as tin).
 
 Copper - Electrolysis.
 
@@ -470,7 +470,7 @@ Purification or refining of metals. Physical methods: (i) Liquation process: thi
 
 (ii) Fractional distillation process: this process is used to purify those metals which themselves are volatile and the impurities in them are nonvolatile and vice-versa. Zn, Cd and Hg are purified by this process.
 
-Result: zinc can be refined using Liquation process, Fractional distillation process. So question must be "Drop".
+Result: liquation can be applied to zinc, but the standard method for zinc is distillation, so the pair most likely to be a mismatch is Zinc - Liquation.
 
 
 ---
@@ -644,7 +644,7 @@ Ans. 1
 
 **Answer:** 5 (± 0)
 
-> ⚠️ The source prints NTA's answer 5 and Resonance's own answer 1 (its solution gives 1). NTA's answer 5 is kept; the key needs checking.
+> ⚠️ Two readings are possible. The ionic product just after mixing, 0.025 x (0.01)^2 = 2.5 x 10^-6, divided by Ksp gives 5 (NTA's key); at equilibrium, after BaF2 precipitates, the product equals Ksp and the ratio is 1 (Resonance's working). Check NTA's final answer key for this question. Best answer: 5, since the question appears to test the ionic product on mixing.
 
 **Solution:**
 
@@ -674,7 +674,7 @@ The total number of possible products formed by tertiary carbocation of A is \_\
 
 **Answer:** 4 (± 0)
 
-> ⚠️ The source prints NTA's answer 4 and Resonance's own answer 5. Resonance's solution lists four alkene products from the tertiary carbocation (shown in its figures), which matches NTA's count of 4, but it prints 5 as its own answer.
+> ⚠️ The tertiary carbocations (from a methyl shift and from a hydride shift of the secondary cation) give four different alkenes; one of them, CH2=C(CH3)-CH(CH3)-CH(CH3)2, is chiral and forms as a d/l pair. So the count is 4 if enantiomers are not counted separately (NTA) and 5 if they are (Resonance). Check NTA's final answer key; best answer: 4.
 
 **Solution:**
 
@@ -685,14 +685,14 @@ The total number of possible products formed by tertiary carbocation of A is \_\
 
 ---
 
-## Q89 · States of Matter · NEEDS_REVIEW · PDF page 14
+## Q89 · States of Matter · OK · PDF page 14
 
 A certain quantity of real gas occupies a volume of 0.15 $\mathrm{dm^3}$ at 100 atm and 500 K when its compressibility factor is 1.07. Its volume at 300 atm and 300 K (when its compressibility factor is 1.4) is \_\_\_\_\_\_\_\_\_\_\_\_ $\times 10^{-4}\ \mathrm{dm^3}$ (Nearest integer)
 
 
-**Answer:** 292 (± 0)
+**Answer:** 393 (± 0)
 
-> ⚠️ The source prints NTA's answer 292 and Resonance's own answer 393 (its solution gives 393). NTA's answer 292 is kept; the key needs checking.
+> ⚠️ The NTA answer printed by the source, 292, does not follow from the data: V2 = (100 x 0.15 x 1.4 x 300)/(300 x 1.07 x 500) = 0.03925 dm^3 = 392.5 x 10^-4 dm^3, so the answer is 393. The printed working's unit (392.5234 dm^3) has been corrected to x 10^-4 dm^3.
 
 **Solution:**
 
@@ -704,7 +704,7 @@ $\dfrac{P_1V_1}{P_2V_2} = \dfrac{Z_1(nR)T_1}{Z_2(nR)T_2}$
 
 $\Rightarrow \dfrac{100 \times 0.15}{300 \times V_2} = \dfrac{1.07 \times 500}{1.4 \times 300}$
 
-$V_2 = 392.5234\ \mathrm{dm^3}$
+$V_2 = 0.03925\ \mathrm{dm^3} = 392.5234 \times 10^{-4}\ \mathrm{dm^3}$
 
 on rounding of the Nearest integer = 393
 

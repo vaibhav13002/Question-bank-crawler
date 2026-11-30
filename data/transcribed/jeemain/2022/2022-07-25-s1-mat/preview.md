@@ -1,6 +1,6 @@
 # 25 Jul 2022 Shift 1 · Maths
 
-30 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-25-s1/resonance_Mathematics.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-25-s1/resonance_Mathematics.pdf`
 
 
 ---
@@ -63,22 +63,32 @@ If $\alpha, \beta, \gamma, \delta$ are the roots of the equation $x^4 + x^3 + x^
 
 ---
 
-## Q3 · Complex Numbers and Quadratic Equations · NEEDS_REVIEW · PDF page 3
+## Q3 · Complex Numbers and Quadratic Equations · BONUS · PDF page 3
 
 For $n \in \mathbf{N}$, let $S_n = \{z \in \mathbf{C} : |z - 3 + 2i| = \frac{n}{4}\}$ and $T_n = \{z \in \mathbf{C} : |z - 2 + 3i| = \frac{1}{n}\}$. Then the number of elements in the set $\{n \in \mathbf{N} : S_n \cap T_n = \phi\}$ is :
 
-- **(A)** 0
-- **(B)** 2
-- **(C)** 3
+- **(A)** 0 ✅
+- **(B)** 2 ✅
+- **(C)** 3 ✅
 - **(D)** 4 ✅
 
-**Answer:** D
+**Answer:** A, B, C, D
 
-> ⚠️ NTA's answer is D but Resonance prints Bonus. NTA's answer is kept. No solution is printed.
+> ⚠️ The circles fail to meet for n = 1, 2, 3, 4 and again for every n ≥ 7 (the small circle lies inside the large one), so the set is infinite and none of 0, 2, 3, 4 is correct; NTA's option D (4) counts only n = 1 to 4. Marked bonus with all options accepted, as Resonance does; a solution has been written out (none was printed).
 
 **Solution:**
 
-*No solution in the source.*
+$S_n$: circle with centre $(3, -2)$ and radius $\frac{n}{4}$; $T_n$: circle with centre $(2, -3)$ and radius $\frac{1}{n}$. Distance between the centres $= \sqrt{2} \approx 1.414$.
+
+$S_n \cap T_n = \phi$ when $\frac{n}{4} + \frac{1}{n} \lt \sqrt{2}$ or $\left|\frac{n}{4} - \frac{1}{n}\right| \gt \sqrt{2}$.
+
+$n = 1, 2, 3, 4$: $\frac{n}{4} + \frac{1}{n} = 1.25, 1, 1.08, 1.25 \lt \sqrt{2}$, so the circles are apart.
+
+$n = 5, 6$: the circles meet.
+
+$n \geq 7$: $\frac{n}{4} - \frac{1}{n} \geq 1.61 \gt \sqrt{2}$, so $T_n$ lies inside $S_n$ without meeting it.
+
+So the set is infinite, and none of the options is correct.
 
 
 ---
@@ -335,27 +345,35 @@ $= \frac{2}{3} \times 8 \times 4 = \frac{64}{3} = 11.33$
 
 ---
 
-## Q14 · Three Dimensional Geometry · NEEDS_REVIEW · PDF page 8
+## Q14 · Three Dimensional Geometry · OK · PDF page 8
 
 Let P be the plane containing the straight line $\frac{x - 3}{9} = \frac{y + 4}{-1} = \frac{z - 7}{-5}$ and perpendicular to the plane containing the straight lines $\frac{x}{2} = \frac{y}{3} = \frac{z}{5}$ and $\frac{x}{3} = \frac{y}{7} = \frac{z}{8}$. If d is the distance of P from the point $(2, -5, 11)$, then $d^2$ is equal to :
 
 - **(A)** $\frac{147}{2}$
 - **(B)** 96
-- **(C)** $\frac{32}{3}$
-- **(D)** 54 ✅
+- **(C)** $\frac{32}{3}$ ✅
+- **(D)** 54
 
-**Answer:** D
+**Answer:** C
 
-> ⚠️ NTA's answer is D but Resonance prints C. NTA's answer is kept. No solution is printed.
+> ⚠️ NTA's key is quoted as D (54) and Resonance's as C. Solving directly gives the plane x - y + 2z = 21 and d^2 = 64/6 = 32/3, option C; a solution has been written out (none was printed).
 
 **Solution:**
 
-*No solution in the source.*
+Normal to the plane of $\frac{x}{2} = \frac{y}{3} = \frac{z}{5}$ and $\frac{x}{3} = \frac{y}{7} = \frac{z}{8}$: $(2, 3, 5) \times (3, 7, 8) = (-11, -1, 5)$
+
+P contains the direction $(9, -1, -5)$ and, being perpendicular to that plane, the direction $(-11, -1, 5)$.
+
+Normal of P: $(9, -1, -5) \times (-11, -1, 5) = (-10, 10, -20) \parallel (1, -1, 2)$
+
+P through $(3, -4, 7)$: $x - y + 2z = 21$
+
+$d = \frac{|2 + 5 + 22 - 21|}{\sqrt{6}} = \frac{8}{\sqrt{6}}$, so $d^2 = \frac{64}{6} = \frac{32}{3}$
 
 
 ---
 
-## Q15 · Vector Algebra · NEEDS_REVIEW · PDF page 9
+## Q15 · Vector Algebra · OK · PDF page 9
 
 Let ABC be a triangle such that $\overrightarrow{BC} = \vec{a},\ \overrightarrow{CA} = \vec{b},\ \overrightarrow{AB} = \vec{c},\ |\vec{a}| = 6\sqrt{2},\ |\vec{b}| = 2\sqrt{3}$ and $\vec{b}\cdot\vec{c} = 12$. Consider the statements :
 
@@ -367,16 +385,24 @@ Then
 
 - **(A)** both (S1) and (S2) are true
 - **(B)** only (S1) is true
-- **(C)** only (S2) is true
-- **(D)** both (S1) and (S2) are false ✅
+- **(C)** only (S2) is true ✅
+- **(D)** both (S1) and (S2) are false
 
-**Answer:** D
+**Answer:** C
 
-> ⚠️ NTA's answer is D but Resonance prints C. NTA's answer is kept. No solution is printed.
+> ⚠️ NTA's key is quoted as D and Resonance's as C. Solving directly: |c| = 6, the vector in (S1) is (a + c) × b = -b × b = 0, so (S1) reads -6 = 6(2√2 - 1), false; and cos C = 24/(12√6) = √(2/3), so (S2) is true. Only (S2) holds: option C. A solution has been written out (none was printed).
 
 **Solution:**
 
-*No solution in the source.*
+$\vec{a} + \vec{b} + \vec{c} = \vec{0}$
+
+$|\vec{a}|^2 = |\vec{b} + \vec{c}|^2 \Rightarrow 72 = 12 + |\vec{c}|^2 + 24 \Rightarrow |\vec{c}| = 6$
+
+(S1): $(\vec{a} \times \vec{b}) + (\vec{c} \times \vec{b}) = (\vec{a} + \vec{c}) \times \vec{b} = -\vec{b} \times \vec{b} = \vec{0}$, so the left side is $0 - 6 = -6 \neq 6(2\sqrt{2} - 1)$: false.
+
+$|\vec{c}|^2 = |\vec{a} + \vec{b}|^2 \Rightarrow 36 = 72 + 12 + 2\,\vec{a}\cdot\vec{b} \Rightarrow \vec{a}\cdot\vec{b} = -24$
+
+(S2): $\cos C = \frac{\overrightarrow{CA}\cdot\overrightarrow{CB}}{|\vec{a}||\vec{b}|} = \frac{-\vec{a}\cdot\vec{b}}{6\sqrt{2} \cdot 2\sqrt{3}} = \frac{24}{12\sqrt{6}} = \sqrt{\frac{2}{3}}$: true.
 
 
 ---
@@ -727,15 +753,23 @@ The sum of diameters of the circles that touch (i) the parabola $75x^2 = 64(5y -
 
 ---
 
-## Q30 · Three Dimensional Geometry · NEEDS_REVIEW · PDF page 14
+## Q30 · Three Dimensional Geometry · OK · PDF page 14
 
-The line of shortest distance between the lines $\frac{x - 2}{0} = \frac{y - 1}{1} = \frac{z}{1}$ and $\frac{x - 3}{2} = \frac{y - 5}{2} = \frac{z - 1}{1}$ makes an angle of $\cos^{-1}\left(\sqrt{\frac{2}{27}}\right)$ with the plane P : $ax - y - z = 0$, $(a \gt 0)$. If the image of the point $(1, 1, -5)$ in the plane P is $(\alpha, \beta, \gamma)$, then $\alpha + \beta - \gamma$ is equal to \_\_\_\_\_\_\_\_.
+The line of shortest distance between the lines $\frac{x - 2}{0} = \frac{y - 1}{1} = \frac{z}{1}$ and $\frac{x - 3}{2} = \frac{y - 5}{2} = \frac{z - 1}{1}$ makes an angle of $\sin^{-1}\left(\sqrt{\frac{2}{27}}\right)$ with the plane P : $ax - y - z = 0$, $(a \gt 0)$. If the image of the point $(1, 1, -5)$ in the plane P is $(\alpha, \beta, \gamma)$, then $\alpha + \beta - \gamma$ is equal to \_\_\_\_\_\_\_\_.
 
 
 **Answer:** 3 (± 0)
 
-> ⚠️ NTA's answer is 3 but Resonance prints Bonus. NTA's answer is kept. No solution is printed.
+> ⚠️ As printed (angle cos^-1 √(2/27) with the plane), sinθ = a/(3√(a^2 + 2)) would have to be 5/(3√3), which needs a^2/(a^2 + 2) = 25/3, impossible; hence Resonance's Bonus. The intended angle is sin^-1 √(2/27) (i.e. cos^-1 √(2/27) with the plane's normal), which gives a = 2 and the answer 3 as in NTA's key. The question text has been changed from cos^-1 to sin^-1 and a solution written out (none was printed).
 
 **Solution:**
 
-*No solution in the source.*
+Direction of the line of shortest distance: $(0, 1, 1) \times (2, 2, 1) = (-1, 2, -2)$
+
+Angle $\theta$ with the plane $ax - y - z = 0$: $\sin\theta = \frac{|-a - 2 + 2|}{3\sqrt{a^2 + 2}} = \frac{a}{3\sqrt{a^2 + 2}} = \sqrt{\frac{2}{27}}$
+
+$\Rightarrow 27a^2 = 18(a^2 + 2) \Rightarrow a^2 = 4 \Rightarrow a = 2$
+
+Image of $(1, 1, -5)$ in $2x - y - z = 0$: $\frac{\alpha - 1}{2} = \frac{\beta - 1}{-1} = \frac{\gamma + 5}{-1} = \frac{-2(2 - 1 + 5)}{6} = -2$
+
+$(\alpha, \beta, \gamma) = (-3, 3, -3)$, so $\alpha + \beta - \gamma = -3 + 3 + 3 = 3$

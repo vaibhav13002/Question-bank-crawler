@@ -25,11 +25,12 @@ q(32, "Semiconductor Electronics: Materials, Devices and Simple Circuits",
 q(33, "Electromagnetic Waves",
   p(r"For the plane electromagnetic wave given by \(E = E_o\sin(\omega t - kx)\) and \(B = B_o\sin(\omega t - kx)\), the ratio of average electric energy density to average magnetic energy density is"),
   opts(r"\(\frac{1}{2}\)", "1", "4", "2"),
-  ["C"],
-  None,
-  status="NEEDS_REVIEW",
-  key="NTA answer as quoted by Resonance (Resonance's own answer: option 3)",
-  note="Both NTA and Resonance key option (3) = 4, but for an electromagnetic wave the average electric and magnetic energy densities are equal (ratio 1, option 2). No solution is printed. Answer kept as printed; needs a decision.")
+  ["B"],
+  p(r"Average electric energy density \(= \frac{1}{4}\epsilon_0 E_0^2\), average magnetic energy density \(= \frac{B_0^2}{4\mu_0}\)",
+    r"With \(B_0 = \frac{E_0}{c}\) and \(c^2 = \frac{1}{\mu_0\epsilon_0}\): \(\frac{B_0^2}{4\mu_0} = \frac{E_0^2\mu_0\epsilon_0}{4\mu_0} = \frac{1}{4}\epsilon_0 E_0^2\)",
+    "So the ratio is 1."),
+  key='Verified on review (NTA key as quoted by Resonance: option 3; Resonance: option 3)',
+  note='Both printed keys give option 3 (= 4), but in an electromagnetic wave the average electric and magnetic energy densities are equal, so the ratio is 1, option 2. No solution is printed; a short one was added.')
 
 q(34, "Atoms",
   p("The energy levels of an hydrogen atom are shown below. The transition corresponding to emission of shortest wavelength is",
@@ -212,17 +213,17 @@ q(51, "Mechanical Properties of Solids",
     r"strain \(= \frac{x}{\ell} = \frac{F}{yA} = \frac{F}{y \times \pi r^2} = \frac{62.8 \times 10^3}{2 \times 10^{11} \times \pi \times (20 \times 10^{-3})^2} = 25 \times 10^{-5}\)"))
 
 q(52, "Alternating Current",
-  p(r"An ideal transformer with purely resistive load operates at 12 kV on the primary side. It supplies electrical energy to a number of nearby houses at 120 V. The average rate of energy consumption in the houses served by the transformer is 60 kW. The value of resistive load (Rs) required in the secondary circuit will be ____________ M\(\Omega\)."),
+  p(r"An ideal transformer with purely resistive load operates at 12 kV on the primary side. It supplies electrical energy to a number of nearby houses at 120 V. The average rate of energy consumption in the houses served by the transformer is 60 kW. The value of resistive load (Rs) required in the secondary circuit will be ____________ m\(\Omega\)."),
   [],
   {"value": 240, "tolerance": 0},
   p(r"\(V_1 = 12\) KV",
     r"\(V_2 = 120\) V",
-    r"\(P_2 = 60\) W",
+    r"\(P_2 = 60\) kW",
     r"\(R_2 = ?\)",
     r"\(P = \frac{V^2}{R}\)",
-    r"\(R_2 = \frac{V_2^2}{P_2} = \frac{120^2}{60} = 240\)"),
-  status="NEEDS_REVIEW",
-  note="The printed working takes the power as 60 W (the question says 60 kW) and gets 240, which would be in ohms; with 60 kW the load is 0.24 ohm, not 240 M\\(\\Omega\\). The question units and the keyed answer 240 do not agree. Answer kept as printed (NTA and Resonance both 240).")
+    r"\(R_2 = \frac{V_2^2}{P_2} = \frac{120^2}{60 \times 10^3} = 0.24\ \Omega = 240\ \mathrm{m}\Omega\)"),
+  key='Verified on review (NTA and Resonance: 240)',
+  note="The source prints the unit as MOhm; restored to milliohm (mOhm), the only reading that gives the keyed 240: R = 120^2 / 60000 = 0.24 ohm = 240 mOhm. The working's 60 W was corrected to 60 kW.")
 
 q(53, "Current Electricity",
   p(r"The length of a metallic wire is increased by 20% and its area of cross section is reduced by 4%. The percentage change in resistance of the metallic wire is _____________."),

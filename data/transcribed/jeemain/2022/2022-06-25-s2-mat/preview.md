@@ -1,6 +1,6 @@
 # 25 Jun 2022 Shift 2 · Maths
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-25-s2/resonance_Mathematics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-25-s2/resonance_Mathematics.pdf`
 
 
 ---
@@ -425,7 +425,7 @@ $= -\sqrt{3}\sin(18^\circ) = -\sqrt{3}\left(\frac{\sqrt{5} - 1}{4}\right) = \sqr
 
 ---
 
-## Q16 · Probability · NEEDS_REVIEW · PDF page 10
+## Q16 · Probability · OK · PDF page 10
 
 A biased die is marked with numbers 2, 4, 8, 16, 32, 32 on its faces and the probability of getting a face with mark $n$ is $\frac{1}{n}$. If the die is thrown thrice, then the probability, that the sum of the numbers obtained is 48, is :
 
@@ -436,7 +436,7 @@ A biased die is marked with numbers 2, 4, 8, 16, 32, 32 on its faces and the pro
 
 **Answer:** D
 
-> ⚠️ The printed solution ends at $\frac{7}{2^{12}}$ (option B), but both the NTA and Resonance keys say D, $\frac{13}{2^{12}}$. The key D is obtained when the face 32 (which appears twice) is given probability $\frac{2}{32} = \frac{1}{16}$: $\frac{1}{2^{12}} + 3 \cdot \frac{1}{8} \cdot \frac{1}{8} \cdot \frac{1}{16} = \frac{13}{2^{12}}$. The solution contradicts the key, so this question needs a person to check it.
+> ⚠️ The printed working gave the number 32 probability 1/32 and ended at 7/2^12 (option B). The face 32 appears twice, each with probability 1/32, so P(32) = 1/16 and the probability is 1/2^12 + 3/2^10 = 13/2^12, option D as both keys say; the last step has been corrected.
 
 **Solution:**
 
@@ -444,7 +444,9 @@ Given $P(n) = \frac{1}{n}$
 
 Favourable cases $(16, 16, 16), (32, 8, 8), (8, 32, 8), (8, 8, 32)$
 
-$\text{Prob} = \left(\frac{1}{16} \times \frac{1}{16} \times \frac{1}{16}\right) + 3 \times \left(\frac{1}{8} \times \frac{1}{8} \times \frac{1}{32}\right) = \frac{1}{2^{12}} + \frac{3}{2^{11}} = \frac{7}{2^{12}}$
+Each face marked 32 has probability $\frac{1}{32}$ (the six probabilities $\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \frac{1}{16} + \frac{1}{32} + \frac{1}{32}$ add up to 1), so $P(32) = \frac{2}{32} = \frac{1}{16}$
+
+$\text{Prob} = \left(\frac{1}{16} \times \frac{1}{16} \times \frac{1}{16}\right) + 3 \times \left(\frac{1}{8} \times \frac{1}{8} \times \frac{1}{16}\right) = \frac{1}{2^{12}} + \frac{3}{2^{10}} = \frac{13}{2^{12}}$
 
 
 ---

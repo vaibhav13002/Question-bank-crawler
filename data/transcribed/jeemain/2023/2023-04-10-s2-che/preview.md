@@ -1,6 +1,6 @@
 # 10 Apr 2023 Shift 2 · Chemistry
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-10-s2/resonance_chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-10-s2/resonance_chemistry.pdf`
 
 
 ---
@@ -361,7 +361,7 @@ Greater the stability of conjugate base, greater the acidity. For phenols, $-M$ 
 
 ---
 
-## Q76 · Some Basic Concepts of Chemistry · NEEDS_REVIEW · PDF page 8
+## Q76 · Some Basic Concepts of Chemistry · OK · PDF page 8
 
 Match List I with List II
 
@@ -394,7 +394,7 @@ Choose the correct answer from the options given below:
 
 **Answer:** D
 
-> ⚠️ Both NTA and Resonance give option 3 (A-II, B-III, C-IV, D-I), but the printed working points to option 4 (A-II, B-IV, C-I, D-III): 1 g H2 is about 11.35 L at STP (B-IV), 1 mol N2 is 28 g (C-I) and 0.5 mol SO2 is 32 g (D-III). Key as printed.
+> ⚠️ The source prints option 3, but its own working gives option 4: 16 g CH4 is 1 mol with 10 electrons per molecule (A-II), 1 g H2 is 0.5 mol, about 11.35 L at STP (B-IV), 1 mol N2 weighs 28 g (C-I) and 0.5 mol SO2 weighs 32 g (D-III). Option 3 would need 1 mol N2 to occupy 11.4 L, which is wrong.
 
 **Solution:**
 
@@ -673,14 +673,14 @@ $\mathrm{H_2O}$, CO, $\mathrm{N_2}$, $\mathrm{XeF_4}$
 
 ---
 
-## Q90 · Redox Reactions · NEEDS_REVIEW · PDF page 11
+## Q90 · Redox Reactions · OK · PDF page 11
 
 In alkaline medium, the reduction of permanganate anion involves a gain of \_\_\_\_\_\_\_\_\_\_\_\_ electrons.
 
 
 **Answer:** 3 (± 0)
 
-> ⚠️ The printed question has no blank or number before 'electrons' ('involves a gain of electrons'); a blank is added so it reads as a numerical question. NTA's answer is 3, as the working shows.
+> ⚠️ The source has no blank before 'electrons'; a blank was added so it reads as a numerical question. In (faintly) alkaline medium permanganate is reduced to MnO2 (Mn +7 to +4), a gain of 3 electrons, as in NCERT.
 
 **Solution:**
 

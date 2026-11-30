@@ -3,7 +3,7 @@
   "jeemain-2022-06-28-s1-mat-q67": "The printed limits of the second and third integrals (1/4 to 3/4 and 1/2 to 3/4) are slips: the value of [-8x^2 + 6x - 1] is 0 on [1/4, 1/2] and -1 on [1/2, 3/4]. The final value and key (option 3) are correct.",
   "jeemain-2022-06-28-s1-mat-q69": "The printed working has typos (16√3/3 where 32√2/3 is meant in the first term); the final value and key (option 2) are correct.",
   "jeemain-2022-06-28-s1-mat-q71": "The printed working has small slips in the integrand (x(x^2 - x) for x(x^2 - 1)); the result and key (option 1) are correct.",
-  "jeemain-2022-06-28-s1-mat-q74": "The printed working ends with an area of 5(3 + √5)/2, which does not equal option 3, (5 + 3√5)/2. A direct check gives (5 + 3√5)/2, so the key is right and the printed working has an error.",
+  "jeemain-2022-06-28-s1-mat-q74": "The printed working's last step gave 5(3 + √5)/2 instead of (5 + 3√5)/2; corrected. A direct check (tangent at O: x + 2y = 0, tangent at P: x = 1 + √5, so Q = (1 + √5, -(1 + √5)/2) and area = ½(1 + √5)(5 + √5)/2) also gives (5 + 3√5)/2, option C.",
   "jeemain-2022-06-28-s1-mat-q75": "The printed working writes PQ . (i + j + k) = 0 with the unknown foot T on the line (it should be PT); the result and key are correct.",
   "jeemain-2022-06-28-s1-mat-q90": "In the printed working the term 5√77/3 in the numerator of r is printed as √77/3, and the factor 4 in r = 4√(7/5) is printed like a root index; both are typesetting slips, the result (r^2 = 112/5) and key are correct."
  },

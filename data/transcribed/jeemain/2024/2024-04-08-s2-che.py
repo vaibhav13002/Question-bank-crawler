@@ -237,14 +237,14 @@ q(50, "Coordination Compounds",
 q(51, "Thermodynamics",
   p(r"\(\Delta_{vap}H^{\ominus}\) for water is +40.49 kJ mol<sup>&minus;1</sup> at 1 bar and 100&deg;C. Change in internal energy for this vapourisation under same condition is ______ kJ mol<sup>&minus;1</sup>. (Integer answer)",
     r"(Given R = 8.3 J K<sup>&minus;1</sup> mol<sup>&minus;1</sup>)"),
-  [], {"value": 38, "tolerance": 0},
-  p(r"\(\mathrm{H_2O(\ell) \rightleftharpoons H_2O(g)}\)&nbsp;&nbsp;&nbsp;\(\Delta H^0_{vap} = 40.79\) kJ / mole",
+  [], {"value": 37, "tolerance": 0},
+  p(r"\(\mathrm{H_2O(\ell) \rightleftharpoons H_2O(g)}\)&nbsp;&nbsp;&nbsp;\(\Delta H^0_{vap} = 40.49\) kJ / mole",
     r"\(\Delta H^0_{vap} = \Delta U^0_{vap} + \Delta n_g RT\)",
-    r"\(40.79 = \Delta U^0_{vap} + \dfrac{1 \times 8.3 \times 373.15}{1000}\)",
-    r"\(\Delta U^0_{vap} = 40.79 - 3.0971 = 37.6929\)",
-    r"\(\Delta U^0_{vap} \simeq 38\)"),
-  status="NEEDS_REVIEW",
-  note="The question gives the enthalpy of vapourisation as +40.49 kJ/mol but the solution uses 40.79 kJ/mol. With 40.49 the result would be about 37.4, not 38; the answer 38 matches 40.79 only.")
+    r"\(40.49 = \Delta U^0_{vap} + \dfrac{1 \times 8.3 \times 373.15}{1000}\)",
+    r"\(\Delta U^0_{vap} = 40.49 - 3.0971 = 37.3929\)",
+    r"\(\Delta U^0_{vap} \simeq 37\)"),
+  key="Verified on review (Career Point's key: 38)",
+  note="The source's working uses 40.79 kJ/mol instead of the 40.49 kJ/mol given in the question, which gives 38. With 40.49, ΔU = 40.49 - 3.097 = 37.39 ≈ 37; the solution is corrected to use the given value.")
 
 at(19)
 

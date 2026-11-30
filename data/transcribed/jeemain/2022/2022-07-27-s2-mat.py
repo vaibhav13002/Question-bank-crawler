@@ -41,7 +41,7 @@ q(2, "Complex Numbers and Quadratic Equations",
 at(23)
 
 q(3, "Complex Numbers and Quadratic Equations",
-  p(r"If \(\alpha, \beta\) are the roots of the equation \(x^2 - \left(5 + 3^{\sqrt{\log_3 5}} - 3^{\sqrt{\log_5 3}}\right) + 3\left(3^{(\log_3 5)^{\frac{1}{3}}} - 5^{(\log_5 3)^{\frac{2}{3}}} - 1\right) = 0\), then the equation, whose roots are \(\alpha + \frac{1}{\beta}\) and \(\beta + \frac{1}{\alpha}\), is"),
+  p(r"If \(\alpha, \beta\) are the roots of the equation \(x^2 - \left(5 + 3^{\sqrt{\log_3 5}} - 5^{\sqrt{\log_5 3}}\right)x + 3\left(3^{(\log_3 5)^{\frac{1}{3}}} - 5^{(\log_5 3)^{\frac{2}{3}}} - 1\right) = 0\), then the equation, whose roots are \(\alpha + \frac{1}{\beta}\) and \(\beta + \frac{1}{\alpha}\), is"),
   opts(r"\(3x^2 - 20x - 12 = 0\)", r"\(3x^2 - 10x - 4 = 0\)", r"\(3x^2 - 10x + 2 = 0\)", r"\(3x^2 - 20x + 16 = 0\)"),
   ["B"],
   p(r"\(3^{\sqrt{\log_3 5}} - 5^{\sqrt{\log_5 3}} = 3^{\sqrt{\log_3 5}} - \left(3^{\log_3 5}\right)^{\sqrt{\log_5 3}} = 0\)",
@@ -51,8 +51,8 @@ q(3, "Complex Numbers and Quadratic Equations",
     r"\(\alpha + \beta + \frac{1}{\alpha} + \frac{1}{\beta} = (\alpha + \beta) + \frac{\alpha + \beta}{\alpha\beta} = 5 - \frac{5}{3} = \frac{10}{3}\)",
     r"\(\left(\alpha + \frac{1}{\beta}\right)\left(\beta + \frac{1}{\alpha}\right) = 2 + \alpha\beta + \frac{1}{\alpha\beta} = 2 - 3 - \frac{1}{3} = \frac{-4}{3}\)",
     "So Equation must be option (2)."),
-  status="NEEDS_REVIEW",
-  note="The question as printed does not match its solution: the equation lacks the 'x' in the middle term (the solution notes this), and the printed second exponential is \\(3^{\\sqrt{\\log_5 3}}\\) while the solution works with \\(5^{\\sqrt{\\log_5 3}}\\). Kept as printed; the answer (option 2) follows the solution's reading.")
+  key="Verified on review (printed key: option 2)",
+  note="The printed question had two misprints, restored from the solution: the missing x after the middle bracket, and the term 3^(sqrt(log_5 3)) changed to 5^(sqrt(log_5 3)). Both exponential differences are then 0, the equation is x^2 - 5x - 3 = 0, and the new roots have sum 10/3 and product -4/3, giving option 2.")
 
 q(4, "Matrices",
   p(r"Let \(A = \begin{pmatrix} 4 & -2 \\ \alpha & \beta \end{pmatrix}\). If \(A^2 + \gamma A + 18I = 0\), then \(\det(A)\) is equal to ________ ."),
@@ -496,7 +496,8 @@ q(30, "Vector Algebra",
     r"Dividing (vii) by (v) \(\Rightarrow |\vec{a}|^2 = 4\alpha \Rightarrow |\vec{a}| = 2\sqrt{\alpha}\)",
     r"Dividing (viii) by (vi) \(\Rightarrow |\vec{b}|^2 = 36 \Rightarrow |\vec{b}| = 6\)",
     r"Now, as given, \(3\sqrt{\alpha} + 2\sqrt{\alpha} + 6 = \frac{1}{36} \Rightarrow \sqrt{\alpha} = \frac{-43}{36}\)"),
-  status="NEEDS_REVIEW",
-  note="The source's own working ends with \\(\\sqrt{\\alpha} = -43/36\\), which is impossible for \\(\\alpha \\gt 0\\), yet its printed answer is [00]. Kept as 0; the question has no valid answer (it was likely a dropped or bonus question).")
+  status="BONUS",
+  key="Bonus on review (printed answer: 00)",
+  note="No valid answer: the conditions force a, b, c to be mutually perpendicular with |b| = 6, so |a| + |b| + |c| > 6 can never equal 1/36 (the working gives sqrt(alpha) = -43/36). The printed 0 is kept and every answer is to be accepted.")
 
 paper.save()

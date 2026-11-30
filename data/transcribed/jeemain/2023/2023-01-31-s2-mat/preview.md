@@ -1,6 +1,6 @@
 # 31 Jan 2023 Shift 2 · Maths
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-31-s2/resonance_Mathematics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-31-s2/resonance_Mathematics.pdf`
 
 
 ---
@@ -681,20 +681,20 @@ Now distance of point $A(-2, 3, -4)$ from the plane P is $= \left|\frac{2(-2) - 
 
 ---
 
-## Q81 · Permutations and Combinations · NEEDS_REVIEW · PDF page 12
+## Q81 · Permutations and Combinations · OK · PDF page 12
 
 Let $A = [a_{ij}],\ a_{ij} \in Z \cap [0, 4],\ 1 \le i, j \le 2$. The number of matrices A such that the sum of all entries is a prime number $p \in (2, 13)$ is \_\_\_\_\_\_\_ .
 
 
-**Answer:** 196 (± 0)
+**Answer:** 204 (± 0)
 
-> ⚠️ Resonance prints NTA Ans. 196 but its own answer and working give 204 (counting matrices with entries 0 to 4 and entry sum 3, 5, 7 or 11 gives 20 + 52 + 80 + 52 = 204). Answer entered is NTA's 196. The working prints a\_23 in the sum where a\_21 is meant.
+> ⚠️ NTA's 196 is wrong. With entries 0 to 4 and entry sum 3, 5, 7 or 11 (the primes in (2, 13)) there are 20 + 52 + 80 + 52 = 204 matrices (checked by direct count).
 
 **Solution:**
 
 Let $A = \begin{bmatrix} a_{11} & a_{12} \\ a_{21} & a_{22} \end{bmatrix}$  $a_{11}, a_{12}, a_{21}, a_{22} \in \{0, 1, 2, 3, 4\}$
 
-Now $a_{11} + a_{12} + a_{23} + a_{22} =$ prime number $p = 3, 5, 7, 11$
+Now $a_{11} + a_{12} + a_{21} + a_{22} =$ prime number $p = 3, 5, 7, 11$
 
 $\Rightarrow (x^0 + x^1 + x^2 + x^3 + x^4)^4$
 

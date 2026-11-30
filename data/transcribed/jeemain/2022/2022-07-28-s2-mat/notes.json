@@ -1,9 +1,9 @@
 {
  "notes": {
-  "jeemain-2022-07-28-s2-mat-q10": "Career Point prints the answer as 2*: it gives NTA's answer (option 2, area A2 = 1 + e - ln 2) but says the region the question describes is A1, whose area is not in any option.",
+  "jeemain-2022-07-28-s2-mat-q10": "Decide between option 2 and Bonus; both computations are verified. The region enclosed by the three named curves (A1, between x = 0 and x = ln 2, which lies wholly above y = 1) has area (ln 2 + e^2) ln(ln 2 + e^2) - ln 2 - 2e^2 - 1 = 0.418, in no option. NTA's region A2 (bounded by the two curves and y = 1; x = ln 2 only touches its corner (ln 2, 1)) has area 1 + e - ln 2, option 2. Option 2 is kept; check NTA's final key for 28 Jul 2022 Shift 2: if it kept option 2, mark OK; if it dropped the question, mark BONUS.",
   "jeemain-2022-07-28-s2-mat-q19": "The question prints P(B\\A) and P(A\\B) with a backslash; the solution reads them as the conditional probabilities P(B/A) and P(A/B).",
   "jeemain-2022-07-28-s2-mat-q20": "The taxonomy has no Mathematical Reasoning chapter, so this question is filed under Sets.",
-  "jeemain-2022-07-28-s2-mat-q26": "The question asks for m - n, which would be 1 - 12 = -11, but the solution finds m = 1, n = 12 and gives m . n = 12, and the key is 12. The question was probably meant to ask for m . n.",
+  "jeemain-2022-07-28-s2-mat-q26": "The source prints 'm-n', a misprint for 'm.n' (the key 12 and the solution's last line are m . n); the question text is restored to m . n. The sum telescopes to exactly 2^12, so m = 1, n = 12 and m . n = 12.",
   "jeemain-2022-07-28-s2-mat-q27": "In the working, n = 0, 1, 2, 3, 4 does not exactly fit the interval (n = 4 gives a value below -pi, and n = -1 gives an admissible value), but there are five solutions either way, matching the key.",
   "jeemain-2022-07-28-s2-mat-q28": "The solution refers to an equation (3) that is not printed, and its last line (1 + root 3 i)/z does not equal 1 + 1/z as written (z + 1 is 1/2 + (root 3 / 2) i); the answer 6 is still correct."
  },

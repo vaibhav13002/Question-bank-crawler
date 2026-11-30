@@ -129,12 +129,13 @@ q(10, "Gravitation",
 q(11, "Electromagnetic Waves",
   p(r"The TV transmission tower at a particular station has a height of 125 m. For doubling the coverage of its range, the height of the tower should be increased by"),
   opts("125 m", "250 m", "375 m", "500 m"),
-  ["D"],
+  ["C"],
   p(r"\(d = \sqrt{2hR}\)",
     r"\(2d = \sqrt{2h'R}\)",
-    r"\(h' = 4h = 4 \times 125 = 500\) m"),
-  note="The key is (D) 500 m, but the working gives the new height h' = 500 m, so the height must be increased by 375 m (option C); the source's key and working disagree on what the question asks.",
-  status="NEEDS_REVIEW")
+    r"\(h' = 4h = 4 \times 125 = 500\) m",
+    r"Increase in height \(= h' - h = 500 - 125 = 375\) m"),
+  key="Verified on review (Resonance's printed key: option 4)",
+  note="Resonance's key D (500 m) is the new height, not the increase asked for. Doubling the range needs h' = 4h = 500 m, so the tower must be raised by 375 m (option C); that last step has been added to the working.")
 
 at(9)
 

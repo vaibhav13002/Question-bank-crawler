@@ -1,6 +1,6 @@
 # 28 Jun 2022 Shift 2 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-28-s2/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-28-s2/resonance_Chemistry.pdf`
 
 
 ---
@@ -643,7 +643,7 @@ $\left(\frac{N}{N_0}\right)100 = \left[e^{-0.287}\right] \times 100 = 75$
 
 ---
 
-## Q26 · Coordination Compounds · NEEDS_REVIEW · PDF page 16
+## Q26 · Coordination Compounds · OK · PDF page 16
 
 $[\mathrm{Fe(CN)_6}]^{4-}$
 
@@ -660,7 +660,7 @@ Among the given complexes, number of paramagnetic complexes is \_\_\_\_\_\_\_\_ 
 
 **Answer:** 2 (± 0)
 
-> ⚠️ The solution's table lists [Ni(CN)6]4- (an octahedral Ni2+ complex with 2 unpaired electrons), but the question has [Ni(CN)4]2-, which is square planar and diamagnetic. Counting the question's complexes gives 2 paramagnetic ones (Fe3+ and Ti3+), matching the printed answer 2; counting by the solution's own table would give 3. Printed as in the source.
+> ⚠️ The printed table had [Ni(CN)6]4- (2 unpaired electrons) instead of the question's [Ni(CN)4]2-, which is square planar and diamagnetic; that row has been corrected. Only [Fe(CN)6]3- and [Ti(CN)6]3- are paramagnetic, so the answer is 2 as keyed.
 
 **Solution:**
 
@@ -674,7 +674,9 @@ $[\mathrm{Ti(CN)_6}]^{3-}$: $\mathrm{Ti^{3+}} \Rightarrow 3d^1 \Rightarrow t_{2g
 
 $[\mathrm{Co(CN)_6}]^{3-}$: $\mathrm{Co^{3+}} \Rightarrow 3d^6 \Rightarrow t_{2g}^{2,2,2}, e^{0,0}$; 0
 
-$[\mathrm{Ni(CN)_6}]^{4-}$: $\mathrm{Ni^{2+}} \Rightarrow 3d^8 \Rightarrow t_{2g}^{2,2,2}, e^{1,1}$; 2
+$[\mathrm{Ni(CN)_4}]^{2-}$: $\mathrm{Ni^{2+}} \Rightarrow 3d^8$, square planar ($dsp^2$), all eight d electrons paired; 0
+
+Paramagnetic: $[\mathrm{Fe(CN)_6}]^{3-}$ and $[\mathrm{Ti(CN)_6}]^{3-}$, so the number is 2.
 
 
 ---

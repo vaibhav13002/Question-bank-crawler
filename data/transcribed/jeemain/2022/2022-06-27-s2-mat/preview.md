@@ -1,6 +1,6 @@
 # 27 Jun 2022 Shift 2 · Maths
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-27-s2/careerpoint_que_1733313132.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-27-s2/careerpoint_que_1733313132.pdf`
 
 
 ---
@@ -773,14 +773,14 @@ $= 98$
 
 ---
 
-## Q83 · Permutations and Combinations · NEEDS_REVIEW · PDF page 35
+## Q83 · Permutations and Combinations · OK · PDF page 35
 
-Let A be a matrix of order $2 \times 2$, whose entries are from the set $\{0, 1, 3, 4, 5\}$. If the sum of all the entries of A is a prime number p, $2 \lt p \lt 8$, then the number of such matrices A is \_\_\_\_\_\_\_\_\_\_\_.
+Let A be a matrix of order $2 \times 2$, whose entries are from the set $\{0, 1, 2, 3, 4, 5\}$. If the sum of all the entries of A is a prime number p, $2 \lt p \lt 8$, then the number of such matrices A is \_\_\_\_\_\_\_\_\_\_\_.
 
 
 **Answer:** 180 (± 0)
 
-> ⚠️ The question prints the set as {0, 1, 3, 4, 5}, but the working uses the entry 2 (for example (0, 0, 1, 2) and (0, 1, 2, 2)); the printed answer 180 is obtained only with 2 in the set, so the set is probably misprinted as {0, 1, 2, 3, 4, 5}. With the set as printed the count would differ.
+> ⚠️ The source prints the set as {0, 1, 3, 4, 5}, but its working uses the entry 2 throughout and the key 180 counts matrices with entries from {0, 1, 2, 3, 4, 5}, so the set has been restored to {0, 1, 2, 3, 4, 5}. A direct count gives 20 + 56 + 104 = 180 (with the set as printed it would be 76).
 
 **Solution:**
 

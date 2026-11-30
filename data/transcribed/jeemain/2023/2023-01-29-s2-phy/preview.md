@@ -1,6 +1,6 @@
 # 29 Jan 2023 Shift 2 · Physics
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-29-s2/resonance_Physics.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-01-29-s2/resonance_Physics.pdf`
 
 
 ---
@@ -127,11 +127,11 @@ R.P. $\propto \mu$
 
 ---
 
-## Q6 · Units and Measurement · NEEDS_REVIEW · PDF page 3
+## Q6 · Units and Measurement · OK · PDF page 3
 
 The equation of a circle is given by $x^2 + y^2 = a^2$, where a is the radius. If the equation is modified to change the origin other than (0, 0), then find out the correct dimensions of A and B in a new equation :
 
-$\left(a - At\right)^2\left(y - \dfrac{1}{B}\right)^2 = a^2$. The dimensions of t is given as [T<sup>-1</sup>].
+$\left(x - At\right)^2 + \left(y - \dfrac{t}{B}\right)^2 = a^2$. The dimensions of t is given as [T<sup>-1</sup>].
 
 - **(A)** A = [LT], B = [L<sup>-1</sup>T<sup>-1</sup>] ✅
 - **(B)** A = [L<sup>-1</sup>T], B = [LT<sup>-1</sup>]
@@ -140,7 +140,7 @@ $\left(a - At\right)^2\left(y - \dfrac{1}{B}\right)^2 = a^2$. The dimensions of 
 
 **Answer:** A
 
-> ⚠️ The question prints the term as (y - 1/B), which would make B a length; the working and the key (B = [L^-1 T^-1]) use (y - t/B). Question printed as in the source.
+> ⚠️ The source prints the new equation as (a - At)^2 (y - 1/B)^2 = a^2; restored to (x - At)^2 + (y - t/B)^2 = a^2, the form the printed working uses (with 1/B no option fits). Then [A] = [x]/[t] = [LT] and [B] = [t]/[y] = [L^-1 T^-1], option 1.
 
 **Solution:**
 
@@ -474,7 +474,7 @@ For the given figure, choose the correct options:
 
 **Answer:** C
 
-> ⚠️ The figure carries no (a)/(b) labels; taking the left circuit (with L and C) as (a), the right as (b), but the working uses Z\_a = 40 and Z\_b = sqrt(40^2 + (X\_L - X\_C)^2), i.e. the labels (a) and (b) are swapped relative to the figure. The key (option 3) follows the working's labelling (b = the circuit with L and C). Check the figure against the key.
+> ⚠️ Still open: the figure in the source has no (a)/(b) labels. Check the figure in NTA's official paper: if (a) is the circuit with only the 40 ohm resistor and (b) the R-L-C circuit, option 3 is right (Z\_b >= Z\_a, so I\_b <= I\_a), as the key and working assume; if (a) is the R-L-C circuit, option 2 is right instead. Options 1 and 4 are wrong either way.
 
 **Solution:**
 

@@ -5,7 +5,7 @@
   "jeemain-2023-01-30-s1-che-q44": "The four reactions are labelled (1)-(4) in the figure but are referred to as A-D in the options and the solution; (1)-(4) correspond to A-D.",
   "jeemain-2023-01-30-s1-che-q50": "The printed working gives K for Z = 37 (it is Rb), Pt as 6s2 6d8 and Te as 4f10; corrected to the actual configurations. The block assignments and the answer are unchanged.",
   "jeemain-2023-01-30-s1-che-q56": "The printed question says '0.0 1M HCl'; read as 0.01 M, as the working uses.",
-  "jeemain-2023-01-30-s1-che-q57": "The source prints NTA's answer as 221 and Resonance's own answer as 148; its working gives 148 ppm. NTA's 221 is used here; check which is right."
+  "jeemain-2023-01-30-s1-che-q57": "NTA's 221 is wrong. DCM mass = 2.6 x 10^-3 x 0.671141 x 85 = 0.1483 g, chloroform mass = 671.141 x 1.49 = 1000 g, so DCM = 0.1483/1000 x 10^6 = 148 ppm by mass."
  },
  "pages": {
   "jeemain-2023-01-30-s1-che-q31": 2,

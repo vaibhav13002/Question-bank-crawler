@@ -647,16 +647,16 @@ $W_{\mathrm{NH_3}} = \dfrac{131.8 \times 1000}{112} \times 3 \times 17 = 60$ Kg
 
 ---
 
-## Q83 · Thermodynamics · NEEDS_REVIEW · PDF page 12
+## Q83 · Thermodynamics · BONUS · PDF page 12
 
 One mole of an ideal gas at 350K is in a 2.0 L vessel of thermally conducting walls, which are in contact with the surroundings. It undergoes isothermal reversible expansion from 2.0L to 3.0L against a constant pressure of 4 atm. The change in entropy of the surroundings ($\Delta S$) is\_\_\_\_\_\_\_$\mathrm{JK^{-1}}$ (Nearest integer)
 
 Given: R= 8.314 J $\mathrm{K^{-1}\,mol^{-1}}$. (Challengeble)
 
 
-**Answer:** 3 (± 0)
+**Answer:** -3 (± 0)
 
-> ⚠️ The source prints NTA's answer 3 and Resonance's own answer -2, and its working gives -1.157 J, which matches neither. NTA's answer 3 is kept; the key needs checking.
+> ⚠️ The question is self-contradictory: a reversible isothermal expansion cannot take place against a constant external pressure of 4 atm. Read as reversible, the surroundings' entropy change is -nR ln 1.5 = -3.37, about -3; read as expansion against 4 atm, it is -405.3/350 = -1.16, about -1. Neither gives NTA's +3 or Resonance's -2. The value -3 is kept as the closest to the intended (reversible) reading; a line for that case has been added to the working.
 
 **Solution:**
 
@@ -665,6 +665,8 @@ $\Delta S_{Surr} = \dfrac{-P_{ext}(V_2 - V_1)}{T}$
 $\Delta S_{Surr} = \dfrac{-4(3-2) \times 101.3}{350}$
 
 $= -1.157$ J
+
+For a reversible isothermal expansion instead, $\Delta S_{Surr} = -\Delta S_{sys} = -nR\ln\frac{V_2}{V_1} = -8.314 \times \ln 1.5 = -3.37\ \mathrm{JK^{-1}}$
 
 
 ---

@@ -70,12 +70,13 @@ q(6, "The d- and f-Block Elements",
 at(5)
 
 q(7, "General Principles and Processes of Isolation of Elements",
-  p("In isolation of which one of the following metals from their ores, the use of cyanide salt is commonly involved ?"),
+  p("In isolation of which one of the following metals from their ores, the use of cyanide salt is not commonly involved ?"),
   opts("Zinc", "Gold", "Silver", "Copper"),
   ["D"],
-  p(r"Chief extraction of Cu is, \(\mathrm{CuFeS_2}\). In it self reduction is involved."),
-  status="NEEDS_REVIEW",
-  note="The source's answer is (D) Copper, with a solution about self-reduction of copper pyrites that does not mention cyanide. Cyanide leaching is the standard process for gold and silver (options B and C), so the key looks wrong. The printed answer is kept for review. The question text is also cut off at the right edge of the page (\"cyanide salt\"); completed as \"cyanide salt is commonly involved\".")
+  p("Gold and silver are leached from their ores with NaCN or KCN (cyanide process), and NaCN is used as a depressant for ZnS in the froth flotation that separates it from PbS.",
+    r"Chief extraction of Cu is, \(\mathrm{CuFeS_2}\). In it self reduction is involved; no cyanide is used."),
+  key="Verified on review (printed key: option 4)",
+  note="The question line is cut off at the right edge of the source page after 'cyanide salt'; the key (D, copper) fits only the reading 'is not commonly involved', which has been restored. Cyanide is used for gold and silver (leaching) and for zinc (NaCN depressant for ZnS in froth flotation), not for copper, which is extracted from copper pyrites by self-reduction. A line on this has been added to the working.")
 
 q(8, "Hydrogen",
   p("Which one of the following reactions indicates the reducing ability of hydrogen peroxide in basic medium ?"),

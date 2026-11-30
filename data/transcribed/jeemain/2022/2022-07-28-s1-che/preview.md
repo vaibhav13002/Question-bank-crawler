@@ -1,6 +1,6 @@
 # 28 Jul 2022 Shift 1 · Chemistry
 
-30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-28-s1/resonance_Chemistry.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-07-28-s1/resonance_Chemistry.pdf`
 
 
 ---
@@ -699,18 +699,22 @@ $\mu$ (spin only) $= \sqrt{3(3+2)} = \sqrt{15}$ BM $= 3.87$ BM $\approx 4$ BM
 
 ---
 
-## Q29 · Coordination Compounds · NEEDS_REVIEW · PDF page 14
+## Q29 · Coordination Compounds · OK · PDF page 14
 
 Total number of relatively more stable isomer(s) possible for octahedral complex $\mathrm{[Cu(en)_2(SCN)_2]}$ will be \_\_\_\_\_\_\_\_.
 
 
 **Answer:** 3 (± 0)
 
-> ⚠️ The source prints "NTA Answer is 3, Reso Answer is 6" and gives no solution. NTA's answer, 3, is used.
+> ⚠️ NTA (3) and Resonance (6) disagree. 'Relatively more stable' restricts the count to the N-bonded (isothiocyanato) form preferred by Cu2+; it has trans plus a cis enantiomeric pair, 3 isomers. No solution was printed; a short one is added.
 
 **Solution:**
 
-*No solution in the source.*
+$\mathrm{Cu^{2+}}$ bonds preferably through the N end of the ambidentate thiocyanate, so the more stable isomers are those of $\mathrm{[Cu(en)_2(NCS)_2]}$.
+
+Geometrical isomers: trans (optically inactive) and cis (optically active, a pair of enantiomers).
+
+Total = 1 + 2 = 3
 
 
 ---

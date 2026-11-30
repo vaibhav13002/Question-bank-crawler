@@ -352,7 +352,7 @@ q(82, "Complex Numbers and Quadratic Equations",
 at(35)
 
 q(83, "Permutations and Combinations",
-  p(r"Let A be a matrix of order \(2 \times 2\), whose entries are from the set \(\{0, 1, 3, 4, 5\}\). If the sum of all the entries of A is a prime number p, \(2 \lt p \lt 8\), then the number of such matrices A is ___________."),
+  p(r"Let A be a matrix of order \(2 \times 2\), whose entries are from the set \(\{0, 1, 2, 3, 4, 5\}\). If the sum of all the entries of A is a prime number p, \(2 \lt p \lt 8\), then the number of such matrices A is ___________."),
   [],
   {"value": 180, "tolerance": 0},
   p(r"\(\because\) Sum of all entries of matrix A must be prime p such that \(2 \lt p \lt 8\) then sum of entries may be 3, 5 or 7.",
@@ -367,8 +367,8 @@ q(83, "Permutations and Combinations",
     r"\(\therefore\) Total number of required matrices",
     r"\(= 20 + 56 + 104\)",
     r"\(= 180\)"),
-  status="NEEDS_REVIEW",
-  note="The question prints the set as {0, 1, 3, 4, 5}, but the working uses the entry 2 (for example (0, 0, 1, 2) and (0, 1, 2, 2)); the printed answer 180 is obtained only with 2 in the set, so the set is probably misprinted as {0, 1, 2, 3, 4, 5}. With the set as printed the count would differ.")
+  key="Verified on review (printed key: 180)",
+  note="The source prints the set as {0, 1, 3, 4, 5}, but its working uses the entry 2 throughout and the key 180 counts matrices with entries from {0, 1, 2, 3, 4, 5}, so the set has been restored to {0, 1, 2, 3, 4, 5}. A direct count gives 20 + 56 + 104 = 180 (with the set as printed it would be 76).")
 
 q(84, "Binomial Theorem",
   p(r"If the sum of the coefficients of all the positive powers of x, in the Binomial expansion of \(\left(x^n + \frac{2}{x^5}\right)^7\) is 939, then the sum of all the possible integral values of n is ___________."),

@@ -1,10 +1,10 @@
 {
  "notes": {
-  "jeemain-2023-01-24-s2-mat-q74": "The question as printed breaks off after \"the distance of the point (2λ, λ, -λ)\": the plane it is measured from is missing. The solution measures the distance from the plane P2, which gives the keyed answer 3√6.",
-  "jeemain-2023-01-24-s2-mat-q80": "Option (1) is printed with 75/5 as the first entry, but the solution finds λ = 72/5 and keys option (1). The printed option is kept as it stands.",
+  "jeemain-2023-01-24-s2-mat-q74": "The question as printed breaks off after 'the distance of the point (2λ, λ, -λ)'; restored 'from the plane P2 is', the plane the solution uses. λ = -4 gives the point (-8, -4, 4) at distance 18/√6 = 3√6 from P2.",
+  "jeemain-2023-01-24-s2-mat-q80": "Option (1) is printed as (75/5, -21/5); restored to (72/5, -21/5), as the other options and the solution show. D = 5λ - 72 = 0 and D3 = -(5μ + 21) = 0 give λ = 72/5, μ = -21/5, and the third equation is then a combination of the first two.",
   "jeemain-2023-01-24-s2-mat-q87": "The printed working uses 10 balls in urn C (probability terms with denominator 10), while the question prints 4 black balls in urn C. Both readings give λ = 6, so the answer is unchanged.",
-  "jeemain-2023-01-24-s2-mat-q88": "The question as printed asks for \"the square of all possible values of λ\" (and lacks the word \"distance\"). The keyed answer 384 is the square of the sum of the values, (8√6)^2, as the solution computes; the sum of the squares would be 624.",
-  "jeemain-2023-01-24-s2-mat-q90": "The source prints no options for this question and keys \"(2)\", while its solution also ends at the value 2, so it is kept as a numeric question with answer 2. The working leaves out θ = 2π (which also satisfies the condition in [0, 2π]); counting it the sum would be 5/2."
+  "jeemain-2023-01-24-s2-mat-q88": "Restored the question to 'the shortest distance between the lines ... the square of the sum of all possible values of λ' (the source drops 'distance' and 'the sum of'); λ = 10√6 or -2√6, and (8√6)² = 384. The solution's last line said 'sum of square' and is corrected.",
+  "jeemain-2023-01-24-s2-mat-q90": "The source prints the interval as [0, 2π) (half-open); the transcript had [0, 2π] and is corrected. S = {0, π/2, 3π/4, π, 3π/2, 7π/4}, and the sum is 4(1/2) + 2(0) = 2. No options are printed, so it is kept as a numeric question."
  },
  "pages": {
   "jeemain-2023-01-24-s2-mat-q61": 2,

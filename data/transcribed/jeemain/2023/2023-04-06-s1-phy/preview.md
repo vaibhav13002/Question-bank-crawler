@@ -1,6 +1,6 @@
 # 6 Apr 2023 Shift 1 · Physics
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-06-s1/resonance_physics.pdf`
+30 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2023/2023-04-06-s1/resonance_physics.pdf`
 
 
 ---
@@ -43,22 +43,26 @@ The resistivity ($\rho$) of semiconductor varies with temperature. Which of the 
 
 ---
 
-## Q33 · Electromagnetic Waves · NEEDS_REVIEW · PDF page 2
+## Q33 · Electromagnetic Waves · OK · PDF page 2
 
 For the plane electromagnetic wave given by $E = E_o\sin(\omega t - kx)$ and $B = B_o\sin(\omega t - kx)$, the ratio of average electric energy density to average magnetic energy density is
 
 - **(A)** $\frac{1}{2}$
-- **(B)** 1
-- **(C)** 4 ✅
+- **(B)** 1 ✅
+- **(C)** 4
 - **(D)** 2
 
-**Answer:** C
+**Answer:** B
 
-> ⚠️ Both NTA and Resonance key option (3) = 4, but for an electromagnetic wave the average electric and magnetic energy densities are equal (ratio 1, option 2). No solution is printed. Answer kept as printed; needs a decision.
+> ⚠️ Both printed keys give option 3 (= 4), but in an electromagnetic wave the average electric and magnetic energy densities are equal, so the ratio is 1, option 2. No solution is printed; a short one was added.
 
 **Solution:**
 
-*No solution in the source.*
+Average electric energy density $= \frac{1}{4}\epsilon_0 E_0^2$, average magnetic energy density $= \frac{B_0^2}{4\mu_0}$
+
+With $B_0 = \frac{E_0}{c}$ and $c^2 = \frac{1}{\mu_0\epsilon_0}$: $\frac{B_0^2}{4\mu_0} = \frac{E_0^2\mu_0\epsilon_0}{4\mu_0} = \frac{1}{4}\epsilon_0 E_0^2$
+
+So the ratio is 1.
 
 
 ---
@@ -473,14 +477,14 @@ strain $= \frac{x}{\ell} = \frac{F}{yA} = \frac{F}{y \times \pi r^2} = \frac{62.
 
 ---
 
-## Q52 · Alternating Current · NEEDS_REVIEW · PDF page 8
+## Q52 · Alternating Current · OK · PDF page 8
 
-An ideal transformer with purely resistive load operates at 12 kV on the primary side. It supplies electrical energy to a number of nearby houses at 120 V. The average rate of energy consumption in the houses served by the transformer is 60 kW. The value of resistive load (Rs) required in the secondary circuit will be \_\_\_\_\_\_\_\_\_\_\_\_ M$\Omega$.
+An ideal transformer with purely resistive load operates at 12 kV on the primary side. It supplies electrical energy to a number of nearby houses at 120 V. The average rate of energy consumption in the houses served by the transformer is 60 kW. The value of resistive load (Rs) required in the secondary circuit will be \_\_\_\_\_\_\_\_\_\_\_\_ m$\Omega$.
 
 
 **Answer:** 240 (± 0)
 
-> ⚠️ The printed working takes the power as 60 W (the question says 60 kW) and gets 240, which would be in ohms; with 60 kW the load is 0.24 ohm, not 240 M$\Omega$. The question units and the keyed answer 240 do not agree. Answer kept as printed (NTA and Resonance both 240).
+> ⚠️ The source prints the unit as MOhm; restored to milliohm (mOhm), the only reading that gives the keyed 240: R = 120^2 / 60000 = 0.24 ohm = 240 mOhm. The working's 60 W was corrected to 60 kW.
 
 **Solution:**
 
@@ -488,13 +492,13 @@ $V_1 = 12$ KV
 
 $V_2 = 120$ V
 
-$P_2 = 60$ W
+$P_2 = 60$ kW
 
 $R_2 = ?$
 
 $P = \frac{V^2}{R}$
 
-$R_2 = \frac{V_2^2}{P_2} = \frac{120^2}{60} = 240$
+$R_2 = \frac{V_2^2}{P_2} = \frac{120^2}{60 \times 10^3} = 0.24\ \Omega = 240\ \mathrm{m}\Omega$
 
 
 ---

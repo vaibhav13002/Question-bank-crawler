@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeemain-2023-01-30-s1-mat-q71": "The printed answer is (4), which is 5, but the printed solution lists 7 elements to be added (option 2). Kept as printed."
+  "jeemain-2023-01-30-s1-mat-q71": "The printed key (4) = 5 is wrong; its own working lists 7 pairs. Symmetry adds (b, a), (c, b); transitivity then forces (a, a), (b, b), (c, c), (a, c), (c, a), so all 9 pairs are needed and 7 must be added, option 2."
  },
  "pages": {
   "jeemain-2023-01-30-s1-mat-q61": 2,

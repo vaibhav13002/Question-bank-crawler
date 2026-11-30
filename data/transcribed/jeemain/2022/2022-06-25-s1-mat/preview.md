@@ -1,6 +1,6 @@
 # 25 Jun 2022 Shift 1 · Maths
 
-30 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-25-s1/resonance_Mathematics.pdf`
+30 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeemain/2022/2022-06-25-s1/resonance_Mathematics.pdf`
 
 
 ---
@@ -255,17 +255,18 @@ $\lim_{x \to 1} \frac{f(x)}{x - 1} = 1 - 4 - 4 + 56 - 64 = -15$
 
 ---
 
-## Q10 · Probability · NEEDS_REVIEW · PDF page 7
+## Q10 · Probability · OK · PDF page 7
 
 Let $E_1$ and $E_2$ be two events such that the conditional probabilities $P(E_1 | E_2) = \frac{1}{2}$, $P(E_2 | E_1) = \frac{3}{4}$ and $P(E_1 \cap E_2) = \frac{1}{8}$. Then :
 
 - **(A)** $P(E_1 \cap E_2) = P(E_1)\cdot P(E_2)$
 - **(B)** $P(E_1' \cap E_2') = P(E_1')\cdot P(E_2)$
 - **(C)** $P(E_1 \cap E_2') = P(E_1)\cdot P(E_2)$ ✅
+- **(D)** $P(E_1' \cap E_2) = P(E_1)\cdot P(E_2)$
 
 **Answer:** C
 
-> ⚠️ The PDF prints only three options (A to C), but its solution works through four, (1) to (4); the fourth option is missing from the printed question (it appears to be $P(E_1' \cap E_2) = P(E_1)\cdot P(E_2)$, the solution's (3)). The solution's (4), $P(E_1 \cap E_2') = P(E_1)P(E_2)$, is the printed option C, which matches the key.
+> ⚠️ The source prints only three options; the fourth, P(E1' n E2) = P(E1).P(E2), has been restored as option D from the printed working, which checks it as its (3). With P(E1) = 1/6 and P(E2) = 1/4, only P(E1 n E2') = 1/6 - 1/8 = 1/24 = P(E1)P(E2) holds, so the answer is C.
 
 **Solution:**
 
