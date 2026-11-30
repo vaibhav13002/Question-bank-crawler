@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-253 flagged: 233 NEEDS_REVIEW, 0 DROPPED, 20 BONUS
+258 flagged: 238 NEEDS_REVIEW, 0 DROPPED, 20 BONUS
 
-## NEEDS_REVIEW (233)
+## NEEDS_REVIEW (238)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -245,6 +245,11 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 17 Mar 2021 Shift 2 | Physics | [12](../transcribed/jeemain/2021/2021-03-17-s2-phy/preview.md) | 6 | Alternating Current | The two lists are badly jumbled in the PDF: the text naming the circuits runs into the List II entries, the circuit in (b) is not printed, and (c)'s entry is labelled (i) again with "legs". The lists here are reconstructed in the standard form of this question; the printed answer (2) agrees with it. |
 | 17 Mar 2021 Shift 2 | Physics | [15](../transcribed/jeemain/2021/2021-03-17-s2-phy/preview.md) | 8 | Dual Nature of Radiation and Matter | The printed answer is (3), with a sum of squares \(v_1^2 + v_2^2\) on the left, but the working gives the difference \(V_2^2 - V_1^2\) (and none of the options is this difference); the sign in option (3) looks misprinted. |
 | 17 Mar 2021 Shift 2 | Maths | [21](../transcribed/jeemain/2021/2021-03-17-s2-mat/preview.md) | 14 | Binomial Theorem | The PDF prints the numerical answer as 3, which is the position of the term (\(T_3\)) and not its value. With \(n = 6\) and \(a = \frac{1}{2}\) (from the given ratio 12:8:3), the term independent of \(x\) is \({}^6C_2a^2 = \frac{15}{4}\). The printed key is kept; the answer needs checking against the NTA key. |
+| 18 Mar 2021 Shift 1 | Chemistry | [3](../transcribed/jeemain/2021/2021-03-18-s1-che/preview.md) | 2 | Hydrogen | The source prints "NTA answer is (2), Reso answer is Bonus". NTA's answer (option 2) is used; Resonance considers the question a bonus. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 18 Mar 2021 Shift 1 | Chemistry | [15](../transcribed/jeemain/2021/2021-03-18-s1-che/preview.md) | 6 | The Solid State | The source prints the stem of question 14 again as question 15 (a copy-paste error), while the options and the solution are about a binary compound of M and A with an hcp lattice. The stem as printed does not match its options; the real question is probably: "In a binary compound, atoms of element A form an hcp structure and those of element M occupy 2/3 of the tetrahedral voids of the hcp structure. The formula of the binary compound is". |
+| 18 Mar 2021 Shift 2 | Physics | [30](../transcribed/jeemain/2021/2021-03-18-s2-phy/preview.md) | 13 | Work, Energy and Power | The PDF restarts the numerical-value section at 1; it is numbered 21-30 here (printed number 10). The working writes \(100 \times x^2\) for \(\frac{1}{2}kx^2\), which does not match k = 10 N/m (that gives \(x = \sqrt{40} \approx 6.3\) m compression); the printed answer 6 follows only from the printed working. |
+| 18 Mar 2021 Shift 2 | Chemistry | [23](../transcribed/jeemain/2021/2021-03-18-s2-che/preview.md) | 8 | The p-Block Elements | The source prints "NTA answer is (1), Reso answer is (19)". NTA's key (1) is kept; the solution given works out 19. (key: NTA answer as quoted by Resonance (Resonance's own answer: 19)) |
+| 18 Mar 2021 Shift 2 | Chemistry | [27](../transcribed/jeemain/2021/2021-03-18-s2-che/preview.md) | 9 | Solutions | The question gives a boiling point of 100.25°C (elevation 0.25 K), but the solution works with an elevation of 0.52 K, which does not match the data as printed. The key (100) follows the solution. |
 
 ## BONUS (20)
 
