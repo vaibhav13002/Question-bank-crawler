@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-59 flagged: 44 NEEDS_REVIEW, 2 DROPPED, 13 BONUS
+71 flagged: 56 NEEDS_REVIEW, 2 DROPPED, 13 BONUS
 
-## NEEDS_REVIEW (44)
+## NEEDS_REVIEW (56)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -56,6 +56,18 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | JEE Advanced | 2007 Paper 1 | Physics | [17](../transcribed/jeeadv/2007/2007-p1-phy/preview.md) | 6 | Kinetic Theory | The archived paper omits the passage (and figure) this question refers to; check against the original paper before use. |
 | JEE Advanced | 2007 Paper 1 | Physics | [18](../transcribed/jeeadv/2007/2007-p1-phy/preview.md) | 7 | Kinetic Theory | The archived paper omits the passage (and figure) this question refers to; check against the original paper before use. |
 | JEE Advanced | 2007 Paper 1 | Physics | [19](../transcribed/jeeadv/2007/2007-p1-phy/preview.md) | 7 | Mechanical Properties of Fluids | The archived paper omits the passage (and figure) this question refers to; check against the original paper before use. |
+| JEE Advanced | 2007 Paper 2 | Physics | [14](../transcribed/jeeadv/2007/2007-p2-phy/preview.md) | 7 | Waves | The paragraph (and figure) that these questions refer to is missing from the archived paper; the question is kept as printed. Check it against the original paper. |
+| JEE Advanced | 2007 Paper 2 | Physics | [15](../transcribed/jeeadv/2007/2007-p2-phy/preview.md) | 7 | Waves | The paragraph (and figure) that these questions refer to is missing from the archived paper; the question is kept as printed. Check it against the original paper. |
+| JEE Advanced | 2007 Paper 2 | Physics | [16](../transcribed/jeeadv/2007/2007-p2-phy/preview.md) | 7 | Waves | The paragraph (and figure) that these questions refer to is missing from the archived paper; the question is kept as printed. Check it against the original paper. |
+| JEE Advanced | 2007 Paper 2 | Physics | [17](../transcribed/jeeadv/2007/2007-p2-phy/preview.md) | 7 | Ray Optics and Optical Instruments | The paragraph (and figure) that these questions refer to is missing from the archived paper; the question is kept as printed. Check it against the original paper. |
+| JEE Advanced | 2007 Paper 2 | Physics | [18](../transcribed/jeeadv/2007/2007-p2-phy/preview.md) | 8 | Wave Optics | The paragraph (and figure) that these questions refer to is missing from the archived paper; the question is kept as printed. Check it against the original paper. |
+| JEE Advanced | 2007 Paper 2 | Physics | [19](../transcribed/jeeadv/2007/2007-p2-phy/preview.md) | 8 | Ray Optics and Optical Instruments | The paragraph (and figure) that these questions refer to is missing from the archived paper; the question is kept as printed. Check it against the original paper. |
+| JEE Advanced | 2007 Paper 2 | Chemistry | [39](../transcribed/jeeadv/2007/2007-p2-che/preview.md) | 16 | Alcohols, Phenols and Ethers | The passage and reaction scheme that Q39-Q41 refer to ("the above reaction") are not in the archived paper; the questions are kept as printed. Check against the original paper (the Reimer-Tiemann reaction of p-cresol, with intermediate I). |
+| JEE Advanced | 2007 Paper 2 | Chemistry | [40](../transcribed/jeeadv/2007/2007-p2-che/preview.md) | 17 | Alcohols, Phenols and Ethers | The passage and reaction scheme that Q39-Q41 refer to ("the above reaction") are not in the archived paper; the questions are kept as printed. Check against the original paper (the Reimer-Tiemann reaction of p-cresol, with intermediate I). |
+| JEE Advanced | 2007 Paper 2 | Chemistry | [41](../transcribed/jeeadv/2007/2007-p2-che/preview.md) | 17 | Alcohols, Phenols and Ethers | The passage and reaction scheme that Q39-Q41 refer to ("the above reaction") are not in the archived paper; the questions are kept as printed. Check against the original paper (the Reimer-Tiemann reaction of p-cresol, with intermediate I). |
+| JEE Advanced | 2007 Paper 2 | Maths | [58](../transcribed/jeeadv/2007/2007-p2-mat/preview.md) | 24 | Sequences and Series | The paragraph for Q58-60 is missing from the archived PDF (it is not on any page). The standard text of the 2007 paper's paragraph has been supplied; check it against another copy of the paper. |
+| JEE Advanced | 2007 Paper 2 | Maths | [59](../transcribed/jeeadv/2007/2007-p2-mat/preview.md) | 24 | Sequences and Series | The paragraph for Q58-60 is missing from the archived PDF (it is not on any page). The standard text of the 2007 paper's paragraph has been supplied; check it against another copy of the paper. |
+| JEE Advanced | 2007 Paper 2 | Maths | [60](../transcribed/jeeadv/2007/2007-p2-mat/preview.md) | 25 | Sequences and Series | The paragraph for Q58-60 is missing from the archived PDF (it is not on any page). The standard text of the 2007 paper's paragraph has been supplied; check it against another copy of the paper. |
 
 ## DROPPED (2)
 
