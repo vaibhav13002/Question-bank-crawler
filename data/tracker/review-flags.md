@@ -4,7 +4,7 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-21 flagged: 17 NEEDS_REVIEW, 0 DROPPED, 4 BONUS
+22 flagged: 17 NEEDS_REVIEW, 0 DROPPED, 5 BONUS
 
 ## NEEDS_REVIEW (17)
 
@@ -30,7 +30,7 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | JEE Advanced | 2020 Paper 2 | Physics | [17](../transcribed/jeeadv/2020/2020-p2-phy/preview.md) | 15 | Electromagnetic Induction | Resonance's answer: 55 or 35. The result depends on the sign of the mutual inductance (the figure does not show the winding sense); check which value is accepted. |
 | JEE Advanced | 2019 Paper 2 | Physics | [14](../transcribed/jeeadv/2019/2019-p2-phy/preview.md) | 9 | Experimental Skills | Resonance's answer: 0.69, and its solution (a reading error of 0.25 cm in each position) gives 0.69. The official key accepts 1.35 to 1.45, shown here as 1.40 with tolerance 0.05. The printed solution therefore does not reach the official answer (the official value takes the error as one full division, 0.5 cm, per reading): replace or drop the solution. |
 
-## BONUS (4)
+## BONUS (5)
 
 Bonus question (marks to all). Nothing to fix; confirm against the official final key.
 
@@ -40,3 +40,4 @@ Bonus question (marks to all). Nothing to fix; confirm against the official fina
 | JEE Advanced | 2024 Paper 2 | Chemistry | [11](../transcribed/jeeadv/2024/2024-p2-che/preview.md) | 9 | Chemical Kinetics | The official final key says: Question Dropped, marks to all. Resonance's answer: 143. |
 | JEE Advanced | 2023 Paper 2 | Physics | [16](../transcribed/jeeadv/2023/2023-p2-phy/preview.md) | 15 | Mechanical Properties of Fluids | The official key dropped this question (marks to all). The answer shown, 60.8, is Resonance's. |
 | JEE Advanced | 2023 Paper 2 | Physics | [17](../transcribed/jeeadv/2023/2023-p2-phy/preview.md) | 16 | Mechanical Properties of Fluids | The official key dropped this question (marks to all). The answer shown, 20, is Resonance's. |
+| JEE Advanced | 2017 Paper 1 | Chemistry | [29](../transcribed/jeeadv/2017/2017-p1-che/preview.md) | 20 | Chemical Bonding and Molecular Structure | The paper prints: due to a printing inconsistency in this question (and the corresponding question in all other codes), +3 marks are awarded to all candidates. Resonance's answer: 6 (H2, Li2, Be2, C2, N2, F2); entered as the value. |
