@@ -1,0 +1,27 @@
+{
+ "notes": {
+  "jeeadv-2023-p2-phy-q7": "Resonance's working for (A) and (B) swaps which E component gives which B component; the official key (A, D) is used.",
+  "jeeadv-2023-p2-phy-q8": "Resonance's working is garbled in the last line (units mixed); the answer 30 agrees with the official key.",
+  "jeeadv-2023-p2-phy-q16": "The official key dropped this question (marks to all). The answer shown, 60.8, is Resonance's.",
+  "jeeadv-2023-p2-phy-q17": "The official key dropped this question (marks to all). The answer shown, 20, is Resonance's."
+ },
+ "pages": {
+  "jeeadv-2023-p2-phy-q1": 3,
+  "jeeadv-2023-p2-phy-q2": 4,
+  "jeeadv-2023-p2-phy-q3": 4,
+  "jeeadv-2023-p2-phy-q4": 5,
+  "jeeadv-2023-p2-phy-q5": 5,
+  "jeeadv-2023-p2-phy-q6": 6,
+  "jeeadv-2023-p2-phy-q7": 8,
+  "jeeadv-2023-p2-phy-q8": 8,
+  "jeeadv-2023-p2-phy-q9": 9,
+  "jeeadv-2023-p2-phy-q10": 11,
+  "jeeadv-2023-p2-phy-q11": 11,
+  "jeeadv-2023-p2-phy-q12": 12,
+  "jeeadv-2023-p2-phy-q13": 12,
+  "jeeadv-2023-p2-phy-q14": 13,
+  "jeeadv-2023-p2-phy-q15": 13,
+  "jeeadv-2023-p2-phy-q16": 15,
+  "jeeadv-2023-p2-phy-q17": 16
+ }
+}
