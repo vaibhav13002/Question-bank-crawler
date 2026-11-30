@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2019-04-12-s1-che-q25": "The question prints the mass of 5 moles of AB2 as 125 x 10^-5 kg, but the solution (and the given answer) use 125 g, that is 125 x 10^-3 kg. With the printed value no option fits.",
+  "jeemain-2019-04-12-s1-che-q26": "The solution gives the order A < C < D < B, which does not match the answer key (option 3) for the pKb order, and its effects (A: -M, C: -I) look swapped (F is -I, NO2 is -M). Answer kept as printed."
+ },
+ "pages": {
+  "jeemain-2019-04-12-s1-che-q1": 22,
+  "jeemain-2019-04-12-s1-che-q2": 22,
+  "jeemain-2019-04-12-s1-che-q3": 22,
+  "jeemain-2019-04-12-s1-che-q4": 22,
+  "jeemain-2019-04-12-s1-che-q5": 23,
+  "jeemain-2019-04-12-s1-che-q6": 23,
+  "jeemain-2019-04-12-s1-che-q7": 23,
+  "jeemain-2019-04-12-s1-che-q8": 23,
+  "jeemain-2019-04-12-s1-che-q9": 24,
+  "jeemain-2019-04-12-s1-che-q10": 24,
+  "jeemain-2019-04-12-s1-che-q11": 24,
+  "jeemain-2019-04-12-s1-che-q12": 25,
+  "jeemain-2019-04-12-s1-che-q13": 25,
+  "jeemain-2019-04-12-s1-che-q14": 25,
+  "jeemain-2019-04-12-s1-che-q15": 25,
+  "jeemain-2019-04-12-s1-che-q16": 26,
+  "jeemain-2019-04-12-s1-che-q17": 26,
+  "jeemain-2019-04-12-s1-che-q18": 26,
+  "jeemain-2019-04-12-s1-che-q19": 26,
+  "jeemain-2019-04-12-s1-che-q20": 27,
+  "jeemain-2019-04-12-s1-che-q21": 27,
+  "jeemain-2019-04-12-s1-che-q22": 27,
+  "jeemain-2019-04-12-s1-che-q23": 28,
+  "jeemain-2019-04-12-s1-che-q24": 28,
+  "jeemain-2019-04-12-s1-che-q25": 28,
+  "jeemain-2019-04-12-s1-che-q26": 29,
+  "jeemain-2019-04-12-s1-che-q27": 29,
+  "jeemain-2019-04-12-s1-che-q28": 29,
+  "jeemain-2019-04-12-s1-che-q29": 30,
+  "jeemain-2019-04-12-s1-che-q30": 30
+ }
+}

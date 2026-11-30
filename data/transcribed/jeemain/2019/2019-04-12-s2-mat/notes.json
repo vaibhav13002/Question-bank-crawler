@@ -1,0 +1,37 @@
+{
+ "notes": {
+  "jeemain-2019-04-12-s2-mat-q26": "The question as printed says f(x) attains a minimum at beta and never defines alpha. f(x) = 5 - |x - 2| has no minimum; the solution (and the key, option 1) take alpha = 2 as the point where f attains its maximum and beta = -1 as the point where g attains its minimum, so the limit is as x tends to 2. The question statement appears to be misprinted (it should refer to f's maximum at alpha and g's minimum at beta)."
+ },
+ "pages": {
+  "jeemain-2019-04-12-s2-mat-q1": 26,
+  "jeemain-2019-04-12-s2-mat-q2": 26,
+  "jeemain-2019-04-12-s2-mat-q3": 27,
+  "jeemain-2019-04-12-s2-mat-q4": 27,
+  "jeemain-2019-04-12-s2-mat-q5": 28,
+  "jeemain-2019-04-12-s2-mat-q6": 28,
+  "jeemain-2019-04-12-s2-mat-q7": 28,
+  "jeemain-2019-04-12-s2-mat-q8": 29,
+  "jeemain-2019-04-12-s2-mat-q9": 29,
+  "jeemain-2019-04-12-s2-mat-q10": 30,
+  "jeemain-2019-04-12-s2-mat-q11": 30,
+  "jeemain-2019-04-12-s2-mat-q12": 30,
+  "jeemain-2019-04-12-s2-mat-q13": 31,
+  "jeemain-2019-04-12-s2-mat-q14": 31,
+  "jeemain-2019-04-12-s2-mat-q15": 32,
+  "jeemain-2019-04-12-s2-mat-q16": 32,
+  "jeemain-2019-04-12-s2-mat-q17": 33,
+  "jeemain-2019-04-12-s2-mat-q18": 33,
+  "jeemain-2019-04-12-s2-mat-q19": 34,
+  "jeemain-2019-04-12-s2-mat-q20": 34,
+  "jeemain-2019-04-12-s2-mat-q21": 35,
+  "jeemain-2019-04-12-s2-mat-q22": 36,
+  "jeemain-2019-04-12-s2-mat-q23": 36,
+  "jeemain-2019-04-12-s2-mat-q24": 37,
+  "jeemain-2019-04-12-s2-mat-q25": 37,
+  "jeemain-2019-04-12-s2-mat-q26": 37,
+  "jeemain-2019-04-12-s2-mat-q27": 38,
+  "jeemain-2019-04-12-s2-mat-q28": 39,
+  "jeemain-2019-04-12-s2-mat-q29": 39,
+  "jeemain-2019-04-12-s2-mat-q30": 40
+ }
+}

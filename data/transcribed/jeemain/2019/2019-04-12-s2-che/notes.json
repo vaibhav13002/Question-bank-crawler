@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2019-04-12-s2-che-q2": "The printed solution says 120 degrees, which does not match the answer key (option 4, 149 degrees). Working from the figure (back carbon rotated by 29 degrees from the staggered position) gives 149 degrees, agreeing with the key, so the printed working looks wrong.",
+  "jeemain-2019-04-12-s2-che-q8": "The printed values for diamond and graphite are as in the source; the answer (diamond, 1.54 Angstrom, graphite 1.42 Angstrom) is unaffected.",
+  "jeemain-2019-04-12-s2-che-q20": "The question names 2-chloro-1-phenylbutane (PhCH2CHClCH2CH3), but the printed solution draws the chloride on the carbon attached to Ph (PhCHClCH2CH2CH3). Both give the conjugated alkene PhCH=CHCH2CH3 with EtOK, and then the printed key, option 1 (1-phenylbutan-1-ol), so the answer is unchanged. Flagged for the mismatch between the question and its solution.",
+  "jeemain-2019-04-12-s2-che-q26": "Option 2 is printed as Ca(HO3)2 in the source and corrected here to Ca(HCO3)2."
+ },
+ "pages": {
+  "jeemain-2019-04-12-s2-che-q1": 19,
+  "jeemain-2019-04-12-s2-che-q2": 19,
+  "jeemain-2019-04-12-s2-che-q3": 19,
+  "jeemain-2019-04-12-s2-che-q4": 20,
+  "jeemain-2019-04-12-s2-che-q5": 20,
+  "jeemain-2019-04-12-s2-che-q6": 20,
+  "jeemain-2019-04-12-s2-che-q7": 20,
+  "jeemain-2019-04-12-s2-che-q8": 21,
+  "jeemain-2019-04-12-s2-che-q9": 21,
+  "jeemain-2019-04-12-s2-che-q10": 21,
+  "jeemain-2019-04-12-s2-che-q11": 21,
+  "jeemain-2019-04-12-s2-che-q12": 21,
+  "jeemain-2019-04-12-s2-che-q13": 22,
+  "jeemain-2019-04-12-s2-che-q14": 22,
+  "jeemain-2019-04-12-s2-che-q15": 22,
+  "jeemain-2019-04-12-s2-che-q16": 22,
+  "jeemain-2019-04-12-s2-che-q17": 22,
+  "jeemain-2019-04-12-s2-che-q18": 22,
+  "jeemain-2019-04-12-s2-che-q19": 23,
+  "jeemain-2019-04-12-s2-che-q20": 23,
+  "jeemain-2019-04-12-s2-che-q21": 23,
+  "jeemain-2019-04-12-s2-che-q22": 24,
+  "jeemain-2019-04-12-s2-che-q23": 24,
+  "jeemain-2019-04-12-s2-che-q24": 24,
+  "jeemain-2019-04-12-s2-che-q25": 24,
+  "jeemain-2019-04-12-s2-che-q26": 24,
+  "jeemain-2019-04-12-s2-che-q27": 25,
+  "jeemain-2019-04-12-s2-che-q28": 25,
+  "jeemain-2019-04-12-s2-che-q29": 25,
+  "jeemain-2019-04-12-s2-che-q30": 25
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "notes": {
+  "jeemain-2019-04-12-s1-mat-q25": "The printed working writes S4 = a + 3d and S6 = a + 5d (it should be S4 = 2(2a + 3d) and S6 = 3(2a + 5d), giving a = 22, d = -12); the working is kept as printed, the answer -320 is correct either way."
+ },
+ "pages": {
+  "jeemain-2019-04-12-s1-mat-q1": 31,
+  "jeemain-2019-04-12-s1-mat-q2": 31,
+  "jeemain-2019-04-12-s1-mat-q3": 32,
+  "jeemain-2019-04-12-s1-mat-q4": 33,
+  "jeemain-2019-04-12-s1-mat-q5": 33,
+  "jeemain-2019-04-12-s1-mat-q6": 34,
+  "jeemain-2019-04-12-s1-mat-q7": 34,
+  "jeemain-2019-04-12-s1-mat-q8": 34,
+  "jeemain-2019-04-12-s1-mat-q9": 35,
+  "jeemain-2019-04-12-s1-mat-q10": 35,
+  "jeemain-2019-04-12-s1-mat-q11": 35,
+  "jeemain-2019-04-12-s1-mat-q12": 36,
+  "jeemain-2019-04-12-s1-mat-q13": 36,
+  "jeemain-2019-04-12-s1-mat-q14": 37,
+  "jeemain-2019-04-12-s1-mat-q15": 38,
+  "jeemain-2019-04-12-s1-mat-q16": 39,
+  "jeemain-2019-04-12-s1-mat-q17": 39,
+  "jeemain-2019-04-12-s1-mat-q18": 40,
+  "jeemain-2019-04-12-s1-mat-q19": 40,
+  "jeemain-2019-04-12-s1-mat-q20": 41,
+  "jeemain-2019-04-12-s1-mat-q21": 41,
+  "jeemain-2019-04-12-s1-mat-q22": 42,
+  "jeemain-2019-04-12-s1-mat-q23": 42,
+  "jeemain-2019-04-12-s1-mat-q24": 42,
+  "jeemain-2019-04-12-s1-mat-q25": 43,
+  "jeemain-2019-04-12-s1-mat-q26": 43,
+  "jeemain-2019-04-12-s1-mat-q27": 43,
+  "jeemain-2019-04-12-s1-mat-q28": 44,
+  "jeemain-2019-04-12-s1-mat-q29": 44,
+  "jeemain-2019-04-12-s1-mat-q30": 45
+ }
+}

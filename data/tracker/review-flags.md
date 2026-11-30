@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-435 flagged: 384 NEEDS_REVIEW, 3 DROPPED, 48 BONUS
+443 flagged: 391 NEEDS_REVIEW, 3 DROPPED, 49 BONUS
 
-## NEEDS_REVIEW (384)
+## NEEDS_REVIEW (391)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -396,6 +396,13 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 10 Apr 2019 Shift 2 | Physics | [2](../transcribed/jeemain/2019/2019-04-10-s2-phy/preview.md) | 1 | Electrostatic Potential and Capacitance | The question gives the mass as 4 micro-gram (4e-9 kg), for which the source's own working gives about 6e4 m/s (not an option). The source's answer, option 3 (2.0e3 m/s), holds only if the mass is 4e-6 kg, as its last line says. Answer kept as printed. |
 | 10 Apr 2019 Shift 2 | Chemistry | [11](../transcribed/jeemain/2019/2019-04-10-s2-che/preview.md) | 16 | Coordination Compounds | The key is option 2 (ruby has Cr3+ in corundum, not beryl, so (2) is the incorrect statement), but the printed solution says option 4 is incorrect, which contradicts the key. |
 | 10 Apr 2019 Shift 2 | Maths | [7](../transcribed/jeemain/2019/2019-04-10-s2-mat/preview.md) | 25 | Continuity and Differentiability | With a = -1 and b = -alpha (as in the printed solution), option D gives a alpha^2 + b alpha - a = 1 - 2 alpha^2, not 1, and no option holds exactly (option C gives 1). The printed answer is D; the options may be misprinted in the source. |
+| 12 Apr 2019 Shift 1 | Physics | [13](../transcribed/jeemain/2019/2019-04-12-s1-phy/preview.md) | 9 | Electric Charges and Fields | Options (2) and (4) are printed identically in the source (both read: 0, -p/(4 pi eps0 d^3)). The source's answer is option 2; a student choosing option 4 would be marked wrong for the same content. |
+| 12 Apr 2019 Shift 1 | Chemistry | [25](../transcribed/jeemain/2019/2019-04-12-s1-che/preview.md) | 28 | Some Basic Concepts of Chemistry | The question prints the mass of 5 moles of AB2 as 125 x 10^-5 kg, but the solution (and the given answer) use 125 g, that is 125 x 10^-3 kg. With the printed value no option fits. |
+| 12 Apr 2019 Shift 1 | Chemistry | [26](../transcribed/jeemain/2019/2019-04-12-s1-che/preview.md) | 29 | Organic Chemistry: Some Basic Principles and Techniques | The solution gives the order A < C < D < B, which does not match the answer key (option 3) for the pKb order, and its effects (A: -M, C: -I) look swapped (F is -I, NO2 is -M). Answer kept as printed. |
+| 12 Apr 2019 Shift 2 | Physics | [5](../transcribed/jeemain/2019/2019-04-12-s2-phy/preview.md) | 4 | Thermodynamics | The source key is option (3), but its own working gives sink 37 C and source 99 C, which is option (1). Typed with the printed key. |
+| 12 Apr 2019 Shift 2 | Chemistry | [2](../transcribed/jeemain/2019/2019-04-12-s2-che/preview.md) | 19 | Hydrocarbons | The printed solution says 120 degrees, which does not match the answer key (option 4, 149 degrees). Working from the figure (back carbon rotated by 29 degrees from the staggered position) gives 149 degrees, agreeing with the key, so the printed working looks wrong. |
+| 12 Apr 2019 Shift 2 | Chemistry | [20](../transcribed/jeemain/2019/2019-04-12-s2-che/preview.md) | 23 | Hydrocarbons | The question names 2-chloro-1-phenylbutane (PhCH2CHClCH2CH3), but the printed solution draws the chloride on the carbon attached to Ph (PhCHClCH2CH2CH3). Both give the conjugated alkene PhCH=CHCH2CH3 with EtOK, and then the printed key, option 1 (1-phenylbutan-1-ol), so the answer is unchanged. Flagged for the mismatch between the question and its solution. |
+| 12 Apr 2019 Shift 2 | Maths | [26](../transcribed/jeemain/2019/2019-04-12-s2-mat/preview.md) | 37 | Limits and Derivatives | The question as printed says f(x) attains a minimum at beta and never defines alpha. f(x) = 5 - \|x - 2\| has no minimum; the solution (and the key, option 1) take alpha = 2 as the point where f attains its maximum and beta = -1 as the point where g attains its minimum, so the limit is as x tends to 2. The question statement appears to be misprinted (it should refer to f's maximum at alpha and g's minimum at beta). |
 
 ## DROPPED (3)
 
@@ -407,7 +414,7 @@ Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
 | 12 Jan 2019 Shift 1 | Chemistry | [10](../transcribed/jeemain/2019/2019-01-12-s1-che/preview.md) | 23 | Some Basic Concepts of Chemistry | The source marks this question as dropped ([DROP], no answer key). Its solution works to 4 g, which is not among the options, so no answer is stored. |
 | 10 Apr 2019 Shift 1 | Physics | [3](../transcribed/jeemain/2019/2019-04-10-s1-phy/preview.md) | 2 | Moving Charges and Magnetism | The source marks this question as dropped by NTA (the data give a negative galvanometer resistance). It has no valid answer; option A is a placeholder. |
 
-## BONUS (48)
+## BONUS (49)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -461,3 +468,4 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 9 Apr 2019 Shift 1 | Physics | [14](../transcribed/jeemain/2019/2019-04-09-s1-phy/preview.md) | 6 | Units and Measurement | The source marks the answer as Bonus. Its solution gets 0.31 as the relative error in density, not the error in density itself, so no option is right. Recorded as BONUS with all four options accepted. |
 | 9 Apr 2019 Shift 1 | Physics | [15](../transcribed/jeemain/2019/2019-04-09-s1-phy/preview.md) | 6 | Wave Optics | The source marks the answer as Bonus. Its solution gets t = nλ/(μ−1), which matches none of the options (NTA gave nDλ/(a(μ−1))). Recorded as BONUS with all four options accepted. |
 | 10 Apr 2019 Shift 2 | Physics | [24](../transcribed/jeemain/2019/2019-04-10-s2-phy/preview.md) | 10 | Mechanical Properties of Solids | The source marks the answer as Bonus; its solution gets 8e6 N/m^2, which matches none of the options. Recorded as BONUS with all four options accepted. |
+| 12 Apr 2019 Shift 2 | Physics | [22](../transcribed/jeemain/2019/2019-04-12-s2-phy/preview.md) | 13 | Kinetic Theory | The source marks the answer as Bonus. Its note says the integral cannot be solved so full marks should be given. Recorded as BONUS with all four options accepted. (Substituting u = alpha r^4 gives N proportional to n_0 alpha^(-3/4), which is option (1).) |

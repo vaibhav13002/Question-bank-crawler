@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2019-04-12-s2-phy-q5": "The source key is option (3), but its own working gives sink 37 C and source 99 C, which is option (1). Typed with the printed key.",
+  "jeemain-2019-04-12-s2-phy-q22": "The source marks the answer as Bonus. Its note says the integral cannot be solved so full marks should be given. Recorded as BONUS with all four options accepted. (Substituting u = alpha r^4 gives N proportional to n_0 alpha^(-3/4), which is option (1).)"
+ },
+ "pages": {
+  "jeemain-2019-04-12-s2-phy-q1": 1,
+  "jeemain-2019-04-12-s2-phy-q2": 1,
+  "jeemain-2019-04-12-s2-phy-q3": 2,
+  "jeemain-2019-04-12-s2-phy-q4": 3,
+  "jeemain-2019-04-12-s2-phy-q5": 4,
+  "jeemain-2019-04-12-s2-phy-q6": 5,
+  "jeemain-2019-04-12-s2-phy-q7": 5,
+  "jeemain-2019-04-12-s2-phy-q8": 6,
+  "jeemain-2019-04-12-s2-phy-q9": 6,
+  "jeemain-2019-04-12-s2-phy-q10": 7,
+  "jeemain-2019-04-12-s2-phy-q11": 7,
+  "jeemain-2019-04-12-s2-phy-q12": 7,
+  "jeemain-2019-04-12-s2-phy-q13": 8,
+  "jeemain-2019-04-12-s2-phy-q14": 8,
+  "jeemain-2019-04-12-s2-phy-q15": 9,
+  "jeemain-2019-04-12-s2-phy-q16": 10,
+  "jeemain-2019-04-12-s2-phy-q17": 10,
+  "jeemain-2019-04-12-s2-phy-q18": 11,
+  "jeemain-2019-04-12-s2-phy-q19": 12,
+  "jeemain-2019-04-12-s2-phy-q20": 13,
+  "jeemain-2019-04-12-s2-phy-q21": 13,
+  "jeemain-2019-04-12-s2-phy-q22": 13,
+  "jeemain-2019-04-12-s2-phy-q23": 14,
+  "jeemain-2019-04-12-s2-phy-q24": 14,
+  "jeemain-2019-04-12-s2-phy-q25": 15,
+  "jeemain-2019-04-12-s2-phy-q26": 15,
+  "jeemain-2019-04-12-s2-phy-q27": 16,
+  "jeemain-2019-04-12-s2-phy-q28": 16,
+  "jeemain-2019-04-12-s2-phy-q29": 17,
+  "jeemain-2019-04-12-s2-phy-q30": 18
+ }
+}

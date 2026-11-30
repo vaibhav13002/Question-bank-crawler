@@ -1,0 +1,40 @@
+{
+ "notes": {
+  "jeemain-2019-04-12-s1-phy-q9": "The solution's first formula is printed as NA = 0.61 lambda / d; the next line correctly uses d = 0.61 lambda / NA. The answer is unaffected.",
+  "jeemain-2019-04-12-s1-phy-q13": "Options (2) and (4) are printed identically in the source (both read: 0, -p/(4 pi eps0 d^3)). The source's answer is option 2; a student choosing option 4 would be marked wrong for the same content.",
+  "jeemain-2019-04-12-s1-phy-q19": "The source's own working gives 6.28 kg and says it is closest to 9 kg; none of the options is exactly 6.28 kg.",
+  "jeemain-2019-04-12-s1-phy-q26": "The solution's line L_f = (50 M_2 + 5 M_1)/M_1 has a sign slip: the preceding line gives 50 M_2 - 5 M_1. The final line, 50 M_2 / M_1 - 5, is correct and matches option (1)."
+ },
+ "pages": {
+  "jeemain-2019-04-12-s1-phy-q1": 1,
+  "jeemain-2019-04-12-s1-phy-q2": 1,
+  "jeemain-2019-04-12-s1-phy-q3": 2,
+  "jeemain-2019-04-12-s1-phy-q4": 3,
+  "jeemain-2019-04-12-s1-phy-q5": 3,
+  "jeemain-2019-04-12-s1-phy-q6": 4,
+  "jeemain-2019-04-12-s1-phy-q7": 5,
+  "jeemain-2019-04-12-s1-phy-q8": 6,
+  "jeemain-2019-04-12-s1-phy-q9": 7,
+  "jeemain-2019-04-12-s1-phy-q10": 7,
+  "jeemain-2019-04-12-s1-phy-q11": 7,
+  "jeemain-2019-04-12-s1-phy-q12": 8,
+  "jeemain-2019-04-12-s1-phy-q13": 9,
+  "jeemain-2019-04-12-s1-phy-q14": 10,
+  "jeemain-2019-04-12-s1-phy-q15": 11,
+  "jeemain-2019-04-12-s1-phy-q16": 11,
+  "jeemain-2019-04-12-s1-phy-q17": 12,
+  "jeemain-2019-04-12-s1-phy-q18": 13,
+  "jeemain-2019-04-12-s1-phy-q19": 13,
+  "jeemain-2019-04-12-s1-phy-q20": 14,
+  "jeemain-2019-04-12-s1-phy-q21": 15,
+  "jeemain-2019-04-12-s1-phy-q22": 16,
+  "jeemain-2019-04-12-s1-phy-q23": 16,
+  "jeemain-2019-04-12-s1-phy-q24": 17,
+  "jeemain-2019-04-12-s1-phy-q25": 17,
+  "jeemain-2019-04-12-s1-phy-q26": 18,
+  "jeemain-2019-04-12-s1-phy-q27": 19,
+  "jeemain-2019-04-12-s1-phy-q28": 19,
+  "jeemain-2019-04-12-s1-phy-q29": 20,
+  "jeemain-2019-04-12-s1-phy-q30": 21
+ }
+}
