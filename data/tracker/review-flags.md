@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-358 flagged: 329 NEEDS_REVIEW, 0 DROPPED, 29 BONUS
+364 flagged: 335 NEEDS_REVIEW, 0 DROPPED, 29 BONUS
 
-## NEEDS_REVIEW (329)
+## NEEDS_REVIEW (335)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -341,6 +341,12 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 4 Sep 2020 Shift 2 | Physics | [25](../transcribed/jeemain/2020/2020-09-04-s2-phy/preview.md) | 13 | Wave Optics | The working finds \(n \lt 100\) (strict) but then counts 100 minima on each side to reach 200; with a strict inequality the count would be 99 + 99 = 198 (n = 100 gives \(\theta = 90^\circ\)). The key 200 is kept as printed. |
 | 4 Sep 2020 Shift 2 | Chemistry | [13](../transcribed/jeemain/2020/2020-09-04-s2-che/preview.md) | 7 | Electrochemistry | Resonance prints "(4) {NTA answer given is (1)}" and its solution concludes that only gold is deposited (option 4). The NTA key option 1 (silver and gold in proportion to their atomic weights) is used as the answer here; the solution supports option 4, so the key is disputed. (key: NTA answer as quoted by Resonance (Resonance's own answer: option 4)) |
 | 4 Sep 2020 Shift 2 | Maths | [20](../transcribed/jeemain/2020/2020-09-04-s2-mat/preview.md) | 12 | Determinants | The question as printed stops after the three equations: the condition (the system has infinitely many solutions, which the working uses as D = 0 and D_3 = 0) is missing from the question text. |
+| 5 Sep 2020 Shift 1 | Physics | [12](../transcribed/jeemain/2020/2020-09-05-s1-phy/preview.md) | 8 | Thermodynamics | Resonance's own note says that in option (2) the work W_AD is negative (the gas is compressed along A to D), yet option (2) says W_AD > 0; the source nevertheless gives (2) as the correct option, the NTA answer. |
+| 5 Sep 2020 Shift 2 | Physics | [10](../transcribed/jeemain/2020/2020-09-05-s2-phy/preview.md) | 6 | Electrostatic Potential and Capacitance | The printed answer is (4), 90/11 microcoulomb, but the printed working ends with the charge on the 5 microfarad capacitor equal to 180/11 microcoulomb, which is option (3). The question contradicts its solution. |
+| 5 Sep 2020 Shift 2 | Chemistry | [8](../transcribed/jeemain/2020/2020-09-05-s2-che/preview.md) | 6 | Thermodynamics | The source gives option 4 (784 kJ/mol) and says only that incorrect terminology is used in the question. With the usual sign convention the hydration enthalpy is 4 - 788 = -784 kJ/mol (option 1), so the key is doubtful. |
+| 5 Sep 2020 Shift 2 | Chemistry | [15](../transcribed/jeemain/2020/2020-09-05-s2-che/preview.md) | 9 | Organic Chemistry: Some Basic Principles and Techniques | The source gives option 1 but adds "{Answer should be 1 and 3 both}" next to its answer. |
+| 5 Sep 2020 Shift 2 | Chemistry | [21](../transcribed/jeemain/2020/2020-09-05-s2-che/preview.md) | 11 | Redox Reactions | The source prints 100 as its answer and adds "{NTA answer is 50}". Its working has an arithmetic slip: 0.288/144 x 3 x 1000 = 6, not 2 x 6 = 12, which would give 50 mL. (key: NTA answer as quoted by Resonance (Resonance's own answer: 100)) |
+| 5 Sep 2020 Shift 2 | Maths | [25](../transcribed/jeemain/2020/2020-09-05-s2-mat/preview.md) | 14 | Binomial Theorem | The printed answer 49 looks wrong: the coefficient of x^4 in (1 + x + x^2 + x^3)^6 is 120 (= C(9,4) - 6 from (1 - x^4)^6 (1 - x)^(-6)). The printed solution is a copy of the working for Q19 and does not solve this question. |
 
 ## BONUS (29)
 

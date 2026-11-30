@@ -1,0 +1,34 @@
+{
+ "notes": {
+  "jeemain-2020-09-05-s2-che-q8": "The source gives option 4 (784 kJ/mol) and says only that incorrect terminology is used in the question. With the usual sign convention the hydration enthalpy is 4 - 788 = -784 kJ/mol (option 1), so the key is doubtful.",
+  "jeemain-2020-09-05-s2-che-q15": "The source gives option 1 but adds \"{Answer should be 1 and 3 both}\" next to its answer.",
+  "jeemain-2020-09-05-s2-che-q21": "The source prints 100 as its answer and adds \"{NTA answer is 50}\". Its working has an arithmetic slip: 0.288/144 x 3 x 1000 = 6, not 2 x 6 = 12, which would give 50 mL."
+ },
+ "pages": {
+  "jeemain-2020-09-05-s2-che-q1": 3,
+  "jeemain-2020-09-05-s2-che-q2": 3,
+  "jeemain-2020-09-05-s2-che-q3": 4,
+  "jeemain-2020-09-05-s2-che-q4": 4,
+  "jeemain-2020-09-05-s2-che-q5": 5,
+  "jeemain-2020-09-05-s2-che-q6": 5,
+  "jeemain-2020-09-05-s2-che-q7": 6,
+  "jeemain-2020-09-05-s2-che-q8": 6,
+  "jeemain-2020-09-05-s2-che-q9": 6,
+  "jeemain-2020-09-05-s2-che-q10": 6,
+  "jeemain-2020-09-05-s2-che-q11": 7,
+  "jeemain-2020-09-05-s2-che-q12": 7,
+  "jeemain-2020-09-05-s2-che-q13": 8,
+  "jeemain-2020-09-05-s2-che-q14": 8,
+  "jeemain-2020-09-05-s2-che-q15": 9,
+  "jeemain-2020-09-05-s2-che-q16": 9,
+  "jeemain-2020-09-05-s2-che-q17": 10,
+  "jeemain-2020-09-05-s2-che-q18": 10,
+  "jeemain-2020-09-05-s2-che-q19": 10,
+  "jeemain-2020-09-05-s2-che-q20": 11,
+  "jeemain-2020-09-05-s2-che-q21": 11,
+  "jeemain-2020-09-05-s2-che-q22": 12,
+  "jeemain-2020-09-05-s2-che-q23": 12,
+  "jeemain-2020-09-05-s2-che-q24": 12,
+  "jeemain-2020-09-05-s2-che-q25": 13
+ }
+}

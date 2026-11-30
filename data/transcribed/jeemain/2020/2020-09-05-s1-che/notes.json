@@ -1,0 +1,35 @@
+{
+ "notes": {
+  "jeemain-2020-09-05-s1-che-q6": "The solution's paragraphs are labelled (2), (3), (4) in a different order from the options: the text printed under (2) is about BOD and the one under (3) defines eutrophication. The key, option 2 (eutrophication), is correct.",
+  "jeemain-2020-09-05-s1-che-q9": "The solution's labels for the rate constants are swapped (it writes k_A = ln2/180 and k_B = ln2/300, but the half-lives are A 300 s and B 180 s); the working is also set up for the ratio of B to A, so the swap cancels and the answer, 900 s, is right.",
+  "jeemain-2020-09-05-s1-che-q10": "The solution labels both of its parts (i); the second is the tetrahedral case.",
+  "jeemain-2020-09-05-s1-che-q15": "The question gives the density as 6.47 g cm^-3 but the solution uses 6.17; the molar mass comes out about 50 with 6.17 and the key, 4 N_A, follows from that."
+ },
+ "pages": {
+  "jeemain-2020-09-05-s1-che-q1": 3,
+  "jeemain-2020-09-05-s1-che-q2": 3,
+  "jeemain-2020-09-05-s1-che-q3": 4,
+  "jeemain-2020-09-05-s1-che-q4": 4,
+  "jeemain-2020-09-05-s1-che-q5": 4,
+  "jeemain-2020-09-05-s1-che-q6": 4,
+  "jeemain-2020-09-05-s1-che-q7": 5,
+  "jeemain-2020-09-05-s1-che-q8": 5,
+  "jeemain-2020-09-05-s1-che-q9": 5,
+  "jeemain-2020-09-05-s1-che-q10": 6,
+  "jeemain-2020-09-05-s1-che-q11": 6,
+  "jeemain-2020-09-05-s1-che-q12": 7,
+  "jeemain-2020-09-05-s1-che-q13": 7,
+  "jeemain-2020-09-05-s1-che-q14": 7,
+  "jeemain-2020-09-05-s1-che-q15": 7,
+  "jeemain-2020-09-05-s1-che-q16": 8,
+  "jeemain-2020-09-05-s1-che-q17": 8,
+  "jeemain-2020-09-05-s1-che-q18": 9,
+  "jeemain-2020-09-05-s1-che-q19": 9,
+  "jeemain-2020-09-05-s1-che-q20": 9,
+  "jeemain-2020-09-05-s1-che-q21": 10,
+  "jeemain-2020-09-05-s1-che-q22": 10,
+  "jeemain-2020-09-05-s1-che-q23": 10,
+  "jeemain-2020-09-05-s1-che-q24": 11,
+  "jeemain-2020-09-05-s1-che-q25": 11
+ }
+}

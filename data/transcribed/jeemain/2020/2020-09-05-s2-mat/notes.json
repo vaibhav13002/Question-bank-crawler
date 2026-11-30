@@ -1,0 +1,32 @@
+{
+ "notes": {
+  "jeemain-2020-09-05-s2-mat-q25": "The printed answer 49 looks wrong: the coefficient of x^4 in (1 + x + x^2 + x^3)^6 is 120 (= C(9,4) - 6 from (1 - x^4)^6 (1 - x)^(-6)). The printed solution is a copy of the working for Q19 and does not solve this question."
+ },
+ "pages": {
+  "jeemain-2020-09-05-s2-mat-q1": 3,
+  "jeemain-2020-09-05-s2-mat-q2": 3,
+  "jeemain-2020-09-05-s2-mat-q3": 3,
+  "jeemain-2020-09-05-s2-mat-q4": 4,
+  "jeemain-2020-09-05-s2-mat-q5": 4,
+  "jeemain-2020-09-05-s2-mat-q6": 5,
+  "jeemain-2020-09-05-s2-mat-q7": 5,
+  "jeemain-2020-09-05-s2-mat-q8": 6,
+  "jeemain-2020-09-05-s2-mat-q9": 6,
+  "jeemain-2020-09-05-s2-mat-q10": 6,
+  "jeemain-2020-09-05-s2-mat-q11": 7,
+  "jeemain-2020-09-05-s2-mat-q12": 7,
+  "jeemain-2020-09-05-s2-mat-q13": 8,
+  "jeemain-2020-09-05-s2-mat-q14": 9,
+  "jeemain-2020-09-05-s2-mat-q15": 9,
+  "jeemain-2020-09-05-s2-mat-q16": 10,
+  "jeemain-2020-09-05-s2-mat-q17": 11,
+  "jeemain-2020-09-05-s2-mat-q18": 11,
+  "jeemain-2020-09-05-s2-mat-q19": 12,
+  "jeemain-2020-09-05-s2-mat-q20": 12,
+  "jeemain-2020-09-05-s2-mat-q21": 12,
+  "jeemain-2020-09-05-s2-mat-q22": 13,
+  "jeemain-2020-09-05-s2-mat-q23": 13,
+  "jeemain-2020-09-05-s2-mat-q24": 13,
+  "jeemain-2020-09-05-s2-mat-q25": 14
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "notes": {
+  "jeemain-2020-09-05-s1-mat-q6": "The printed working ends with c^2 = 1/2 (so c = 1/sqrt 2), which matches the answer option 1.",
+  "jeemain-2020-09-05-s1-mat-q17": "Chapter 'Mathematical Reasoning' is not in the taxonomy; filed under Sets.",
+  "jeemain-2020-09-05-s1-mat-q20": "The printed working writes the replacement as x -> (a + b + x) and the limits of the property as a to c; both are typos for a + b - x and a to b.",
+  "jeemain-2020-09-05-s1-mat-q22": "The printed working says 20Cr = 1540; the coefficient is 22Cr (22C19 = 1540 for m = 13). The answer is unaffected."
+ },
+ "pages": {
+  "jeemain-2020-09-05-s1-mat-q1": 3,
+  "jeemain-2020-09-05-s1-mat-q2": 3,
+  "jeemain-2020-09-05-s1-mat-q3": 3,
+  "jeemain-2020-09-05-s1-mat-q4": 4,
+  "jeemain-2020-09-05-s1-mat-q5": 4,
+  "jeemain-2020-09-05-s1-mat-q6": 4,
+  "jeemain-2020-09-05-s1-mat-q7": 5,
+  "jeemain-2020-09-05-s1-mat-q8": 5,
+  "jeemain-2020-09-05-s1-mat-q9": 5,
+  "jeemain-2020-09-05-s1-mat-q10": 6,
+  "jeemain-2020-09-05-s1-mat-q11": 6,
+  "jeemain-2020-09-05-s1-mat-q12": 6,
+  "jeemain-2020-09-05-s1-mat-q13": 7,
+  "jeemain-2020-09-05-s1-mat-q14": 7,
+  "jeemain-2020-09-05-s1-mat-q15": 7,
+  "jeemain-2020-09-05-s1-mat-q16": 8,
+  "jeemain-2020-09-05-s1-mat-q17": 8,
+  "jeemain-2020-09-05-s1-mat-q18": 9,
+  "jeemain-2020-09-05-s1-mat-q19": 9,
+  "jeemain-2020-09-05-s1-mat-q20": 10,
+  "jeemain-2020-09-05-s1-mat-q21": 10,
+  "jeemain-2020-09-05-s1-mat-q22": 11,
+  "jeemain-2020-09-05-s1-mat-q23": 11,
+  "jeemain-2020-09-05-s1-mat-q24": 11,
+  "jeemain-2020-09-05-s1-mat-q25": 12
+ }
+}
