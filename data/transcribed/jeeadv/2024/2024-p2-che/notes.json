@@ -1,0 +1,30 @@
+{
+ "notes": {
+  "jeeadv-2024-p2-che-q4": "The official final key accepts (A) or (B). Resonance's answer: B.",
+  "jeeadv-2024-p2-che-q5": "The official final key gives (A), (C). Resonance's answer: (A), (C) or (A), (C), (D).",
+  "jeeadv-2024-p2-che-q11": "The official final key says: Question Dropped, marks to all. Resonance's answer: 143.",
+  "jeeadv-2024-p2-che-q12": "The official final key accepts 4 OR 5. Resonance's answer 5 is entered; decide whether 4 should also be accepted.",
+  "jeeadv-2024-p2-che-q13": "The official final key accepts 6 OR 12. Resonance's answer 12 is entered; decide whether 6 should also be accepted.",
+  "jeeadv-2024-p2-che-q14": "The official final key accepts 2 OR 4. Resonance's answer 2 (S = acetone and T = butanone, one oxygen each) is entered; decide whether 4 should also be accepted.",
+  "jeeadv-2024-p2-che-q17": "The official final key accepts 2 OR 3. Resonance's answer 3 (K2Zn3[Fe(CN)6]2) is entered; decide whether 2 should also be accepted."
+ },
+ "pages": {
+  "jeeadv-2024-p2-che-q1": 3,
+  "jeeadv-2024-p2-che-q2": 3,
+  "jeeadv-2024-p2-che-q3": 3,
+  "jeeadv-2024-p2-che-q4": 4,
+  "jeeadv-2024-p2-che-q5": 5,
+  "jeeadv-2024-p2-che-q6": 5,
+  "jeeadv-2024-p2-che-q7": 7,
+  "jeeadv-2024-p2-che-q8": 7,
+  "jeeadv-2024-p2-che-q9": 8,
+  "jeeadv-2024-p2-che-q10": 8,
+  "jeeadv-2024-p2-che-q11": 9,
+  "jeeadv-2024-p2-che-q12": 9,
+  "jeeadv-2024-p2-che-q13": 9,
+  "jeeadv-2024-p2-che-q14": 10,
+  "jeeadv-2024-p2-che-q15": 12,
+  "jeeadv-2024-p2-che-q16": 12,
+  "jeeadv-2024-p2-che-q17": 12
+ }
+}

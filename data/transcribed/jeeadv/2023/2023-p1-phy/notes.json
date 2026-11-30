@@ -1,0 +1,24 @@
+{
+ "notes": {
+  "jeeadv-2023-p1-phy-q9": "The official final key accepts three values (80, 150 or 220). GradeGo's numeric type holds one value, so 150 (Resonance's first case) is stored. Decide how to handle the alternatives: keep 150, or mark the question bonus-like / drop it."
+ },
+ "pages": {
+  "jeeadv-2023-p1-phy-q1": 3,
+  "jeeadv-2023-p1-phy-q2": 4,
+  "jeeadv-2023-p1-phy-q3": 6,
+  "jeeadv-2023-p1-phy-q4": 7,
+  "jeeadv-2023-p1-phy-q5": 8,
+  "jeeadv-2023-p1-phy-q6": 8,
+  "jeeadv-2023-p1-phy-q7": 9,
+  "jeeadv-2023-p1-phy-q8": 9,
+  "jeeadv-2023-p1-phy-q9": 10,
+  "jeeadv-2023-p1-phy-q10": 11,
+  "jeeadv-2023-p1-phy-q11": 11,
+  "jeeadv-2023-p1-phy-q12": 12,
+  "jeeadv-2023-p1-phy-q13": 12,
+  "jeeadv-2023-p1-phy-q14": 13,
+  "jeeadv-2023-p1-phy-q15": 14,
+  "jeeadv-2023-p1-phy-q16": 15,
+  "jeeadv-2023-p1-phy-q17": 16
+ }
+}
