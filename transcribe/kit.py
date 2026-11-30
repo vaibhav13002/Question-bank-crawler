@@ -39,6 +39,7 @@ TAXONOMY = json.loads((ROOT / "taxonomy" / "jee.json").read_text())["subjects"]
 KEY_SOURCE = {
     "resonance": "Resonance (provisional, not the NTA final key)",
     "careerpoint": "Career Point answer key",
+    "vedantu": "Vedantu answer key (provisional, not the NTA final key)",
 }
 # Figures are scanned against a white page; anything lighter than this is the source's watermark.
 WATERMARK_LEVEL = 175

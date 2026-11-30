@@ -367,19 +367,19 @@ unit,year,paper,subject,source,file,status,questions,review,updated,note
 2020-01-07-s1-mat,2020,7 Jan 2020 Shift 1,Maths,careerpoint,data/raw/jeemain/2020/2020-01-07-s1/careerpoint_que_1733310643.pdf,transcribed,25,1,2026-11-30,
 2020-01-07-s2-phy,2020,7 Jan 2020 Shift 2,Physics,careerpoint,data/raw/jeemain/2020/2020-01-07-s2/careerpoint_que_1733310658.pdf,transcribed,25,2,2026-11-30,
 2020-01-07-s2-che,2020,7 Jan 2020 Shift 2,Chemistry,careerpoint,data/raw/jeemain/2020/2020-01-07-s2/careerpoint_que_1733310658.pdf,transcribed,25,0,2026-11-30,
-2020-01-07-s2-mat,2020,7 Jan 2020 Shift 2,Maths,careerpoint,data/raw/jeemain/2020/2020-01-07-s2/careerpoint_que_1733310658.pdf,transcribed,25,2,2026-11-30,
-2020-01-08-s1-phy,2020,8 Jan 2020 Shift 1,Physics,careerpoint,data/raw/jeemain/2020/2020-01-08-s1/careerpoint_que_1733310672.pdf,transcribed,25,3,2026-11-30,
-2020-01-08-s1-che,2020,8 Jan 2020 Shift 1,Chemistry,careerpoint,data/raw/jeemain/2020/2020-01-08-s1/careerpoint_que_1733310672.pdf,transcribed,25,2,2026-11-30,
+2020-01-07-s2-mat,2020,7 Jan 2020 Shift 2,Maths,vedantu,data/raw/jeemain/2020/2020-01-07-s2/vedantu_jee-main-2020-question-paper-7-january-evening.pdf,pending,,,2026-11-30,"Career Point PDF section is the 2019 paper; real 2020 paper from Vedantu (whole paper, Q1-75)"
+2020-01-08-s1-phy,2020,8 Jan 2020 Shift 1,Physics,vedantu,data/raw/jeemain/2020/2020-01-08-s1/vedantu_jee-main-2020-question-paper-8-january-morning.pdf,pending,,,2026-11-30,"Career Point PDF section is the 2019 paper; real 2020 paper from Vedantu (whole paper, Q1-75)"
+2020-01-08-s1-che,2020,8 Jan 2020 Shift 1,Chemistry,vedantu,data/raw/jeemain/2020/2020-01-08-s1/vedantu_jee-main-2020-question-paper-8-january-morning.pdf,pending,,,2026-11-30,"Career Point PDF section is the 2019 paper; real 2020 paper from Vedantu (whole paper, Q1-75)"
 2020-01-08-s1-mat,2020,8 Jan 2020 Shift 1,Maths,careerpoint,data/raw/jeemain/2020/2020-01-08-s1/careerpoint_que_1733310672.pdf,transcribed,25,3,2026-11-30,
 2020-01-08-s2-phy,2020,8 Jan 2020 Shift 2,Physics,careerpoint,data/raw/jeemain/2020/2020-01-08-s2/careerpoint_que_1733310683.pdf,transcribed,25,2,2026-11-30,
 2020-01-08-s2-che,2020,8 Jan 2020 Shift 2,Chemistry,careerpoint,data/raw/jeemain/2020/2020-01-08-s2/careerpoint_que_1733310683.pdf,transcribed,25,0,2026-11-30,
 2020-01-08-s2-mat,2020,8 Jan 2020 Shift 2,Maths,careerpoint,data/raw/jeemain/2020/2020-01-08-s2/careerpoint_que_1733310683.pdf,transcribed,25,1,2026-11-30,
-2020-01-09-s1-phy,2020,9 Jan 2020 Shift 1,Physics,careerpoint,data/raw/jeemain/2020/2020-01-09-s1/careerpoint_que_1733310696.pdf,pending,,,,
-2020-01-09-s1-che,2020,9 Jan 2020 Shift 1,Chemistry,careerpoint,data/raw/jeemain/2020/2020-01-09-s1/careerpoint_que_1733310696.pdf,pending,,,,
-2020-01-09-s1-mat,2020,9 Jan 2020 Shift 1,Maths,careerpoint,data/raw/jeemain/2020/2020-01-09-s1/careerpoint_que_1733310696.pdf,pending,,,,
-2020-01-09-s2-phy,2020,9 Jan 2020 Shift 2,Physics,careerpoint,data/raw/jeemain/2020/2020-01-09-s2/careerpoint_que_1733310706.pdf,pending,,,,
-2020-01-09-s2-che,2020,9 Jan 2020 Shift 2,Chemistry,careerpoint,data/raw/jeemain/2020/2020-01-09-s2/careerpoint_que_1733310706.pdf,pending,,,,
-2020-01-09-s2-mat,2020,9 Jan 2020 Shift 2,Maths,careerpoint,data/raw/jeemain/2020/2020-01-09-s2/careerpoint_que_1733310706.pdf,pending,,,,
+2020-01-09-s1-phy,2020,9 Jan 2020 Shift 1,Physics,careerpoint,data/raw/jeemain/2020/2020-01-09-s1/careerpoint_que_1733310696.pdf,transcribed,25,0,2026-11-30,
+2020-01-09-s1-che,2020,9 Jan 2020 Shift 1,Chemistry,vedantu,data/raw/jeemain/2020/2020-01-09-s1/vedantu_jee-main-2020-question-paper-9-january-morning.pdf,pending,,,2026-11-30,"Career Point PDF section is the 2019 paper; real 2020 paper from Vedantu (whole paper, Q1-75)"
+2020-01-09-s1-mat,2020,9 Jan 2020 Shift 1,Maths,careerpoint,data/raw/jeemain/2020/2020-01-09-s1/careerpoint_que_1733310696.pdf,transcribed,25,1,2026-11-30,
+2020-01-09-s2-phy,2020,9 Jan 2020 Shift 2,Physics,careerpoint,data/raw/jeemain/2020/2020-01-09-s2/careerpoint_que_1733310706.pdf,transcribed,25,5,2026-11-30,
+2020-01-09-s2-che,2020,9 Jan 2020 Shift 2,Chemistry,careerpoint,data/raw/jeemain/2020/2020-01-09-s2/careerpoint_que_1733310706.pdf,transcribed,25,0,2026-11-30,
+2020-01-09-s2-mat,2020,9 Jan 2020 Shift 2,Maths,careerpoint,data/raw/jeemain/2020/2020-01-09-s2/careerpoint_que_1733310706.pdf,transcribed,25,1,2026-11-30,
 2020-09-02-s1-phy,2020,2 Sep 2020 Shift 1,Physics,resonance,data/raw/jeemain/2020/2020-09-02-s1/resonance_Physics-v1.pdf,pending,,,,
 2020-09-02-s1-che,2020,2 Sep 2020 Shift 1,Chemistry,resonance,data/raw/jeemain/2020/2020-09-02-s1/resonance_Chemistry-v1.pdf,pending,,,,
 2020-09-02-s1-mat,2020,2 Sep 2020 Shift 1,Maths,resonance,data/raw/jeemain/2020/2020-09-02-s1/resonance_Mathematics.pdf,pending,,,,
