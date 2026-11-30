@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-381 flagged: 349 NEEDS_REVIEW, 0 DROPPED, 32 BONUS
+395 flagged: 360 NEEDS_REVIEW, 1 DROPPED, 34 BONUS
 
-## NEEDS_REVIEW (349)
+## NEEDS_REVIEW (360)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -361,8 +361,27 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 9 Jan 2019 Shift 2 | Chemistry | [21](../transcribed/jeemain/2019/2019-01-09-s2-che/preview.md) | 22 | Hydrocarbons | Career Point prints answer 1 and says NTA's answer 3 is incorrect. NTA's answer (option 3) is used here. (key: NTA answer as quoted by Career Point (Career Point's own answer: option 1)) |
 | 9 Jan 2019 Shift 2 | Chemistry | [24](../transcribed/jeemain/2019/2019-01-09-s2-che/preview.md) | 23 | The d- and f-Block Elements | Career Point prints answer 3 (Cu), arguing that Zn is not a transition element, but says NTA gave option 1 (Zn). NTA's answer (option 1) is used here. (key: NTA answer as quoted by Career Point (Career Point's own answer: option 3)) |
 | 9 Jan 2019 Shift 2 | Chemistry | [29](../transcribed/jeemain/2019/2019-01-09-s2-che/preview.md) | 25 | Haloalkanes and Haloarenes | The printed option (1) is drawn unclearly (a ring with O and NH and a CH(CH3) group), while the solution's product is 3-methylisoindolin-1-one (a five-membered lactam). The printed answer 1 is kept; the figure is unclear and should be checked against the source. |
+| 10 Jan 2019 Shift 1 | Physics | [11](../transcribed/jeemain/2019/2019-01-10-s1-phy/preview.md) | 5 | Magnetism and Matter | The printed answer is option (1) 0.014 J, but the printed solution ends with 0.019 J, which matches no option. |
+| 10 Jan 2019 Shift 1 | Physics | [12](../transcribed/jeemain/2019/2019-01-10-s1-phy/preview.md) | 6 | Electrostatic Potential and Capacitance | Career Point's own solution gives option (3), \(\frac{\sqrt{2}R}{\sqrt{2}-1}\), and says NTA gave option (1). The printed Ans. is [3]; NTA's answer (1) is used here, as the workflow requires. (key: NTA answer as quoted by Career Point (Career Point's own answer: option 3)) |
+| 10 Jan 2019 Shift 1 | Physics | [22](../transcribed/jeemain/2019/2019-01-10-s1-phy/preview.md) | 11 | System of Particles and Rotational Motion | The question does not say where the force F is applied; Career Point's answer assumes it acts at the centre of the cylinder. |
+| 10 Jan 2019 Shift 1 | Maths | [5](../transcribed/jeemain/2019/2019-01-10-s1-mat/preview.md) | 31 | Conic Sections | The source prints the answer as "[1] or [1, 2, 3, 4]": for m = 0 (the x-axis is a common normal) all four options work, while for m ≠ 0 only option 1 does. Recorded as option A; the key is in doubt. |
+| 10 Jan 2019 Shift 2 | Physics | [5](../transcribed/jeemain/2019/2019-01-10-s2-phy/preview.md) | 3 | Dual Nature of Radiation and Matter | The printed working has an arithmetic slip: the incident power is \(16 \times 10^{-3} \times 1 \times 10^{-4} = 1.6 \times 10^{-6}\) W (printed as \(16 \times 10^{-7}\), then used as \(1.6 \times 10^{-7}\)). With \(1.6 \times 10^{-6}\) W and 10 eV photons, \(\dot{N} = 10^{12}\) per second, and 10% of that gives \(10^{11}\) electrons per second, which is option 3, not the printed answer option 4 (\(10^{10}\)). |
+| 10 Jan 2019 Shift 2 | Physics | [6](../transcribed/jeemain/2019/2019-01-10-s2-phy/preview.md) | 3 | Semiconductor Electronics: Materials, Devices and Simple Circuits | The printed answer is option 3 (14 mA), but the working ends with the Zener diode current I2 = 9 mA, which is option 4. 14 mA is the total current I through the 5 kilo-ohm resistor. |
+| 10 Jan 2019 Shift 2 | Physics | [17](../transcribed/jeemain/2019/2019-01-10-s2-phy/preview.md) | 8 | Electromagnetic Waves | Career Point prints its own answer as option 4 (2000 kHz) and says that NTA gave option 1 (2900 kHz). NTA's answer is kept. The printed working also says the carrier frequency is 2500 kHz (250 kHz is 10% of it) and that the new station's sidebands must not overlap the old ones, which gives 2000 kHz; the option 1 value is not derived. The option text 'kz' in option 4 is corrected to 'kHz'. (key: NTA answer as quoted by Career Point (Career Point's own answer: option 4)) |
+| 10 Jan 2019 Shift 2 | Physics | [24](../transcribed/jeemain/2019/2019-01-10-s2-phy/preview.md) | 12 | Current Electricity | The printed answer is option 2 (Grey, Black, Brown), but the working gives \(R_3 = 160\ \Omega\) and ends with 'Brown, Blue and Brown', which is option 1 (160 \(\Omega\) = brown 1, blue 6, times 10). |
+| 10 Jan 2019 Shift 2 | Physics | [29](../transcribed/jeemain/2019/2019-01-10-s2-phy/preview.md) | 15 | System of Particles and Rotational Motion | The printed answer is option 1 (\(\frac{17}{15}MR^2\)), but the printed working gives \(\frac{137}{15}MR^2\), which is option 2. The working is also what the figure supports (centres of the spheres at distance 2R from the axis, since the rod has length 2R and the spheres have radius R). |
+| 10 Jan 2019 Shift 2 | Chemistry | [18](../transcribed/jeemain/2019/2019-01-10-s2-che/preview.md) | 22 | Alcohols, Phenols and Ethers | The question figure shows an O2N group on the ring, but none of the options (or the solution) contains a nitro group; the figure appears to be a source error. The answer (option 1) is the one printed. |
+| 10 Jan 2019 Shift 2 | Maths | [23](../transcribed/jeemain/2019/2019-01-10-s2-mat/preview.md) | 38 | Continuity and Differentiability | The question as printed takes the maximum of \|x\| and -sqrt(1 - x^2). Since \|x\| is never below -sqrt(1 - x^2), that maximum is \|x\|, which is not differentiable only at 0 (one element). The solution instead graphs y = -\|x\| with y = -sqrt(1 - x^2) and finds three points (0 and the two points where the line meets the arc), giving the printed answer [2]. The question text and its solution disagree. |
 
-## BONUS (32)
+## DROPPED (1)
+
+Dropped by JEE (marks to all). Nothing to fix; confirm against NTA's final key.
+
+| Paper | Subject | Q | PDF page | Chapter | Note |
+|---|---|---|---|---|---|
+| 10 Jan 2019 Shift 1 | Chemistry | [13](../transcribed/jeemain/2019/2019-01-10-s1-che/preview.md) | 20 | Amines | The source marks this question as dropped (no answer key). Its solution works to option (4), the ring-expanded alcohol, which is stored as the answer. |
+
+## BONUS (34)
 
 Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 
@@ -400,3 +419,5 @@ Bonus question (marks to all). Nothing to fix; confirm against NTA's final key.
 | 6 Sep 2020 Shift 1 | Maths | [4](../transcribed/jeemain/2020/2020-09-06-s1-mat/preview.md) | 4 | Limits and Derivatives | The source marks the answer as Bonus; its own working gives a limit of 0, which matches none of the options. Recorded as BONUS with all four options accepted. |
 | 9 Jan 2019 Shift 1 | Physics | [22](../transcribed/jeemain/2019/2019-01-09-s1-phy/preview.md) | 12 | Electromagnetic Induction | The source marks the answer as Bonus; its solution gets 0.14 mC, which matches none of the options. Recorded as BONUS with all four options accepted. The question prints the end time as "t = 0 ms"; the solution uses 10 ms, so it is typed as 10 ms. |
 | 9 Jan 2019 Shift 2 | Physics | [5](../transcribed/jeemain/2019/2019-01-09-s2-phy/preview.md) | 3 | Electrostatic Potential and Capacitance | The source marks the answer as Bonus; its solution gets k_eq = k1k2/(k1+k2) + k3k4/(k3+k4), which matches none of the options. Recorded as BONUS with all four options accepted. |
+| 10 Jan 2019 Shift 1 | Maths | [24](../transcribed/jeemain/2019/2019-01-10-s1-mat/preview.md) | 39 | Complex Numbers and Quadratic Equations | The source marks the answer as Bonus; its solution gets \|z\| = √(17/2), which matches none of the options. Recorded as BONUS with all four options accepted. |
+| 10 Jan 2019 Shift 2 | Physics | [22](../transcribed/jeemain/2019/2019-01-10-s2-phy/preview.md) | 11 | Mechanical Properties of Fluids | The source gives the answer as Bonus: its working gives a bottle radius of 2.5 cm (the unit is missing in the printed question and is added here) and omega = 8 rad/s, which is not among the options. |

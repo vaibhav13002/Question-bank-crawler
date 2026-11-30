@@ -1,0 +1,39 @@
+{
+ "notes": {
+  "jeemain-2019-01-10-s1-phy-q11": "The printed answer is option (1) 0.014 J, but the printed solution ends with 0.019 J, which matches no option.",
+  "jeemain-2019-01-10-s1-phy-q12": "Career Point's own solution gives option (3), \\(\\frac{\\sqrt{2}R}{\\sqrt{2}-1}\\), and says NTA gave option (1). The printed Ans. is [3]; NTA's answer (1) is used here, as the workflow requires.",
+  "jeemain-2019-01-10-s1-phy-q22": "The question does not say where the force F is applied; Career Point's answer assumes it acts at the centre of the cylinder."
+ },
+ "pages": {
+  "jeemain-2019-01-10-s1-phy-q1": 1,
+  "jeemain-2019-01-10-s1-phy-q2": 1,
+  "jeemain-2019-01-10-s1-phy-q3": 2,
+  "jeemain-2019-01-10-s1-phy-q4": 2,
+  "jeemain-2019-01-10-s1-phy-q5": 2,
+  "jeemain-2019-01-10-s1-phy-q6": 3,
+  "jeemain-2019-01-10-s1-phy-q7": 4,
+  "jeemain-2019-01-10-s1-phy-q8": 4,
+  "jeemain-2019-01-10-s1-phy-q9": 5,
+  "jeemain-2019-01-10-s1-phy-q10": 5,
+  "jeemain-2019-01-10-s1-phy-q11": 5,
+  "jeemain-2019-01-10-s1-phy-q12": 6,
+  "jeemain-2019-01-10-s1-phy-q13": 7,
+  "jeemain-2019-01-10-s1-phy-q14": 7,
+  "jeemain-2019-01-10-s1-phy-q15": 8,
+  "jeemain-2019-01-10-s1-phy-q16": 8,
+  "jeemain-2019-01-10-s1-phy-q17": 9,
+  "jeemain-2019-01-10-s1-phy-q18": 9,
+  "jeemain-2019-01-10-s1-phy-q19": 9,
+  "jeemain-2019-01-10-s1-phy-q20": 10,
+  "jeemain-2019-01-10-s1-phy-q21": 11,
+  "jeemain-2019-01-10-s1-phy-q22": 11,
+  "jeemain-2019-01-10-s1-phy-q23": 12,
+  "jeemain-2019-01-10-s1-phy-q24": 12,
+  "jeemain-2019-01-10-s1-phy-q25": 12,
+  "jeemain-2019-01-10-s1-phy-q26": 13,
+  "jeemain-2019-01-10-s1-phy-q27": 13,
+  "jeemain-2019-01-10-s1-phy-q28": 15,
+  "jeemain-2019-01-10-s1-phy-q29": 15,
+  "jeemain-2019-01-10-s1-phy-q30": 16
+ }
+}
