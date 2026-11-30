@@ -1,0 +1,26 @@
+{
+ "notes": {
+  "jeeadv-2018-p1-phy-q5": "Resonance prints the answer only in its answer key and as the heading of the solution (A, B, D); no separate \"Ans.\" line.",
+  "jeeadv-2018-p1-phy-q16": "The printed working has a slip (\"μ₀ = ε₀ . C²\"); corrected to μ₀ = 1/(ε₀C²), which gives the printed result and answer."
+ },
+ "pages": {
+  "jeeadv-2018-p1-phy-q1": 3,
+  "jeeadv-2018-p1-phy-q2": 3,
+  "jeeadv-2018-p1-phy-q3": 4,
+  "jeeadv-2018-p1-phy-q4": 5,
+  "jeeadv-2018-p1-phy-q5": 6,
+  "jeeadv-2018-p1-phy-q6": 7,
+  "jeeadv-2018-p1-phy-q7": 7,
+  "jeeadv-2018-p1-phy-q8": 8,
+  "jeeadv-2018-p1-phy-q9": 8,
+  "jeeadv-2018-p1-phy-q10": 9,
+  "jeeadv-2018-p1-phy-q11": 10,
+  "jeeadv-2018-p1-phy-q12": 11,
+  "jeeadv-2018-p1-phy-q13": 11,
+  "jeeadv-2018-p1-phy-q14": 12,
+  "jeeadv-2018-p1-phy-q15": 12,
+  "jeeadv-2018-p1-phy-q16": 13,
+  "jeeadv-2018-p1-phy-q17": 13,
+  "jeeadv-2018-p1-phy-q18": 14
+ }
+}

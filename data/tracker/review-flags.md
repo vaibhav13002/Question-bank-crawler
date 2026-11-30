@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-20 flagged: 16 NEEDS_REVIEW, 0 DROPPED, 4 BONUS
+26 flagged: 22 NEEDS_REVIEW, 0 DROPPED, 4 BONUS
 
-## NEEDS_REVIEW (16)
+## NEEDS_REVIEW (22)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -28,6 +28,12 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | JEE Advanced | 2020 Paper 2 | Physics | [13](../transcribed/jeeadv/2020/2020-p2-phy/preview.md) | 14 | Thermodynamics | Resonance's answer: 1 or Bonus. The printed work expression has \(a^2\) where the solution gets \(R^2 a\) (a printing error, it says), so the question as printed has no correct value; check whether to treat it as a bonus. |
 | JEE Advanced | 2020 Paper 2 | Physics | [15](../transcribed/jeeadv/2020/2020-p2-phy/preview.md) | 15 | Units and Measurement | Resonance's printed answer is 2.30, but its own working gives 1.3%: dC/C = 6/1200 = 0.5% and 2dV/V = 2 x 0.02/5 = 0.8%, total 1.30%. Check the official answer (1.30 expected). |
 | JEE Advanced | 2020 Paper 2 | Physics | [17](../transcribed/jeeadv/2020/2020-p2-phy/preview.md) | 15 | Electromagnetic Induction | Resonance's answer: 55 or 35. The result depends on the sign of the mutual inductance (the figure does not show the winding sense); check which value is accepted. |
+| JEE Advanced | 2019 Paper 1 | Physics | [6](../transcribed/jeeadv/2019/2019-p1-phy/preview.md) | 8 | Current Electricity | Resonance's answer: 2, 4 (B, D). The official key gives three correct options (B, C, D) but its option order differs from Resonance's, so the letters cannot be matched directly. Taken here as the official three, leaving out only the voltmeter option (1), which is false (about 50 kΩ). Check that statement (3) (cell with 5 Ω internal resistance, measured R more than 1000 Ω) is one of the official correct options: by a simple reading the measured value stays about 980 Ω. |
+| JEE Advanced | 2019 Paper 1 | Physics | [9](../transcribed/jeeadv/2019/2019-p1-phy/preview.md) | 12 | Electric Charges and Fields | Resonance's answer: 2, 3, 4 (B, C, D), which also follows from its working. The official key gives only two correct options (A, C) for this question; its option order differs from Resonance's, so the letters could not be matched. Check the official wording against the four statements here. |
+| JEE Advanced | 2019 Paper 1 | Physics | [11](../transcribed/jeeadv/2019/2019-p1-phy/preview.md) | 12 | Ray Optics and Optical Instruments | Resonance's answer: 1, 2, 4 (A, B, D), which also follows from the working: statements 1, 2 and 4 hold, statement 3 fails since \|Δf/f\| = \|Δn\|/(2n-2+Δn) exceeds \|Δn\|/n for 1 < n < 2. The official key lists only two correct options (A, B) and its option order differs from Resonance's, so the letters could not be matched. Check the official wording. |
+| JEE Advanced | 2019 Paper 1 | Physics | [12](../transcribed/jeeadv/2019/2019-p1-phy/preview.md) | 20 | Thermodynamics | Resonance's answer: 1, 2 (A, B), which agrees with its working. The official key gives three correct options (A, B, C) for this question; its option order differs from Resonance's, so the letters could not be matched. Check the official wording against the four statements here. |
+| JEE Advanced | 2019 Paper 1 | Chemistry | [3](../transcribed/jeeadv/2019/2019-p1-che/preview.md) | 5 | Organic Chemistry: Some Basic Principles and Techniques | Resonance's answer is option 1 (I > II > III > IV), consistent with its pKa table. The official key gives C, but its option order may differ from this source's (option 3 here is I > III > II > IV, which contradicts the pKa table). Check against the official paper. |
+| JEE Advanced | 2019 Paper 1 | Chemistry | [4](../transcribed/jeeadv/2019/2019-p1-che/preview.md) | 5 | General Principles and Processes of Isolation of Elements | Option D is the chemically correct one and is Resonance's answer. The official key gives B, which here would be the wrong compounds (Cu(OH)2 alone), so the official paper must list the options in a different order. Check against the official paper. |
 
 ## BONUS (4)
 
