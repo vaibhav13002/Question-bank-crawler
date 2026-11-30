@@ -1,0 +1,41 @@
+{
+ "notes": {
+  "jeemain-2021-02-26-s2-mat-q2": "The working prints the denominator as 3!\\,2!\\,2! for the favourable count (it should be 2!\\,2!\\,2!, which gives 90); the answer (1) is unaffected.",
+  "jeemain-2021-02-26-s2-mat-q3": "The printed working has typing slips in the logical steps (for example the last lines of F1 and F2 are written loosely); the answer (4) is as printed and is correct.",
+  "jeemain-2021-02-26-s2-mat-q5": "The printed working excludes x = 2, but the question defines g(2) as the limit, so 2 belongs to the domain; the printed answer (1) is kept.",
+  "jeemain-2021-02-26-s2-mat-q8": "Option (3) is printed as '6x' in the source; kept as printed.",
+  "jeemain-2021-02-26-s2-mat-q27": "The printed working writes |PQ| for the squared distance; the answer 48 is as printed."
+ },
+ "pages": {
+  "jeemain-2021-02-26-s2-mat-q1": 2,
+  "jeemain-2021-02-26-s2-mat-q2": 2,
+  "jeemain-2021-02-26-s2-mat-q3": 3,
+  "jeemain-2021-02-26-s2-mat-q4": 3,
+  "jeemain-2021-02-26-s2-mat-q5": 4,
+  "jeemain-2021-02-26-s2-mat-q6": 5,
+  "jeemain-2021-02-26-s2-mat-q7": 5,
+  "jeemain-2021-02-26-s2-mat-q8": 6,
+  "jeemain-2021-02-26-s2-mat-q9": 6,
+  "jeemain-2021-02-26-s2-mat-q10": 7,
+  "jeemain-2021-02-26-s2-mat-q11": 8,
+  "jeemain-2021-02-26-s2-mat-q12": 9,
+  "jeemain-2021-02-26-s2-mat-q13": 9,
+  "jeemain-2021-02-26-s2-mat-q14": 10,
+  "jeemain-2021-02-26-s2-mat-q15": 11,
+  "jeemain-2021-02-26-s2-mat-q16": 11,
+  "jeemain-2021-02-26-s2-mat-q17": 13,
+  "jeemain-2021-02-26-s2-mat-q18": 13,
+  "jeemain-2021-02-26-s2-mat-q19": 14,
+  "jeemain-2021-02-26-s2-mat-q20": 14,
+  "jeemain-2021-02-26-s2-mat-q21": 15,
+  "jeemain-2021-02-26-s2-mat-q22": 15,
+  "jeemain-2021-02-26-s2-mat-q23": 16,
+  "jeemain-2021-02-26-s2-mat-q24": 17,
+  "jeemain-2021-02-26-s2-mat-q25": 18,
+  "jeemain-2021-02-26-s2-mat-q26": 18,
+  "jeemain-2021-02-26-s2-mat-q27": 18,
+  "jeemain-2021-02-26-s2-mat-q28": 19,
+  "jeemain-2021-02-26-s2-mat-q29": 20,
+  "jeemain-2021-02-26-s2-mat-q30": 21
+ }
+}

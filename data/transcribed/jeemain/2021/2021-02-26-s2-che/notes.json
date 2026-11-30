@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2021-02-26-s2-che-q15": "The question's answer key is option (2) (alcohol, phenol), but the printed solution says CHCl3/KOH identifies primary amines, which is option (3) (alcohol, amine). The question and its solution disagree.",
+  "jeemain-2021-02-26-s2-che-q24": "The solution uses E_a = 80.3 kJ/mol and R = 8.314, whereas the question gives 80.9 kJ/mol and R = 8.31. With the question's values x = 80900/(8.31 x 700) = 13.9, which also rounds to 14."
+ },
+ "pages": {
+  "jeemain-2021-02-26-s2-che-q1": 2,
+  "jeemain-2021-02-26-s2-che-q2": 2,
+  "jeemain-2021-02-26-s2-che-q3": 3,
+  "jeemain-2021-02-26-s2-che-q4": 3,
+  "jeemain-2021-02-26-s2-che-q5": 3,
+  "jeemain-2021-02-26-s2-che-q6": 3,
+  "jeemain-2021-02-26-s2-che-q7": 4,
+  "jeemain-2021-02-26-s2-che-q8": 4,
+  "jeemain-2021-02-26-s2-che-q9": 5,
+  "jeemain-2021-02-26-s2-che-q10": 5,
+  "jeemain-2021-02-26-s2-che-q11": 6,
+  "jeemain-2021-02-26-s2-che-q12": 6,
+  "jeemain-2021-02-26-s2-che-q13": 6,
+  "jeemain-2021-02-26-s2-che-q14": 7,
+  "jeemain-2021-02-26-s2-che-q15": 7,
+  "jeemain-2021-02-26-s2-che-q16": 7,
+  "jeemain-2021-02-26-s2-che-q17": 8,
+  "jeemain-2021-02-26-s2-che-q18": 8,
+  "jeemain-2021-02-26-s2-che-q19": 9,
+  "jeemain-2021-02-26-s2-che-q20": 9,
+  "jeemain-2021-02-26-s2-che-q21": 9,
+  "jeemain-2021-02-26-s2-che-q22": 10,
+  "jeemain-2021-02-26-s2-che-q23": 10,
+  "jeemain-2021-02-26-s2-che-q24": 10,
+  "jeemain-2021-02-26-s2-che-q25": 11,
+  "jeemain-2021-02-26-s2-che-q26": 11,
+  "jeemain-2021-02-26-s2-che-q27": 11,
+  "jeemain-2021-02-26-s2-che-q28": 12,
+  "jeemain-2021-02-26-s2-che-q29": 12,
+  "jeemain-2021-02-26-s2-che-q30": 13
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "notes": {
+  "jeemain-2021-02-26-s1-che-q26": "The source prints \"Reso answer is 2382 but NTA answer is 12\"; its working gives 2382 (and is garbled: it calls the lowering of vapour pressure 23.82 mm of Hg). NTA's answer, 12, is used.",
+  "jeemain-2021-02-26-s1-che-q28": "The source prints \"Ans. (73)\" and \"Reso answer is 73 but NTA answer is 74\"; its working gives 72.7, rounded to 73. NTA's answer, 74, is used."
+ },
+ "pages": {
+  "jeemain-2021-02-26-s1-che-q1": 2,
+  "jeemain-2021-02-26-s1-che-q2": 2,
+  "jeemain-2021-02-26-s1-che-q3": 2,
+  "jeemain-2021-02-26-s1-che-q4": 3,
+  "jeemain-2021-02-26-s1-che-q5": 3,
+  "jeemain-2021-02-26-s1-che-q6": 3,
+  "jeemain-2021-02-26-s1-che-q7": 4,
+  "jeemain-2021-02-26-s1-che-q8": 4,
+  "jeemain-2021-02-26-s1-che-q9": 4,
+  "jeemain-2021-02-26-s1-che-q10": 4,
+  "jeemain-2021-02-26-s1-che-q11": 5,
+  "jeemain-2021-02-26-s1-che-q12": 5,
+  "jeemain-2021-02-26-s1-che-q13": 5,
+  "jeemain-2021-02-26-s1-che-q14": 6,
+  "jeemain-2021-02-26-s1-che-q15": 6,
+  "jeemain-2021-02-26-s1-che-q16": 7,
+  "jeemain-2021-02-26-s1-che-q17": 7,
+  "jeemain-2021-02-26-s1-che-q18": 7,
+  "jeemain-2021-02-26-s1-che-q19": 8,
+  "jeemain-2021-02-26-s1-che-q20": 8,
+  "jeemain-2021-02-26-s1-che-q21": 8,
+  "jeemain-2021-02-26-s1-che-q22": 8,
+  "jeemain-2021-02-26-s1-che-q23": 8,
+  "jeemain-2021-02-26-s1-che-q24": 9,
+  "jeemain-2021-02-26-s1-che-q25": 9,
+  "jeemain-2021-02-26-s1-che-q26": 9,
+  "jeemain-2021-02-26-s1-che-q27": 10,
+  "jeemain-2021-02-26-s1-che-q28": 10,
+  "jeemain-2021-02-26-s1-che-q29": 11,
+  "jeemain-2021-02-26-s1-che-q30": 11
+ }
+}

@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-233 flagged: 214 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
+240 flagged: 221 NEEDS_REVIEW, 0 DROPPED, 19 BONUS
 
-## NEEDS_REVIEW (214)
+## NEEDS_REVIEW (221)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -226,6 +226,13 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 25 Feb 2021 Shift 2 | Chemistry | [20](../transcribed/jeemain/2021/2021-02-25-s2-che/preview.md) | 8 | Alcohols, Phenols and Ethers | The source's working ends with CH3CHO (acetaldehyde), which is not one of the options, so it does not lead to the printed answer, option (2) CH2=CH2. |
 | 25 Feb 2021 Shift 2 | Chemistry | [22](../transcribed/jeemain/2021/2021-02-25-s2-che/preview.md) | 9 | The Solid State | The source prints "Reso Ans. is 9122 but NTA Ans. is 9077"; its working gives 9122. NTA's answer, 9077, is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: 9122)) |
 | 25 Feb 2021 Shift 2 | Chemistry | [26](../transcribed/jeemain/2021/2021-02-25-s2-che/preview.md) | 10 | Electrochemistry | The source gives answer 1, but its working ends with "Data Insufficient" and does not reach a value for 2x, so the answer is not supported by the printed solution. |
+| 26 Feb 2021 Shift 1 | Physics | [2](../transcribed/jeemain/2021/2021-02-26-s1-phy/preview.md) | 3 | Electrostatic Potential and Capacitance | NTA's answer is (4), but Resonance's own answer is Bonus. The question has no solution: with \(r = C_2/C_1\) the condition \((1+r)^2/r = 15/4\) gives \(4r^2 - 7r + 4 = 0\), which has no real root. No solution is printed. (key: NTA answer as quoted by Resonance (Resonance's own answer: Bonus)) |
+| 26 Feb 2021 Shift 1 | Physics | [21](../transcribed/jeemain/2021/2021-02-26-s1-phy/preview.md) | 14 | Kinetic Theory | The paper numbers the numerical-value questions 1-10 again after the single-choice 1-20; this is its printed number 1, entered here as Q21 so that no two questions share a number. NTA's answer is 25, but Resonance's own answer, and its working, give 25.5. (key: NTA answer as quoted by Resonance (Resonance's own answer: 25.5)) |
+| 26 Feb 2021 Shift 1 | Physics | [27](../transcribed/jeemain/2021/2021-02-26-s1-phy/preview.md) | 17 | Laws of Motion | The paper numbers the numerical-value questions 1-10 again after the single-choice 1-20; this is its printed number 7, entered here as Q27 so that no two questions share a number. The printed answer is 10, but the question says the critical force is 3x and the working ends 'so, x = 10/3' (F = 10 is the critical force, not x). |
+| 26 Feb 2021 Shift 1 | Physics | [28](../transcribed/jeemain/2021/2021-02-26-s1-phy/preview.md) | 18 | Waves | The paper numbers the numerical-value questions 1-10 again after the single-choice 1-20; this is its printed number 8, entered here as Q28 so that no two questions share a number. NTA's answer is 12, but Resonance's own answer, and its working, give 1215. (key: NTA answer as quoted by Resonance (Resonance's own answer: 1215)) |
+| 26 Feb 2021 Shift 1 | Chemistry | [26](../transcribed/jeemain/2021/2021-02-26-s1-che/preview.md) | 9 | Solutions | The source prints "Reso answer is 2382 but NTA answer is 12"; its working gives 2382 (and is garbled: it calls the lowering of vapour pressure 23.82 mm of Hg). NTA's answer, 12, is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: 2382)) |
+| 26 Feb 2021 Shift 1 | Chemistry | [28](../transcribed/jeemain/2021/2021-02-26-s1-che/preview.md) | 10 | Equilibrium | The source prints "Ans. (73)" and "Reso answer is 73 but NTA answer is 74"; its working gives 72.7, rounded to 73. NTA's answer, 74, is used. (key: NTA answer as quoted by Resonance (Resonance's own answer: 73)) |
+| 26 Feb 2021 Shift 2 | Chemistry | [15](../transcribed/jeemain/2021/2021-02-26-s2-che/preview.md) | 7 | Practical Chemistry | The question's answer key is option (2) (alcohol, phenol), but the printed solution says CHCl3/KOH identifies primary amines, which is option (3) (alcohol, amine). The question and its solution disagree. |
 
 ## BONUS (19)
 
