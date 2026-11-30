@@ -127,3 +127,6 @@ Target format: GradeGo `question-format.md` (JSONL, one question per line). The 
   (NTA bonus with misprinted data; its answer, 5 × 10^57, does not fit GradeGo's numeric answer).
 - The transcription session's last uncommitted papers (2 Apr S2 to 4 Apr S1) were committed, and 4 Apr S2 to 8 Apr S2 transcribed,
   completing 2025. 2024 waits for the user's go-ahead.
+- **2026-11-30: JEE Main 2013–2024 imported** (399 units, transcribed by the parallel sessions, marked reviewed at the user's request).
+  11,726 questions imported (11,671 active, 55 inactive for review), 4 dropped. JEE Main in GradeGo is now complete: 13,890
+  questions, 2013–2026, all 486 units imported. 16 Mar 2021 Shift 2 Physics Q15 set to DROPPED (no option correct).

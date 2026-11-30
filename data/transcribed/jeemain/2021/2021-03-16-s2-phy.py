@@ -176,8 +176,8 @@ q(15, "Motion in a Plane",
     r"angle with x-axis \(\cos^{-1}\frac{2}{11} = \tan^{-1}\frac{\sqrt{117}}{2}\)",
     r"angle with y-axis \(\cos^{-1}\frac{6}{11} = \tan^{-1}\frac{\sqrt{85}}{6}\)",
     "None of the option is matching."),
-  status="NEEDS_REVIEW",
-  note="Check NTA's final answer key for 16 Mar 2021 Shift 2 Physics. The velocity at t = 2 s is 2i + 6j + 9k (|v| = 11), whose direction matches no option, so as printed the question is a bonus. Only the acceleration a = ti + 3j = 2i + 3j at t = 2 s fits an option: tan^-1(2/3) from the y-axis, option 1. If NTA keyed option 1, use A; if NTA dropped it, mark it BONUS.")
+  status="DROPPED",
+  note="Not imported: no option is correct. Check NTA's final answer key for 16 Mar 2021 Shift 2 Physics. The velocity at t = 2 s is 2i + 6j + 9k (|v| = 11), whose direction matches no option, so as printed the question is a bonus. Only the acceleration a = ti + 3j = 2i + 3j at t = 2 s fits an option: tan^-1(2/3) from the y-axis, option 1. If NTA keyed option 1, use A; if NTA dropped it, mark it BONUS.")
 
 at(10)
 

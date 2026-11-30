@@ -371,7 +371,7 @@ $t_2 - t_1 = \frac{\ln 3 - \ln\frac{3}{2}}{\lambda} = \frac{\ln 2}{\lambda} = \f
 
 ---
 
-## Q15 · Motion in a Plane · NEEDS_REVIEW · PDF page 9
+## Q15 · Motion in a Plane · DROPPED · PDF page 9
 
 A mosquito is moving with a velocity $\vec{v} = 0.5t^2\hat{i} + 3t\hat{j} + 9\hat{k}$ m/s and accelerating in uniform conditions. What will be the direction of mosquito after 2 s ?
 
@@ -382,7 +382,7 @@ A mosquito is moving with a velocity $\vec{v} = 0.5t^2\hat{i} + 3t\hat{j} + 9\ha
 
 **Answer:** 
 
-> ⚠️ Check NTA's final answer key for 16 Mar 2021 Shift 2 Physics. The velocity at t = 2 s is 2i + 6j + 9k (|v| = 11), whose direction matches no option, so as printed the question is a bonus. Only the acceleration a = ti + 3j = 2i + 3j at t = 2 s fits an option: tan^-1(2/3) from the y-axis, option 1. If NTA keyed option 1, use A; if NTA dropped it, mark it BONUS.
+> ⚠️ Not imported: no option is correct. Check NTA's final answer key for 16 Mar 2021 Shift 2 Physics. The velocity at t = 2 s is 2i + 6j + 9k (|v| = 11), whose direction matches no option, so as printed the question is a bonus. Only the acceleration a = ti + 3j = 2i + 3j at t = 2 s fits an option: tan^-1(2/3) from the y-axis, option 1. If NTA keyed option 1, use A; if NTA dropped it, mark it BONUS.
 
 **Solution:**
 
