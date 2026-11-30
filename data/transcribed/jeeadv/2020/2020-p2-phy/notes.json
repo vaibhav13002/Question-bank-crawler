@@ -1,0 +1,28 @@
+{
+ "notes": {
+  "jeeadv-2020-p2-phy-q1": "Resonance's answer: 3 or Bonus. Its solution assumes normal incidence (giving 3) and says the true 45 degree incidence gives 12; check which answer is accepted.",
+  "jeeadv-2020-p2-phy-q13": "Resonance's answer: 1 or Bonus. The printed work expression has \\(a^2\\) where the solution gets \\(R^2 a\\) (a printing error, it says), so the question as printed has no correct value; check whether to treat it as a bonus.",
+  "jeeadv-2020-p2-phy-q15": "Resonance's printed answer is 2.30, but its own working gives 1.3%: dC/C = 6/1200 = 0.5% and 2dV/V = 2 x 0.02/5 = 0.8%, total 1.30%. Check the official answer (1.30 expected).",
+  "jeeadv-2020-p2-phy-q17": "Resonance's answer: 55 or 35. The result depends on the sign of the mutual inductance (the figure does not show the winding sense); check which value is accepted."
+ },
+ "pages": {
+  "jeeadv-2020-p2-phy-q1": 3,
+  "jeeadv-2020-p2-phy-q2": 4,
+  "jeeadv-2020-p2-phy-q3": 4,
+  "jeeadv-2020-p2-phy-q4": 5,
+  "jeeadv-2020-p2-phy-q5": 6,
+  "jeeadv-2020-p2-phy-q6": 7,
+  "jeeadv-2020-p2-phy-q7": 8,
+  "jeeadv-2020-p2-phy-q8": 10,
+  "jeeadv-2020-p2-phy-q9": 11,
+  "jeeadv-2020-p2-phy-q10": 11,
+  "jeeadv-2020-p2-phy-q11": 12,
+  "jeeadv-2020-p2-phy-q12": 13,
+  "jeeadv-2020-p2-phy-q13": 14,
+  "jeeadv-2020-p2-phy-q14": 14,
+  "jeeadv-2020-p2-phy-q15": 15,
+  "jeeadv-2020-p2-phy-q16": 15,
+  "jeeadv-2020-p2-phy-q17": 15,
+  "jeeadv-2020-p2-phy-q18": 16
+ }
+}
