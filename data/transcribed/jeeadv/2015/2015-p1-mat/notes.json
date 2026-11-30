@@ -1,0 +1,25 @@
+{
+ "notes": {
+  "jeeadv-2015-p1-mat-q46": "Resonance's working is garbled (denominators printed as 3 + [x]) and ends with I = 1/4, which does agree with the answer: for 1 < x <= sqrt(2) the integrand is x/2, other parts vanish, so I = 1/4 and 4I - 1 = 0. Solution left out."
+ },
+ "pages": {
+  "jeeadv-2015-p1-mat-q41": 21,
+  "jeeadv-2015-p1-mat-q42": 21,
+  "jeeadv-2015-p1-mat-q43": 21,
+  "jeeadv-2015-p1-mat-q44": 21,
+  "jeeadv-2015-p1-mat-q45": 21,
+  "jeeadv-2015-p1-mat-q46": 22,
+  "jeeadv-2015-p1-mat-q47": 22,
+  "jeeadv-2015-p1-mat-q48": 22,
+  "jeeadv-2015-p1-mat-q49": 23,
+  "jeeadv-2015-p1-mat-q50": 23,
+  "jeeadv-2015-p1-mat-q51": 23,
+  "jeeadv-2015-p1-mat-q52": 24,
+  "jeeadv-2015-p1-mat-q53": 24,
+  "jeeadv-2015-p1-mat-q54": 24,
+  "jeeadv-2015-p1-mat-q55": 25,
+  "jeeadv-2015-p1-mat-q56": 25,
+  "jeeadv-2015-p1-mat-q57": 26,
+  "jeeadv-2015-p1-mat-q58": 26
+ }
+}
