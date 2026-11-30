@@ -4,9 +4,9 @@ Questions marked during transcription that still need a person's decision or con
 Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript
 is fixed (status back to OK) or the unit is released.
 
-265 flagged: 245 NEEDS_REVIEW, 0 DROPPED, 20 BONUS
+269 flagged: 249 NEEDS_REVIEW, 0 DROPPED, 20 BONUS
 
-## NEEDS_REVIEW (245)
+## NEEDS_REVIEW (249)
 
 Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.
 
@@ -257,6 +257,10 @@ Needs a decision: answer key disputed, question and solution disagree, data miss
 | 25 Jul 2021 Shift 1 | Physics | [25](../transcribed/jeemain/2021/2021-07-25-s1-phy/preview.md) | 10 | Electromagnetic Induction | The PDF numbers the numerical-value section 1 to 10 again, repeating the numbers of the single-choice section; it is numbered 21 to 30 here. The question as printed (R = 10 k\(\Omega\), t = 1 ms) gives a current of about 0, but the working uses R = 10 \(\Omega\) and takes Rt/L = 1, and gives 74 (with the units of A, not mA). The question and its working do not agree; the key 74 is kept. |
 | 25 Jul 2021 Shift 1 | Chemistry | [5](../transcribed/jeemain/2021/2021-07-25-s1-che/preview.md) | 3 | Chemical Kinetics | The source key is option 1, with no discussion of graph (a). A horizontal rate-time line (a) is also a zero-order graph, so option 4 (a and b zero order, c and e first order) appears to fit the graphs better. Please check against NTA's final key. |
 | 25 Jul 2021 Shift 1 | Chemistry | [14](../transcribed/jeemain/2021/2021-07-25-s1-che/preview.md) | 6 | Aldehydes, Ketones and Carboxylic Acids | The source gives answer option 1 with no solution. Option 1 is a chlorohydrin, which does not follow from a Grignard addition to methyl vinyl ketone; the usual product is the tertiary allylic alcohol of option 3 (3-methylpent-1-en-3-ol). Please check against NTA's final key. |
+| 25 Jul 2021 Shift 2 | Physics | [30](../transcribed/jeemain/2021/2021-07-25-s2-phy/preview.md) | 17 | Work, Energy and Power | The PDF numbers the numerical-value section 1 to 10 again, repeating the numbers of the single-choice section; it is numbered 21 to 30 here. The question prints the limits as 'from y = 10 m to y = 10 m', which would give zero work; the working integrates from y = 0 to y = 10 m and gives 450 J. The limits look like a misprint (probably y = 0 to y = 10 m); the key 450 is kept. |
+| 25 Jul 2021 Shift 2 | Chemistry | [1](../transcribed/jeemain/2021/2021-07-25-s2-che/preview.md) | 2 | Surface Chemistry | Option 1 as printed reads "(d) - (iii)", the same as pumice stone (b), although the source's table gives cloud as an aerosol of liquid in gas, (ii). The source key is option 1, and its table gives cheese (iv), pumice stone (iii), hair cream (i), cloud (ii). Please check against NTA's final key. |
+| 25 Jul 2021 Shift 2 | Maths | [18](../transcribed/jeemain/2021/2021-07-25-s2-mat/preview.md) | 11 | Sets | The source's answer key says (4), but its own working ends with 'The match will be played and weather is not good or ground is wet', which is option (1). The answer is given here as printed in the key (D); NTA's final key for this question should be checked. |
+| 27 Jul 2021 Shift 1 | Physics | [3](../transcribed/jeemain/2021/2021-07-27-s1-phy/preview.md) | 3 | Electric Charges and Fields | Options (2) and (4) are printed identically. The answer key gives (2); since (4) is the same expression, both are accepted. |
 
 ## BONUS (20)
 

@@ -1,0 +1,37 @@
+{
+ "notes": {
+  "jeemain-2021-07-27-s1-mat-q17": "The printed working finds the area of triangle PAB (also 4) rather than ABD, and the answer is unaffected, since triangle ABD (right angled at A with AB = AD = 2 root 2) has area 4 as well."
+ },
+ "pages": {
+  "jeemain-2021-07-27-s1-mat-q1": 2,
+  "jeemain-2021-07-27-s1-mat-q2": 2,
+  "jeemain-2021-07-27-s1-mat-q3": 3,
+  "jeemain-2021-07-27-s1-mat-q4": 4,
+  "jeemain-2021-07-27-s1-mat-q5": 4,
+  "jeemain-2021-07-27-s1-mat-q6": 5,
+  "jeemain-2021-07-27-s1-mat-q7": 6,
+  "jeemain-2021-07-27-s1-mat-q8": 6,
+  "jeemain-2021-07-27-s1-mat-q9": 7,
+  "jeemain-2021-07-27-s1-mat-q10": 8,
+  "jeemain-2021-07-27-s1-mat-q11": 9,
+  "jeemain-2021-07-27-s1-mat-q12": 10,
+  "jeemain-2021-07-27-s1-mat-q13": 11,
+  "jeemain-2021-07-27-s1-mat-q14": 11,
+  "jeemain-2021-07-27-s1-mat-q15": 11,
+  "jeemain-2021-07-27-s1-mat-q16": 12,
+  "jeemain-2021-07-27-s1-mat-q17": 13,
+  "jeemain-2021-07-27-s1-mat-q18": 14,
+  "jeemain-2021-07-27-s1-mat-q19": 14,
+  "jeemain-2021-07-27-s1-mat-q20": 14,
+  "jeemain-2021-07-27-s1-mat-q21": 15,
+  "jeemain-2021-07-27-s1-mat-q22": 16,
+  "jeemain-2021-07-27-s1-mat-q23": 17,
+  "jeemain-2021-07-27-s1-mat-q24": 17,
+  "jeemain-2021-07-27-s1-mat-q25": 18,
+  "jeemain-2021-07-27-s1-mat-q26": 18,
+  "jeemain-2021-07-27-s1-mat-q27": 19,
+  "jeemain-2021-07-27-s1-mat-q28": 19,
+  "jeemain-2021-07-27-s1-mat-q29": 20,
+  "jeemain-2021-07-27-s1-mat-q30": 21
+ }
+}
