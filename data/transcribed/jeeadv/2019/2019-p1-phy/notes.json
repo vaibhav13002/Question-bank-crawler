@@ -1,0 +1,26 @@
+{
+ "notes": {
+  "jeeadv-2019-p1-phy-q15": "The official key accepts any value from 7.00 to 10.00 (stored as 8.5 with tolerance 1.5); Resonance's answer is 8.12 or 8.13.",
+  "jeeadv-2019-p1-phy-q17": "Resonance's answer: 270 (open calorimeter) or 120 (closed). The official key gives 270."
+ },
+ "pages": {
+  "jeeadv-2019-p1-phy-q1": 1,
+  "jeeadv-2019-p1-phy-q2": 1,
+  "jeeadv-2019-p1-phy-q3": 2,
+  "jeeadv-2019-p1-phy-q4": 2,
+  "jeeadv-2019-p1-phy-q5": 4,
+  "jeeadv-2019-p1-phy-q6": 5,
+  "jeeadv-2019-p1-phy-q7": 6,
+  "jeeadv-2019-p1-phy-q8": 6,
+  "jeeadv-2019-p1-phy-q9": 7,
+  "jeeadv-2019-p1-phy-q10": 8,
+  "jeeadv-2019-p1-phy-q11": 8,
+  "jeeadv-2019-p1-phy-q12": 8,
+  "jeeadv-2019-p1-phy-q13": 9,
+  "jeeadv-2019-p1-phy-q14": 9,
+  "jeeadv-2019-p1-phy-q15": 10,
+  "jeeadv-2019-p1-phy-q16": 10,
+  "jeeadv-2019-p1-phy-q17": 10,
+  "jeeadv-2019-p1-phy-q18": 11
+ }
+}
