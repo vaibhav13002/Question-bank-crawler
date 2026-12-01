@@ -225,8 +225,8 @@ q(14, "System of Particles and Rotational Motion",
        r"If the force is applied tangentially at point \(S\) then \(\tau \neq 0\) but the wheel never climbs the step"),
   ["C", "D"],
   None,
-  multi=True, status="NEEDS_REVIEW",
-  note="The official answer is printed as \"{(C)} or {(C) and (D)}\", so both C alone and C with D were accepted. C and D are given here as the fuller set; check how it should be marked.")
+  multi=True,
+  note='The official key accepts {C} or {C,D}; all of them are accepted answers (accepted_answers).', alt=[['C']])
 
 at(13)
 

@@ -1,6 +1,6 @@
 # JEE Advanced 2012 Paper 2 · Physics
 
-20 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2012/paper2/2012_2.pdf`
+20 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2012/paper2/2012_2.pdf`
 
 
 ---
@@ -295,7 +295,7 @@ Which of the following statements regarding the angular speed about the instanta
 
 ---
 
-## Q15 · Alternating Current · NEEDS_REVIEW · PDF page 10
+## Q15 · Alternating Current · OK · PDF page 10
 
 In the given circuit, the AC source has $\omega = 100$ rad/s. Considering the inductor and capacitor to be ideal, the correct choice(s) is(are)
 
@@ -306,9 +306,9 @@ In the given circuit, the AC source has $\omega = 100$ rad/s. Considering the in
 - **(C)** The voltage across 100 $\Omega$ resistor = $10\sqrt{2}$ V. ✅
 - **(D)** The voltage across 50 $\Omega$ resistor = 10 V.
 
-**Answer:** A, C
+**Answer:** A, C or C
 
-> ⚠️ The official answer printed is 'C or AC'; the fuller set A and C is stored. Check which is accepted.
+> ⚠️ The official key accepts C or AC; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

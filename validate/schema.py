@@ -66,6 +66,8 @@ class Question(BaseModel):
     question: str = Field(min_length=1)
     options: list[Option]
     answer: list[str] | NumericAnswer
+    # Other answers the official key also accepts ("4 OR 5", "(A) OR (A),(C)"), each shaped like `answer`.
+    accepted_answers: list[list[str] | NumericAnswer] | None = None
     solution: str | None = None
     images: list[str]
     source_url: str = Field(pattern=r"^https?://")
@@ -98,6 +100,19 @@ class Question(BaseModel):
             missing = set(self.answer) - set(labels)
             if missing:
                 raise ValueError(f"answer labels {sorted(missing)} not in options")
+
+        if self.accepted_answers is not None:
+            if not self.accepted_answers:
+                raise ValueError("accepted_answers, when present, must not be empty")
+            for alt in self.accepted_answers:
+                if self.type == "NUMERIC":
+                    if not isinstance(alt, NumericAnswer):
+                        raise ValueError("NUMERIC accepted_answers must be {value, tolerance}")
+                else:
+                    if not isinstance(alt, list) or not alt:
+                        raise ValueError("MCQ accepted_answers must be non-empty lists of labels")
+                    if set(alt) - {o.label for o in self.options}:
+                        raise ValueError(f"accepted answer {alt} not in options")
 
         html = self.question + "".join(o.body for o in self.options) + (self.solution or "")
         if len(re.findall(r"<img\b", html)) != len(IMG_SRC_RE.findall(html)):

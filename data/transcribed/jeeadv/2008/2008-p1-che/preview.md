@@ -1,6 +1,6 @@
 # JEE Advanced 2008 Paper 1 · Chemistry
 
-23 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2008/paper1/2008_1.pdf`
+23 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2008/paper1/2008_1.pdf`
 
 
 ---
@@ -173,7 +173,7 @@ A solution of colourless salt <b>H</b> on boiling with excess NaOH produces a no
 
 ---
 
-## Q56 · States of Matter · NEEDS_REVIEW · PDF page 19
+## Q56 · States of Matter · OK · PDF page 19
 
 A gas described by van der Waals equation
 
@@ -182,9 +182,9 @@ A gas described by van der Waals equation
 - **(C)** is characterised by van der Waals coefficients that are dependent on the identity of the gas but are independent of the temperature ✅
 - **(D)** has the pressure that is lower than the pressure exerted by the same gas behaving ideally ✅
 
-**Answer:** A, C, D
+**Answer:** A, C, D or A, C
 
-> ⚠️ The paper prints two alternative answers: (A) and (C), OR (A), (C) and (D). The fuller set is stored; decide which to accept.
+> ⚠️ The official key accepts (A),(C) or (A),(C),(D); all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

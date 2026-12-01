@@ -1,6 +1,6 @@
 # JEE Advanced 2015 Paper 1 · Physics
 
-18 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2015/paper1/2015_1.pdf`
+18 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2015/paper1/2015_1.pdf`
 
 
 ---
@@ -327,7 +327,7 @@ $\frac{E_1}{E_2} = \frac{\omega_1}{\omega_2} \Rightarrow \frac{E_1}{\omega_1} = 
 
 ---
 
-## Q12 · System of Particles and Rotational Motion · NEEDS_REVIEW · PDF page 7
+## Q12 · System of Particles and Rotational Motion · OK · PDF page 7
 
 A ring of mass $M$ and radius $R$ is rotating with angular speed $\omega$ about a fixed vertical axis passing through its centre O with two point masses each of mass $\frac{M}{8}$ at rest at O. These masses can move radially outwards along two massless rods fixed on the ring as shown in the figure. At some instant the angular speed of the system is $\frac{8}{9}\omega$ and one of the masses is at a distance of $\frac{3}{5}R$ from O. At this instant the distance of the other mass from O is
 
@@ -338,9 +338,9 @@ A ring of mass $M$ and radius $R$ is rotating with angular speed $\omega$ about 
 - **(C)** $\frac{3}{5}R$ ✅
 - **(D)** $\frac{4}{5}R$ ✅
 
-**Answer:** C, D
+**Answer:** C, D or C or D
 
-> ⚠️ The official answer printed under the question is '(C) OR (D) OR (C) and (D)', so options C and D are both accepted. Resonance's answer: D. Students answering (C) alone or (D) alone would be marked wrong, so decide which to keep.
+> ⚠️ The official key accepts (C) or (D) or (C),(D); all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

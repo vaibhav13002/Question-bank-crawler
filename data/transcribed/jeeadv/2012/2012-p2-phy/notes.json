@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeeadv-2012-p2-phy-q6": "The official answer printed is 'C or D'; both options are accepted.",
-  "jeeadv-2012-p2-phy-q15": "The official answer printed is 'C or AC'; the fuller set A and C is stored. Check which is accepted."
+  "jeeadv-2012-p2-phy-q15": "The official key accepts C or AC; all of them are accepted answers (accepted_answers)."
  },
  "pages": {
   "jeeadv-2012-p2-phy-q1": 1,

@@ -123,8 +123,8 @@ q(35, "Thermodynamics",
   p(r"The reversible expansion of an ideal gas under adiabatic and isothermal conditions is shown in the figure. Which of the following statement(s) is (are) correct?",
     img(35, 19, (140, 455, 600, 780), "P-V graph: from (P1, V1, T1) an isothermal curve ends at (P2, V2, T2) and a lower adiabatic curve ends at (P3, V2, T3)")),
   opts(r"\(T_1 = T_2\)", r"\(T_3 \gt T_1\)", r"\(w_{\text{isothermal}} \gt w_{\text{adiabatic}}\)", r"\(\Delta U_{\text{isothermal}} \gt \Delta U_{\text{adiabatic}}\)"),
-  ["A", "C", "D"], None, multi=True, status="NEEDS_REVIEW",
-  note="The printed official answer is 'ACD or AD'; the fuller set ACD is stored. Check which one to keep.")
+  ["A", "C", "D"], None, multi=True,
+  note='The official key accepts ACD or AD; all of them are accepted answers (accepted_answers).', alt=[['A', 'D']])
 
 at(20)
 

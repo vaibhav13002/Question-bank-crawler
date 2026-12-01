@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeeadv-2014-p1-che-q26": "The official answer is printed as '(A) and (C) or only (A)'; the fuller set (A) and (C) is stored.",
-  "jeeadv-2014-p1-che-q29": "The official answer is printed as '(A), (B) and (D) OR (A) and (D)', the second set accepted because of a minor error in option (B) of the Hindi version; the fuller set (A), (B) and (D) is stored."
+  "jeeadv-2014-p1-che-q26": "The official key accepts (A),(C) or only (A); all of them are accepted answers (accepted_answers).",
+  "jeeadv-2014-p1-che-q29": "The official key accepts (A),(B),(D) or (A),(D); all of them are accepted answers (accepted_answers)."
  },
  "pages": {
   "jeeadv-2014-p1-che-q21": 11,

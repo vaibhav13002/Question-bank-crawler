@@ -1,6 +1,6 @@
 # JEE Advanced 2025 Paper 1 · Chemistry
 
-16 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2025/paper1/resonance_chemistry-v2-8.pdf`
+16 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2025/paper1/resonance_chemistry-v2-8.pdf`
 
 
 ---
@@ -239,16 +239,16 @@ $\dfrac{-[Pb + RT]}{a} = \dfrac{-[300 \times 0.06 + 0.082 \times 300]}{6} = \dfr
 
 ---
 
-## Q11 · Thermodynamics · NEEDS_REVIEW · PDF page 8
+## Q11 · Thermodynamics · OK · PDF page 8
 
 Considering ideal gas behavior, the expansion work done (in kJ) when 144 g of water is electrolyzed completely under constant pressure at 300 K is \_\_\_\_\_\_.
 
 Use: Universal gas constant (R) = 8.3 J K<sup>&minus;1</sup> mol<sup>&minus;1</sup>; Atomic mass (in amu): H = 1, O = 16
 
 
-**Answer:** 29.875 (± 0.075)
+**Answer:** 29.875 (± 0.075) or -29.875 (± 0.075)
 
-> ⚠️ The official key accepts either sign, -29.95 to -29.8 or 29.8 to 29.95. Stored as the magnitude 29.875 with tolerance 0.075; the grader cannot accept the negative range, so check how a negative entry should be handled.
+> ⚠️ The official key accepts -29.95 to -29.80 or 29.80 to 29.95; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

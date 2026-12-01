@@ -1,6 +1,6 @@
 # JEE Advanced 2011 Paper 1 · Maths
 
-23 questions, 4 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2011/paper1/2011_1.pdf`
+23 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2011/paper1/2011_1.pdf`
 
 
 ---
@@ -201,7 +201,7 @@ Let the eccentricity of the hyperbola $\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$ be
 
 ---
 
-## Q57 · Continuity and Differentiability · NEEDS_REVIEW · PDF page 26
+## Q57 · Continuity and Differentiability · OK · PDF page 26
 
 Let $f : \mathbb{R} \to \mathbb{R}$ be a function such that
 
@@ -218,9 +218,9 @@ If $f(x)$ is differentiable at $x = 0$, then
 - **(C)** $f'(x)$ is constant $\forall x \in \mathbb{R}$ ✅
 - **(D)** $f(x)$ is differentiable except at finitely many points ✅
 
-**Answer:** B, C, D
+**Answer:** B, C, D or B, C
 
-> ⚠️ The printed answer gives two alternatives, BC and BCD; the fuller set BCD is stored. Decide which is to be accepted.
+> ⚠️ The official key accepts BC or BCD; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 
@@ -377,14 +377,14 @@ Consider the parabola $y^2 = 8x$. Let $\Delta_1$ be the area of the triangle for
 
 ---
 
-## Q64 · Sequences and Series · NEEDS_REVIEW · PDF page 29
+## Q64 · Sequences and Series · OK · PDF page 29
 
 Let $a_1, a_2, a_3, \ldots, a_{100}$ be an arithmetic progression with $a_1 = 3$ and $S_p = \sum_{i=1}^{p} a_i$, $1 \le p \le 100$. For any integer $n$ with $1 \le n \le 20$, let $m = 5n$. If $\frac{S_m}{S_n}$ does not depend on $n$, then $a_2$ is
 
 
-**Answer:** 3 (± 0)
+**Answer:** 3 (± 0) or 9 (± 0)
 
-> ⚠️ The printed answer reads '3, 9, 3 & 9 both': both 3 and 9 are accepted (a\_2 = 3 for common difference 0, 9 for common difference 6). 3 is stored; accept 9 as well.
+> ⚠️ The official key accepts 3 or 9; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

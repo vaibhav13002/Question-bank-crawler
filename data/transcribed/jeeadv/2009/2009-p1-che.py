@@ -58,8 +58,8 @@ q(9, "The Solid State",
        "Frenkel defect is a dislocation defect",
        "Trapping of an electron in the lattice leads to the formation of F-center",
        "Schottky defects have no effect on the physical properties of solids"),
-  ["B", "C"], None, multi=True, status="NEEDS_REVIEW",
-  note="The official key prints two alternatives: (B) and (C), OR (C) alone. The fuller set (B), (C) is stored; check which is accepted.")
+  ["B", "C"], None, multi=True,
+  note='The official key accepts (B),(C) or (C) alone; all of them are accepted answers (accepted_answers).', alt=[['C']])
 
 at(3)
 
@@ -71,8 +71,8 @@ q(10, "Coordination Compounds",
 q(11, "The s-Block Elements",
   p("The compound(s) formed upon combustion of sodium metal in excess air is(are)"),
   opts(r"\(\mathrm{Na_2O_2}\)", r"\(\mathrm{Na_2O}\)", r"\(\mathrm{NaO_2}\)", "NaOH"),
-  ["A", "B"], None, multi=True, status="NEEDS_REVIEW",
-  note="The official key prints two alternatives: (A) alone, OR (A) and (B). The fuller set (A), (B) is stored; check which is accepted.")
+  ["A", "B"], None, multi=True,
+  note='The official key accepts (A) alone or (A),(B); all of them are accepted answers (accepted_answers).', alt=[['A']])
 
 q(12, "Organic Chemistry: Some Basic Principles and Techniques",
   p(r"The correct statement(s) about the compound \(\mathrm{H_3C(HO)HC{-}CH{=}CH{-}CH(OH)CH_3}\) (<b>X</b>) is(are)"),

@@ -139,8 +139,7 @@ q(12, "Coordination Compounds",
   {"value": 5, "tolerance": 0},
   p(r"\(\mathrm{[Co(CN)_4]^{4-}}\), \(\mathrm{[Co(CO)_3(NO)]}\), \(\mathrm{[PCl_4]^+}\), \(\mathrm{[Cu(CN)_4]^{3-}}\), \(\mathrm{P_4}\)",
     r"NO in \(\mathrm{[Co(CO)_3(NO)]}\) is a neutral 3-electron donor ligand."),
-  status="NEEDS_REVIEW",
-  note="The official final key accepts 4 OR 5. Resonance's answer 5 is entered; decide whether 4 should also be accepted.")
+  note='The official key accepts 4 or 5; all of them are accepted answers (accepted_answers).', alt=[{'value': 4, 'tolerance': 0}])
 
 q(13, "Aldehydes, Ketones and Carboxylic Acids",
   p(r"An organic compound <b>P</b> having molecular formula \(\mathrm{C_6H_6O_3}\) gives ferric chloride test and does not have intramolecular hydrogen bond. The compound <b>P</b> reacts with 3 equivalents of \(\mathrm{NH_2OH}\) to produce oxime <b>Q</b>. Treatment of <b>P</b> with excess methyl iodide in the presence of KOH produces compound <b>R</b> as the major product. Reaction of <b>R</b> with excess <i>iso</i>-butylmagnesium bromide followed by treatment with \(\mathrm{H_3O^+}\) gives compound <b>S</b> as the major product.",
@@ -149,8 +148,7 @@ q(13, "Aldehydes, Ketones and Carboxylic Acids",
   {"value": 12, "tolerance": 0},
   p(img(13, 9, (240, 985, 640, 1365), "P is cyclohexane-1,3,5-trione (phloroglucinol keto form); with 3 equivalents of NH2OH it gives the trioxime Q; with excess CH3I/KOH it gives R, the 2,2,4,4,6,6-hexamethyl-cyclohexane-1,3,5-trione; with excess iso-butylmagnesium bromide then H3O+ it gives the tri-tertiary alcohol S"),
     "No. of \\(\\mathrm{CH_3}\\) groups in S is 12."),
-  status="NEEDS_REVIEW",
-  note="The official final key accepts 6 OR 12. Resonance's answer 12 is entered; decide whether 6 should also be accepted.")
+  note='The official key accepts 6 or 12; all of them are accepted answers (accepted_answers).', alt=[{'value': 6, 'tolerance': 0}])
 
 at(10)
 
@@ -161,8 +159,7 @@ q(14, "Aldehydes, Ketones and Carboxylic Acids",
   [],
   {"value": 2, "tolerance": 0},
   p(img(14, 11, (240, 120, 900, 1160), "P is CH3-CH(OH)-CH2-CH=CH-CH2-CH(OH)-CH2-CH3; ozonolysis with H2O2 gives Q = CH3-CH(OH)-CH2-COOH and R = CH3-CH2-CH(OH)-CH2-COOH; PCC oxidation then heating (loss of CO2) gives S = acetone and T = butanone; Q and R copolymerise to poly(3-hydroxybutyrate-co-3-hydroxyvalerate)")),
-  status="NEEDS_REVIEW",
-  note="The official final key accepts 2 OR 4. Resonance's answer 2 (S = acetone and T = butanone, one oxygen each) is entered; decide whether 4 should also be accepted.")
+  note='The official key accepts 2 or 4; all of them are accepted answers (accepted_answers).', alt=[{'value': 4, 'tolerance': 0}])
 
 at(12)
 
@@ -190,7 +187,6 @@ q(17, "Coordination Compounds",
   [],
   {"value": 3, "tolerance": 0},
   p(r"\(\mathrm{2K_4[Fe(CN)_6] + 3ZnCl_2 \rightarrow K_2Zn_3[Fe(CN)_6]_2 + 6KCl}\)"),
-  status="NEEDS_REVIEW",
-  note="The official final key accepts 2 OR 3. Resonance's answer 3 (K2Zn3[Fe(CN)6]2) is entered; decide whether 2 should also be accepted.")
+  note='The official key accepts 2 or 3; all of them are accepted answers (accepted_answers).', alt=[{'value': 2, 'tolerance': 0}])
 
 paper.save()

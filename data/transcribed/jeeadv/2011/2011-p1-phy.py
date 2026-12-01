@@ -59,8 +59,8 @@ q(31, "Electrostatic Potential and Capacitance",
 q(32, "Moving Charges and Magnetism",
   p("An electron and a proton are moving on straight parallel paths with same velocity. They enter a semi-infinite region of uniform magnetic field perpendicular to the velocity. Which of the following statement(s) is/are true?"),
   opts("They will never come out of the magnetic field region.", "They will come out travelling along parallel paths.", "They will come out at the same time.", "They will come out at different times."),
-  ["B", "C", "D"], None, multi=True, status="NEEDS_REVIEW",
-  note="The paper prints three alternative answers: BC, BD, BCD. The fuller set BCD is stored. Check which the official key accepts (C and D contradict each other, so a single set cannot be right for both).")
+  ["B", "C", "D"], None, multi=True,
+  note='The official key accepts BC, BD or BCD; all of them are accepted answers (accepted_answers).', alt=[['B', 'C'], ['B', 'D']])
 
 at(14)
 

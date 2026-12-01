@@ -172,7 +172,7 @@ q(12, "System of Particles and Rotational Motion",
     r"\(d^2 = \frac{16R^2}{25}\)",
     r"\(d = \frac{4R}{5}\)"),
   multi=True,
-  note="The official answer printed under the question is '(C) OR (D) OR (C) and (D)', so options C and D are both accepted. Resonance's answer: D. Students answering (C) alone or (D) alone would be marked wrong, so decide which to keep.", status="NEEDS_REVIEW")
+  note='The official key accepts (C) or (D) or (C),(D); all of them are accepted answers (accepted_answers).', alt=[['C'], ['D']])
 
 at(8)
 

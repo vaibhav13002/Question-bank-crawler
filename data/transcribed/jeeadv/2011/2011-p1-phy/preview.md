@@ -1,6 +1,6 @@
 # JEE Advanced 2011 Paper 1 · Physics
 
-23 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2011/paper1/2011_1.pdf`
+23 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2011/paper1/2011_1.pdf`
 
 
 ---
@@ -157,7 +157,7 @@ A spherical metal shell A of radius $R_A$ and a solid metal sphere B of radius $
 
 ---
 
-## Q32 · Moving Charges and Magnetism · NEEDS_REVIEW · PDF page 13
+## Q32 · Moving Charges and Magnetism · OK · PDF page 13
 
 An electron and a proton are moving on straight parallel paths with same velocity. They enter a semi-infinite region of uniform magnetic field perpendicular to the velocity. Which of the following statement(s) is/are true?
 
@@ -166,9 +166,9 @@ An electron and a proton are moving on straight parallel paths with same velocit
 - **(C)** They will come out at the same time. ✅
 - **(D)** They will come out at different times. ✅
 
-**Answer:** B, C, D
+**Answer:** B, C, D or B, C or B, D
 
-> ⚠️ The paper prints three alternative answers: BC, BD, BCD. The fuller set BCD is stored. Check which the official key accepts (C and D contradict each other, so a single set cannot be right for both).
+> ⚠️ The official key accepts BC, BD or BCD; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

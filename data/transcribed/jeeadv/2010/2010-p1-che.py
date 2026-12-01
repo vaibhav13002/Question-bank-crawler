@@ -175,8 +175,7 @@ q(23, "Equilibrium",
 q(24, "Chemical Bonding and Molecular Structure",
   p(r"Based on VSEPR theory, the number of 90 degree F&ndash;Br&ndash;F angles in \(\mathrm{BrF_5}\) is"),
   [], {"value": 8, "tolerance": 0}, None,
-  status="NEEDS_REVIEW",
-  note="The official answer is printed as 'either 0 or 8'. Stored 8 (square pyramidal BrF5 has 8 F-Br-F angles of 90 degrees); the alternative 0 is also accepted by the official key.")
+  note='The official key accepts either 0 or 8; all of them are accepted answers (accepted_answers).', alt=[{'value': 0, 'tolerance': 0}])
 
 q(25, "The p-Block Elements",
   p(r"The value of n in the molecular formula \(\mathrm{Be_nAl_2Si_6O_{18}}\) is"),

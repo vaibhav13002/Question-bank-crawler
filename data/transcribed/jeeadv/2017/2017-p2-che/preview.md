@@ -1,6 +1,6 @@
 # JEE Advanced 2017 Paper 2 · Chemistry
 
-18 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2017/paper2/2017_2.pdf`
+18 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2017/paper2/2017_2.pdf`
 
 
 ---
@@ -245,7 +245,7 @@ In a bimolecular reaction, the steric factor P was experimentally determined to 
 
 ---
 
-## Q29 · Haloalkanes and Haloarenes · NEEDS_REVIEW · PDF page 20
+## Q29 · Haloalkanes and Haloarenes · OK · PDF page 20
 
 For the following compounds, the correct statement(s) with respect to nucleophilic substitution reactions is(are)
 
@@ -256,9 +256,9 @@ For the following compounds, the correct statement(s) with respect to nucleophil
 - **(C)** Compound <b>IV</b> undergoes inversion of configuration ✅
 - **(D)** The order of reactivity for <b>I</b>, <b>III</b> and <b>IV</b> is: <b>IV</b> > <b>I</b> > <b>III</b>
 
-**Answer:** A, B, C
+**Answer:** A, B, C or A, B, C, D
 
-> ⚠️ The official answer key accepts either {A, B, C} or {A, B, C, D}. GradeGo can hold only one set; {A, B, C} is entered. Decide whether to also accept D.
+> ⚠️ The official key accepts {A,B,C} or {A,B,C,D}; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

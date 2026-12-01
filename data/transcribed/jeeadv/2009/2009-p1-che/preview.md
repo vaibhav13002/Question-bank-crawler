@@ -1,6 +1,6 @@
 # JEE Advanced 2009 Paper 1 · Chemistry
 
-18 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2009/paper1/2009_1.pdf`
+18 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2009/paper1/2009_1.pdf`
 
 
 ---
@@ -153,7 +153,7 @@ The IUPAC name of the following compound is
 
 ---
 
-## Q9 · The Solid State · NEEDS_REVIEW · PDF page 2
+## Q9 · The Solid State · OK · PDF page 2
 
 The correct statement(s) regarding defects in solids is(are)
 
@@ -162,9 +162,9 @@ The correct statement(s) regarding defects in solids is(are)
 - **(C)** Trapping of an electron in the lattice leads to the formation of F-center ✅
 - **(D)** Schottky defects have no effect on the physical properties of solids
 
-**Answer:** B, C
+**Answer:** B, C or C
 
-> ⚠️ The official key prints two alternatives: (B) and (C), OR (C) alone. The fuller set (B), (C) is stored; check which is accepted.
+> ⚠️ The official key accepts (B),(C) or (C) alone; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 
@@ -191,7 +191,7 @@ The compound(s) that exhibit(s) geometrical isomerism is(are)
 
 ---
 
-## Q11 · The s-Block Elements · NEEDS_REVIEW · PDF page 3
+## Q11 · The s-Block Elements · OK · PDF page 3
 
 The compound(s) formed upon combustion of sodium metal in excess air is(are)
 
@@ -200,9 +200,9 @@ The compound(s) formed upon combustion of sodium metal in excess air is(are)
 - **(C)** $\mathrm{NaO_2}$
 - **(D)** NaOH
 
-**Answer:** A, B
+**Answer:** A, B or A
 
-> ⚠️ The official key prints two alternatives: (A) alone, OR (A) and (B). The fuller set (A), (B) is stored; check which is accepted.
+> ⚠️ The official key accepts (A) alone or (A),(B); all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

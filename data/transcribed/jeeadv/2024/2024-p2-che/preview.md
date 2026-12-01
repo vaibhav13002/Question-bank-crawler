@@ -1,6 +1,6 @@
 # JEE Advanced 2024 Paper 2 · Chemistry
 
-17 questions, 5 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2024/paper2/resonance_chemistry-v3.pdf`
+17 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2024/paper2/resonance_chemistry-v3.pdf`
 
 
 ---
@@ -267,14 +267,14 @@ $P = 142.7 \simeq 143$
 
 ---
 
-## Q12 · Coordination Compounds · NEEDS_REVIEW · PDF page 9
+## Q12 · Coordination Compounds · OK · PDF page 9
 
 Among $\mathrm{[Co(CN)_4]^{4-}}$, $\mathrm{[Co(CO)_3(NO)]}$, $\mathrm{XeF_4}$, $\mathrm{[PCl_4]^+}$, $\mathrm{[PdCl_4]^{2-}}$, $\mathrm{[ICl_4]^-}$, $\mathrm{[Cu(CN)_4]^{3-}}$ and $\mathrm{P_4}$ the total number of species with tetrahedral geometry is \_\_\_\_\_.
 
 
-**Answer:** 5 (± 0)
+**Answer:** 5 (± 0) or 4 (± 0)
 
-> ⚠️ The official final key accepts 4 OR 5. Resonance's answer 5 is entered; decide whether 4 should also be accepted.
+> ⚠️ The official key accepts 4 or 5; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 
@@ -285,16 +285,16 @@ NO in $\mathrm{[Co(CO)_3(NO)]}$ is a neutral 3-electron donor ligand.
 
 ---
 
-## Q13 · Aldehydes, Ketones and Carboxylic Acids · NEEDS_REVIEW · PDF page 9
+## Q13 · Aldehydes, Ketones and Carboxylic Acids · OK · PDF page 9
 
 An organic compound <b>P</b> having molecular formula $\mathrm{C_6H_6O_3}$ gives ferric chloride test and does not have intramolecular hydrogen bond. The compound <b>P</b> reacts with 3 equivalents of $\mathrm{NH_2OH}$ to produce oxime <b>Q</b>. Treatment of <b>P</b> with excess methyl iodide in the presence of KOH produces compound <b>R</b> as the major product. Reaction of <b>R</b> with excess <i>iso</i>-butylmagnesium bromide followed by treatment with $\mathrm{H_3O^+}$ gives compound <b>S</b> as the major product.
 
 The total number of methyl ($-\mathrm{CH_3}$) group(s) in compound <b>S</b> is \_\_\_\_\_.
 
 
-**Answer:** 12 (± 0)
+**Answer:** 12 (± 0) or 6 (± 0)
 
-> ⚠️ The official final key accepts 6 OR 12. Resonance's answer 12 is entered; decide whether 6 should also be accepted.
+> ⚠️ The official key accepts 6 or 12; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 
@@ -305,7 +305,7 @@ No. of $\mathrm{CH_3}$ groups in S is 12.
 
 ---
 
-## Q14 · Aldehydes, Ketones and Carboxylic Acids · NEEDS_REVIEW · PDF page 10
+## Q14 · Aldehydes, Ketones and Carboxylic Acids · OK · PDF page 10
 
 An organic compound <b>P</b> with molecular formula $\mathrm{C_9H_{18}O_2}$ decolorizes bromine water and also shows positive iodoform test. <b>P</b> on ozonolysis followed by treatment with $\mathrm{H_2O_2}$ gives <b>Q</b> and <b>R</b>. While compound <b>Q</b> shows positive iodoform test, compound <b>R</b> does not give positive iodoform test. <b>Q</b> and <b>R</b> on oxidation with pyridinium chlorochromate (PCC) followed by heating give <b>S</b> and <b>T</b>, respectively. Both <b>S</b> and <b>T</b> show positive iodoform test. Complete copolymerization of 500 moles of <b>Q</b> and 500 moles of <b>R</b> gives one mole of a single acyclic copolymer <b>U</b>.
 
@@ -314,9 +314,9 @@ An organic compound <b>P</b> with molecular formula $\mathrm{C_9H_{18}O_2}$ deco
 Sum of number of oxygen atoms in <b>S</b> and <b>T</b> is \_\_\_\_\_.
 
 
-**Answer:** 2 (± 0)
+**Answer:** 2 (± 0) or 4 (± 0)
 
-> ⚠️ The official final key accepts 2 OR 4. Resonance's answer 2 (S = acetone and T = butanone, one oxygen each) is entered; decide whether 4 should also be accepted.
+> ⚠️ The official key accepts 2 or 4; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 
@@ -365,16 +365,16 @@ $\mathrm{2KI + 2K_3[Fe(CN)_6] \rightarrow I_2 + 2K_4[Fe(CN)_6]}$
 
 ---
 
-## Q17 · Coordination Compounds · NEEDS_REVIEW · PDF page 12
+## Q17 · Coordination Compounds · OK · PDF page 12
 
 When potassium iodide is added to an aqueous solution of potassium ferricyanide, a reversible reaction is observed in which a complex <b>P</b> is formed. In a strong acidic medium, the equilibrium shifts completely towards <b>P</b>. Addition of zinc chloride to <b>P</b> in a slightly acidic medium results in a sparingly soluble complex <b>Q</b>.
 
 The number of zinc ions present in the molecular formula of <b>Q</b> is \_\_\_\_\_.
 
 
-**Answer:** 3 (± 0)
+**Answer:** 3 (± 0) or 2 (± 0)
 
-> ⚠️ The official final key accepts 2 OR 3. Resonance's answer 3 (K2Zn3[Fe(CN)6]2) is entered; decide whether 2 should also be accepted.
+> ⚠️ The official key accepts 2 or 3; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

@@ -139,8 +139,8 @@ q(29, "Haloalkanes and Haloarenes",
   p(r"IV is a 2&deg; benzylic halide and may follow both \(\mathrm{S_N1}\) and \(\mathrm{S_N2}\) pathways.",
     r"I (1&deg; benzylic halide) and III (3&deg; alkyl halide) follow \(\mathrm{S_N1}\).",
     r"I and II both follow \(\mathrm{S_N2}\), as both are 1&deg; halides."),
-  multi=True, status="NEEDS_REVIEW",
-  note="The official answer key accepts either {A, B, C} or {A, B, C, D}. GradeGo can hold only one set; {A, B, C} is entered. Decide whether to also accept D.")
+  multi=True,
+  note='The official key accepts {A,B,C} or {A,B,C,D}; all of them are accepted answers (accepted_answers).', alt=[['A', 'B', 'C', 'D']])
 
 q(30, "The p-Block Elements",
   p("Among the following, the correct statement(s) is(are)"),

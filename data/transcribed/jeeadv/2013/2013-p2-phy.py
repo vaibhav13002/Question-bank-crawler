@@ -65,9 +65,9 @@ q(3, "Thermal Properties of Matter",
     r"(ii) \(\Delta q = mC\Delta T\); as \(C\) is more in (400 K - 500 K) than in (0 - 100 K), the heat is increasing.",
     r"(iii) \(C\) remains constant, so there is no change in \(R\) from (400 K - 500 K).",
     r"(iv) \(C\) increases, so \(R\) increases in the range (200 K - 300 K)."),
-  multi=True, status="NEEDS_REVIEW",
-  note="The official answer is printed as \"ABCD or BCD\" (the fuller set ABCD is stored). Statement (A) says the rate of heat absorption varies linearly with T in 0-100 K, which the graph (C is not proportional to T) does not support; the official key accepts both sets, so check which should stand. Resonance's answer: ABCD.",
-  key="JEE (Advanced) 2013 official answers, printed in the archived paper (ABCD or BCD)")
+  multi=True,
+  note='The official key accepts ABCD or BCD; all of them are accepted answers (accepted_answers).',
+  key="JEE (Advanced) 2013 official answers, printed in the archived paper (ABCD or BCD)", alt=[['B', 'C', 'D']])
 
 q(4, "Atoms",
   p(r"The radius of the orbit of an electron in a Hydrogen-like atom is \(4.5\,a_0\), where \(a_0\) is the Bohr radius. Its orbital angular momentum is \(\frac{3h}{2\pi}\). It is given that \(h\) is Planck constant and \(R\) is Rydberg constant. The possible wavelength(s), when the atom de-excites, is (are)"),

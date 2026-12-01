@@ -132,9 +132,8 @@ q(11, "Thermodynamics",
     r"144 g \(= \dfrac{144}{18} = 8\) mol water gives 8 mol \(\mathrm{H_2}\) and 4 mol \(\mathrm{O_2}\)",
     r"\(w = -\Delta n_g RT\)",
     r"\(= -\dfrac{12 \times 8.3 \times 300}{1000}\) kJ \(= -29.88\) kJ"),
-  status="NEEDS_REVIEW",
   key="JEE (Advanced) 2025 final answer key (accepted ranges -29.95 to -29.8 or 29.8 to 29.95)",
-  note="The official key accepts either sign, -29.95 to -29.8 or 29.8 to 29.95. Stored as the magnitude 29.875 with tolerance 0.075; the grader cannot accept the negative range, so check how a negative entry should be handled.")
+  note='The official key accepts -29.95 to -29.80 or 29.80 to 29.95; all of them are accepted answers (accepted_answers).', alt=[{'value': -29.875, 'tolerance': 0.075}])
 
 q(12, "Organic Chemistry: Some Basic Principles and Techniques",
   p(r"The monomer (X) involved in the synthesis of Nylon 6,6 gives positive carbylamine test. If 10 moles of X are analyzed using Dumas method, the amount (in grams) of nitrogen gas evolved is ______.",

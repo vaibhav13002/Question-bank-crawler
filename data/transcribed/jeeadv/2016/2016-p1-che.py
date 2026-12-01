@@ -72,7 +72,7 @@ q(28, "Practical Chemistry",
   p(r"The reagent(s) that can selectively precipitate \(\mathrm{S^{2-}}\) from a mixture of \(\mathrm{S^{2-}}\) and \(\mathrm{SO_4^{2-}}\) in aqueous solution is(are)"),
   opts(r"\(\mathrm{CuCl_2}\)", r"\(\mathrm{BaCl_2}\)", r"\(\mathrm{Pb(OOCCH_3)_2}\)", r"\(\mathrm{Na_2[Fe(CN)_5NO]}\)"),
   ["A", "C"], None, multi=True,
-  note="The official answer is printed as '(A) OR (A) and (C)', so both (A) alone and (A) and (C) were accepted; (A) and (C) is stored; a student answering (A) alone would be marked wrong, so decide which to keep.", status="NEEDS_REVIEW")
+  note='The official key accepts (A) or (A),(C); all of them are accepted answers (accepted_answers).', alt=[['A']])
 
 q(29, "Aldehydes, Ketones and Carboxylic Acids",
   p(r"Positive Tollen's test is observed for"),

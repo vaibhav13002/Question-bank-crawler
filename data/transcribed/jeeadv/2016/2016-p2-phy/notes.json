@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeeadv-2016-p2-phy-q7": "The printed answer reads \"(A) OR (A) and (C)\": the official key accepted either (A) alone or (A) and (C). Both A and C are listed as correct; a student answering (A) alone would be marked wrong, so decide which to keep."
+  "jeeadv-2016-p2-phy-q7": "The official key accepts (A) or (A),(C); all of them are accepted answers (accepted_answers)."
  },
  "pages": {
   "jeeadv-2016-p2-phy-q1": 1,

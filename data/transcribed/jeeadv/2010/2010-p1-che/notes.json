@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeeadv-2010-p1-che-q21": "The printed question line is partly cut off in the source PDF; the wording is reconstructed from the visible fragments (In the ... intramolecular aldol condensation produ...). Check against the original paper.",
-  "jeeadv-2010-p1-che-q24": "The official answer is printed as 'either 0 or 8'. Stored 8 (square pyramidal BrF5 has 8 F-Br-F angles of 90 degrees); the alternative 0 is also accepted by the official key."
+  "jeeadv-2010-p1-che-q24": "The official key accepts either 0 or 8; all of them are accepted answers (accepted_answers)."
  },
  "pages": {
   "jeeadv-2010-p1-che-q1": 1,

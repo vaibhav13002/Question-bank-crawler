@@ -80,8 +80,8 @@ q(57, "Continuity and Differentiability",
        r"\(f(x)\) is continuous \(\forall x \in \mathbb{R}\)",
        r"\(f'(x)\) is constant \(\forall x \in \mathbb{R}\)",
        r"\(f(x)\) is differentiable except at finitely many points"),
-  ["B", "C", "D"], None, multi=True, status="NEEDS_REVIEW",
-  note="The printed answer gives two alternatives, BC and BCD; the fuller set BCD is stored. Decide which is to be accepted.")
+  ["B", "C", "D"], None, multi=True,
+  note='The official key accepts BC or BCD; all of them are accepted answers (accepted_answers).', alt=[['B', 'C']])
 
 at(27)
 
@@ -129,8 +129,8 @@ q(63, "Conic Sections",
 
 q(64, "Sequences and Series",
   p(r"Let \(a_1, a_2, a_3, \ldots, a_{100}\) be an arithmetic progression with \(a_1 = 3\) and \(S_p = \sum_{i=1}^{p} a_i\), \(1 \le p \le 100\). For any integer \(n\) with \(1 \le n \le 20\), let \(m = 5n\). If \(\frac{S_m}{S_n}\) does not depend on \(n\), then \(a_2\) is"),
-  [], {"value": 3, "tolerance": 0}, None, status="NEEDS_REVIEW",
-  note="The printed answer reads '3, 9, 3 & 9 both': both 3 and 9 are accepted (a_2 = 3 for common difference 0, 9 for common difference 6). 3 is stored; accept 9 as well.")
+  [], {"value": 3, "tolerance": 0}, None,
+  note='The official key accepts 3 or 9; all of them are accepted answers (accepted_answers).', alt=[{'value': 9, 'tolerance': 0}])
 
 q(65, "Trigonometric Functions",
   p(r"The positive integer value of \(n \gt 3\) satisfying the equation",

@@ -1,6 +1,6 @@
 # JEE Advanced 2025 Paper 1 · Physics
 
-16 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2025/paper1/resonance_physics.pdf`
+16 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2025/paper1/resonance_physics.pdf`
 
 
 ---
@@ -279,16 +279,16 @@ $\therefore W_S = \frac{W_0}{3}$
 
 ---
 
-## Q11 · Ray Optics and Optical Instruments · NEEDS_REVIEW · PDF page 10
+## Q11 · Ray Optics and Optical Instruments · OK · PDF page 10
 
 A solid glass sphere of refractive index $n = \sqrt{3}$ and radius R contains a spherical air cavity of radius $\frac{R}{2}$, as shown in the figure. A very thin glass layer is present at the point O so that the air cavity (refractive index n = 1) remains inside the glass sphere. An unpolarized, unidirectional and monochromatic light source S emits a light ray from a point inside the glass sphere towards the periphery of the glass sphere. If the light is reflected from the point O and is fully polarized, then the angle of incidence at the inner surface of the glass sphere is $\theta$. The value of $\sin\theta$ is \_\_\_\_
 
 <img src="images/jeeadv-2025-p1-phy-q11/1.png" alt="a glass sphere of radius R and index root 3 with an air cavity of radius R/2 touching the sphere's lower edge at the point O; a source S emits a ray at angle theta to the normal at the surface">
 
 
-**Answer:** 0.75 (± 0)
+**Answer:** 0.75 (± 0) or 0.5 (± 0)
 
-> ⚠️ The official final key accepts either 0.5 or 0.75; 0.75 is stored (Resonance's answer: 0.75). Decide how to handle the second accepted value, 0.5.
+> ⚠️ The official key accepts 0.5 or 0.75; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 
@@ -305,14 +305,14 @@ $\sin\theta = 0.75$
 
 ---
 
-## Q12 · Experimental Skills · NEEDS_REVIEW · PDF page 11
+## Q12 · Experimental Skills · OK · PDF page 11
 
 A single slit diffraction experiment is performed to determine the slit width using the equation, $\frac{bd}{D} = m\lambda$, where b is the slit width, D the shortest distance between the slit and the screen, d the distance between the m<sup>th</sup> diffraction maximum and the central maximum, and $\lambda$ is the wavelength. D and d are measured with scales of least count of 1 cm and 1 mm, respectively. The values of $\lambda$ and m are known precisely to be 600 nm and 3, respectively. The absolute error (in $\mu$m) in the value of b estimated using the diffraction maximum that occurs for m = 3 with d = 5 mm and D = 1 m is \_\_\_
 
 
-**Answer:** 77 (± 2)
+**Answer:** 77 (± 2) or 94.5 (± 0.5)
 
-> ⚠️ The official final key accepts either 75 to 79 or 94 to 95; the first range is stored as 77 with tolerance 2 (Resonance's answer: 75.6). The second range, 94 to 95, cannot be stored.
+> ⚠️ The official key accepts 75 to 79 or 94 to 95; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

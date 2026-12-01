@@ -1,6 +1,6 @@
 # JEE Advanced 2023 Paper 1 · Physics
 
-17 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2023/paper1/resonance_physics-v2.pdf`
+17 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2023/paper1/resonance_physics-v2.pdf`
 
 
 ---
@@ -245,16 +245,16 @@ $Z = 3$
 
 ---
 
-## Q9 · Ray Optics and Optical Instruments · NEEDS_REVIEW · PDF page 10
+## Q9 · Ray Optics and Optical Instruments · OK · PDF page 10
 
 An optical arrangement consists of two concave mirrors $M_1$ and $M_2$, and a convex lens $L$ with a common principal axis, as shown in the figure. The focal length of $L$ is 10 cm. The radii of curvature of $M_1$ and $M_2$ are 20 cm and 24 cm, respectively. The distance between $L$ and $M_2$ is 20 cm. A point object S is placed at the mid-point between $L$ and $M_2$ on the axis. When the distance between $L$ and $M_1$ is $n/7$ cm, one of the images coincides with S. The value of $n$ is \_\_\_\_.
 
 <img src="images/jeeadv-2023-p1-phy-q9/1.png" alt="concave mirror M1, convex lens L and concave mirror M2 on a common axis; the point object S lies on the axis midway between L and M2, which are 20 cm apart">
 
 
-**Answer:** 150 (± 0)
+**Answer:** 150 (± 0) or 80 (± 0) or 220 (± 0)
 
-> ⚠️ The official final key accepts three values (80, 150 or 220). GradeGo's numeric type holds one value, so 150 (Resonance's first case) is stored. Decide how to handle the alternatives: keep 150, or mark the question bonus-like / drop it.
+> ⚠️ The official key accepts 80, 150 or 220; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

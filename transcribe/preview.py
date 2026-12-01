@@ -13,8 +13,9 @@ MATH = re.compile(r"(\\\(.+?\\\)|\\\[.+?\\\])", re.S)
 
 
 def answer_text(q: dict) -> str:
-    a = q["answer"]
-    return ", ".join(a) if isinstance(a, list) else f'{a["value"]} (± {a["tolerance"]})'
+    def one(a):
+        return ", ".join(a) if isinstance(a, list) else f'{a["value"]} (± {a["tolerance"]})'
+    return " or ".join(one(a) for a in [q["answer"], *q.get("accepted_answers", [])])
 
 
 def to_md(fragment: str) -> str:

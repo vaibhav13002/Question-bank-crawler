@@ -1,6 +1,6 @@
 # JEE Advanced 2014 Paper 1 · Chemistry
 
-20 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2014/paper1/2014_1.pdf`
+20 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2014/paper1/2014_1.pdf`
 
 
 ---
@@ -103,7 +103,7 @@ Hydrogen bonding plays a central role in the following phenomena:
 
 ---
 
-## Q26 · Electrochemistry · NEEDS_REVIEW · PDF page 14
+## Q26 · Electrochemistry · OK · PDF page 14
 
 In a galvanic cell, the salt bridge
 
@@ -112,9 +112,9 @@ In a galvanic cell, the salt bridge
 - **(C)** is necessary for the occurrence of the cell reaction. ✅
 - **(D)** ensures mixing of the two electrolytic solutions.
 
-**Answer:** A, C
+**Answer:** A, C or A
 
-> ⚠️ The official answer is printed as '(A) and (C) or only (A)'; the fuller set (A) and (C) is stored.
+> ⚠️ The official key accepts (A),(C) or only (A); all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 
@@ -159,7 +159,7 @@ The correct statement(s) for orthoboric acid is/are
 
 ---
 
-## Q29 · Redox Reactions · NEEDS_REVIEW · PDF page 15
+## Q29 · Redox Reactions · OK · PDF page 15
 
 For the reaction:
 
@@ -176,9 +176,9 @@ The correct statement(s) in the balanced equation is/are:
 - **(C)** Sulphur is reduced.
 - **(D)** $\mathrm{H_2O}$ is one of the products. ✅
 
-**Answer:** A, B, D
+**Answer:** A, B, D or A, D
 
-> ⚠️ The official answer is printed as '(A), (B) and (D) OR (A) and (D)', the second set accepted because of a minor error in option (B) of the Hindi version; the fuller set (A), (B) and (D) is stored.
+> ⚠️ The official key accepts (A),(B),(D) or (A),(D); all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

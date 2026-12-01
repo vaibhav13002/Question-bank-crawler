@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeeadv-2024-p1-che-q8": "The official final key accepts three answers: 8000 OR 8120 OR 8300 (8120 is the value from the standard working, so it is entered here). Decide whether 8000 and 8300 should also be accepted.",
+  "jeeadv-2024-p1-che-q8": "The official key accepts 8000, 8120 or 8300; all of them are accepted answers (accepted_answers).",
   "jeeadv-2024-p1-che-q11": "Resonance's answer: 1 (it compares total electron counts and finds only [Cr(CO)4]4-). The official key gives 3, counting valence (metal d plus ligand) electrons: Fe(CO)5, [Co(CO)3]3- and [Cr(CO)4]4- all have 18, like Ni(CO)4. Resonance's solution is therefore left out."
  },
  "pages": {

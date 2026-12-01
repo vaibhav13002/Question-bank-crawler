@@ -1,7 +1,7 @@
 {
  "notes": {
   "jeeadv-2012-p2-che-q23": "Official answer: zero marks to all.",
-  "jeeadv-2012-p2-che-q35": "The printed official answer is 'ACD or AD'; the fuller set ACD is stored. Check which one to keep."
+  "jeeadv-2012-p2-che-q35": "The official key accepts ACD or AD; all of them are accepted answers (accepted_answers)."
  },
  "pages": {
   "jeeadv-2012-p2-che-q21": 13,

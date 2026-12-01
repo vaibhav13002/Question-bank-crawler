@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeeadv-2017-p2-che-q29": "The official answer key accepts either {A, B, C} or {A, B, C, D}. GradeGo can hold only one set; {A, B, C} is entered. Decide whether to also accept D.",
+  "jeeadv-2017-p2-che-q29": "The official key accepts {A,B,C} or {A,B,C,D}; all of them are accepted answers (accepted_answers).",
   "jeeadv-2017-p2-che-q32": "In the source solution the aldehyde product of the option B first alkene is drawn with a stray CH2= (as an aryl vinyl-type structure); ozonolysis gives the m-tolualdehyde-type carbonyl. The answer is unaffected."
  },
  "pages": {

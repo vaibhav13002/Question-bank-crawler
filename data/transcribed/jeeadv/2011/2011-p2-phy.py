@@ -100,8 +100,8 @@ q(32, "System of Particles and Rotational Motion",
        "the ring comes to a complete stop.",
        "friction between the ring and the ground is to the left.",
        "there is no friction between the ring and the ground."),
-  ["A", "C"], None, multi=True, status="NEEDS_REVIEW",
-  note="The printed answer is 'A OR AC' (two alternative option sets); the fuller set A, C is stored. Check which the official key accepts.")
+  ["A", "C"], None, multi=True,
+  note='The official key accepts A or AC; all of them are accepted answers (accepted_answers).', alt=[['A']])
 
 at(15)
 

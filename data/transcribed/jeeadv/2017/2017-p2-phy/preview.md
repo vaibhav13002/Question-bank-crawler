@@ -1,6 +1,6 @@
 # JEE Advanced 2017 Paper 2 · Physics
 
-18 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2017/paper2/2017_2.pdf`
+18 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2017/paper2/2017_2.pdf`
 
 
 ---
@@ -399,7 +399,7 @@ Path of $A$ is an ellipse.
 
 ---
 
-## Q14 · System of Particles and Rotational Motion · NEEDS_REVIEW · PDF page 11
+## Q14 · System of Particles and Rotational Motion · OK · PDF page 11
 
 A wheel of radius $R$ and mass $M$ is placed at the bottom of a fixed step of height $R$ as shown in the figure. A constant force is continuously applied on the surface of the wheel so that it just climbs the step without slipping. Consider the torque $\tau$ about an axis normal to the plane of the paper passing through the point $Q$. Which of the following options is/are correct?
 
@@ -410,9 +410,9 @@ A wheel of radius $R$ and mass $M$ is placed at the bottom of a fixed step of he
 - **(C)** If the force is applied normal to the circumference at point $P$ then $\tau$ is zero ✅
 - **(D)** If the force is applied tangentially at point $S$ then $\tau \neq 0$ but the wheel never climbs the step ✅
 
-**Answer:** C, D
+**Answer:** C, D or C
 
-> ⚠️ The official answer is printed as "{(C)} or {(C) and (D)}", so both C alone and C with D were accepted. C and D are given here as the fuller set; check how it should be marked.
+> ⚠️ The official key accepts {C} or {C,D}; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

@@ -1,6 +1,6 @@
 # JEE Advanced 2024 Paper 1 · Chemistry
 
-17 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2024/paper1/resonance_chemistry.pdf`
+17 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2024/paper1/resonance_chemistry.pdf`
 
 
 ---
@@ -169,7 +169,7 @@ The option(s) in which at least three molecules follow Octet Rule is(are)
 
 ---
 
-## Q8 · Thermodynamics · NEEDS_REVIEW · PDF page 7
+## Q8 · Thermodynamics · OK · PDF page 7
 
 Consider the following volume&minus;temperature (V&minus;T) diagram for the expansion of 5 moles of an ideal monoatomic gas.
 
@@ -180,9 +180,9 @@ Considering only P-V work is involved, the total change in enthalpy (in Joule) f
 [Use the given data: Molar heat capacity of the gas for the given temperature range, $C_{V,m}$ = 12 J K<sup>&minus;1</sup> mol<sup>&minus;1</sup> and gas constant, R = 8.3 J K<sup>&minus;1</sup> mol<sup>&minus;1</sup>]
 
 
-**Answer:** 8120 (± 0)
+**Answer:** 8120 (± 0) or 8000 (± 0) or 8300 (± 0)
 
-> ⚠️ The official final key accepts three answers: 8000 OR 8120 OR 8300 (8120 is the value from the standard working, so it is entered here). Decide whether 8000 and 8300 should also be accepted.
+> ⚠️ The official key accepts 8000, 8120 or 8300; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

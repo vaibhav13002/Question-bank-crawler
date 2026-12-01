@@ -103,7 +103,10 @@ class Paper:
         return f'<img src="{rel}" alt="{alt}">'
 
     def q(self, no: int, chapter: str, question: str, options: list[dict], answer, solution: str | None,
-          *, status: str = "OK", note: str | None = None, key: str | None = None, multi: bool = False):
+          *, status: str = "OK", note: str | None = None, key: str | None = None, multi: bool = False,
+          alt: list | None = None):
+        """alt: other answers the official key also accepts, each shaped like `answer`
+        (e.g. [["A"]] for "(A) OR (A),(C)", or [{"value": 4, "tolerance": 0}] for "4 OR 5")."""
         if self.page is None:
             raise SystemExit("Call at(page) before the first question")
         if chapter not in self.chapters:
@@ -117,7 +120,8 @@ class Paper:
             "external_id": self.eid(no), "exam": tracker.EXAMS[self.exam]["name"], "exam_year": int(self.row["year"]),
             "paper": self.row["paper"] or None, "question_no": no, "language": "en",
             "subject": self.row["subject"], "chapter": chapter, "topic": None, "type": qtype, "difficulty": None,
-            "question": question, "options": options, "answer": answer, "solution": solution, "images": images,
+            "question": question, "options": options, "answer": answer,
+            **({"accepted_answers": alt} if alt else {}), "solution": solution, "images": images,
             "source_url": self.url, "answer_key_source": key or self.row.get("key") or KEY_SOURCE[self.row["source"]], "status": status,
         })
         self.pages[self.eid(no)] = self.page

@@ -133,8 +133,8 @@ q(15, "Alternating Current",
     img(15, 10, (150, 440, 480, 680), "an AC source of 20 V in parallel with two branches: a 100 microfarad capacitor in series with a 100 ohm resistor, and a 0.5 H inductor in series with a 50 ohm resistor")),
   opts(r"The current through the circuit, \(I\) is 0.3 A.", r"The current through the circuit, \(I\) is \(0.3\sqrt{2}\) A.",
        r"The voltage across 100 \(\Omega\) resistor = \(10\sqrt{2}\) V.", r"The voltage across 50 \(\Omega\) resistor = 10 V."),
-  ["A", "C"], None, multi=True, status="NEEDS_REVIEW",
-  note="The official answer printed is 'C or AC'; the fuller set A and C is stored. Check which is accepted.")
+  ["A", "C"], None, multi=True,
+  note='The official key accepts C or AC; all of them are accepted answers (accepted_answers).', alt=[['C']])
 
 q(16, "Electromagnetic Induction",
   p(r"A current carrying infinitely long wire is kept along the diameter of a circular wire loop, without touching it. The correct statement(s) is(are)"),

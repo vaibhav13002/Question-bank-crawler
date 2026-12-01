@@ -1,7 +1,7 @@
 {
  "notes": {
-  "jeeadv-2009-p1-che-q9": "The official key prints two alternatives: (B) and (C), OR (C) alone. The fuller set (B), (C) is stored; check which is accepted.",
-  "jeeadv-2009-p1-che-q11": "The official key prints two alternatives: (A) alone, OR (A) and (B). The fuller set (A), (B) is stored; check which is accepted."
+  "jeeadv-2009-p1-che-q9": "The official key accepts (B),(C) or (C) alone; all of them are accepted answers (accepted_answers).",
+  "jeeadv-2009-p1-che-q11": "The official key accepts (A) alone or (A),(B); all of them are accepted answers (accepted_answers)."
  },
  "pages": {
   "jeeadv-2009-p1-che-q1": 1,

@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeeadv-2011-p1-phy-q32": "The paper prints three alternative answers: BC, BD, BCD. The fuller set BCD is stored. Check which the official key accepts (C and D contradict each other, so a single set cannot be right for both)."
+  "jeeadv-2011-p1-phy-q32": "The official key accepts BC, BD or BCD; all of them are accepted answers (accepted_answers)."
  },
  "pages": {
   "jeeadv-2011-p1-phy-q24": 10,

@@ -1,6 +1,6 @@
 # JEE Advanced 2013 Paper 2 · Physics
 
-20 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2013/paper2/2013_2.pdf`
+20 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2013/paper2/2013_2.pdf`
 
 
 ---
@@ -83,7 +83,7 @@ For electrostatic potential, since the electric field is non zero it is not equi
 
 ---
 
-## Q3 · Thermal Properties of Matter · NEEDS_REVIEW · PDF page 3
+## Q3 · Thermal Properties of Matter · OK · PDF page 3
 
 The figure below shows the variation of specific heat capacity ($C$) of a solid as a function of temperature ($T$). The temperature is increased continuously from 0 to 500 K at a constant rate. Ignoring any volume change, the following statement(s) is (are) correct to a reasonable approximation.
 
@@ -94,9 +94,9 @@ The figure below shows the variation of specific heat capacity ($C$) of a solid 
 - **(C)** there is no change in the rate of heat absorption in the range 400-500 K. ✅
 - **(D)** the rate of heat absorption increases in the range 200-300 K. ✅
 
-**Answer:** A, B, C, D
+**Answer:** A, B, C, D or B, C, D
 
-> ⚠️ The official answer is printed as "ABCD or BCD" (the fuller set ABCD is stored). Statement (A) says the rate of heat absorption varies linearly with T in 0-100 K, which the graph (C is not proportional to T) does not support; the official key accepts both sets, so check which should stand. Resonance's answer: ABCD.
+> ⚠️ The official key accepts ABCD or BCD; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

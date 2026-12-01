@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeeadv-2017-p2-phy-q14": "The official answer is printed as \"{(C)} or {(C) and (D)}\", so both C alone and C with D were accepted. C and D are given here as the fuller set; check how it should be marked.",
+  "jeeadv-2017-p2-phy-q14": "The official key accepts {C} or {C,D}; all of them are accepted answers (accepted_answers).",
   "jeeadv-2017-p2-phy-q17": "Official answer: \"Due to internal review, all candidates are awarded +3 marks.\" (Resonance also lists it as Bonus.)"
  },
  "pages": {

@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeeadv-2016-p1-che-q28": "The official answer is printed as '(A) OR (A) and (C)', so both (A) alone and (A) and (C) were accepted; (A) and (C) is stored; a student answering (A) alone would be marked wrong, so decide which to keep."
+  "jeeadv-2016-p1-che-q28": "The official key accepts (A) or (A),(C); all of them are accepted answers (accepted_answers)."
  },
  "pages": {
   "jeeadv-2016-p1-che-q19": 14,

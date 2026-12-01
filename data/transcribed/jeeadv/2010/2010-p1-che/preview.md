@@ -1,6 +1,6 @@
 # JEE Advanced 2010 Paper 1 · Chemistry
 
-28 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2010/paper1/2010_1.pdf`
+28 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2010/paper1/2010_1.pdf`
 
 
 ---
@@ -439,14 +439,14 @@ $\mathrm{KCN}$, $\mathrm{K_2SO_4}$, $\mathrm{(NH_4)_2C_2O_4}$, NaCl, $\mathrm{Zn
 
 ---
 
-## Q24 · Chemical Bonding and Molecular Structure · NEEDS_REVIEW · PDF page 8
+## Q24 · Chemical Bonding and Molecular Structure · OK · PDF page 8
 
 Based on VSEPR theory, the number of 90 degree F&ndash;Br&ndash;F angles in $\mathrm{BrF_5}$ is
 
 
-**Answer:** 8 (± 0)
+**Answer:** 8 (± 0) or 0 (± 0)
 
-> ⚠️ The official answer is printed as 'either 0 or 8'. Stored 8 (square pyramidal BrF5 has 8 F-Br-F angles of 90 degrees); the alternative 0 is also accepted by the official key.
+> ⚠️ The official key accepts either 0 or 8; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

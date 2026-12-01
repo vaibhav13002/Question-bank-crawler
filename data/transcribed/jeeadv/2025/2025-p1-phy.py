@@ -156,8 +156,7 @@ q(11, "Ray Optics and Optical Instruments",
     r"\(\sqrt{3}\sin\beta = 1 \times \sin\alpha \Rightarrow \beta = 30^\circ\)",
     r"\(\frac{\sin\theta}{R\frac{\sqrt{3}}{2}} = \frac{\sin 120^\circ}{R} \Rightarrow \sin\theta = \frac{3}{4}\)",
     r"\(\sin\theta = 0.75\)"),
-  status="NEEDS_REVIEW",
-  note="The official final key accepts either 0.5 or 0.75; 0.75 is stored (Resonance's answer: 0.75). Decide how to handle the second accepted value, 0.5.")
+  note='The official key accepts 0.5 or 0.75; all of them are accepted answers (accepted_answers).', alt=[{'value': 0.5, 'tolerance': 0}])
 
 at(11)
 
@@ -167,8 +166,7 @@ q(12, "Experimental Skills",
   {"value": 77, "tolerance": 2},
   p(r"\(b = \frac{m\lambda D}{d} = \frac{3 \times 600 \times 10^{-9} \times 1}{5 \times 10^{-3}} = 3.6 \times 10^{-4}\ \text{m} = 360\ \mu\text{m}\)",
     r"\(\frac{\Delta b}{b} = \frac{\Delta D}{D} + \frac{\Delta d}{d} = \frac{1}{100} + \frac{1}{5} \Rightarrow \Delta b = 75.60\ \mu\text{m}\)"),
-  status="NEEDS_REVIEW",
-  note="The official final key accepts either 75 to 79 or 94 to 95; the first range is stored as 77 with tolerance 2 (Resonance's answer: 75.6). The second range, 94 to 95, cannot be stored.")
+  note='The official key accepts 75 to 79 or 94 to 95; all of them are accepted answers (accepted_answers).', alt=[{'value': 94.5, 'tolerance': 0.5}])
 
 q(13, "Atoms",
   p(r"Consider an electron in the n = 3 orbit of a hydrogen-like atom with atomic number Z. At absolute temperature T, a neutron having thermal energy \(k_B T\) has the same de Broglie wavelength as that of this electron. If this temperature is given by \(T = \frac{Z^2 h^2}{\alpha\pi^2 a_0^2 m_N k_B}\), (where h is the Planck's constant, \(k_B\) is the Boltzmann constant, \(m_N\) is the mass of the neutron and \(a_0\) is the first Bohr radius of hydrogen atom) then the value of \(\alpha\) is ___"),

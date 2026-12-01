@@ -51,8 +51,8 @@ q(26, "Electrochemistry",
   p("In a galvanic cell, the salt bridge"),
   opts("does not participate chemically in the cell reaction.", "stops the diffusion of ions from one electrode to another.",
        "is necessary for the occurrence of the cell reaction.", "ensures mixing of the two electrolytic solutions."),
-  ["A", "C"], None, multi=True, status="NEEDS_REVIEW",
-  note="The official answer is printed as '(A) and (C) or only (A)'; the fuller set (A) and (C) is stored.")
+  ["A", "C"], None, multi=True,
+  note='The official key accepts (A),(C) or only (A); all of them are accepted answers (accepted_answers).', alt=[['A']])
 
 q(27, "General Principles and Processes of Isolation of Elements",
   p(r"Upon heating with \(\mathrm{Cu_2S}\), the reagent(s) that give copper metal is/are"),
@@ -74,8 +74,8 @@ q(29, "Redox Reactions",
     "The correct statement(s) in the balanced equation is/are:"),
   opts(r"Stoichiometric coefficient of \(\mathrm{HSO_4^-}\) is 6.", "Iodide is oxidized.", "Sulphur is reduced.",
        r"\(\mathrm{H_2O}\) is one of the products."),
-  ["A", "B", "D"], None, multi=True, status="NEEDS_REVIEW",
-  note="The official answer is printed as '(A), (B) and (D) OR (A) and (D)', the second set accepted because of a minor error in option (B) of the Hindi version; the fuller set (A), (B) and (D) is stored.")
+  ["A", "B", "D"], None, multi=True,
+  note='The official key accepts (A),(B),(D) or (A),(D); all of them are accepted answers (accepted_answers).', alt=[['A', 'D']])
 
 q(30, "The d- and f-Block Elements",
   p("The pair(s) of reagents that yield paramagnetic species is/are"),

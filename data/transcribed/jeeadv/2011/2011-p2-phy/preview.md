@@ -1,6 +1,6 @@
 # JEE Advanced 2011 Paper 2 · Physics
 
-18 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2011/paper2/2011_2.pdf`
+18 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2011/paper2/2011_2.pdf`
 
 
 ---
@@ -211,7 +211,7 @@ Which of the following statement(s) is/are correct?
 
 ---
 
-## Q32 · System of Particles and Rotational Motion · NEEDS_REVIEW · PDF page 14
+## Q32 · System of Particles and Rotational Motion · OK · PDF page 14
 
 A thin ring of mass 2 kg and radius 0.5 m is rolling without slipping on a horizontal plane with velocity 1 m/s. A small ball of mass 0.1 kg, moving with velocity 20 m/s in the opposite direction, hits the ring at a height of 0.75 m and goes vertically up with velocity 10 m/s. Immediately after the collision
 
@@ -222,9 +222,9 @@ A thin ring of mass 2 kg and radius 0.5 m is rolling without slipping on a horiz
 - **(C)** friction between the ring and the ground is to the left. ✅
 - **(D)** there is no friction between the ring and the ground.
 
-**Answer:** A, C
+**Answer:** A, C or A
 
-> ⚠️ The printed answer is 'A OR AC' (two alternative option sets); the fuller set A, C is stored. Check which the official key accepts.
+> ⚠️ The official key accepts A or AC; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

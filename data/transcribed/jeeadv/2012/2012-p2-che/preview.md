@@ -1,6 +1,6 @@
 # JEE Advanced 2012 Paper 2 · Chemistry
 
-20 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2012/paper2/2012_2.pdf`
+20 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2012/paper2/2012_2.pdf`
 
 
 ---
@@ -319,7 +319,7 @@ The compound K is
 
 ---
 
-## Q35 · Thermodynamics · NEEDS_REVIEW · PDF page 19
+## Q35 · Thermodynamics · OK · PDF page 19
 
 The reversible expansion of an ideal gas under adiabatic and isothermal conditions is shown in the figure. Which of the following statement(s) is (are) correct?
 
@@ -330,9 +330,9 @@ The reversible expansion of an ideal gas under adiabatic and isothermal conditio
 - **(C)** $w_{\text{isothermal}} \gt w_{\text{adiabatic}}$ ✅
 - **(D)** $\Delta U_{\text{isothermal}} \gt \Delta U_{\text{adiabatic}}$ ✅
 
-**Answer:** A, C, D
+**Answer:** A, C, D or A, D
 
-> ⚠️ The printed official answer is 'ACD or AD'; the fuller set ACD is stored. Check which one to keep.
+> ⚠️ The official key accepts ACD or AD; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

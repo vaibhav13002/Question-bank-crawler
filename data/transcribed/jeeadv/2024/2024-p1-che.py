@@ -104,8 +104,7 @@ q(8, "Thermodynamics",
     r"Y \(\rightarrow\) Z is an isochoric process:",
     r"\(\Delta U = nC_{V,m}(T_2 - T_1) = 5 \times 12 \times (415 - 335) = 4800\) J",
     r"\(\Delta H = \Delta U + \Delta(PV) = \Delta U + nR\Delta T = 4800 + 5 \times 8.3 \times (415 - 335) = 8120\) J"),
-  status="NEEDS_REVIEW",
-  note="The official final key accepts three answers: 8000 OR 8120 OR 8300 (8120 is the value from the standard working, so it is entered here). Decide whether 8000 and 8300 should also be accepted.")
+  note='The official key accepts 8000, 8120 or 8300; all of them are accepted answers (accepted_answers).', alt=[{'value': 8000, 'tolerance': 0}, {'value': 8300, 'tolerance': 0}])
 
 at(8)
 

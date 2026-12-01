@@ -1,6 +1,6 @@
 # JEE Advanced 2016 Paper 2 · Physics
 
-18 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2016/paper2/2016_2.pdf`
+18 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2016/paper2/2016_2.pdf`
 
 
 ---
@@ -129,7 +129,7 @@ There are two Vernier calipers both of which have 1 cm divided into 10 equal div
 
 ---
 
-## Q7 · System of Particles and Rotational Motion · NEEDS_REVIEW · PDF page 5
+## Q7 · System of Particles and Rotational Motion · OK · PDF page 5
 
 Two thin circular discs of mass $m$ and $4m$, having radii of $a$ and $2a$, respectively, are rigidly fixed by a massless, rigid rod of length $l = \sqrt{24}\,a$ through their centers. This assembly is laid on a firm and flat surface, and set rolling without slipping on the surface so that the angular speed about the axis of the rod is $\omega$. The angular momentum of the entire assembly about the point 'O' is $\vec{L}$ (see the figure). Which of the following statement(s) is(are) true?
 
@@ -140,9 +140,9 @@ Two thin circular discs of mass $m$ and $4m$, having radii of $a$ and $2a$, resp
 - **(C)** The magnitude of angular momentum of the assembly about its center of mass is $17\,ma^2\omega/2$ ✅
 - **(D)** The magnitude of the $z$-component of $\vec{L}$ is $55\,ma^2\omega$
 
-**Answer:** A, C
+**Answer:** A, C or A
 
-> ⚠️ The printed answer reads "(A) OR (A) and (C)": the official key accepted either (A) alone or (A) and (C). Both A and C are listed as correct; a student answering (A) alone would be marked wrong, so decide which to keep.
+> ⚠️ The official key accepts (A) or (A),(C); all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

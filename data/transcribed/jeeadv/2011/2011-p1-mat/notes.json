@@ -1,8 +1,8 @@
 {
  "notes": {
   "jeeadv-2011-p1-mat-q55": "Official answer: marks to all (a 3x3 skew-symmetric matrix is always singular, so the data is inconsistent).",
-  "jeeadv-2011-p1-mat-q57": "The printed answer gives two alternatives, BC and BCD; the fuller set BCD is stored. Decide which is to be accepted.",
-  "jeeadv-2011-p1-mat-q64": "The printed answer reads '3, 9, 3 & 9 both': both 3 and 9 are accepted (a_2 = 3 for common difference 0, 9 for common difference 6). 3 is stored; accept 9 as well.",
+  "jeeadv-2011-p1-mat-q57": "The official key accepts BC or BCD; all of them are accepted answers (accepted_answers).",
+  "jeeadv-2011-p1-mat-q64": "The official key accepts 3 or 9; all of them are accepted answers (accepted_answers).",
   "jeeadv-2011-p1-mat-q66": "Official answer: marks to all (the condition at x = 1 is inconsistent with f(1) = 2). Differentiating gives f(x) = x^2 + x, so f(2) = 6."
  },
  "pages": {

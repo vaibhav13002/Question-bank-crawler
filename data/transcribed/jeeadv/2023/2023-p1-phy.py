@@ -132,8 +132,7 @@ q(9, "Ray Optics and Optical Instruments",
     r"\(\frac{1}{V} - \frac{1}{-80} = \frac{1}{10} \Rightarrow V = \frac{80}{7}\)",
     r"It is at the focus of \(M_2\), so \(\frac{80}{7} + 10 = \frac{n}{7}\)",
     r"\(n = 150\). Another possible cases, 80 and 220, are also correct."),
-  status="NEEDS_REVIEW",
-  note="The official final key accepts three values (80, 150 or 220). GradeGo's numeric type holds one value, so 150 (Resonance's first case) is stored. Decide how to handle the alternatives: keep 150, or mark the question bonus-like / drop it.")
+  note='The official key accepts 80, 150 or 220; all of them are accepted answers (accepted_answers).', alt=[{'value': 80, 'tolerance': 0}, {'value': 220, 'tolerance': 0}])
 
 at(11)
 

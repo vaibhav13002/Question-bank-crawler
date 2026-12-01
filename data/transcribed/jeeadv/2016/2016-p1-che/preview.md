@@ -1,6 +1,6 @@
 # JEE Advanced 2016 Paper 1 · Chemistry
 
-18 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2016/paper1/2016_1.pdf`
+18 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2016/paper1/2016_1.pdf`
 
 
 ---
@@ -169,7 +169,7 @@ The compound(s) with TWO lone pairs of electrons on the central atom is(are)
 
 ---
 
-## Q28 · Practical Chemistry · NEEDS_REVIEW · PDF page 17
+## Q28 · Practical Chemistry · OK · PDF page 17
 
 The reagent(s) that can selectively precipitate $\mathrm{S^{2-}}$ from a mixture of $\mathrm{S^{2-}}$ and $\mathrm{SO_4^{2-}}$ in aqueous solution is(are)
 
@@ -178,9 +178,9 @@ The reagent(s) that can selectively precipitate $\mathrm{S^{2-}}$ from a mixture
 - **(C)** $\mathrm{Pb(OOCCH_3)_2}$ ✅
 - **(D)** $\mathrm{Na_2[Fe(CN)_5NO]}$
 
-**Answer:** A, C
+**Answer:** A, C or A
 
-> ⚠️ The official answer is printed as '(A) OR (A) and (C)', so both (A) alone and (A) and (C) were accepted; (A) and (C) is stored; a student answering (A) alone would be marked wrong, so decide which to keep.
+> ⚠️ The official key accepts (A) or (A),(C); all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

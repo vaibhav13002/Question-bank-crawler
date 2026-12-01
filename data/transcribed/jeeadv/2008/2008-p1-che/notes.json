@@ -1,6 +1,6 @@
 {
  "notes": {
-  "jeeadv-2008-p1-che-q56": "The paper prints two alternative answers: (A) and (C), OR (A), (C) and (D). The fuller set is stored; decide which to accept."
+  "jeeadv-2008-p1-che-q56": "The official key accepts (A),(C) or (A),(C),(D); all of them are accepted answers (accepted_answers)."
  },
  "pages": {
   "jeeadv-2008-p1-che-q47": 16,

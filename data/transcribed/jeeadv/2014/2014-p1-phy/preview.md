@@ -1,6 +1,6 @@
 # JEE Advanced 2014 Paper 1 · Physics
 
-20 questions, 1 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2014/paper1/2014_1.pdf`
+20 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/jeeadv/2014/paper1/2014_1.pdf`
 
 
 ---
@@ -301,16 +301,16 @@ Consider an elliptically shaped rail PQ in the vertical plane with OP = 3 m and 
 
 ---
 
-## Q18 · Motion in a Straight Line · NEEDS_REVIEW · PDF page 9
+## Q18 · Motion in a Straight Line · OK · PDF page 9
 
 A rocket is moving in a gravity free space with a constant acceleration of 2 m s<sup>&minus;2</sup> along $+x$ direction (see figure). The length of a chamber inside the rocket is 4 m. A ball is thrown from the left end of the chamber in $+x$ direction with a speed of 0.3 m s<sup>&minus;1</sup> relative to the rocket. At the same time, another ball is thrown in $-x$ direction with a speed of 0.2 m s<sup>&minus;1</sup> from its right end relative to the rocket. The time in seconds when the two balls hit each other is
 
 <img src="images/jeeadv-2014-p1-phy-q18/1.png" alt="a rocket chamber 4 m long with acceleration 2 m/s^2 along +x; a ball at the left end moving right at 0.3 m/s and a ball at the right end moving left at 0.2 m/s">
 
 
-**Answer:** 8 (± 0)
+**Answer:** 8 (± 0) or 2 (± 0)
 
-> ⚠️ The official answer is printed as '2 OR 8'. Value 8 stored (in the rocket frame both balls move uniformly, relative speed 0.5 m/s over 4 m, so t = 8 s); check how the alternative should be handled.
+> ⚠️ The official key accepts 2 or 8; all of them are accepted answers (accepted\_answers).
 
 **Solution:**
 

@@ -58,7 +58,7 @@ q(7, "System of Particles and Rotational Motion",
        r"The magnitude of angular momentum of the assembly about its center of mass is \(17\,ma^2\omega/2\)",
        r"The magnitude of the \(z\)-component of \(\vec{L}\) is \(55\,ma^2\omega\)"),
   ["A", "C"], None, multi=True,
-  note="The printed answer reads \"(A) OR (A) and (C)\": the official key accepted either (A) alone or (A) and (C). Both A and C are listed as correct; a student answering (A) alone would be marked wrong, so decide which to keep.", status="NEEDS_REVIEW")
+  note='The official key accepts (A) or (A),(C); all of them are accepted answers (accepted_answers).', alt=[['A']])
 
 at(6)
 

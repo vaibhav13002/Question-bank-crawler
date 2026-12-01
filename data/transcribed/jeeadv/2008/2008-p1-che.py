@@ -76,8 +76,8 @@ q(56, "States of Matter",
        "behaves similar to an ideal gas in the limit of large pressures",
        "is characterised by van der Waals coefficients that are dependent on the identity of the gas but are independent of the temperature",
        "has the pressure that is lower than the pressure exerted by the same gas behaving ideally"),
-  ["A", "C", "D"], None, multi=True, status="NEEDS_REVIEW",
-  note="The paper prints two alternative answers: (A) and (C), OR (A), (C) and (D). The fuller set is stored; decide which to accept.")
+  ["A", "C", "D"], None, multi=True,
+  note='The official key accepts (A),(C) or (A),(C),(D); all of them are accepted answers (accepted_answers).', alt=[['A', 'C']])
 
 q(57, "Haloalkanes and Haloarenes",
   p(r"STATEMENT-1 : Bromobenzene upon reaction with \(\mathrm{Br_2}\)/Fe gives 1,4-dibromobenzene as the major product.",
