@@ -1,0 +1,2236 @@
+{"ref": "platform:jeeadv-2007-p1-che-q23", "topic": "Molecular Orbital Theory"}
+{"ref": "platform:jeeadv-2007-p1-che-q24", "topic": "Molecular Orbital Theory"}
+{"ref": "platform:jeeadv-2007-p1-che-q25", "topic": "Extraction of Iron, Copper, Zinc and Aluminium"}
+{"ref": "platform:jeeadv-2007-p1-che-q26", "topic": "Chemical Reactions of Amines"}
+{"ref": "platform:jeeadv-2007-p1-che-q27", "topic": "Alkynes: Preparation and Properties"}
+{"ref": "platform:jeeadv-2007-p1-che-q28", "topic": "Structural Isomerism"}
+{"ref": "platform:jeeadv-2007-p1-che-q29", "topic": "Valence Bond Theory and Hybridisation"}
+{"ref": "platform:jeeadv-2007-p1-che-q30", "topic": "Abnormal Molar Masses and van't Hoff Factor"}
+{"ref": "platform:jeeadv-2007-p1-che-q31", "topic": "Gibbs Energy and Equilibrium"}
+{"ref": "platform:jeeadv-2007-p1-che-q32", "topic": "Group 13 Elements"}
+{"ref": "platform:jeeadv-2007-p1-che-q33", "topic": "Boron Compounds (Borax, Boric Acid, Diborane)"}
+{"ref": "platform:jeeadv-2007-p1-che-q34", "topic": "Physical Properties of Alcohols and Phenols"}
+{"ref": "platform:jeeadv-2007-p1-che-q35", "topic": "Classification of Colloids"}
+{"ref": "platform:jeeadv-2007-p1-che-q36", "topic": "Group 18 Elements"}
+{"ref": "platform:jeeadv-2007-p1-che-q37", "topic": "Group 18 Elements"}
+{"ref": "platform:jeeadv-2007-p1-che-q38", "topic": "Group 18 Elements"}
+{"ref": "platform:jeeadv-2007-p1-che-q39", "topic": "Electrolysis and Faraday's Laws"}
+{"ref": "platform:jeeadv-2007-p1-che-q40", "topic": "Electrolysis and Faraday's Laws"}
+{"ref": "platform:jeeadv-2007-p1-che-q41", "topic": "Electrolysis and Faraday's Laws"}
+{"ref": "platform:jeeadv-2007-p1-mat-q45", "topic": "Relation Between Roots and Coefficients"}
+{"ref": "platform:jeeadv-2007-p1-mat-q46", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2007-p1-mat-q47", "topic": "Conditional Probability"}
+{"ref": "platform:jeeadv-2007-p1-mat-q48", "topic": "Tangents and Normals"}
+{"ref": "platform:jeeadv-2007-p1-mat-q49", "topic": "Indeterminate Forms and L'Hospital's Rule"}
+{"ref": "platform:jeeadv-2007-p1-mat-q50", "topic": "Hyperbola"}
+{"ref": "platform:jeeadv-2007-p1-mat-q51", "topic": "Collinearity and Coplanarity"}
+{"ref": "platform:jeeadv-2007-p1-mat-q52", "topic": "Argand Plane and Polar Representation"}
+{"ref": "platform:jeeadv-2007-p1-mat-q53", "topic": "Trigonometric Equations"}
+{"ref": "platform:jeeadv-2007-p1-mat-q54", "topic": "Total Probability and Bayes' Theorem"}
+{"ref": "platform:jeeadv-2007-p1-mat-q55", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2007-p1-mat-q56", "topic": "Vector (Cross) Product"}
+{"ref": "platform:jeeadv-2007-p1-mat-q57", "topic": "Integration as Inverse of Differentiation"}
+{"ref": "platform:jeeadv-2007-p1-mat-q58", "topic": "Sum of Special Series"}
+{"ref": "platform:jeeadv-2007-p1-mat-q59", "topic": "Arithmetic Progression"}
+{"ref": "platform:jeeadv-2007-p1-mat-q60", "topic": "Arithmetic Progression"}
+{"ref": "platform:jeeadv-2007-p1-mat-q61", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2007-p1-mat-q62", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2007-p1-mat-q63", "topic": "Line and Circle"}
+{"ref": "platform:jeeadv-2007-p1-phy-q1", "topic": "Wheatstone Bridge and Metre Bridge"}
+{"ref": "platform:jeeadv-2007-p1-phy-q10", "topic": "Work Done by Constant and Variable Forces"}
+{"ref": "platform:jeeadv-2007-p1-phy-q11", "topic": "Collisions in One Dimension"}
+{"ref": "platform:jeeadv-2007-p1-phy-q12", "topic": "Spherical Mirrors"}
+{"ref": "platform:jeeadv-2007-p1-phy-q13", "topic": "X-Rays"}
+{"ref": "platform:jeeadv-2007-p1-phy-q14", "topic": "Torque and Rotational Dynamics"}
+{"ref": "platform:jeeadv-2007-p1-phy-q15", "topic": "Torque and Rotational Dynamics"}
+{"ref": "platform:jeeadv-2007-p1-phy-q16", "topic": "Collisions Involving Rigid Bodies"}
+{"ref": "platform:jeeadv-2007-p1-phy-q17", "topic": "Ideal Gas Equation and Gas Laws"}
+{"ref": "platform:jeeadv-2007-p1-phy-q18", "topic": "Ideal Gas Equation and Gas Laws"}
+{"ref": "platform:jeeadv-2007-p1-phy-q19", "topic": "Variation of Pressure with Depth"}
+{"ref": "platform:jeeadv-2007-p1-phy-q2", "topic": "Spherical Mirrors"}
+{"ref": "platform:jeeadv-2007-p1-phy-q3", "topic": "Newton's Second Law and Momentum"}
+{"ref": "platform:jeeadv-2007-p1-phy-q4", "topic": "Conductors and Electrostatic Shielding"}
+{"ref": "platform:jeeadv-2007-p1-phy-q5", "topic": "Electric Charge and Its Properties"}
+{"ref": "platform:jeeadv-2007-p1-phy-q6", "topic": "Combination of Capacitors"}
+{"ref": "platform:jeeadv-2007-p1-phy-q7", "topic": "Refraction and Snell's Law"}
+{"ref": "platform:jeeadv-2007-p1-phy-q8", "topic": "Mass-Energy Equivalence and Binding Energy"}
+{"ref": "platform:jeeadv-2007-p1-phy-q9", "topic": "Energy Levels and Spectral Series"}
+{"ref": "platform:jeeadv-2007-p2-che-q23", "topic": "Redox Titrations and Equivalent Weight"}
+{"ref": "platform:jeeadv-2007-p2-che-q24", "topic": "Metal Carbonyls and Bonding"}
+{"ref": "platform:jeeadv-2007-p2-che-q25", "topic": "Applications of Coordination Compounds"}
+{"ref": "platform:jeeadv-2007-p2-che-q26", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2007-p2-che-q27", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2007-p2-che-q28", "topic": "Inductive, Resonance and Hyperconjugation Effects"}
+{"ref": "platform:jeeadv-2007-p2-che-q29", "topic": "Nuclear Chemistry and Radioactivity"}
+{"ref": "platform:jeeadv-2007-p2-che-q30", "topic": "Gibbs Energy and Equilibrium"}
+{"ref": "platform:jeeadv-2007-p2-che-q31", "topic": "Factors Affecting Rate and Rate Law"}
+{"ref": "platform:jeeadv-2007-p2-che-q32", "topic": "General Characteristics of Alkali Metals"}
+{"ref": "platform:jeeadv-2007-p2-che-q33", "topic": "Monosaccharides: Glucose and Fructose"}
+{"ref": "platform:jeeadv-2007-p2-che-q34", "topic": "Stereoisomerism (Geometrical and Optical)"}
+{"ref": "platform:jeeadv-2007-p2-che-q35", "topic": "Electrical and Magnetic Properties of Solids"}
+{"ref": "platform:jeeadv-2007-p2-che-q36", "topic": "Redox Reactions and Electrode Processes"}
+{"ref": "platform:jeeadv-2007-p2-che-q37", "topic": "Oxidation States and Electrode Potentials"}
+{"ref": "platform:jeeadv-2007-p2-che-q38", "topic": "Detection of Extra Elements in Organic Compounds"}
+{"ref": "platform:jeeadv-2007-p2-che-q39", "topic": "Chemical Reactions of Phenols"}
+{"ref": "platform:jeeadv-2007-p2-che-q40", "topic": "Chemical Reactions of Phenols"}
+{"ref": "platform:jeeadv-2007-p2-che-q41", "topic": "Chemical Reactions of Phenols"}
+{"ref": "platform:jeeadv-2007-p2-mat-q45", "topic": "Distance, Section and Area Formulae"}
+{"ref": "platform:jeeadv-2007-p2-mat-q46", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2007-p2-mat-q47", "topic": "Multiplication Theorem and Independent Events"}
+{"ref": "platform:jeeadv-2007-p2-mat-q48", "topic": "Second Order Derivatives"}
+{"ref": "platform:jeeadv-2007-p2-mat-q49", "topic": "Variable Separable Method"}
+{"ref": "platform:jeeadv-2007-p2-mat-q50", "topic": "Vector (Cross) Product"}
+{"ref": "platform:jeeadv-2007-p2-mat-q51", "topic": "Line and Circle"}
+{"ref": "platform:jeeadv-2007-p2-mat-q52", "topic": "Integration by Substitution"}
+{"ref": "platform:jeeadv-2007-p2-mat-q53", "topic": "Permutations"}
+{"ref": "platform:jeeadv-2007-p2-mat-q54", "topic": "Equation of a Line in Space"}
+{"ref": "platform:jeeadv-2007-p2-mat-q55", "topic": "Parabola"}
+{"ref": "platform:jeeadv-2007-p2-mat-q56", "topic": "Rolle's and Lagrange's Theorems"}
+{"ref": "platform:jeeadv-2007-p2-mat-q57", "topic": "Angle Between Lines"}
+{"ref": "platform:jeeadv-2007-p2-mat-q58", "topic": "Arithmetic, Geometric and Harmonic Means"}
+{"ref": "platform:jeeadv-2007-p2-mat-q59", "topic": "Arithmetic, Geometric and Harmonic Means"}
+{"ref": "platform:jeeadv-2007-p2-mat-q60", "topic": "Arithmetic, Geometric and Harmonic Means"}
+{"ref": "platform:jeeadv-2007-p2-mat-q61", "topic": "Maxima and Minima"}
+{"ref": "platform:jeeadv-2007-p2-mat-q62", "topic": "Maxima and Minima"}
+{"ref": "platform:jeeadv-2007-p2-mat-q63", "topic": "Maxima and Minima"}
+{"ref": "platform:jeeadv-2007-p2-phy-q1", "topic": "Resonance Tube and Speed of Sound"}
+{"ref": "platform:jeeadv-2007-p2-phy-q10", "topic": "Motion of Centre of Mass and Variable Mass Systems"}
+{"ref": "platform:jeeadv-2007-p2-phy-q11", "topic": "Newton's First Law and Inertia"}
+{"ref": "platform:jeeadv-2007-p2-phy-q12", "topic": "Lenz's Law and Conservation of Energy"}
+{"ref": "platform:jeeadv-2007-p2-phy-q13", "topic": "Kinetic Theory of an Ideal Gas"}
+{"ref": "platform:jeeadv-2007-p2-phy-q14", "topic": "Doppler Effect"}
+{"ref": "platform:jeeadv-2007-p2-phy-q15", "topic": "Doppler Effect"}
+{"ref": "platform:jeeadv-2007-p2-phy-q16", "topic": "Doppler Effect"}
+{"ref": "platform:jeeadv-2007-p2-phy-q17", "topic": "Refraction and Snell's Law"}
+{"ref": "platform:jeeadv-2007-p2-phy-q18", "topic": "Wavefronts and Huygens' Principle"}
+{"ref": "platform:jeeadv-2007-p2-phy-q19", "topic": "Refraction and Snell's Law"}
+{"ref": "platform:jeeadv-2007-p2-phy-q2", "topic": "Young's Modulus by Searle's Method"}
+{"ref": "platform:jeeadv-2007-p2-phy-q3", "topic": "Newton's Second Law and Momentum"}
+{"ref": "platform:jeeadv-2007-p2-phy-q4", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2007-p2-phy-q5", "topic": "Surface Tension and Surface Energy"}
+{"ref": "platform:jeeadv-2007-p2-phy-q6", "topic": "Electric Field Due to Continuous Charge Distributions"}
+{"ref": "platform:jeeadv-2007-p2-phy-q7", "topic": "Equipotential Surfaces and Field-Potential Relation"}
+{"ref": "platform:jeeadv-2007-p2-phy-q8", "topic": "Motion of Charges in Magnetic Fields"}
+{"ref": "platform:jeeadv-2007-p2-phy-q9", "topic": "X-Rays"}
+{"ref": "platform:jeeadv-2008-p1-che-q47", "topic": "Inductive, Resonance and Hyperconjugation Effects"}
+{"ref": "platform:jeeadv-2008-p1-che-q48", "topic": "SN1 and SN2 Reactions"}
+{"ref": "platform:jeeadv-2008-p1-che-q49", "topic": "Oxygen, Ozone and Sulphur Compounds"}
+{"ref": "platform:jeeadv-2008-p1-che-q50", "topic": "Concentration of Ores"}
+{"ref": "platform:jeeadv-2008-p1-che-q51", "topic": "First Order Reactions and Half-Life"}
+{"ref": "platform:jeeadv-2008-p1-che-q52", "topic": "Hydrolysis of Salts"}
+{"ref": "platform:jeeadv-2008-p1-che-q53", "topic": "Stereoisomerism (Geometrical and Optical)"}
+{"ref": "platform:jeeadv-2008-p1-che-q54", "topic": "Inductive, Resonance and Hyperconjugation Effects"}
+{"ref": "platform:jeeadv-2008-p1-che-q55", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2008-p1-che-q56", "topic": "Real Gases and van der Waals Equation"}
+{"ref": "platform:jeeadv-2008-p1-che-q57", "topic": "Reactions of Haloarenes"}
+{"ref": "platform:jeeadv-2008-p1-che-q58", "topic": "Group 14 Elements"}
+{"ref": "platform:jeeadv-2008-p1-che-q59", "topic": "Nuclear Chemistry and Radioactivity"}
+{"ref": "platform:jeeadv-2008-p1-che-q60", "topic": "Gibbs Energy and Equilibrium"}
+{"ref": "platform:jeeadv-2008-p1-che-q61", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2008-p1-che-q62", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2008-p1-che-q63", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2008-p1-che-q64", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2008-p1-che-q65", "topic": "Valence Bond Theory and Hybridisation"}
+{"ref": "platform:jeeadv-2008-p1-che-q66", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2008-p1-che-q67", "topic": "Depression of Freezing Point"}
+{"ref": "platform:jeeadv-2008-p1-che-q68", "topic": "Relative Lowering of Vapour Pressure"}
+{"ref": "platform:jeeadv-2008-p1-che-q69", "topic": "Elevation of Boiling Point"}
+{"ref": "platform:jeeadv-2008-p1-mat-q1", "topic": "Equation of a Circle"}
+{"ref": "platform:jeeadv-2008-p1-mat-q10", "topic": "Rolle's and Lagrange's Theorems"}
+{"ref": "platform:jeeadv-2008-p1-mat-q11", "topic": "Indeterminate Forms and L'Hospital's Rule"}
+{"ref": "platform:jeeadv-2008-p1-mat-q12", "topic": "Family of Planes and Intersection"}
+{"ref": "platform:jeeadv-2008-p1-mat-q13", "topic": "Consistency of Systems of Equations"}
+{"ref": "platform:jeeadv-2008-p1-mat-q14", "topic": "Classical Definition of Probability"}
+{"ref": "platform:jeeadv-2008-p1-mat-q15", "topic": "Equation of a Circle"}
+{"ref": "platform:jeeadv-2008-p1-mat-q16", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2008-p1-mat-q17", "topic": "Centres of a Triangle"}
+{"ref": "platform:jeeadv-2008-p1-mat-q18", "topic": "Tangents and Normals"}
+{"ref": "platform:jeeadv-2008-p1-mat-q19", "topic": "Area Between Two Curves"}
+{"ref": "platform:jeeadv-2008-p1-mat-q2", "topic": "Simplification and Equations"}
+{"ref": "platform:jeeadv-2008-p1-mat-q20", "topic": "Integration by Substitution"}
+{"ref": "platform:jeeadv-2008-p1-mat-q21", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2008-p1-mat-q22", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2008-p1-mat-q23", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2008-p1-mat-q3", "topic": "Scalar Triple Product"}
+{"ref": "platform:jeeadv-2008-p1-mat-q4", "topic": "Sections of a Cone"}
+{"ref": "platform:jeeadv-2008-p1-mat-q5", "topic": "Exponential and Logarithmic Limits"}
+{"ref": "platform:jeeadv-2008-p1-mat-q6", "topic": "Maxima and Minima"}
+{"ref": "platform:jeeadv-2008-p1-mat-q7", "topic": "Distance, Section and Area Formulae"}
+{"ref": "platform:jeeadv-2008-p1-mat-q8", "topic": "Parabola"}
+{"ref": "platform:jeeadv-2008-p1-mat-q9", "topic": "Definite Integrals as Limit of a Sum"}
+{"ref": "platform:jeeadv-2008-p1-phy-q24", "topic": "Simple Pendulum and Time Period"}
+{"ref": "platform:jeeadv-2008-p1-phy-q25", "topic": "Electrical Energy and Power"}
+{"ref": "platform:jeeadv-2008-p1-phy-q26", "topic": "X-Rays"}
+{"ref": "platform:jeeadv-2008-p1-phy-q27", "topic": "Refraction Through a Prism"}
+{"ref": "platform:jeeadv-2008-p1-phy-q28", "topic": "Ideal Gas Equation and Gas Laws"}
+{"ref": "platform:jeeadv-2008-p1-phy-q29", "topic": "Gravitational Field"}
+{"ref": "platform:jeeadv-2008-p1-phy-q30", "topic": "Motion of Centre of Mass and Variable Mass Systems"}
+{"ref": "platform:jeeadv-2008-p1-phy-q31", "topic": "Mass-Energy Equivalence and Binding Energy"}
+{"ref": "platform:jeeadv-2008-p1-phy-q32", "topic": "Motion of Charges in Magnetic Fields"}
+{"ref": "platform:jeeadv-2008-p1-phy-q33", "topic": "Coherent Sources and Interference"}
+{"ref": "platform:jeeadv-2008-p1-phy-q34", "topic": "Resistivity and Its Temperature Dependence"}
+{"ref": "platform:jeeadv-2008-p1-phy-q35", "topic": "Orbital Velocity and Satellites"}
+{"ref": "platform:jeeadv-2008-p1-phy-q36", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2008-p1-phy-q37", "topic": "Fluid Dynamics and Equation of Continuity"}
+{"ref": "platform:jeeadv-2008-p1-phy-q38", "topic": "Buoyancy and Archimedes' Principle"}
+{"ref": "platform:jeeadv-2008-p1-phy-q39", "topic": "Isothermal and Adiabatic Processes"}
+{"ref": "platform:jeeadv-2008-p1-phy-q40", "topic": "Variation of Pressure with Depth"}
+{"ref": "platform:jeeadv-2008-p1-phy-q41", "topic": "Hydrogen-Like Atoms"}
+{"ref": "platform:jeeadv-2008-p1-phy-q42", "topic": "Hydrogen-Like Atoms"}
+{"ref": "platform:jeeadv-2008-p1-phy-q43", "topic": "Hydrogen-Like Atoms"}
+{"ref": "platform:jeeadv-2008-p1-phy-q44", "topic": "Collisions in One Dimension"}
+{"ref": "platform:jeeadv-2008-p1-phy-q45", "topic": "Conservation of Mechanical Energy"}
+{"ref": "platform:jeeadv-2008-p1-phy-q46", "topic": "Collisions in One Dimension"}
+{"ref": "platform:jeeadv-2008-p2-che-q45", "topic": "Bond Fission, Carbocations, Carbanions and Free Radicals"}
+{"ref": "platform:jeeadv-2008-p2-che-q46", "topic": "Polysaccharides"}
+{"ref": "platform:jeeadv-2008-p2-che-q47", "topic": "Nucleophilic Addition Reactions"}
+{"ref": "platform:jeeadv-2008-p2-che-q48", "topic": "Magnetic Properties and Colour"}
+{"ref": "platform:jeeadv-2008-p2-che-q49", "topic": "Valence Bond Theory"}
+{"ref": "platform:jeeadv-2008-p2-che-q50", "topic": "IUPAC Nomenclature of Coordination Compounds"}
+{"ref": "platform:jeeadv-2008-p2-che-q51", "topic": "Electrolysis and Faraday's Laws"}
+{"ref": "platform:jeeadv-2008-p2-che-q52", "topic": "Classification of Colloids"}
+{"ref": "platform:jeeadv-2008-p2-che-q53", "topic": "Solubility Product and Common Ion Effect"}
+{"ref": "platform:jeeadv-2008-p2-che-q54", "topic": "Reactions of Diazonium Salts"}
+{"ref": "platform:jeeadv-2008-p2-che-q55", "topic": "Magnetic Properties and Colour of Complexes"}
+{"ref": "platform:jeeadv-2008-p2-che-q56", "topic": "Stereoisomerism in Complexes"}
+{"ref": "platform:jeeadv-2008-p2-che-q57", "topic": "Second and Third Laws of Thermodynamics"}
+{"ref": "platform:jeeadv-2008-p2-che-q58", "topic": "Preparation of Alcohols"}
+{"ref": "platform:jeeadv-2008-p2-che-q59", "topic": "Alkenes: Preparation"}
+{"ref": "platform:jeeadv-2008-p2-che-q60", "topic": "Aldol and Cannizzaro Reactions"}
+{"ref": "platform:jeeadv-2008-p2-che-q61", "topic": "Close Packing and Voids"}
+{"ref": "platform:jeeadv-2008-p2-che-q62", "topic": "Crystal Lattices and Unit Cells"}
+{"ref": "platform:jeeadv-2008-p2-che-q63", "topic": "Packing Efficiency"}
+{"ref": "platform:jeeadv-2008-p2-mat-q1", "topic": "Argand Plane and Polar Representation"}
+{"ref": "platform:jeeadv-2008-p2-mat-q10", "topic": "Geometric Progression"}
+{"ref": "platform:jeeadv-2008-p2-mat-q11", "topic": "Relation Between Roots and Coefficients"}
+{"ref": "platform:jeeadv-2008-p2-mat-q12", "topic": "Distance of a Point from a Line"}
+{"ref": "platform:jeeadv-2008-p2-mat-q13", "topic": "Variable Separable Method"}
+{"ref": "platform:jeeadv-2008-p2-mat-q14", "topic": "First and Second Derivative Tests"}
+{"ref": "platform:jeeadv-2008-p2-mat-q15", "topic": "Increasing and Decreasing Functions"}
+{"ref": "platform:jeeadv-2008-p2-mat-q16", "topic": "Increasing and Decreasing Functions"}
+{"ref": "platform:jeeadv-2008-p2-mat-q17", "topic": "Direction Cosines and Direction Ratios"}
+{"ref": "platform:jeeadv-2008-p2-mat-q18", "topic": "Shortest Distance Between Two Lines"}
+{"ref": "platform:jeeadv-2008-p2-mat-q19", "topic": "Distance of a Point from a Plane"}
+{"ref": "platform:jeeadv-2008-p2-mat-q2", "topic": "Even, Odd and Periodic Functions"}
+{"ref": "platform:jeeadv-2008-p2-mat-q3", "topic": "Hyperbola"}
+{"ref": "platform:jeeadv-2008-p2-mat-q4", "topic": "Area Between Two Curves"}
+{"ref": "platform:jeeadv-2008-p2-mat-q5", "topic": "Distance, Section and Area Formulae"}
+{"ref": "platform:jeeadv-2008-p2-mat-q6", "topic": "Multiplication Theorem and Independent Events"}
+{"ref": "platform:jeeadv-2008-p2-mat-q7", "topic": "Scalar (Dot) Product"}
+{"ref": "platform:jeeadv-2008-p2-mat-q8", "topic": "Integration by Substitution"}
+{"ref": "platform:jeeadv-2008-p2-mat-q9", "topic": "Second Order Derivatives"}
+{"ref": "platform:jeeadv-2008-p2-phy-q23", "topic": "Potential Due to Point Charges and Dipoles"}
+{"ref": "platform:jeeadv-2008-p2-phy-q24", "topic": "Radioactive Decay Law and Half-Life"}
+{"ref": "platform:jeeadv-2008-p2-phy-q25", "topic": "Equation of a Progressive Wave"}
+{"ref": "platform:jeeadv-2008-p2-phy-q26", "topic": "Spring-Mass Systems"}
+{"ref": "platform:jeeadv-2008-p2-phy-q27", "topic": "Motion in a Vertical Circle"}
+{"ref": "platform:jeeadv-2008-p2-phy-q28", "topic": "Surface Tension and Surface Energy"}
+{"ref": "platform:jeeadv-2008-p2-phy-q29", "topic": "Beats"}
+{"ref": "platform:jeeadv-2008-p2-phy-q30", "topic": "Capacitor with Dielectric Slabs"}
+{"ref": "platform:jeeadv-2008-p2-phy-q31", "topic": "Total Internal Reflection"}
+{"ref": "platform:jeeadv-2008-p2-phy-q32", "topic": "Relative Velocity in Two Dimensions"}
+{"ref": "platform:jeeadv-2008-p2-phy-q33", "topic": "Friction"}
+{"ref": "platform:jeeadv-2008-p2-phy-q34", "topic": "Electrostatic Potential and Potential Difference"}
+{"ref": "platform:jeeadv-2008-p2-phy-q35", "topic": "Hysteresis and Permanent Magnets"}
+{"ref": "platform:jeeadv-2008-p2-phy-q36", "topic": "Gauss's Law and Its Applications"}
+{"ref": "platform:jeeadv-2008-p2-phy-q37", "topic": "Electric Field Due to Continuous Charge Distributions"}
+{"ref": "platform:jeeadv-2008-p2-phy-q38", "topic": "Gauss's Law and Its Applications"}
+{"ref": "platform:jeeadv-2008-p2-phy-q39", "topic": "Torque and Rotational Dynamics"}
+{"ref": "platform:jeeadv-2008-p2-phy-q40", "topic": "Spring-Mass Systems"}
+{"ref": "platform:jeeadv-2008-p2-phy-q41", "topic": "Torque and Rotational Dynamics"}
+{"ref": "platform:jeeadv-2009-p1-che-q1", "topic": "Atomic and Molecular Masses"}
+{"ref": "platform:jeeadv-2009-p1-che-q10", "topic": "Stereoisomerism in Complexes"}
+{"ref": "platform:jeeadv-2009-p1-che-q11", "topic": "Sodium Compounds (NaOH, Na2CO3, NaCl, NaHCO3)"}
+{"ref": "platform:jeeadv-2009-p1-che-q12", "topic": "Stereoisomerism (Geometrical and Optical)"}
+{"ref": "platform:jeeadv-2009-p1-che-q13", "topic": "Qualitative Analysis of Anions"}
+{"ref": "platform:jeeadv-2009-p1-che-q14", "topic": "Qualitative Analysis of Cations"}
+{"ref": "platform:jeeadv-2009-p1-che-q15", "topic": "Qualitative Analysis of Cations"}
+{"ref": "platform:jeeadv-2009-p1-che-q16", "topic": "Aldol and Cannizzaro Reactions"}
+{"ref": "platform:jeeadv-2009-p1-che-q17", "topic": "Oxidation and Reduction of Carbonyl Compounds"}
+{"ref": "platform:jeeadv-2009-p1-che-q18", "topic": "Aldol and Cannizzaro Reactions"}
+{"ref": "platform:jeeadv-2009-p1-che-q2", "topic": "Real Gases and van der Waals Equation"}
+{"ref": "platform:jeeadv-2009-p1-che-q3", "topic": "Coagulation and Hardy-Schulze Rule"}
+{"ref": "platform:jeeadv-2009-p1-che-q4", "topic": "Solubility and Henry's Law"}
+{"ref": "platform:jeeadv-2009-p1-che-q5", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2009-p1-che-q6", "topic": "Acidity and Basicity of Organic Compounds"}
+{"ref": "platform:jeeadv-2009-p1-che-q7", "topic": "Classification of Polymers"}
+{"ref": "platform:jeeadv-2009-p1-che-q8", "topic": "IUPAC Nomenclature"}
+{"ref": "platform:jeeadv-2009-p1-che-q9", "topic": "Imperfections in Solids"}
+{"ref": "platform:jeeadv-2009-p1-mat-q23", "topic": "Fundamental Theorem of Calculus"}
+{"ref": "platform:jeeadv-2009-p1-mat-q24", "topic": "Modulus and Conjugate"}
+{"ref": "platform:jeeadv-2009-p1-mat-q25", "topic": "Ellipse"}
+{"ref": "platform:jeeadv-2009-p1-mat-q26", "topic": "Vector (Cross) Product"}
+{"ref": "platform:jeeadv-2009-p1-mat-q27", "topic": "Euler Form and De Moivre's Theorem"}
+{"ref": "platform:jeeadv-2009-p1-mat-q28", "topic": "Permutations with Repetition and Restrictions"}
+{"ref": "platform:jeeadv-2009-p1-mat-q29", "topic": "Area Bounded by Inverse and Special Functions"}
+{"ref": "platform:jeeadv-2009-p1-mat-q30", "topic": "Indeterminate Forms and L'Hospital's Rule"}
+{"ref": "platform:jeeadv-2009-p1-mat-q31", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2009-p1-mat-q32", "topic": "Multiple and Sub-Multiple Angles"}
+{"ref": "platform:jeeadv-2009-p1-mat-q33", "topic": "Symmetric and Skew-Symmetric Matrices"}
+{"ref": "platform:jeeadv-2009-p1-mat-q34", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeeadv-2009-p1-mat-q35", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeeadv-2009-p1-mat-q36", "topic": "Geometric Probability"}
+{"ref": "platform:jeeadv-2009-p1-mat-q37", "topic": "Geometric Probability"}
+{"ref": "platform:jeeadv-2009-p1-mat-q38", "topic": "Geometric Probability"}
+{"ref": "platform:jeeadv-2009-p1-phy-q41", "topic": "Gauss's Law and Its Applications"}
+{"ref": "platform:jeeadv-2009-p1-phy-q42", "topic": "Friction"}
+{"ref": "platform:jeeadv-2009-p1-phy-q43", "topic": "Refraction and Snell's Law"}
+{"ref": "platform:jeeadv-2009-p1-phy-q44", "topic": "Centre of Mass"}
+{"ref": "platform:jeeadv-2009-p1-phy-q45", "topic": "Rotational Kinematics"}
+{"ref": "platform:jeeadv-2009-p1-phy-q46", "topic": "Faraday's Laws of Induction"}
+{"ref": "platform:jeeadv-2009-p1-phy-q47", "topic": "Gauss's Law and Its Applications"}
+{"ref": "platform:jeeadv-2009-p1-phy-q48", "topic": "Velocity and Acceleration in SHM"}
+{"ref": "platform:jeeadv-2009-p1-phy-q49", "topic": "Motion of Centre of Mass and Variable Mass Systems"}
+{"ref": "platform:jeeadv-2009-p1-phy-q50", "topic": "Optics Experiments (Mirror, Lens, Prism)"}
+{"ref": "platform:jeeadv-2009-p1-phy-q51", "topic": "Kirchhoff's Laws"}
+{"ref": "platform:jeeadv-2009-p1-phy-q52", "topic": "Specific Heat Capacities of Gases and Solids"}
+{"ref": "platform:jeeadv-2009-p1-phy-q53", "topic": "Nuclear Fusion and Nuclear Reactors"}
+{"ref": "platform:jeeadv-2009-p1-phy-q54", "topic": "Nuclear Fusion and Nuclear Reactors"}
+{"ref": "platform:jeeadv-2009-p1-phy-q55", "topic": "Nuclear Fusion and Nuclear Reactors"}
+{"ref": "platform:jeeadv-2009-p1-phy-q56", "topic": "Wave Nature of Matter and de Broglie Wavelength"}
+{"ref": "platform:jeeadv-2009-p1-phy-q57", "topic": "Wave Nature of Matter and de Broglie Wavelength"}
+{"ref": "platform:jeeadv-2009-p1-phy-q58", "topic": "Wave Nature of Matter and de Broglie Wavelength"}
+{"ref": "platform:jeeadv-2009-p2-che-q1", "topic": "Temperature Dependence and Arrhenius Equation"}
+{"ref": "platform:jeeadv-2009-p2-che-q12", "topic": "Calorimetry"}
+{"ref": "platform:jeeadv-2009-p2-che-q13", "topic": "Molecular Speeds and Distribution"}
+{"ref": "platform:jeeadv-2009-p2-che-q14", "topic": "Hydrolysis of Salts"}
+{"ref": "platform:jeeadv-2009-p2-che-q15", "topic": "Nuclear Chemistry and Radioactivity"}
+{"ref": "platform:jeeadv-2009-p2-che-q16", "topic": "Potassium Dichromate and Potassium Permanganate"}
+{"ref": "platform:jeeadv-2009-p2-che-q17", "topic": "Definitions and Terminology"}
+{"ref": "platform:jeeadv-2009-p2-che-q18", "topic": "Group 13 Elements"}
+{"ref": "platform:jeeadv-2009-p2-che-q19", "topic": "Classification and Isomerism of Hydrocarbons"}
+{"ref": "platform:jeeadv-2009-p2-che-q2", "topic": "Magnetic Properties and Colour of Complexes"}
+{"ref": "platform:jeeadv-2009-p2-che-q3", "topic": "Bond Fission, Carbocations, Carbanions and Free Radicals"}
+{"ref": "platform:jeeadv-2009-p2-che-q4", "topic": "Inductive, Resonance and Hyperconjugation Effects"}
+{"ref": "platform:jeeadv-2009-p2-che-q5", "topic": "Electrode Potential and EMF"}
+{"ref": "platform:jeeadv-2009-p2-che-q6", "topic": "System, Surroundings and State Functions"}
+{"ref": "platform:jeeadv-2009-p2-che-q7", "topic": "Boron Compounds (Borax, Boric Acid, Diborane)"}
+{"ref": "platform:jeeadv-2009-p2-che-q8", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2009-p2-che-q9", "topic": "Disaccharides"}
+{"ref": "platform:jeeadv-2009-p2-mat-q20", "topic": "Sum of Special Series"}
+{"ref": "platform:jeeadv-2009-p2-mat-q21", "topic": "Equation of a Line in Space"}
+{"ref": "platform:jeeadv-2009-p2-mat-q22", "topic": "Tangents and Normals to an Ellipse"}
+{"ref": "platform:jeeadv-2009-p2-mat-q23", "topic": "Locus"}
+{"ref": "platform:jeeadv-2009-p2-mat-q24", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2009-p2-mat-q25", "topic": "Ellipse"}
+{"ref": "platform:jeeadv-2009-p2-mat-q26", "topic": "Rolle's and Lagrange's Theorems"}
+{"ref": "platform:jeeadv-2009-p2-mat-q27", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2009-p2-mat-q28", "topic": "Sum and Product Transformations"}
+{"ref": "platform:jeeadv-2009-p2-mat-q31", "topic": "Absolute Maxima and Minima"}
+{"ref": "platform:jeeadv-2009-p2-mat-q32", "topic": "Consistency of Systems of Equations"}
+{"ref": "platform:jeeadv-2009-p2-mat-q33", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2009-p2-mat-q34", "topic": "Limits of Polynomial and Rational Functions"}
+{"ref": "platform:jeeadv-2009-p2-mat-q35", "topic": "Variable Separable Method"}
+{"ref": "platform:jeeadv-2009-p2-mat-q36", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2009-p2-mat-q37", "topic": "Location of Roots"}
+{"ref": "platform:jeeadv-2009-p2-mat-q38", "topic": "Derivatives of Composite and Implicit Functions"}
+{"ref": "platform:jeeadv-2009-p2-phy-q39", "topic": "Spring-Mass Systems"}
+{"ref": "platform:jeeadv-2009-p2-phy-q40", "topic": "Pseudo Force and Non-Inertial Frames"}
+{"ref": "platform:jeeadv-2009-p2-phy-q41", "topic": "Photoelectric Effect and Experimental Study"}
+{"ref": "platform:jeeadv-2009-p2-phy-q42", "topic": "Spring-Mass Systems"}
+{"ref": "platform:jeeadv-2009-p2-phy-q43", "topic": "Lenz's Law and Conservation of Energy"}
+{"ref": "platform:jeeadv-2009-p2-phy-q44", "topic": "Standing Waves in Organ Pipes"}
+{"ref": "platform:jeeadv-2009-p2-phy-q45", "topic": "Indicator (P-V) Diagrams and Cyclic Processes"}
+{"ref": "platform:jeeadv-2009-p2-phy-q46", "topic": "Kepler's Laws of Planetary Motion"}
+{"ref": "platform:jeeadv-2009-p2-phy-q47", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2009-p2-phy-q50", "topic": "Conduction"}
+{"ref": "platform:jeeadv-2009-p2-phy-q51", "topic": "Bernoulli's Principle and Applications"}
+{"ref": "platform:jeeadv-2009-p2-phy-q52", "topic": "Surface Tension and Surface Energy"}
+{"ref": "platform:jeeadv-2009-p2-phy-q53", "topic": "Collisions in One Dimension"}
+{"ref": "platform:jeeadv-2009-p2-phy-q54", "topic": "Biot-Savart Law"}
+{"ref": "platform:jeeadv-2009-p2-phy-q55", "topic": "Work Done by Constant and Variable Forces"}
+{"ref": "platform:jeeadv-2009-p2-phy-q56", "topic": "Gauss's Law and Its Applications"}
+{"ref": "platform:jeeadv-2009-p2-phy-q57", "topic": "Standing Waves in Strings"}
+{"ref": "platform:jeeadv-2010-p1-che-q1", "topic": "Definitions and Terminology"}
+{"ref": "platform:jeeadv-2010-p1-che-q10", "topic": "Chemical Reactions of Phenols"}
+{"ref": "platform:jeeadv-2010-p1-che-q11", "topic": "Conformations"}
+{"ref": "platform:jeeadv-2010-p1-che-q12", "topic": "System, Surroundings and State Functions"}
+{"ref": "platform:jeeadv-2010-p1-che-q13", "topic": "Buffer Solutions"}
+{"ref": "platform:jeeadv-2010-p1-che-q14", "topic": "Extraction of Iron, Copper, Zinc and Aluminium"}
+{"ref": "platform:jeeadv-2010-p1-che-q15", "topic": "Extraction of Iron, Copper, Zinc and Aluminium"}
+{"ref": "platform:jeeadv-2010-p1-che-q16", "topic": "Extraction of Iron, Copper, Zinc and Aluminium"}
+{"ref": "platform:jeeadv-2010-p1-che-q17", "topic": "Nernst Equation"}
+{"ref": "platform:jeeadv-2010-p1-che-q18", "topic": "Nernst Equation"}
+{"ref": "platform:jeeadv-2010-p1-che-q19", "topic": "Amino Acids"}
+{"ref": "platform:jeeadv-2010-p1-che-q2", "topic": "Structural Isomerism in Complexes"}
+{"ref": "platform:jeeadv-2010-p1-che-q20", "topic": "Classification and Isomerism of Hydrocarbons"}
+{"ref": "platform:jeeadv-2010-p1-che-q21", "topic": "Aldol and Cannizzaro Reactions"}
+{"ref": "platform:jeeadv-2010-p1-che-q22", "topic": "Acidity of Phenols"}
+{"ref": "platform:jeeadv-2010-p1-che-q23", "topic": "Hydrolysis of Salts"}
+{"ref": "platform:jeeadv-2010-p1-che-q24", "topic": "VSEPR Theory"}
+{"ref": "platform:jeeadv-2010-p1-che-q25", "topic": "Carbon and Silicon Compounds"}
+{"ref": "platform:jeeadv-2010-p1-che-q26", "topic": "Titrimetric Exercises"}
+{"ref": "platform:jeeadv-2010-p1-che-q27", "topic": "Factors Affecting Rate and Rate Law"}
+{"ref": "platform:jeeadv-2010-p1-che-q28", "topic": "Stoichiometry and Limiting Reagent"}
+{"ref": "platform:jeeadv-2010-p1-che-q3", "topic": "Alkynes: Preparation and Properties"}
+{"ref": "platform:jeeadv-2010-p1-che-q4", "topic": "Disaccharides"}
+{"ref": "platform:jeeadv-2010-p1-che-q5", "topic": "Chemical Reactions of Alcohols"}
+{"ref": "platform:jeeadv-2010-p1-che-q6", "topic": "Temperature Dependence and Arrhenius Equation"}
+{"ref": "platform:jeeadv-2010-p1-che-q7", "topic": "Enthalpies of Reactions and Phase Changes"}
+{"ref": "platform:jeeadv-2010-p1-che-q8", "topic": "Bond Parameters"}
+{"ref": "platform:jeeadv-2010-p1-che-q9", "topic": "Sodium Compounds (NaOH, Na2CO3, NaCl, NaHCO3)"}
+{"ref": "platform:jeeadv-2010-p1-mat-q29", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2010-p1-mat-q30", "topic": "Equation of a Plane"}
+{"ref": "platform:jeeadv-2010-p1-mat-q31", "topic": "Classical Definition of Probability"}
+{"ref": "platform:jeeadv-2010-p1-mat-q32", "topic": "Components of a Vector and Position Vector"}
+{"ref": "platform:jeeadv-2010-p1-mat-q33", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeeadv-2010-p1-mat-q34", "topic": "Fundamental Theorem of Calculus"}
+{"ref": "platform:jeeadv-2010-p1-mat-q35", "topic": "Relation Between Roots and Coefficients"}
+{"ref": "platform:jeeadv-2010-p1-mat-q36", "topic": "Absolute Maxima and Minima"}
+{"ref": "platform:jeeadv-2010-p1-mat-q37", "topic": "Parabola"}
+{"ref": "platform:jeeadv-2010-p1-mat-q38", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2010-p1-mat-q39", "topic": "Argand Plane and Polar Representation"}
+{"ref": "platform:jeeadv-2010-p1-mat-q40", "topic": "Fundamental Theorem of Calculus"}
+{"ref": "platform:jeeadv-2010-p1-mat-q41", "topic": "Integration by Partial Fractions"}
+{"ref": "platform:jeeadv-2010-p1-mat-q42", "topic": "Symmetric and Skew-Symmetric Matrices"}
+{"ref": "platform:jeeadv-2010-p1-mat-q43", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeeadv-2010-p1-mat-q44", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeeadv-2010-p1-mat-q45", "topic": "Tangents and Normals to a Hyperbola"}
+{"ref": "platform:jeeadv-2010-p1-mat-q46", "topic": "Family of Circles and Radical Axis"}
+{"ref": "platform:jeeadv-2010-p1-mat-q47", "topic": "Trigonometric Equations"}
+{"ref": "platform:jeeadv-2010-p1-mat-q48", "topic": "Maximum and Minimum Values of Trigonometric Expressions"}
+{"ref": "platform:jeeadv-2010-p1-mat-q49", "topic": "Vector Triple Product"}
+{"ref": "platform:jeeadv-2010-p1-mat-q50", "topic": "Tangents and Normals to a Hyperbola"}
+{"ref": "platform:jeeadv-2010-p1-mat-q51", "topic": "Equation of a Plane"}
+{"ref": "platform:jeeadv-2010-p1-mat-q52", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2010-p1-mat-q53", "topic": "Evaluation of Determinants"}
+{"ref": "platform:jeeadv-2010-p1-mat-q54", "topic": "Method of Differences and Telescoping"}
+{"ref": "platform:jeeadv-2010-p1-mat-q55", "topic": "Trigonometric Equations"}
+{"ref": "platform:jeeadv-2010-p1-mat-q56", "topic": "Linear Differential Equations"}
+{"ref": "platform:jeeadv-2010-p1-phy-q57", "topic": "Resistivity and Its Temperature Dependence"}
+{"ref": "platform:jeeadv-2010-p1-phy-q58", "topic": "Ideal Gas Equation and Gas Laws"}
+{"ref": "platform:jeeadv-2010-p1-phy-q59", "topic": "Resistivity and Its Temperature Dependence"}
+{"ref": "platform:jeeadv-2010-p1-phy-q60", "topic": "Ohm's Law and Resistance"}
+{"ref": "platform:jeeadv-2010-p1-phy-q61", "topic": "Phasors and Series LCR Circuit"}
+{"ref": "platform:jeeadv-2010-p1-phy-q62", "topic": "Force on a Current-Carrying Conductor"}
+{"ref": "platform:jeeadv-2010-p1-phy-q63", "topic": "Friction"}
+{"ref": "platform:jeeadv-2010-p1-phy-q64", "topic": "Gravitational Potential and Potential Energy"}
+{"ref": "platform:jeeadv-2010-p1-phy-q65", "topic": "Electric Field Lines"}
+{"ref": "platform:jeeadv-2010-p1-phy-q66", "topic": "Propagation of Errors"}
+{"ref": "platform:jeeadv-2010-p1-phy-q67", "topic": "Collisions Involving Rigid Bodies"}
+{"ref": "platform:jeeadv-2010-p1-phy-q68", "topic": "Refraction Through a Prism"}
+{"ref": "platform:jeeadv-2010-p1-phy-q69", "topic": "Indicator (P-V) Diagrams and Cyclic Processes"}
+{"ref": "platform:jeeadv-2010-p1-phy-q70", "topic": "Periodic and Oscillatory Motion"}
+{"ref": "platform:jeeadv-2010-p1-phy-q71", "topic": "Periodic and Oscillatory Motion"}
+{"ref": "platform:jeeadv-2010-p1-phy-q72", "topic": "Periodic and Oscillatory Motion"}
+{"ref": "platform:jeeadv-2010-p1-phy-q73", "topic": "Resistivity and Its Temperature Dependence"}
+{"ref": "platform:jeeadv-2010-p1-phy-q74", "topic": "Resistivity and Its Temperature Dependence"}
+{"ref": "platform:jeeadv-2010-p1-phy-q75", "topic": "Thin Lenses and Lens Maker's Formula"}
+{"ref": "platform:jeeadv-2010-p1-phy-q76", "topic": "Wave Nature of Matter and de Broglie Wavelength"}
+{"ref": "platform:jeeadv-2010-p1-phy-q77", "topic": "Combination of Cells"}
+{"ref": "platform:jeeadv-2010-p1-phy-q78", "topic": "Radiation and Stefan-Boltzmann Law"}
+{"ref": "platform:jeeadv-2010-p1-phy-q79", "topic": "Principle of Superposition and Interference"}
+{"ref": "platform:jeeadv-2010-p1-phy-q80", "topic": "Young's Modulus"}
+{"ref": "platform:jeeadv-2010-p1-phy-q81", "topic": "Angular Momentum and Its Conservation"}
+{"ref": "platform:jeeadv-2010-p1-phy-q82", "topic": "Escape Speed"}
+{"ref": "platform:jeeadv-2010-p1-phy-q83", "topic": "Change of State and Latent Heat"}
+{"ref": "platform:jeeadv-2010-p1-phy-q84", "topic": "Doppler Effect"}
+{"ref": "platform:jeeadv-2010-p2-che-q1", "topic": "Magnetic Properties and Colour of Complexes"}
+{"ref": "platform:jeeadv-2010-p2-che-q10", "topic": "Mole Concept and Molar Mass"}
+{"ref": "platform:jeeadv-2010-p2-che-q11", "topic": "Work, Heat and Internal Energy"}
+{"ref": "platform:jeeadv-2010-p2-che-q12", "topic": "Aldol and Cannizzaro Reactions"}
+{"ref": "platform:jeeadv-2010-p2-che-q13", "topic": "Aldol and Cannizzaro Reactions"}
+{"ref": "platform:jeeadv-2010-p2-che-q14", "topic": "Nucleophilic Addition Reactions"}
+{"ref": "platform:jeeadv-2010-p2-che-q15", "topic": "Quantum Mechanical Model and Quantum Numbers"}
+{"ref": "platform:jeeadv-2010-p2-che-q16", "topic": "Bohr's Model of Atom"}
+{"ref": "platform:jeeadv-2010-p2-che-q17", "topic": "Quantum Mechanical Model and Quantum Numbers"}
+{"ref": "platform:jeeadv-2010-p2-che-q2", "topic": "VSEPR Theory"}
+{"ref": "platform:jeeadv-2010-p2-che-q3", "topic": "Chemical Reactions of Amines"}
+{"ref": "platform:jeeadv-2010-p2-che-q4", "topic": "Other Reactions of Aldehydes and Ketones"}
+{"ref": "platform:jeeadv-2010-p2-che-q5", "topic": "Packing Efficiency"}
+{"ref": "platform:jeeadv-2010-p2-che-q6", "topic": "Molecular Orbital Theory"}
+{"ref": "platform:jeeadv-2010-p2-che-q7", "topic": "Oxygen, Ozone and Sulphur Compounds"}
+{"ref": "platform:jeeadv-2010-p2-che-q8", "topic": "Stereoisomerism in Complexes"}
+{"ref": "platform:jeeadv-2010-p2-che-q9", "topic": "Valency, Oxidation States and Chemical Reactivity"}
+{"ref": "platform:jeeadv-2010-p2-mat-q20", "topic": "Sums Involving Binomial Coefficients"}
+{"ref": "platform:jeeadv-2010-p2-mat-q21", "topic": "Division and Distribution into Groups"}
+{"ref": "platform:jeeadv-2010-p2-mat-q22", "topic": "Derivatives of Composite and Implicit Functions"}
+{"ref": "platform:jeeadv-2010-p2-mat-q23", "topic": "Image and Foot of Perpendicular"}
+{"ref": "platform:jeeadv-2010-p2-mat-q24", "topic": "Scalar (Dot) Product"}
+{"ref": "platform:jeeadv-2010-p2-mat-q25", "topic": "Total Probability and Bayes' Theorem"}
+{"ref": "platform:jeeadv-2010-p2-mat-q26", "topic": "Angles and Radian Measure"}
+{"ref": "platform:jeeadv-2010-p2-mat-q27", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2010-p2-mat-q28", "topic": "First and Second Derivative Tests"}
+{"ref": "platform:jeeadv-2010-p2-mat-q29", "topic": "Arithmetic Progression"}
+{"ref": "platform:jeeadv-2010-p2-mat-q30", "topic": "Adjoint, Inverse and Properties of Determinants"}
+{"ref": "platform:jeeadv-2010-p2-mat-q31", "topic": "Increasing and Decreasing Functions"}
+{"ref": "platform:jeeadv-2010-p2-mat-q32", "topic": "Area Bounded by a Curve and Lines"}
+{"ref": "platform:jeeadv-2010-p2-mat-q33", "topic": "Increasing and Decreasing Functions"}
+{"ref": "platform:jeeadv-2010-p2-mat-q34", "topic": "Chord of Contact, Pole and Polar"}
+{"ref": "platform:jeeadv-2010-p2-mat-q35", "topic": "Chord of Contact, Pole and Polar"}
+{"ref": "platform:jeeadv-2010-p2-mat-q36", "topic": "Chord of Contact, Pole and Polar"}
+{"ref": "platform:jeeadv-2010-p2-phy-q39", "topic": "Measurement of Length, Mass and Time"}
+{"ref": "platform:jeeadv-2010-p2-phy-q40", "topic": "Standing Waves in Organ Pipes"}
+{"ref": "platform:jeeadv-2010-p2-phy-q41", "topic": "Combination of Lenses and Mirrors"}
+{"ref": "platform:jeeadv-2010-p2-phy-q42", "topic": "Kinetic Energy and Work-Energy Theorem"}
+{"ref": "platform:jeeadv-2010-p2-phy-q43", "topic": "Electric Charge and Its Properties"}
+{"ref": "platform:jeeadv-2010-p2-phy-q44", "topic": "Electric Field Due to Continuous Charge Distributions"}
+{"ref": "platform:jeeadv-2010-p2-phy-q45", "topic": "Isothermal and Adiabatic Processes"}
+{"ref": "platform:jeeadv-2010-p2-phy-q46", "topic": "Kirchhoff's Laws"}
+{"ref": "platform:jeeadv-2010-p2-phy-q47", "topic": "Spherical Mirrors"}
+{"ref": "platform:jeeadv-2010-p2-phy-q48", "topic": "Total Internal Reflection"}
+{"ref": "platform:jeeadv-2010-p2-phy-q49", "topic": "Radioactive Decay Law and Half-Life"}
+{"ref": "platform:jeeadv-2010-p2-phy-q50", "topic": "Angle of Contact, Drops, Bubbles and Capillarity"}
+{"ref": "platform:jeeadv-2010-p2-phy-q51", "topic": "Angle of Contact, Drops, Bubbles and Capillarity"}
+{"ref": "platform:jeeadv-2010-p2-phy-q52", "topic": "Surface Tension and Surface Energy"}
+{"ref": "platform:jeeadv-2010-p2-phy-q53", "topic": "Bohr Model of the Hydrogen Atom"}
+{"ref": "platform:jeeadv-2010-p2-phy-q54", "topic": "Bohr Model of the Hydrogen Atom"}
+{"ref": "platform:jeeadv-2010-p2-phy-q55", "topic": "Bohr Model of the Hydrogen Atom"}
+{"ref": "platform:jeeadv-2011-p1-che-q1", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2011-p1-che-q10", "topic": "Kinetic Molecular Theory of Gases"}
+{"ref": "platform:jeeadv-2011-p1-che-q11", "topic": "Valence Bond Theory and Hybridisation"}
+{"ref": "platform:jeeadv-2011-p1-che-q12", "topic": "Oxidation States and Electrode Potentials"}
+{"ref": "platform:jeeadv-2011-p1-che-q13", "topic": "Oxidation States and Electrode Potentials"}
+{"ref": "platform:jeeadv-2011-p1-che-q14", "topic": "Applications of Coordination Compounds"}
+{"ref": "platform:jeeadv-2011-p1-che-q15", "topic": "Alkynes: Preparation and Properties"}
+{"ref": "platform:jeeadv-2011-p1-che-q16", "topic": "Chemical Reactions of Alcohols"}
+{"ref": "platform:jeeadv-2011-p1-che-q17", "topic": "Oxidation Number"}
+{"ref": "platform:jeeadv-2011-p1-che-q18", "topic": "Balancing Redox Reactions"}
+{"ref": "platform:jeeadv-2011-p1-che-q19", "topic": "Quantum Mechanical Model and Quantum Numbers"}
+{"ref": "platform:jeeadv-2011-p1-che-q2", "topic": "Valence Bond Theory"}
+{"ref": "platform:jeeadv-2011-p1-che-q20", "topic": "Photoelectric Effect"}
+{"ref": "platform:jeeadv-2011-p1-che-q21", "topic": "Dalton's Law of Partial Pressures and Graham's Law"}
+{"ref": "platform:jeeadv-2011-p1-che-q22", "topic": "Alkenes: Preparation"}
+{"ref": "platform:jeeadv-2011-p1-che-q23", "topic": "Proteins and Their Structure"}
+{"ref": "platform:jeeadv-2011-p1-che-q3", "topic": "Atomic and Molecular Masses"}
+{"ref": "platform:jeeadv-2011-p1-che-q4", "topic": "Types of Solutions and Concentration Terms"}
+{"ref": "platform:jeeadv-2011-p1-che-q5", "topic": "Conductance of Electrolytic Solutions"}
+{"ref": "platform:jeeadv-2011-p1-che-q6", "topic": "Acidity and Basicity of Organic Compounds"}
+{"ref": "platform:jeeadv-2011-p1-che-q7", "topic": "SN1 and SN2 Reactions"}
+{"ref": "platform:jeeadv-2011-p1-che-q8", "topic": "Oxidation-Reduction in Metallurgy"}
+{"ref": "platform:jeeadv-2011-p1-che-q9", "topic": "Adsorption and Its Types"}
+{"ref": "platform:jeeadv-2011-p1-mat-q47", "topic": "Real Functions and Their Graphs"}
+{"ref": "platform:jeeadv-2011-p1-mat-q48", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2011-p1-mat-q49", "topic": "Projection of a Vector"}
+{"ref": "platform:jeeadv-2011-p1-mat-q50", "topic": "Trigonometric Equations"}
+{"ref": "platform:jeeadv-2011-p1-mat-q51", "topic": "Area Bounded by a Curve and Lines"}
+{"ref": "platform:jeeadv-2011-p1-mat-q52", "topic": "Relation Between Roots and Coefficients"}
+{"ref": "platform:jeeadv-2011-p1-mat-q53", "topic": "Angle Between Lines"}
+{"ref": "platform:jeeadv-2011-p1-mat-q54", "topic": "Collinearity and Coplanarity"}
+{"ref": "platform:jeeadv-2011-p1-mat-q55", "topic": "Symmetric and Skew-Symmetric Matrices"}
+{"ref": "platform:jeeadv-2011-p1-mat-q56", "topic": "Hyperbola"}
+{"ref": "platform:jeeadv-2011-p1-mat-q57", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2011-p1-mat-q58", "topic": "Matrix Equations and Powers of Matrices"}
+{"ref": "platform:jeeadv-2011-p1-mat-q59", "topic": "Cube Roots and nth Roots of Unity"}
+{"ref": "platform:jeeadv-2011-p1-mat-q60", "topic": "Geometric Progression"}
+{"ref": "platform:jeeadv-2011-p1-mat-q61", "topic": "Total Probability and Bayes' Theorem"}
+{"ref": "platform:jeeadv-2011-p1-mat-q62", "topic": "Total Probability and Bayes' Theorem"}
+{"ref": "platform:jeeadv-2011-p1-mat-q63", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2011-p1-mat-q64", "topic": "Arithmetic Progression"}
+{"ref": "platform:jeeadv-2011-p1-mat-q65", "topic": "Trigonometric Equations"}
+{"ref": "platform:jeeadv-2011-p1-mat-q66", "topic": "Fundamental Theorem of Calculus"}
+{"ref": "platform:jeeadv-2011-p1-mat-q67", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2011-p1-mat-q68", "topic": "Maxima and Minima"}
+{"ref": "platform:jeeadv-2011-p1-mat-q69", "topic": "Simplification and Equations"}
+{"ref": "platform:jeeadv-2011-p1-phy-q24", "topic": "Doppler Effect"}
+{"ref": "platform:jeeadv-2011-p1-phy-q25", "topic": "Isothermal and Adiabatic Processes"}
+{"ref": "platform:jeeadv-2011-p1-phy-q26", "topic": "Electric Flux"}
+{"ref": "platform:jeeadv-2011-p1-phy-q27", "topic": "Energy Levels and Spectral Series"}
+{"ref": "platform:jeeadv-2011-p1-phy-q28", "topic": "Dynamics of Circular Motion and Banking of Roads"}
+{"ref": "platform:jeeadv-2011-p1-phy-q29", "topic": "Wheatstone Bridge and Metre Bridge"}
+{"ref": "platform:jeeadv-2011-p1-phy-q30", "topic": "Energy Stored in a Capacitor"}
+{"ref": "platform:jeeadv-2011-p1-phy-q31", "topic": "Conductors and Electrostatic Shielding"}
+{"ref": "platform:jeeadv-2011-p1-phy-q32", "topic": "Motion of Charges in Magnetic Fields"}
+{"ref": "platform:jeeadv-2011-p1-phy-q33", "topic": "Conduction"}
+{"ref": "platform:jeeadv-2011-p1-phy-q34", "topic": "Simple and Compound Pendulums"}
+{"ref": "platform:jeeadv-2011-p1-phy-q35", "topic": "Graphical Analysis of Motion"}
+{"ref": "platform:jeeadv-2011-p1-phy-q36", "topic": "Energy in SHM"}
+{"ref": "platform:jeeadv-2011-p1-phy-q37", "topic": "Energy in SHM"}
+{"ref": "platform:jeeadv-2011-p1-phy-q38", "topic": "Dimensions of Physical Quantities"}
+{"ref": "platform:jeeadv-2011-p1-phy-q39", "topic": "Nature of Electromagnetic Waves"}
+{"ref": "platform:jeeadv-2011-p1-phy-q40", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2011-p1-phy-q41", "topic": "Friction"}
+{"ref": "platform:jeeadv-2011-p1-phy-q42", "topic": "Forces Between Multiple Charges"}
+{"ref": "platform:jeeadv-2011-p1-phy-q43", "topic": "Thermal Stress and Applications of Elasticity"}
+{"ref": "platform:jeeadv-2011-p1-phy-q44", "topic": "Radioactive Decay Law and Half-Life"}
+{"ref": "platform:jeeadv-2011-p1-phy-q45", "topic": "Mutual Inductance"}
+{"ref": "platform:jeeadv-2011-p1-phy-q46", "topic": "Parallel and Perpendicular Axis Theorems"}
+{"ref": "platform:jeeadv-2011-p2-che-q1", "topic": "Occurrence of Metals and Ores"}
+{"ref": "platform:jeeadv-2011-p2-che-q10", "topic": "Le Chatelier's Principle"}
+{"ref": "platform:jeeadv-2011-p2-che-q11", "topic": "First Order Reactions and Half-Life"}
+{"ref": "platform:jeeadv-2011-p2-che-q12", "topic": "Condensation Polymerisation"}
+{"ref": "platform:jeeadv-2011-p2-che-q13", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2011-p2-che-q14", "topic": "Definitions and Terminology"}
+{"ref": "platform:jeeadv-2011-p2-che-q15", "topic": "Solubility Product and Common Ion Effect"}
+{"ref": "platform:jeeadv-2011-p2-che-q16", "topic": "Crystal Lattices and Unit Cells"}
+{"ref": "platform:jeeadv-2011-p2-che-q17", "topic": "Stereoisomerism (Geometrical and Optical)"}
+{"ref": "platform:jeeadv-2011-p2-che-q18", "topic": "Inductive, Resonance and Hyperconjugation Effects"}
+{"ref": "platform:jeeadv-2011-p2-che-q2", "topic": "Magnetic Properties and Colour of Complexes"}
+{"ref": "platform:jeeadv-2011-p2-che-q3", "topic": "Solubility Product and Common Ion Effect"}
+{"ref": "platform:jeeadv-2011-p2-che-q4", "topic": "Nernst Equation"}
+{"ref": "platform:jeeadv-2011-p2-che-q5", "topic": "Depression of Freezing Point"}
+{"ref": "platform:jeeadv-2011-p2-che-q6", "topic": "Diazonium Salts: Preparation and Properties"}
+{"ref": "platform:jeeadv-2011-p2-che-q7", "topic": "Nucleophilic Addition Reactions"}
+{"ref": "platform:jeeadv-2011-p2-che-q8", "topic": "Classification of Carbohydrates"}
+{"ref": "platform:jeeadv-2011-p2-che-q9", "topic": "Redox Reactions and Electrode Processes"}
+{"ref": "platform:jeeadv-2011-p2-mat-q41", "topic": "Tangents and Normals to a Hyperbola"}
+{"ref": "platform:jeeadv-2011-p2-mat-q42", "topic": "Quadratic Equations and Nature of Roots"}
+{"ref": "platform:jeeadv-2011-p2-mat-q43", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeeadv-2011-p2-mat-q44", "topic": "Equation of a Circle"}
+{"ref": "platform:jeeadv-2011-p2-mat-q45", "topic": "Exponential and Logarithmic Limits"}
+{"ref": "platform:jeeadv-2011-p2-mat-q46", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2011-p2-mat-q47", "topic": "Composition of Functions and Invertible Functions"}
+{"ref": "platform:jeeadv-2011-p2-mat-q48", "topic": "Parabola"}
+{"ref": "platform:jeeadv-2011-p2-mat-q49", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2011-p2-mat-q50", "topic": "Multiplication Theorem and Independent Events"}
+{"ref": "platform:jeeadv-2011-p2-mat-q51", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2011-p2-mat-q52", "topic": "Composition of Functions and Invertible Functions"}
+{"ref": "platform:jeeadv-2011-p2-mat-q53", "topic": "Cube Roots and nth Roots of Unity"}
+{"ref": "platform:jeeadv-2011-p2-mat-q54", "topic": "Quadratic Equations and Nature of Roots"}
+{"ref": "platform:jeeadv-2011-p2-mat-q55", "topic": "Linear Differential Equations"}
+{"ref": "platform:jeeadv-2011-p2-mat-q56", "topic": "Matrix Equations and Powers of Matrices"}
+{"ref": "platform:jeeadv-2011-p2-mat-q57", "topic": "Vector (Cross) Product"}
+{"ref": "platform:jeeadv-2011-p2-mat-q58", "topic": "Distance of a Point from a Line"}
+{"ref": "platform:jeeadv-2011-p2-phy-q21", "topic": "Refraction and Snell's Law"}
+{"ref": "platform:jeeadv-2011-p2-phy-q22", "topic": "Escape Speed"}
+{"ref": "platform:jeeadv-2011-p2-phy-q23", "topic": "Biot-Savart Law"}
+{"ref": "platform:jeeadv-2011-p2-phy-q24", "topic": "Combination of SHMs"}
+{"ref": "platform:jeeadv-2011-p2-phy-q25", "topic": "Electric Field Lines"}
+{"ref": "platform:jeeadv-2011-p2-phy-q26", "topic": "Impulse and Conservation of Momentum"}
+{"ref": "platform:jeeadv-2011-p2-phy-q27", "topic": "Propagation of Errors"}
+{"ref": "platform:jeeadv-2011-p2-phy-q28", "topic": "Spring-Mass Systems"}
+{"ref": "platform:jeeadv-2011-p2-phy-q29", "topic": "Buoyancy and Archimedes' Principle"}
+{"ref": "platform:jeeadv-2011-p2-phy-q30", "topic": "Phasors and Series LCR Circuit"}
+{"ref": "platform:jeeadv-2011-p2-phy-q31", "topic": "Equipotential Surfaces and Field-Potential Relation"}
+{"ref": "platform:jeeadv-2011-p2-phy-q32", "topic": "Collisions Involving Rigid Bodies"}
+{"ref": "platform:jeeadv-2011-p2-phy-q33", "topic": "Relative Velocity in Two Dimensions"}
+{"ref": "platform:jeeadv-2011-p2-phy-q34", "topic": "Potential Energy of a Spring"}
+{"ref": "platform:jeeadv-2011-p2-phy-q35", "topic": "Combination of Cells"}
+{"ref": "platform:jeeadv-2011-p2-phy-q36", "topic": "Refraction at Spherical Surfaces"}
+{"ref": "platform:jeeadv-2011-p2-phy-q37", "topic": "Phasors and Series LCR Circuit"}
+{"ref": "platform:jeeadv-2011-p2-phy-q38", "topic": "Einstein's Photoelectric Equation"}
+{"ref": "platform:jeeadv-2012-p1-che-q21", "topic": "Valence Bond Theory and Hybridisation"}
+{"ref": "platform:jeeadv-2012-p1-che-q22", "topic": "Real Gases and van der Waals Equation"}
+{"ref": "platform:jeeadv-2012-p1-che-q23", "topic": "Stereoisomerism (Geometrical and Optical)"}
+{"ref": "platform:jeeadv-2012-p1-che-q24", "topic": "Number of Atoms in a Unit Cell"}
+{"ref": "platform:jeeadv-2012-p1-che-q25", "topic": "Aldol and Cannizzaro Reactions"}
+{"ref": "platform:jeeadv-2012-p1-che-q26", "topic": "Magnetic Properties and Colour"}
+{"ref": "platform:jeeadv-2012-p1-che-q27", "topic": "Drugs and Their Classification"}
+{"ref": "platform:jeeadv-2012-p1-che-q28", "topic": "Bohr's Model of Atom"}
+{"ref": "platform:jeeadv-2012-p1-che-q29", "topic": "Oxidation Number"}
+{"ref": "platform:jeeadv-2012-p1-che-q30", "topic": "IUPAC Nomenclature of Coordination Compounds"}
+{"ref": "platform:jeeadv-2012-p1-che-q31", "topic": "Acidity of Phenols"}
+{"ref": "platform:jeeadv-2012-p1-che-q32", "topic": "Properties of Colloids"}
+{"ref": "platform:jeeadv-2012-p1-che-q33", "topic": "Aromaticity"}
+{"ref": "platform:jeeadv-2012-p1-che-q34", "topic": "Group 17 Elements and Compounds"}
+{"ref": "platform:jeeadv-2012-p1-che-q35", "topic": "Spontaneity and Entropy"}
+{"ref": "platform:jeeadv-2012-p1-che-q36", "topic": "Amino Acids"}
+{"ref": "platform:jeeadv-2012-p1-che-q37", "topic": "Modern Periodic Law and Long Form Periodic Table"}
+{"ref": "platform:jeeadv-2012-p1-che-q38", "topic": "Monosaccharides: Glucose and Fructose"}
+{"ref": "platform:jeeadv-2012-p1-che-q39", "topic": "Types of Solutions and Concentration Terms"}
+{"ref": "platform:jeeadv-2012-p1-che-q40", "topic": "First Order Reactions and Half-Life"}
+{"ref": "platform:jeeadv-2012-p1-mat-q41", "topic": "Division and Distribution into Groups"}
+{"ref": "platform:jeeadv-2012-p1-mat-q42", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2012-p1-mat-q43", "topic": "Graphs of Functions"}
+{"ref": "platform:jeeadv-2012-p1-mat-q44", "topic": "Limits of Polynomial and Rational Functions"}
+{"ref": "platform:jeeadv-2012-p1-mat-q45", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2012-p1-mat-q46", "topic": "Ellipse"}
+{"ref": "platform:jeeadv-2012-p1-mat-q47", "topic": "Properties of Determinants"}
+{"ref": "platform:jeeadv-2012-p1-mat-q48", "topic": "Integration by Substitution"}
+{"ref": "platform:jeeadv-2012-p1-mat-q49", "topic": "Image and Foot of Perpendicular"}
+{"ref": "platform:jeeadv-2012-p1-mat-q50", "topic": "Chord of Contact, Pole and Polar"}
+{"ref": "platform:jeeadv-2012-p1-mat-q51", "topic": "Trigonometric Equations"}
+{"ref": "platform:jeeadv-2012-p1-mat-q52", "topic": "Area Bounded by Inverse and Special Functions"}
+{"ref": "platform:jeeadv-2012-p1-mat-q53", "topic": "Multiplication Theorem and Independent Events"}
+{"ref": "platform:jeeadv-2012-p1-mat-q54", "topic": "Tangents and Normals to a Hyperbola"}
+{"ref": "platform:jeeadv-2012-p1-mat-q55", "topic": "Linear Differential Equations"}
+{"ref": "platform:jeeadv-2012-p1-mat-q56", "topic": "Maxima and Minima"}
+{"ref": "platform:jeeadv-2012-p1-mat-q57", "topic": "Sequences and Series"}
+{"ref": "platform:jeeadv-2012-p1-mat-q58", "topic": "Maxima and Minima"}
+{"ref": "platform:jeeadv-2012-p1-mat-q59", "topic": "Scalar (Dot) Product"}
+{"ref": "platform:jeeadv-2012-p1-mat-q60", "topic": "Parabola"}
+{"ref": "platform:jeeadv-2012-p1-phy-q1", "topic": "Torque and Rotational Dynamics"}
+{"ref": "platform:jeeadv-2012-p1-phy-q10", "topic": "Thin Lenses and Lens Maker's Formula"}
+{"ref": "platform:jeeadv-2012-p1-phy-q11", "topic": "Gauss's Law and Its Applications"}
+{"ref": "platform:jeeadv-2012-p1-phy-q12", "topic": "Kirchhoff's Laws"}
+{"ref": "platform:jeeadv-2012-p1-phy-q13", "topic": "Friction"}
+{"ref": "platform:jeeadv-2012-p1-phy-q14", "topic": "Motion in Combined Electric and Magnetic Fields"}
+{"ref": "platform:jeeadv-2012-p1-phy-q15", "topic": "Reflection of Waves"}
+{"ref": "platform:jeeadv-2012-p1-phy-q16", "topic": "Gauss's Law and Its Applications"}
+{"ref": "platform:jeeadv-2012-p1-phy-q17", "topic": "Ampere's Circuital Law"}
+{"ref": "platform:jeeadv-2012-p1-phy-q18", "topic": "Parallel and Perpendicular Axis Theorems"}
+{"ref": "platform:jeeadv-2012-p1-phy-q19", "topic": "Mutual Inductance"}
+{"ref": "platform:jeeadv-2012-p1-phy-q2", "topic": "Radiation and Stefan-Boltzmann Law"}
+{"ref": "platform:jeeadv-2012-p1-phy-q20", "topic": "Wave Nature of Matter and de Broglie Wavelength"}
+{"ref": "platform:jeeadv-2012-p1-phy-q3", "topic": "Electric Field Due to Continuous Charge Distributions"}
+{"ref": "platform:jeeadv-2012-p1-phy-q4", "topic": "Propagation of Errors"}
+{"ref": "platform:jeeadv-2012-p1-phy-q5", "topic": "Spring-Mass Systems"}
+{"ref": "platform:jeeadv-2012-p1-phy-q6", "topic": "Young's Double Slit Experiment"}
+{"ref": "platform:jeeadv-2012-p1-phy-q7", "topic": "Angular Momentum and Its Conservation"}
+{"ref": "platform:jeeadv-2012-p1-phy-q8", "topic": "Molecular Speeds (RMS, Average, Most Probable)"}
+{"ref": "platform:jeeadv-2012-p1-phy-q9", "topic": "Electric Field"}
+{"ref": "platform:jeeadv-2012-p2-che-q21", "topic": "Magnetic Properties and Colour of Complexes"}
+{"ref": "platform:jeeadv-2012-p2-che-q22", "topic": "Oxidation-Reduction in Metallurgy"}
+{"ref": "platform:jeeadv-2012-p2-che-q24", "topic": "VSEPR Theory"}
+{"ref": "platform:jeeadv-2012-p2-che-q25", "topic": "Relative Lowering of Vapour Pressure"}
+{"ref": "platform:jeeadv-2012-p2-che-q26", "topic": "Reactions of Carboxylic Acids"}
+{"ref": "platform:jeeadv-2012-p2-che-q27", "topic": "Hess's Law and Bond Enthalpy"}
+{"ref": "platform:jeeadv-2012-p2-che-q28", "topic": "Nucleophilic Addition Reactions"}
+{"ref": "platform:jeeadv-2012-p2-che-q29", "topic": "Interhalogen Compounds and Oxoacids of Halogens"}
+{"ref": "platform:jeeadv-2012-p2-che-q30", "topic": "Redox Titrations and Equivalent Weight"}
+{"ref": "platform:jeeadv-2012-p2-che-q31", "topic": "Nernst Equation"}
+{"ref": "platform:jeeadv-2012-p2-che-q32", "topic": "Gibbs Energy and Equilibrium Constant of Cell Reactions"}
+{"ref": "platform:jeeadv-2012-p2-che-q33", "topic": "Reactions of Carboxylic Acids"}
+{"ref": "platform:jeeadv-2012-p2-che-q34", "topic": "Reactions of Carboxylic Acids"}
+{"ref": "platform:jeeadv-2012-p2-che-q35", "topic": "First Law of Thermodynamics"}
+{"ref": "platform:jeeadv-2012-p2-che-q36", "topic": "Adsorption and Its Types"}
+{"ref": "platform:jeeadv-2012-p2-che-q37", "topic": "Applications of Coordination Compounds"}
+{"ref": "platform:jeeadv-2012-p2-che-q38", "topic": "Carbon and Silicon Compounds"}
+{"ref": "platform:jeeadv-2012-p2-che-q39", "topic": "Chemical Reactions of Alcohols"}
+{"ref": "platform:jeeadv-2012-p2-che-q40", "topic": "Stereoisomerism (Geometrical and Optical)"}
+{"ref": "platform:jeeadv-2012-p2-mat-q41", "topic": "Family of Planes and Intersection"}
+{"ref": "platform:jeeadv-2012-p2-mat-q42", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2012-p2-mat-q43", "topic": "Vector (Cross) Product"}
+{"ref": "platform:jeeadv-2012-p2-mat-q44", "topic": "Matrix Equations and Powers of Matrices"}
+{"ref": "platform:jeeadv-2012-p2-mat-q45", "topic": "Indeterminate Forms and L'Hospital's Rule"}
+{"ref": "platform:jeeadv-2012-p2-mat-q46", "topic": "Classical Definition of Probability"}
+{"ref": "platform:jeeadv-2012-p2-mat-q47", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2012-p2-mat-q48", "topic": "Harmonic Progression"}
+{"ref": "platform:jeeadv-2012-p2-mat-q49", "topic": "Permutations with Repetition and Restrictions"}
+{"ref": "platform:jeeadv-2012-p2-mat-q50", "topic": "Permutations with Repetition and Restrictions"}
+{"ref": "platform:jeeadv-2012-p2-mat-q51", "topic": "Increasing and Decreasing Functions"}
+{"ref": "platform:jeeadv-2012-p2-mat-q52", "topic": "Trigonometric Equations"}
+{"ref": "platform:jeeadv-2012-p2-mat-q53", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2012-p2-mat-q54", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2012-p2-mat-q55", "topic": "Continuity of a Function"}
+{"ref": "platform:jeeadv-2012-p2-mat-q56", "topic": "First and Second Derivative Tests"}
+{"ref": "platform:jeeadv-2012-p2-mat-q57", "topic": "Coplanarity of Lines"}
+{"ref": "platform:jeeadv-2012-p2-mat-q58", "topic": "Conditional Probability"}
+{"ref": "platform:jeeadv-2012-p2-mat-q59", "topic": "Adjoint, Inverse and Properties of Determinants"}
+{"ref": "platform:jeeadv-2012-p2-phy-q1", "topic": "Torque on a Current Loop and Magnetic Dipole"}
+{"ref": "platform:jeeadv-2012-p2-phy-q10", "topic": "Refraction and Snell's Law"}
+{"ref": "platform:jeeadv-2012-p2-phy-q11", "topic": "Alpha, Beta and Gamma Decay"}
+{"ref": "platform:jeeadv-2012-p2-phy-q12", "topic": "Alpha, Beta and Gamma Decay"}
+{"ref": "platform:jeeadv-2012-p2-phy-q13", "topic": "Rotational Kinematics"}
+{"ref": "platform:jeeadv-2012-p2-phy-q14", "topic": "Rotational Kinematics"}
+{"ref": "platform:jeeadv-2012-p2-phy-q15", "topic": "Phasors and Series LCR Circuit"}
+{"ref": "platform:jeeadv-2012-p2-phy-q16", "topic": "Magnetic Flux"}
+{"ref": "platform:jeeadv-2012-p2-phy-q17", "topic": "Forces Between Multiple Charges"}
+{"ref": "platform:jeeadv-2012-p2-phy-q18", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2012-p2-phy-q19", "topic": "Escape Speed"}
+{"ref": "platform:jeeadv-2012-p2-phy-q2", "topic": "Ampere's Circuital Law"}
+{"ref": "platform:jeeadv-2012-p2-phy-q20", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2012-p2-phy-q3", "topic": "Buoyancy and Archimedes' Principle"}
+{"ref": "platform:jeeadv-2012-p2-phy-q4", "topic": "Combination of Capacitors"}
+{"ref": "platform:jeeadv-2012-p2-phy-q5", "topic": "Specific Heats of Gases"}
+{"ref": "platform:jeeadv-2012-p2-phy-q6", "topic": "Pseudo Force and Non-Inertial Frames"}
+{"ref": "platform:jeeadv-2012-p2-phy-q7", "topic": "Resonance Tube and Speed of Sound"}
+{"ref": "platform:jeeadv-2012-p2-phy-q8", "topic": "Uniform Circular Motion"}
+{"ref": "platform:jeeadv-2012-p2-phy-q9", "topic": "Refraction and Snell's Law"}
+{"ref": "platform:jeeadv-2013-p1-che-q21", "topic": "Acidity of Carboxylic Acids"}
+{"ref": "platform:jeeadv-2013-p1-che-q22", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2013-p1-che-q23", "topic": "Adsorption and Its Types"}
+{"ref": "platform:jeeadv-2013-p1-che-q24", "topic": "Occurrence of Metals and Ores"}
+{"ref": "platform:jeeadv-2013-p1-che-q25", "topic": "Ionic Crystal Structures and Radius Ratio"}
+{"ref": "platform:jeeadv-2013-p1-che-q26", "topic": "Occurrence of Metals and Ores"}
+{"ref": "platform:jeeadv-2013-p1-che-q27", "topic": "Enthalpies of Reactions and Phase Changes"}
+{"ref": "platform:jeeadv-2013-p1-che-q28", "topic": "Magnetic Properties and Colour of Complexes"}
+{"ref": "platform:jeeadv-2013-p1-che-q29", "topic": "Factors Affecting Rate and Rate Law"}
+{"ref": "platform:jeeadv-2013-p1-che-q30", "topic": "SN1 and SN2 Reactions"}
+{"ref": "platform:jeeadv-2013-p1-che-q31", "topic": "Structural Isomerism in Complexes"}
+{"ref": "platform:jeeadv-2013-p1-che-q32", "topic": "Aromaticity"}
+{"ref": "platform:jeeadv-2013-p1-che-q33", "topic": "Inductive, Resonance and Hyperconjugation Effects"}
+{"ref": "platform:jeeadv-2013-p1-che-q34", "topic": "Spontaneity and Entropy"}
+{"ref": "platform:jeeadv-2013-p1-che-q35", "topic": "Reaction Mechanism and Catalysis"}
+{"ref": "platform:jeeadv-2013-p1-che-q36", "topic": "Types of Organic Reactions"}
+{"ref": "platform:jeeadv-2013-p1-che-q37", "topic": "Proteins and Their Structure"}
+{"ref": "platform:jeeadv-2013-p1-che-q38", "topic": "Stability of Complexes"}
+{"ref": "platform:jeeadv-2013-p1-che-q39", "topic": "Kossel-Lewis Approach and Octet Rule"}
+{"ref": "platform:jeeadv-2013-p1-che-q40", "topic": "Dual Nature and de Broglie Relation"}
+{"ref": "platform:jeeadv-2013-p1-mat-q41", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2013-p1-mat-q42", "topic": "Multiplication Theorem and Independent Events"}
+{"ref": "platform:jeeadv-2013-p1-mat-q43", "topic": "Leibniz Rule and Integral Inequalities"}
+{"ref": "platform:jeeadv-2013-p1-mat-q44", "topic": "Graphs of Functions"}
+{"ref": "platform:jeeadv-2013-p1-mat-q45", "topic": "Area Between Two Curves"}
+{"ref": "platform:jeeadv-2013-p1-mat-q46", "topic": "Homogeneous Differential Equations"}
+{"ref": "platform:jeeadv-2013-p1-mat-q47", "topic": "Series of Inverse Trigonometric Functions"}
+{"ref": "platform:jeeadv-2013-p1-mat-q48", "topic": "Distance, Section and Area Formulae"}
+{"ref": "platform:jeeadv-2013-p1-mat-q49", "topic": "Image and Foot of Perpendicular"}
+{"ref": "platform:jeeadv-2013-p1-mat-q50", "topic": "Scalar Triple Product"}
+{"ref": "platform:jeeadv-2013-p1-mat-q51", "topic": "Method of Differences and Telescoping"}
+{"ref": "platform:jeeadv-2013-p1-mat-q52", "topic": "Symmetric and Skew-Symmetric Matrices"}
+{"ref": "platform:jeeadv-2013-p1-mat-q53", "topic": "Increasing and Decreasing Functions"}
+{"ref": "platform:jeeadv-2013-p1-mat-q54", "topic": "Optimisation Problems"}
+{"ref": "platform:jeeadv-2013-p1-mat-q55", "topic": "Equation of a Line in Space"}
+{"ref": "platform:jeeadv-2013-p1-mat-q56", "topic": "General Term"}
+{"ref": "platform:jeeadv-2013-p1-mat-q57", "topic": "Arithmetic Progression"}
+{"ref": "platform:jeeadv-2013-p1-mat-q58", "topic": "Multiplication Theorem and Independent Events"}
+{"ref": "platform:jeeadv-2013-p1-mat-q59", "topic": "Tangents and Normals to an Ellipse"}
+{"ref": "platform:jeeadv-2013-p1-mat-q60", "topic": "Collinearity and Coplanarity"}
+{"ref": "platform:jeeadv-2013-p1-phy-q1", "topic": "Vernier Callipers and Screw Gauge"}
+{"ref": "platform:jeeadv-2013-p1-phy-q10", "topic": "Thin Lenses and Lens Maker's Formula"}
+{"ref": "platform:jeeadv-2013-p1-phy-q11", "topic": "Standing Waves in Strings"}
+{"ref": "platform:jeeadv-2013-p1-phy-q12", "topic": "Buoyancy and Archimedes' Principle"}
+{"ref": "platform:jeeadv-2013-p1-phy-q13", "topic": "Motion of Charges in Magnetic Fields"}
+{"ref": "platform:jeeadv-2013-p1-phy-q14", "topic": "Electric Field Due to Continuous Charge Distributions"}
+{"ref": "platform:jeeadv-2013-p1-phy-q15", "topic": "Combination of Capacitors"}
+{"ref": "platform:jeeadv-2013-p1-phy-q16", "topic": "Einstein's Photoelectric Equation"}
+{"ref": "platform:jeeadv-2013-p1-phy-q17", "topic": "Radioactive Decay Law and Half-Life"}
+{"ref": "platform:jeeadv-2013-p1-phy-q18", "topic": "Power"}
+{"ref": "platform:jeeadv-2013-p1-phy-q19", "topic": "Angular Momentum and Its Conservation"}
+{"ref": "platform:jeeadv-2013-p1-phy-q2", "topic": "Reflection and Plane Mirrors"}
+{"ref": "platform:jeeadv-2013-p1-phy-q20", "topic": "Motion in a Vertical Circle"}
+{"ref": "platform:jeeadv-2013-p1-phy-q3", "topic": "Coherent Sources and Interference"}
+{"ref": "platform:jeeadv-2013-p1-phy-q4", "topic": "Ideal Gas Equation and Gas Laws"}
+{"ref": "platform:jeeadv-2013-p1-phy-q5", "topic": "Conduction"}
+{"ref": "platform:jeeadv-2013-p1-phy-q6", "topic": "Radiation Pressure and Photon Momentum"}
+{"ref": "platform:jeeadv-2013-p1-phy-q7", "topic": "Collisions in Two Dimensions"}
+{"ref": "platform:jeeadv-2013-p1-phy-q8", "topic": "Work Done by Constant and Variable Forces"}
+{"ref": "platform:jeeadv-2013-p1-phy-q9", "topic": "Young's Modulus"}
+{"ref": "platform:jeeadv-2013-p2-che-q21", "topic": "Oxygen, Ozone and Sulphur Compounds"}
+{"ref": "platform:jeeadv-2013-p2-che-q22", "topic": "Nuclear Chemistry and Radioactivity"}
+{"ref": "platform:jeeadv-2013-p2-che-q23", "topic": "Thermodynamic Principles and Ellingham Diagram"}
+{"ref": "platform:jeeadv-2013-p2-che-q24", "topic": "Law of Mass Action and Equilibrium Constant"}
+{"ref": "platform:jeeadv-2013-p2-che-q25", "topic": "Solubility Product and Common Ion Effect"}
+{"ref": "platform:jeeadv-2013-p2-che-q26", "topic": "Chemical Reactions of Phenols"}
+{"ref": "platform:jeeadv-2013-p2-che-q27", "topic": "Chemical Reactions of Phenols"}
+{"ref": "platform:jeeadv-2013-p2-che-q28", "topic": "Other Reactions of Aldehydes and Ketones"}
+{"ref": "platform:jeeadv-2013-p2-che-q29", "topic": "Work, Heat and Internal Energy"}
+{"ref": "platform:jeeadv-2013-p2-che-q30", "topic": "Work, Heat and Internal Energy"}
+{"ref": "platform:jeeadv-2013-p2-che-q31", "topic": "Interhalogen Compounds and Oxoacids of Halogens"}
+{"ref": "platform:jeeadv-2013-p2-che-q32", "topic": "Group 17 Elements and Compounds"}
+{"ref": "platform:jeeadv-2013-p2-che-q33", "topic": "Qualitative Analysis of Cations"}
+{"ref": "platform:jeeadv-2013-p2-che-q34", "topic": "Qualitative Analysis of Cations"}
+{"ref": "platform:jeeadv-2013-p2-che-q35", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2013-p2-che-q36", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2013-p2-che-q37", "topic": "Preparation of Haloalkanes"}
+{"ref": "platform:jeeadv-2013-p2-che-q38", "topic": "Oxygen, Ozone and Sulphur Compounds"}
+{"ref": "platform:jeeadv-2013-p2-che-q39", "topic": "Electrode Potential and EMF"}
+{"ref": "platform:jeeadv-2013-p2-che-q40", "topic": "Conductance of Electrolytic Solutions"}
+{"ref": "platform:jeeadv-2013-p2-mat-q41", "topic": "Argand Plane and Polar Representation"}
+{"ref": "platform:jeeadv-2013-p2-mat-q42", "topic": "Real Functions and Their Graphs"}
+{"ref": "platform:jeeadv-2013-p2-mat-q43", "topic": "Matrix Equations and Powers of Matrices"}
+{"ref": "platform:jeeadv-2013-p2-mat-q44", "topic": "First and Second Derivative Tests"}
+{"ref": "platform:jeeadv-2013-p2-mat-q45", "topic": "Definite Integrals as Limit of a Sum"}
+{"ref": "platform:jeeadv-2013-p2-mat-q46", "topic": "Equation of a Circle"}
+{"ref": "platform:jeeadv-2013-p2-mat-q47", "topic": "Coplanarity of Lines"}
+{"ref": "platform:jeeadv-2013-p2-mat-q48", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2013-p2-mat-q49", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2013-p2-mat-q50", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2013-p2-mat-q51", "topic": "Multiplication Theorem and Independent Events"}
+{"ref": "platform:jeeadv-2013-p2-mat-q52", "topic": "Total Probability and Bayes' Theorem"}
+{"ref": "platform:jeeadv-2013-p2-mat-q53", "topic": "Increasing and Decreasing Functions"}
+{"ref": "platform:jeeadv-2013-p2-mat-q54", "topic": "Increasing and Decreasing Functions"}
+{"ref": "platform:jeeadv-2013-p2-mat-q55", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2013-p2-mat-q56", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2013-p2-mat-q57", "topic": "Optimisation Problems"}
+{"ref": "platform:jeeadv-2013-p2-mat-q58", "topic": "Simplification and Equations"}
+{"ref": "platform:jeeadv-2013-p2-mat-q59", "topic": "Equation of a Plane"}
+{"ref": "platform:jeeadv-2013-p2-mat-q60", "topic": "Scalar Triple Product"}
+{"ref": "platform:jeeadv-2013-p2-phy-q1", "topic": "Propagation of Errors"}
+{"ref": "platform:jeeadv-2013-p2-phy-q10", "topic": "Induced Electric Field"}
+{"ref": "platform:jeeadv-2013-p2-phy-q11", "topic": "Mass-Energy Equivalence and Binding Energy"}
+{"ref": "platform:jeeadv-2013-p2-phy-q12", "topic": "Alpha, Beta and Gamma Decay"}
+{"ref": "platform:jeeadv-2013-p2-phy-q13", "topic": "Kinetic Energy and Work-Energy Theorem"}
+{"ref": "platform:jeeadv-2013-p2-phy-q14", "topic": "Dynamics of Circular Motion and Banking of Roads"}
+{"ref": "platform:jeeadv-2013-p2-phy-q15", "topic": "Transformers"}
+{"ref": "platform:jeeadv-2013-p2-phy-q16", "topic": "Transformers"}
+{"ref": "platform:jeeadv-2013-p2-phy-q17", "topic": "Dimensions of Physical Quantities"}
+{"ref": "platform:jeeadv-2013-p2-phy-q18", "topic": "Total Internal Reflection"}
+{"ref": "platform:jeeadv-2013-p2-phy-q19", "topic": "Alpha, Beta and Gamma Decay"}
+{"ref": "platform:jeeadv-2013-p2-phy-q2", "topic": "Electric Field Due to Continuous Charge Distributions"}
+{"ref": "platform:jeeadv-2013-p2-phy-q20", "topic": "Indicator (P-V) Diagrams and Cyclic Processes"}
+{"ref": "platform:jeeadv-2013-p2-phy-q3", "topic": "Specific Heat Capacity and Calorimetry"}
+{"ref": "platform:jeeadv-2013-p2-phy-q4", "topic": "Energy Levels and Spectral Series"}
+{"ref": "platform:jeeadv-2013-p2-phy-q5", "topic": "Escape Speed"}
+{"ref": "platform:jeeadv-2013-p2-phy-q6", "topic": "Spring-Mass Systems"}
+{"ref": "platform:jeeadv-2013-p2-phy-q7", "topic": "Ampere's Circuital Law"}
+{"ref": "platform:jeeadv-2013-p2-phy-q8", "topic": "Doppler Effect"}
+{"ref": "platform:jeeadv-2013-p2-phy-q9", "topic": "Induced Electric Field"}
+{"ref": "platform:jeeadv-2014-p1-che-q21", "topic": "IUPAC Nomenclature"}
+{"ref": "platform:jeeadv-2014-p1-che-q22", "topic": "Chemical Reactions of Phenols"}
+{"ref": "platform:jeeadv-2014-p1-che-q23", "topic": "Chemical Reactions of Amines"}
+{"ref": "platform:jeeadv-2014-p1-che-q24", "topic": "First Law of Thermodynamics"}
+{"ref": "platform:jeeadv-2014-p1-che-q25", "topic": "Hydrogen Bonding"}
+{"ref": "platform:jeeadv-2014-p1-che-q26", "topic": "Electrochemical (Galvanic) Cells"}
+{"ref": "platform:jeeadv-2014-p1-che-q27", "topic": "Extraction of Iron, Copper, Zinc and Aluminium"}
+{"ref": "platform:jeeadv-2014-p1-che-q28", "topic": "Boron Compounds (Borax, Boric Acid, Diborane)"}
+{"ref": "platform:jeeadv-2014-p1-che-q29", "topic": "Balancing Redox Reactions"}
+{"ref": "platform:jeeadv-2014-p1-che-q30", "topic": "Magnetic Properties and Colour"}
+{"ref": "platform:jeeadv-2014-p1-che-q31", "topic": "Oxidation and Reduction of Carbonyl Compounds"}
+{"ref": "platform:jeeadv-2014-p1-che-q32", "topic": "Valence Bond Theory"}
+{"ref": "platform:jeeadv-2014-p1-che-q33", "topic": "Oxygen, Ozone and Sulphur Compounds"}
+{"ref": "platform:jeeadv-2014-p1-che-q34", "topic": "Conformations"}
+{"ref": "platform:jeeadv-2014-p1-che-q35", "topic": "Redox Reactions and Electrode Processes"}
+{"ref": "platform:jeeadv-2014-p1-che-q36", "topic": "Proteins and Their Structure"}
+{"ref": "platform:jeeadv-2014-p1-che-q37", "topic": "Quantum Mechanical Model and Quantum Numbers"}
+{"ref": "platform:jeeadv-2014-p1-che-q38", "topic": "Significant Figures and SI Units"}
+{"ref": "platform:jeeadv-2014-p1-che-q39", "topic": "Types of Solutions and Concentration Terms"}
+{"ref": "platform:jeeadv-2014-p1-che-q40", "topic": "Abnormal Molar Masses and van't Hoff Factor"}
+{"ref": "platform:jeeadv-2014-p1-mat-q41", "topic": "Matrix Equations and Powers of Matrices"}
+{"ref": "platform:jeeadv-2014-p1-mat-q42", "topic": "Real Functions and Their Graphs"}
+{"ref": "platform:jeeadv-2014-p1-mat-q43", "topic": "Leibniz Rule and Integral Inequalities"}
+{"ref": "platform:jeeadv-2014-p1-mat-q44", "topic": "Maxima and Minima"}
+{"ref": "platform:jeeadv-2014-p1-mat-q45", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2014-p1-mat-q46", "topic": "Even, Odd and Periodic Functions"}
+{"ref": "platform:jeeadv-2014-p1-mat-q47", "topic": "Image and Foot of Perpendicular"}
+{"ref": "platform:jeeadv-2014-p1-mat-q48", "topic": "Vector Triple Product"}
+{"ref": "platform:jeeadv-2014-p1-mat-q49", "topic": "Family of Circles and Radical Axis"}
+{"ref": "platform:jeeadv-2014-p1-mat-q50", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeeadv-2014-p1-mat-q51", "topic": "Geometric Progression"}
+{"ref": "platform:jeeadv-2014-p1-mat-q52", "topic": "Geometrical Counting Problems"}
+{"ref": "platform:jeeadv-2014-p1-mat-q53", "topic": "Number of Divisors and Integer Solutions"}
+{"ref": "platform:jeeadv-2014-p1-mat-q54", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2014-p1-mat-q55", "topic": "Integration by Parts"}
+{"ref": "platform:jeeadv-2014-p1-mat-q56", "topic": "Tangents and Normals"}
+{"ref": "platform:jeeadv-2014-p1-mat-q57", "topic": "Indeterminate Forms and L'Hospital's Rule"}
+{"ref": "platform:jeeadv-2014-p1-mat-q58", "topic": "Graphs of Inverse Trigonometric Functions"}
+{"ref": "platform:jeeadv-2014-p1-mat-q59", "topic": "Area Bounded by a Curve and Lines"}
+{"ref": "platform:jeeadv-2014-p1-mat-q60", "topic": "Vector (Cross) Product"}
+{"ref": "platform:jeeadv-2014-p1-phy-q1", "topic": "AC Applied to a Capacitor"}
+{"ref": "platform:jeeadv-2014-p1-phy-q10", "topic": "Kirchhoff's Laws"}
+{"ref": "platform:jeeadv-2014-p1-phy-q11", "topic": "Relative Velocity in Two Dimensions"}
+{"ref": "platform:jeeadv-2014-p1-phy-q12", "topic": "Young's Modulus by Searle's Method"}
+{"ref": "platform:jeeadv-2014-p1-phy-q13", "topic": "Torque and Rotational Dynamics"}
+{"ref": "platform:jeeadv-2014-p1-phy-q14", "topic": "Magnetic Force on a Moving Charge"}
+{"ref": "platform:jeeadv-2014-p1-phy-q15", "topic": "Dimensional Analysis and Its Applications"}
+{"ref": "platform:jeeadv-2014-p1-phy-q16", "topic": "Galvanometer, Ammeter and Voltmeter"}
+{"ref": "platform:jeeadv-2014-p1-phy-q17", "topic": "Kinetic Energy and Work-Energy Theorem"}
+{"ref": "platform:jeeadv-2014-p1-phy-q18", "topic": "Relative Velocity in One Dimension"}
+{"ref": "platform:jeeadv-2014-p1-phy-q19", "topic": "Angular Momentum and Its Conservation"}
+{"ref": "platform:jeeadv-2014-p1-phy-q2", "topic": "Young's Double Slit Experiment"}
+{"ref": "platform:jeeadv-2014-p1-phy-q20", "topic": "First Law of Thermodynamics"}
+{"ref": "platform:jeeadv-2014-p1-phy-q3", "topic": "Standing Waves in Strings"}
+{"ref": "platform:jeeadv-2014-p1-phy-q4", "topic": "Capacitor with Dielectric Slabs"}
+{"ref": "platform:jeeadv-2014-p1-phy-q5", "topic": "Electric Field"}
+{"ref": "platform:jeeadv-2014-p1-phy-q6", "topic": "Standing Waves in Organ Pipes"}
+{"ref": "platform:jeeadv-2014-p1-phy-q7", "topic": "Electrical Energy and Power"}
+{"ref": "platform:jeeadv-2014-p1-phy-q8", "topic": "Free Body Diagrams and Equilibrium of Forces"}
+{"ref": "platform:jeeadv-2014-p1-phy-q9", "topic": "Refraction at Spherical Surfaces"}
+{"ref": "platform:jeeadv-2014-p2-che-q21", "topic": "Reactions of Ethers"}
+{"ref": "platform:jeeadv-2014-p2-che-q22", "topic": "Classification and Isomerism of Hydrocarbons"}
+{"ref": "platform:jeeadv-2014-p2-che-q23", "topic": "Nucleophilic Addition Reactions"}
+{"ref": "platform:jeeadv-2014-p2-che-q24", "topic": "Hydrogen Peroxide"}
+{"ref": "platform:jeeadv-2014-p2-che-q25", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2014-p2-che-q26", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2014-p2-che-q27", "topic": "Detection of Functional Groups"}
+{"ref": "platform:jeeadv-2014-p2-che-q28", "topic": "Order and Molecularity"}
+{"ref": "platform:jeeadv-2014-p2-che-q29", "topic": "Spontaneity and Entropy"}
+{"ref": "platform:jeeadv-2014-p2-che-q30", "topic": "Molecular Orbital Theory"}
+{"ref": "platform:jeeadv-2014-p2-che-q31", "topic": "Alkynes: Preparation and Properties"}
+{"ref": "platform:jeeadv-2014-p2-che-q32", "topic": "Alkynes: Preparation and Properties"}
+{"ref": "platform:jeeadv-2014-p2-che-q33", "topic": "Valence Bond Theory"}
+{"ref": "platform:jeeadv-2014-p2-che-q34", "topic": "Qualitative Analysis of Cations"}
+{"ref": "platform:jeeadv-2014-p2-che-q35", "topic": "Dalton's Law of Partial Pressures and Graham's Law"}
+{"ref": "platform:jeeadv-2014-p2-che-q36", "topic": "Kinetic Molecular Theory of Gases"}
+{"ref": "platform:jeeadv-2014-p2-che-q37", "topic": "Types of Organic Reactions"}
+{"ref": "platform:jeeadv-2014-p2-che-q38", "topic": "Types of Organic Reactions"}
+{"ref": "platform:jeeadv-2014-p2-che-q39", "topic": "Structural Isomerism in Complexes"}
+{"ref": "platform:jeeadv-2014-p2-che-q40", "topic": "Molecular Orbital Theory"}
+{"ref": "platform:jeeadv-2014-p2-mat-q41", "topic": "Linear Differential Equations"}
+{"ref": "platform:jeeadv-2014-p2-mat-q42", "topic": "Integration by Substitution"}
+{"ref": "platform:jeeadv-2014-p2-mat-q43", "topic": "General Term"}
+{"ref": "platform:jeeadv-2014-p2-mat-q44", "topic": "Leibniz Rule and Integral Inequalities"}
+{"ref": "platform:jeeadv-2014-p2-mat-q45", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2014-p2-mat-q46", "topic": "Maximum and Minimum Values of Trigonometric Expressions"}
+{"ref": "platform:jeeadv-2014-p2-mat-q47", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2014-p2-mat-q48", "topic": "Permutations with Repetition and Restrictions"}
+{"ref": "platform:jeeadv-2014-p2-mat-q49", "topic": "Classical Definition of Probability"}
+{"ref": "platform:jeeadv-2014-p2-mat-q50", "topic": "Quadratic Equations and Nature of Roots"}
+{"ref": "platform:jeeadv-2014-p2-mat-q51", "topic": "Parabola"}
+{"ref": "platform:jeeadv-2014-p2-mat-q52", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2014-p2-mat-q53", "topic": "Integrals of Special Forms"}
+{"ref": "platform:jeeadv-2014-p2-mat-q54", "topic": "Integrals of Special Forms"}
+{"ref": "platform:jeeadv-2014-p2-mat-q55", "topic": "Classical Definition of Probability"}
+{"ref": "platform:jeeadv-2014-p2-mat-q56", "topic": "Classical Definition of Probability"}
+{"ref": "platform:jeeadv-2014-p2-mat-q57", "topic": "Cube Roots and nth Roots of Unity"}
+{"ref": "platform:jeeadv-2014-p2-mat-q58", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2014-p2-mat-q59", "topic": "Algebra of Derivatives"}
+{"ref": "platform:jeeadv-2014-p2-mat-q60", "topic": "Types of Functions (One-One, Onto, Bijective)"}
+{"ref": "platform:jeeadv-2014-p2-phy-q1", "topic": "Conservation of Mechanical Energy"}
+{"ref": "platform:jeeadv-2014-p2-phy-q10", "topic": "Angle of Contact, Drops, Bubbles and Capillarity"}
+{"ref": "platform:jeeadv-2014-p2-phy-q11", "topic": "Isothermal and Adiabatic Processes"}
+{"ref": "platform:jeeadv-2014-p2-phy-q12", "topic": "First Law of Thermodynamics"}
+{"ref": "platform:jeeadv-2014-p2-phy-q13", "topic": "Fluid Dynamics and Equation of Continuity"}
+{"ref": "platform:jeeadv-2014-p2-phy-q14", "topic": "Fluid Dynamics and Equation of Continuity"}
+{"ref": "platform:jeeadv-2014-p2-phy-q15", "topic": "Force Between Parallel Currents"}
+{"ref": "platform:jeeadv-2014-p2-phy-q16", "topic": "Torque on a Current Loop and Magnetic Dipole"}
+{"ref": "platform:jeeadv-2014-p2-phy-q17", "topic": "Forces Between Multiple Charges"}
+{"ref": "platform:jeeadv-2014-p2-phy-q18", "topic": "Thin Lenses and Lens Maker's Formula"}
+{"ref": "platform:jeeadv-2014-p2-phy-q19", "topic": "Friction"}
+{"ref": "platform:jeeadv-2014-p2-phy-q2", "topic": "Dynamics of Circular Motion and Banking of Roads"}
+{"ref": "platform:jeeadv-2014-p2-phy-q20", "topic": "Bernoulli's Principle and Applications"}
+{"ref": "platform:jeeadv-2014-p2-phy-q3", "topic": "Metre Bridge and Ohm's Law Experiments"}
+{"ref": "platform:jeeadv-2014-p2-phy-q4", "topic": "Gauss's Law and Its Applications"}
+{"ref": "platform:jeeadv-2014-p2-phy-q5", "topic": "Total Internal Reflection"}
+{"ref": "platform:jeeadv-2014-p2-phy-q6", "topic": "Radiation and Stefan-Boltzmann Law"}
+{"ref": "platform:jeeadv-2014-p2-phy-q7", "topic": "Einstein's Photoelectric Equation"}
+{"ref": "platform:jeeadv-2014-p2-phy-q8", "topic": "Characteristic X-Rays and Moseley's Law"}
+{"ref": "platform:jeeadv-2014-p2-phy-q9", "topic": "Acceleration Due to Gravity and Its Variation"}
+{"ref": "platform:jeeadv-2015-p1-che-q21", "topic": "Stereoisomerism (Geometrical and Optical)"}
+{"ref": "platform:jeeadv-2015-p1-che-q22", "topic": "Chemical Reactions of Phenols"}
+{"ref": "platform:jeeadv-2015-p1-che-q23", "topic": "Kossel-Lewis Approach and Octet Rule"}
+{"ref": "platform:jeeadv-2015-p1-che-q24", "topic": "Magnetic Properties and Colour of Complexes"}
+{"ref": "platform:jeeadv-2015-p1-che-q25", "topic": "Valence Bond Theory and Hybridisation"}
+{"ref": "platform:jeeadv-2015-p1-che-q26", "topic": "Electronic Configuration (Aufbau, Pauli, Hund)"}
+{"ref": "platform:jeeadv-2015-p1-che-q27", "topic": "Gibbs Energy and Equilibrium Constant of Cell Reactions"}
+{"ref": "platform:jeeadv-2015-p1-che-q28", "topic": "Definitions and Terminology"}
+{"ref": "platform:jeeadv-2015-p1-che-q29", "topic": "Stereoisomerism (Geometrical and Optical)"}
+{"ref": "platform:jeeadv-2015-p1-che-q30", "topic": "Nucleophilic Addition Reactions"}
+{"ref": "platform:jeeadv-2015-p1-che-q31", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2015-p1-che-q32", "topic": "Monosaccharides: Glucose and Fructose"}
+{"ref": "platform:jeeadv-2015-p1-che-q33", "topic": "Reactions of Diazonium Salts"}
+{"ref": "platform:jeeadv-2015-p1-che-q34", "topic": "Oxidation States and Electrode Potentials"}
+{"ref": "platform:jeeadv-2015-p1-che-q35", "topic": "Refining of Metals"}
+{"ref": "platform:jeeadv-2015-p1-che-q36", "topic": "Oxidation States and Electrode Potentials"}
+{"ref": "platform:jeeadv-2015-p1-che-q37", "topic": "Le Chatelier's Principle"}
+{"ref": "platform:jeeadv-2015-p1-che-q38", "topic": "Close Packing and Voids"}
+{"ref": "platform:jeeadv-2015-p1-mat-q41", "topic": "Trigonometric Equations"}
+{"ref": "platform:jeeadv-2015-p1-mat-q42", "topic": "Parabola"}
+{"ref": "platform:jeeadv-2015-p1-mat-q43", "topic": "Binomial Distribution"}
+{"ref": "platform:jeeadv-2015-p1-mat-q44", "topic": "Permutations with Repetition and Restrictions"}
+{"ref": "platform:jeeadv-2015-p1-mat-q45", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2015-p1-mat-q46", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2015-p1-mat-q47", "topic": "Optimisation Problems"}
+{"ref": "platform:jeeadv-2015-p1-mat-q48", "topic": "Leibniz Rule and Integral Inequalities"}
+{"ref": "platform:jeeadv-2015-p1-mat-q49", "topic": "Symmetric and Skew-Symmetric Matrices"}
+{"ref": "platform:jeeadv-2015-p1-mat-q50", "topic": "Evaluation of Determinants"}
+{"ref": "platform:jeeadv-2015-p1-mat-q51", "topic": "Family of Planes and Intersection"}
+{"ref": "platform:jeeadv-2015-p1-mat-q52", "topic": "Image and Foot of Perpendicular"}
+{"ref": "platform:jeeadv-2015-p1-mat-q53", "topic": "Parabola"}
+{"ref": "platform:jeeadv-2015-p1-mat-q54", "topic": "Linear Differential Equations"}
+{"ref": "platform:jeeadv-2015-p1-mat-q55", "topic": "Formation of Differential Equations"}
+{"ref": "platform:jeeadv-2015-p1-mat-q56", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2015-p1-mat-q57", "topic": "Real Functions and Their Graphs"}
+{"ref": "platform:jeeadv-2015-p1-mat-q58", "topic": "Scalar (Dot) Product"}
+{"ref": "platform:jeeadv-2015-p1-phy-q1", "topic": "Gauss's Law and Its Applications"}
+{"ref": "platform:jeeadv-2015-p1-phy-q10", "topic": "Dimensional Analysis and Its Applications"}
+{"ref": "platform:jeeadv-2015-p1-phy-q11", "topic": "Energy in SHM"}
+{"ref": "platform:jeeadv-2015-p1-phy-q12", "topic": "Angular Momentum and Its Conservation"}
+{"ref": "platform:jeeadv-2015-p1-phy-q13", "topic": "Electric Field Due to Continuous Charge Distributions"}
+{"ref": "platform:jeeadv-2015-p1-phy-q14", "topic": "Refraction at Spherical Surfaces"}
+{"ref": "platform:jeeadv-2015-p1-phy-q15", "topic": "Force on a Current-Carrying Conductor"}
+{"ref": "platform:jeeadv-2015-p1-phy-q16", "topic": "Degrees of Freedom and Law of Equipartition"}
+{"ref": "platform:jeeadv-2015-p1-phy-q17", "topic": "Resistivity and Its Temperature Dependence"}
+{"ref": "platform:jeeadv-2015-p1-phy-q18", "topic": "Einstein's Photoelectric Equation"}
+{"ref": "platform:jeeadv-2015-p1-phy-q2", "topic": "Bohr Model of the Hydrogen Atom"}
+{"ref": "platform:jeeadv-2015-p1-phy-q3", "topic": "Escape Speed"}
+{"ref": "platform:jeeadv-2015-p1-phy-q4", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2015-p1-phy-q5", "topic": "Wien's Law and Newton's Law of Cooling"}
+{"ref": "platform:jeeadv-2015-p1-phy-q6", "topic": "Radioactive Decay Law and Half-Life"}
+{"ref": "platform:jeeadv-2015-p1-phy-q7", "topic": "Young's Double Slit Experiment"}
+{"ref": "platform:jeeadv-2015-p1-phy-q8", "topic": "Combination of Lenses and Mirrors"}
+{"ref": "platform:jeeadv-2015-p1-phy-q9", "topic": "Vernier Callipers and Screw Gauge"}
+{"ref": "platform:jeeadv-2015-p2-che-q21", "topic": "Chemical Reactions of Alcohols"}
+{"ref": "platform:jeeadv-2015-p2-che-q22", "topic": "Preparation of Aldehydes and Ketones"}
+{"ref": "platform:jeeadv-2015-p2-che-q23", "topic": "Metal Carbonyls and Bonding"}
+{"ref": "platform:jeeadv-2015-p2-che-q24", "topic": "Stereoisomerism in Complexes"}
+{"ref": "platform:jeeadv-2015-p2-che-q25", "topic": "Boron Compounds (Borax, Boric Acid, Diborane)"}
+{"ref": "platform:jeeadv-2015-p2-che-q26", "topic": "Molar Conductivity and Kohlrausch's Law"}
+{"ref": "platform:jeeadv-2015-p2-che-q27", "topic": "Stoichiometry and Limiting Reagent"}
+{"ref": "platform:jeeadv-2015-p2-che-q28", "topic": "Balancing Redox Reactions"}
+{"ref": "platform:jeeadv-2015-p2-che-q29", "topic": "Nucleophilic Addition Reactions"}
+{"ref": "platform:jeeadv-2015-p2-che-q30", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2015-p2-che-q31", "topic": "Chemical Reactions of Amines"}
+{"ref": "platform:jeeadv-2015-p2-che-q32", "topic": "Interhalogen Compounds and Oxoacids of Halogens"}
+{"ref": "platform:jeeadv-2015-p2-che-q33", "topic": "Qualitative Analysis of Cations"}
+{"ref": "platform:jeeadv-2015-p2-che-q34", "topic": "Carbon and Silicon Compounds"}
+{"ref": "platform:jeeadv-2015-p2-che-q35", "topic": "Adsorption and Its Types"}
+{"ref": "platform:jeeadv-2015-p2-che-q36", "topic": "Real Gases and van der Waals Equation"}
+{"ref": "platform:jeeadv-2015-p2-che-q37", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2015-p2-che-q38", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2015-p2-che-q39", "topic": "Calorimetry"}
+{"ref": "platform:jeeadv-2015-p2-che-q40", "topic": "Buffer Solutions"}
+{"ref": "platform:jeeadv-2015-p2-mat-q41", "topic": "Cube Roots and nth Roots of Unity"}
+{"ref": "platform:jeeadv-2015-p2-mat-q42", "topic": "Arithmetic Progression"}
+{"ref": "platform:jeeadv-2015-p2-mat-q43", "topic": "General Term"}
+{"ref": "platform:jeeadv-2015-p2-mat-q44", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2015-p2-mat-q45", "topic": "Exponential and Logarithmic Limits"}
+{"ref": "platform:jeeadv-2015-p2-mat-q46", "topic": "Integration as Inverse of Differentiation"}
+{"ref": "platform:jeeadv-2015-p2-mat-q47", "topic": "Fundamental Theorem of Calculus"}
+{"ref": "platform:jeeadv-2015-p2-mat-q48", "topic": "Components of a Vector and Position Vector"}
+{"ref": "platform:jeeadv-2015-p2-mat-q49", "topic": "Quadratic Equations and Nature of Roots"}
+{"ref": "platform:jeeadv-2015-p2-mat-q50", "topic": "Principal Values"}
+{"ref": "platform:jeeadv-2015-p2-mat-q51", "topic": "Tangents and Normals to an Ellipse"}
+{"ref": "platform:jeeadv-2015-p2-mat-q52", "topic": "Tangents and Normals to a Hyperbola"}
+{"ref": "platform:jeeadv-2015-p2-mat-q53", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2015-p2-mat-q54", "topic": "Rolle's and Lagrange's Theorems"}
+{"ref": "platform:jeeadv-2015-p2-mat-q55", "topic": "Integration by Substitution"}
+{"ref": "platform:jeeadv-2015-p2-mat-q56", "topic": "Leibniz Rule and Integral Inequalities"}
+{"ref": "platform:jeeadv-2015-p2-mat-q57", "topic": "Total Probability and Bayes' Theorem"}
+{"ref": "platform:jeeadv-2015-p2-mat-q58", "topic": "Total Probability and Bayes' Theorem"}
+{"ref": "platform:jeeadv-2015-p2-mat-q59", "topic": "Rolle's and Lagrange's Theorems"}
+{"ref": "platform:jeeadv-2015-p2-mat-q60", "topic": "Integration by Parts"}
+{"ref": "platform:jeeadv-2015-p2-phy-q1", "topic": "Newton's Law of Universal Gravitation"}
+{"ref": "platform:jeeadv-2015-p2-phy-q10", "topic": "Dimensional Analysis and Its Applications"}
+{"ref": "platform:jeeadv-2015-p2-phy-q11", "topic": "Electric Field Due to Continuous Charge Distributions"}
+{"ref": "platform:jeeadv-2015-p2-phy-q12", "topic": "Hooke's Law and Stress-Strain Curve"}
+{"ref": "platform:jeeadv-2015-p2-phy-q13", "topic": "Variation of Pressure with Depth"}
+{"ref": "platform:jeeadv-2015-p2-phy-q14", "topic": "Capacitor with Dielectric Slabs"}
+{"ref": "platform:jeeadv-2015-p2-phy-q15", "topic": "First Law of Thermodynamics"}
+{"ref": "platform:jeeadv-2015-p2-phy-q16", "topic": "Nuclear Fission"}
+{"ref": "platform:jeeadv-2015-p2-phy-q17", "topic": "Magnetic Force on a Moving Charge"}
+{"ref": "platform:jeeadv-2015-p2-phy-q18", "topic": "Magnetic Force on a Moving Charge"}
+{"ref": "platform:jeeadv-2015-p2-phy-q19", "topic": "Total Internal Reflection"}
+{"ref": "platform:jeeadv-2015-p2-phy-q2", "topic": "Propagation of Errors"}
+{"ref": "platform:jeeadv-2015-p2-phy-q20", "topic": "Total Internal Reflection"}
+{"ref": "platform:jeeadv-2015-p2-phy-q3", "topic": "Moment of Inertia and Radius of Gyration"}
+{"ref": "platform:jeeadv-2015-p2-phy-q4", "topic": "Principle of Superposition and Interference"}
+{"ref": "platform:jeeadv-2015-p2-phy-q5", "topic": "Radioactive Decay Law and Half-Life"}
+{"ref": "platform:jeeadv-2015-p2-phy-q6", "topic": "Refraction Through a Prism"}
+{"ref": "platform:jeeadv-2015-p2-phy-q7", "topic": "Kirchhoff's Laws"}
+{"ref": "platform:jeeadv-2015-p2-phy-q8", "topic": "De Broglie Explanation of Bohr's Postulates"}
+{"ref": "platform:jeeadv-2015-p2-phy-q9", "topic": "Buoyancy and Archimedes' Principle"}
+{"ref": "platform:jeeadv-2016-p1-che-q19", "topic": "Shapes of Orbitals and Nodes"}
+{"ref": "platform:jeeadv-2016-p1-che-q20", "topic": "Spontaneity and Entropy"}
+{"ref": "platform:jeeadv-2016-p1-che-q21", "topic": "Atomic and Ionic Radii"}
+{"ref": "platform:jeeadv-2016-p1-che-q22", "topic": "Magnetic Properties and Colour of Complexes"}
+{"ref": "platform:jeeadv-2016-p1-che-q23", "topic": "Natural and Synthetic Rubber"}
+{"ref": "platform:jeeadv-2016-p1-che-q24", "topic": "Temperature Dependence and Arrhenius Equation"}
+{"ref": "platform:jeeadv-2016-p1-che-q25", "topic": "Nuclear Chemistry and Radioactivity"}
+{"ref": "platform:jeeadv-2016-p1-che-q26", "topic": "Boron Compounds (Borax, Boric Acid, Diborane)"}
+{"ref": "platform:jeeadv-2016-p1-che-q27", "topic": "VSEPR Theory"}
+{"ref": "platform:jeeadv-2016-p1-che-q28", "topic": "Qualitative Analysis of Anions"}
+{"ref": "platform:jeeadv-2016-p1-che-q29", "topic": "Oxidation and Reduction of Carbonyl Compounds"}
+{"ref": "platform:jeeadv-2016-p1-che-q30", "topic": "Chemical Reactions of Amines"}
+{"ref": "platform:jeeadv-2016-p1-che-q31", "topic": "Preparation of Phenols"}
+{"ref": "platform:jeeadv-2016-p1-che-q32", "topic": "Types of Solutions and Concentration Terms"}
+{"ref": "platform:jeeadv-2016-p1-che-q33", "topic": "Kinetic Molecular Theory of Gases"}
+{"ref": "platform:jeeadv-2016-p1-che-q34", "topic": "Balancing Redox Reactions"}
+{"ref": "platform:jeeadv-2016-p1-che-q35", "topic": "Stereoisomerism in Complexes"}
+{"ref": "platform:jeeadv-2016-p1-che-q36", "topic": "Alkanes: Preparation and Properties"}
+{"ref": "platform:jeeadv-2016-p1-mat-q37", "topic": "Trigonometric Ratios of Compound Angles"}
+{"ref": "platform:jeeadv-2016-p1-mat-q38", "topic": "Selection with Restrictions"}
+{"ref": "platform:jeeadv-2016-p1-mat-q39", "topic": "Trigonometric Equations"}
+{"ref": "platform:jeeadv-2016-p1-mat-q40", "topic": "Total Probability and Bayes' Theorem"}
+{"ref": "platform:jeeadv-2016-p1-mat-q41", "topic": "Optimisation Problems"}
+{"ref": "platform:jeeadv-2016-p1-mat-q42", "topic": "Equation of a Plane"}
+{"ref": "platform:jeeadv-2016-p1-mat-q43", "topic": "Linear Differential Equations"}
+{"ref": "platform:jeeadv-2016-p1-mat-q44", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeeadv-2016-p1-mat-q45", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2016-p1-mat-q46", "topic": "Equations Reducible to Linear Form"}
+{"ref": "platform:jeeadv-2016-p1-mat-q47", "topic": "Tangents and Normals"}
+{"ref": "platform:jeeadv-2016-p1-mat-q48", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2016-p1-mat-q49", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2016-p1-mat-q50", "topic": "Evaluation of Determinants"}
+{"ref": "platform:jeeadv-2016-p1-mat-q51", "topic": "Sums Involving Binomial Coefficients"}
+{"ref": "platform:jeeadv-2016-p1-mat-q52", "topic": "Leibniz Rule and Integral Inequalities"}
+{"ref": "platform:jeeadv-2016-p1-mat-q53", "topic": "Trigonometric Limits"}
+{"ref": "platform:jeeadv-2016-p1-mat-q54", "topic": "Matrix Equations and Powers of Matrices"}
+{"ref": "platform:jeeadv-2016-p1-phy-q1", "topic": "Einstein's Photoelectric Equation"}
+{"ref": "platform:jeeadv-2016-p1-phy-q10", "topic": "Dimensional Analysis and Its Applications"}
+{"ref": "platform:jeeadv-2016-p1-phy-q11", "topic": "Mutual Inductance"}
+{"ref": "platform:jeeadv-2016-p1-phy-q12", "topic": "Angular Momentum and Its Conservation"}
+{"ref": "platform:jeeadv-2016-p1-phy-q13", "topic": "Refraction and Snell's Law"}
+{"ref": "platform:jeeadv-2016-p1-phy-q14", "topic": "Radiation and Stefan-Boltzmann Law"}
+{"ref": "platform:jeeadv-2016-p1-phy-q15", "topic": "Alpha, Beta and Gamma Decay"}
+{"ref": "platform:jeeadv-2016-p1-phy-q16", "topic": "Energy Levels and Spectral Series"}
+{"ref": "platform:jeeadv-2016-p1-phy-q17", "topic": "Terminal Velocity and Reynolds Number"}
+{"ref": "platform:jeeadv-2016-p1-phy-q18", "topic": "LR Circuits and Energy Stored in an Inductor"}
+{"ref": "platform:jeeadv-2016-p1-phy-q2", "topic": "Equilibrium of Rigid Bodies"}
+{"ref": "platform:jeeadv-2016-p1-phy-q3", "topic": "Specific Heat Capacity and Calorimetry"}
+{"ref": "platform:jeeadv-2016-p1-phy-q4", "topic": "Total Internal Reflection"}
+{"ref": "platform:jeeadv-2016-p1-phy-q5", "topic": "Ohm's Law and Resistance"}
+{"ref": "platform:jeeadv-2016-p1-phy-q6", "topic": "Hydrogen-Like Atoms"}
+{"ref": "platform:jeeadv-2016-p1-phy-q7", "topic": "Doppler Effect"}
+{"ref": "platform:jeeadv-2016-p1-phy-q8", "topic": "Radiation and Stefan-Boltzmann Law"}
+{"ref": "platform:jeeadv-2016-p1-phy-q9", "topic": "Thin Lenses and Lens Maker's Formula"}
+{"ref": "platform:jeeadv-2016-p2-che-q19", "topic": "Nernst Equation"}
+{"ref": "platform:jeeadv-2016-p2-che-q20", "topic": "Adsorption and Its Types"}
+{"ref": "platform:jeeadv-2016-p2-che-q21", "topic": "Oxygen, Ozone and Sulphur Compounds"}
+{"ref": "platform:jeeadv-2016-p2-che-q22", "topic": "Valence Bond Theory"}
+{"ref": "platform:jeeadv-2016-p2-che-q23", "topic": "Acidity of Phenols"}
+{"ref": "platform:jeeadv-2016-p2-che-q24", "topic": "Nucleophilic Addition Reactions"}
+{"ref": "platform:jeeadv-2016-p2-che-q25", "topic": "Molecular Orbital Theory"}
+{"ref": "platform:jeeadv-2016-p2-che-q26", "topic": "Ideal and Non-Ideal Solutions"}
+{"ref": "platform:jeeadv-2016-p2-che-q27", "topic": "Close Packing and Voids"}
+{"ref": "platform:jeeadv-2016-p2-che-q28", "topic": "Extraction of Iron, Copper, Zinc and Aluminium"}
+{"ref": "platform:jeeadv-2016-p2-che-q29", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2016-p2-che-q30", "topic": "Disaccharides"}
+{"ref": "platform:jeeadv-2016-p2-che-q31", "topic": "Oxidation and Reduction of Carbonyl Compounds"}
+{"ref": "platform:jeeadv-2016-p2-che-q32", "topic": "Electrophilic Aromatic Substitution"}
+{"ref": "platform:jeeadv-2016-p2-che-q33", "topic": "Kp, Kc and Reaction Quotient"}
+{"ref": "platform:jeeadv-2016-p2-che-q34", "topic": "Kp, Kc and Reaction Quotient"}
+{"ref": "platform:jeeadv-2016-p2-che-q35", "topic": "Preparation of Amines"}
+{"ref": "platform:jeeadv-2016-p2-che-q36", "topic": "Amino Acids"}
+{"ref": "platform:jeeadv-2016-p2-mat-q37", "topic": "Matrix Equations and Powers of Matrices"}
+{"ref": "platform:jeeadv-2016-p2-mat-q38", "topic": "Geometric Progression"}
+{"ref": "platform:jeeadv-2016-p2-mat-q39", "topic": "Sum and Product Transformations"}
+{"ref": "platform:jeeadv-2016-p2-mat-q40", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2016-p2-mat-q41", "topic": "Area Bounded by a Curve and Lines"}
+{"ref": "platform:jeeadv-2016-p2-mat-q42", "topic": "Image and Foot of Perpendicular"}
+{"ref": "platform:jeeadv-2016-p2-mat-q43", "topic": "Exponential and Logarithmic Limits"}
+{"ref": "platform:jeeadv-2016-p2-mat-q44", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2016-p2-mat-q45", "topic": "First and Second Derivative Tests"}
+{"ref": "platform:jeeadv-2016-p2-mat-q46", "topic": "Continuity of a Function"}
+{"ref": "platform:jeeadv-2016-p2-mat-q47", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2016-p2-mat-q48", "topic": "Parabola"}
+{"ref": "platform:jeeadv-2016-p2-mat-q49", "topic": "Consistency of Systems of Equations"}
+{"ref": "platform:jeeadv-2016-p2-mat-q50", "topic": "Vector (Cross) Product"}
+{"ref": "platform:jeeadv-2016-p2-mat-q51", "topic": "Random Variables and Probability Distributions"}
+{"ref": "platform:jeeadv-2016-p2-mat-q52", "topic": "Random Variables and Probability Distributions"}
+{"ref": "platform:jeeadv-2016-p2-mat-q53", "topic": "Ellipse"}
+{"ref": "platform:jeeadv-2016-p2-mat-q54", "topic": "Tangents and Normals to an Ellipse"}
+{"ref": "platform:jeeadv-2016-p2-phy-q1", "topic": "Size and Density of Nucleus"}
+{"ref": "platform:jeeadv-2016-p2-phy-q10", "topic": "Moving Coil Galvanometer"}
+{"ref": "platform:jeeadv-2016-p2-phy-q11", "topic": "Kirchhoff's Laws"}
+{"ref": "platform:jeeadv-2016-p2-phy-q12", "topic": "Spring-Mass Systems"}
+{"ref": "platform:jeeadv-2016-p2-phy-q13", "topic": "Young's Double Slit Experiment"}
+{"ref": "platform:jeeadv-2016-p2-phy-q14", "topic": "Motional EMF"}
+{"ref": "platform:jeeadv-2016-p2-phy-q15", "topic": "Pseudo Force and Non-Inertial Frames"}
+{"ref": "platform:jeeadv-2016-p2-phy-q16", "topic": "Pseudo Force and Non-Inertial Frames"}
+{"ref": "platform:jeeadv-2016-p2-phy-q17", "topic": "Conductors and Electrostatic Shielding"}
+{"ref": "platform:jeeadv-2016-p2-phy-q18", "topic": "Conductors and Electrostatic Shielding"}
+{"ref": "platform:jeeadv-2016-p2-phy-q2", "topic": "Radioactive Decay Law and Half-Life"}
+{"ref": "platform:jeeadv-2016-p2-phy-q3", "topic": "Isothermal and Adiabatic Processes"}
+{"ref": "platform:jeeadv-2016-p2-phy-q4", "topic": "Thermal Expansion"}
+{"ref": "platform:jeeadv-2016-p2-phy-q5", "topic": "Combination of Lenses and Mirrors"}
+{"ref": "platform:jeeadv-2016-p2-phy-q6", "topic": "Vernier Callipers and Screw Gauge"}
+{"ref": "platform:jeeadv-2016-p2-phy-q7", "topic": "Angular Momentum and Its Conservation"}
+{"ref": "platform:jeeadv-2016-p2-phy-q8", "topic": "Wave Nature of Matter and de Broglie Wavelength"}
+{"ref": "platform:jeeadv-2016-p2-phy-q9", "topic": "Simple Pendulum and Time Period"}
+{"ref": "platform:jeeadv-2017-p1-che-q19", "topic": "Work, Heat and Internal Energy"}
+{"ref": "platform:jeeadv-2017-p1-che-q20", "topic": "Ideal and Non-Ideal Solutions"}
+{"ref": "platform:jeeadv-2017-p1-che-q21", "topic": "Interhalogen Compounds and Oxoacids of Halogens"}
+{"ref": "platform:jeeadv-2017-p1-che-q22", "topic": "Molecular Orbital Theory"}
+{"ref": "platform:jeeadv-2017-p1-che-q23", "topic": "Valence Bond Theory"}
+{"ref": "platform:jeeadv-2017-p1-che-q24", "topic": "IUPAC Nomenclature"}
+{"ref": "platform:jeeadv-2017-p1-che-q25", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2017-p1-che-q26", "topic": "Density of Unit Cell"}
+{"ref": "platform:jeeadv-2017-p1-che-q27", "topic": "Molar Conductivity and Kohlrausch's Law"}
+{"ref": "platform:jeeadv-2017-p1-che-q28", "topic": "VSEPR Theory"}
+{"ref": "platform:jeeadv-2017-p1-che-q29", "topic": "Molecular Orbital Theory"}
+{"ref": "platform:jeeadv-2017-p1-che-q30", "topic": "Aromaticity"}
+{"ref": "platform:jeeadv-2017-p1-che-q31", "topic": "Shapes of Orbitals and Nodes"}
+{"ref": "platform:jeeadv-2017-p1-che-q32", "topic": "Shapes of Orbitals and Nodes"}
+{"ref": "platform:jeeadv-2017-p1-che-q33", "topic": "Shapes of Orbitals and Nodes"}
+{"ref": "platform:jeeadv-2017-p1-che-q34", "topic": "Preparation of Carboxylic Acids"}
+{"ref": "platform:jeeadv-2017-p1-che-q35", "topic": "Preparation of Carboxylic Acids"}
+{"ref": "platform:jeeadv-2017-p1-che-q36", "topic": "Preparation of Haloalkanes"}
+{"ref": "platform:jeeadv-2017-p1-mat-q37", "topic": "Tangents and Normals to a Hyperbola"}
+{"ref": "platform:jeeadv-2017-p1-mat-q38", "topic": "Parabola"}
+{"ref": "platform:jeeadv-2017-p1-mat-q39", "topic": "Continuity of a Function"}
+{"ref": "platform:jeeadv-2017-p1-mat-q40", "topic": "Continuity of a Function"}
+{"ref": "platform:jeeadv-2017-p1-mat-q41", "topic": "Matrix Equations and Powers of Matrices"}
+{"ref": "platform:jeeadv-2017-p1-mat-q42", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2017-p1-mat-q43", "topic": "Conditional Probability"}
+{"ref": "platform:jeeadv-2017-p1-mat-q44", "topic": "Equation of a Circle"}
+{"ref": "platform:jeeadv-2017-p1-mat-q45", "topic": "Fundamental Theorem of Calculus"}
+{"ref": "platform:jeeadv-2017-p1-mat-q46", "topic": "Consistency of Systems of Equations"}
+{"ref": "platform:jeeadv-2017-p1-mat-q47", "topic": "Permutations with Repetition and Restrictions"}
+{"ref": "platform:jeeadv-2017-p1-mat-q48", "topic": "Arithmetic Progression"}
+{"ref": "platform:jeeadv-2017-p1-mat-q49", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2017-p1-mat-q50", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2017-p1-mat-q51", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2017-p1-mat-q52", "topic": "Graphs of Functions"}
+{"ref": "platform:jeeadv-2017-p1-mat-q53", "topic": "Graphs of Functions"}
+{"ref": "platform:jeeadv-2017-p1-mat-q54", "topic": "Graphs of Functions"}
+{"ref": "platform:jeeadv-2017-p1-phy-q1", "topic": "Pressure of an Ideal Gas"}
+{"ref": "platform:jeeadv-2017-p1-phy-q10", "topic": "Refraction and Snell's Law"}
+{"ref": "platform:jeeadv-2017-p1-phy-q11", "topic": "Doppler Effect"}
+{"ref": "platform:jeeadv-2017-p1-phy-q12", "topic": "Radioactive Decay Law and Half-Life"}
+{"ref": "platform:jeeadv-2017-p1-phy-q13", "topic": "Motion in Combined Electric and Magnetic Fields"}
+{"ref": "platform:jeeadv-2017-p1-phy-q14", "topic": "Motion in Combined Electric and Magnetic Fields"}
+{"ref": "platform:jeeadv-2017-p1-phy-q15", "topic": "Motion in Combined Electric and Magnetic Fields"}
+{"ref": "platform:jeeadv-2017-p1-phy-q16", "topic": "Indicator (P-V) Diagrams and Cyclic Processes"}
+{"ref": "platform:jeeadv-2017-p1-phy-q17", "topic": "Indicator (P-V) Diagrams and Cyclic Processes"}
+{"ref": "platform:jeeadv-2017-p1-phy-q18", "topic": "Indicator (P-V) Diagrams and Cyclic Processes"}
+{"ref": "platform:jeeadv-2017-p1-phy-q2", "topic": "Motion of Centre of Mass and Variable Mass Systems"}
+{"ref": "platform:jeeadv-2017-p1-phy-q3", "topic": "Speed of a Travelling Wave"}
+{"ref": "platform:jeeadv-2017-p1-phy-q4", "topic": "Radiation and Stefan-Boltzmann Law"}
+{"ref": "platform:jeeadv-2017-p1-phy-q5", "topic": "AC Generator"}
+{"ref": "platform:jeeadv-2017-p1-phy-q6", "topic": "Phasors and Series LCR Circuit"}
+{"ref": "platform:jeeadv-2017-p1-phy-q7", "topic": "Refraction Through a Prism"}
+{"ref": "platform:jeeadv-2017-p1-phy-q8", "topic": "Surface Tension and Surface Energy"}
+{"ref": "platform:jeeadv-2017-p1-phy-q9", "topic": "Energy Levels and Spectral Series"}
+{"ref": "platform:jeeadv-2017-p2-che-q19", "topic": "Depression of Freezing Point"}
+{"ref": "platform:jeeadv-2017-p2-che-q20", "topic": "Gibbs Energy and Equilibrium Constant of Cell Reactions"}
+{"ref": "platform:jeeadv-2017-p2-che-q21", "topic": "Gibbs Energy and Equilibrium"}
+{"ref": "platform:jeeadv-2017-p2-che-q22", "topic": "Oxidation-Reduction in Metallurgy"}
+{"ref": "platform:jeeadv-2017-p2-che-q23", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2017-p2-che-q24", "topic": "Chemical Reactions of Amines"}
+{"ref": "platform:jeeadv-2017-p2-che-q25", "topic": "Acidity and Basicity of Organic Compounds"}
+{"ref": "platform:jeeadv-2017-p2-che-q26", "topic": "Adsorption and Its Types"}
+{"ref": "platform:jeeadv-2017-p2-che-q27", "topic": "Applications of Equilibrium Constant"}
+{"ref": "platform:jeeadv-2017-p2-che-q28", "topic": "Collision Theory"}
+{"ref": "platform:jeeadv-2017-p2-che-q29", "topic": "SN1 and SN2 Reactions"}
+{"ref": "platform:jeeadv-2017-p2-che-q30", "topic": "Group 13 Elements"}
+{"ref": "platform:jeeadv-2017-p2-che-q31", "topic": "Group 13 Elements"}
+{"ref": "platform:jeeadv-2017-p2-che-q32", "topic": "Aldol and Cannizzaro Reactions"}
+{"ref": "platform:jeeadv-2017-p2-che-q33", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2017-p2-che-q34", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2017-p2-che-q35", "topic": "Electrophilic Aromatic Substitution"}
+{"ref": "platform:jeeadv-2017-p2-che-q36", "topic": "Electrophilic Aromatic Substitution"}
+{"ref": "platform:jeeadv-2017-p2-mat-q37", "topic": "Equation of a Plane"}
+{"ref": "platform:jeeadv-2017-p2-mat-q38", "topic": "Scalar (Dot) Product"}
+{"ref": "platform:jeeadv-2017-p2-mat-q39", "topic": "Variable Separable Method"}
+{"ref": "platform:jeeadv-2017-p2-mat-q40", "topic": "Rolle's and Lagrange's Theorems"}
+{"ref": "platform:jeeadv-2017-p2-mat-q41", "topic": "Selection with Restrictions"}
+{"ref": "platform:jeeadv-2017-p2-mat-q42", "topic": "Combinations"}
+{"ref": "platform:jeeadv-2017-p2-mat-q43", "topic": "Classical Definition of Probability"}
+{"ref": "platform:jeeadv-2017-p2-mat-q44", "topic": "Leibniz Rule and Integral Inequalities"}
+{"ref": "platform:jeeadv-2017-p2-mat-q45", "topic": "Multiple and Sub-Multiple Angles"}
+{"ref": "platform:jeeadv-2017-p2-mat-q46", "topic": "Increasing and Decreasing Functions"}
+{"ref": "platform:jeeadv-2017-p2-mat-q47", "topic": "Intuitive Idea of Limits"}
+{"ref": "platform:jeeadv-2017-p2-mat-q48", "topic": "Differentiation and Integration of Determinants"}
+{"ref": "platform:jeeadv-2017-p2-mat-q49", "topic": "Area Between Two Curves"}
+{"ref": "platform:jeeadv-2017-p2-mat-q50", "topic": "Leibniz Rule and Integral Inequalities"}
+{"ref": "platform:jeeadv-2017-p2-mat-q51", "topic": "Vector (Cross) Product"}
+{"ref": "platform:jeeadv-2017-p2-mat-q52", "topic": "Maximum and Minimum Values of Trigonometric Expressions"}
+{"ref": "platform:jeeadv-2017-p2-mat-q53", "topic": "Sequences and Series"}
+{"ref": "platform:jeeadv-2017-p2-mat-q54", "topic": "Sequences and Series"}
+{"ref": "platform:jeeadv-2017-p2-phy-q1", "topic": "Motion with Variable Acceleration"}
+{"ref": "platform:jeeadv-2017-p2-phy-q10", "topic": "Electric Flux"}
+{"ref": "platform:jeeadv-2017-p2-phy-q11", "topic": "Young's Double Slit Experiment"}
+{"ref": "platform:jeeadv-2017-p2-phy-q12", "topic": "LR Circuits and Energy Stored in an Inductor"}
+{"ref": "platform:jeeadv-2017-p2-phy-q13", "topic": "Torque and Rotational Dynamics"}
+{"ref": "platform:jeeadv-2017-p2-phy-q14", "topic": "Torque and Rotational Dynamics"}
+{"ref": "platform:jeeadv-2017-p2-phy-q15", "topic": "Charging and Discharging of Capacitors (RC Circuits)"}
+{"ref": "platform:jeeadv-2017-p2-phy-q16", "topic": "Charging and Discharging of Capacitors (RC Circuits)"}
+{"ref": "platform:jeeadv-2017-p2-phy-q17", "topic": "Torque and Rotational Dynamics"}
+{"ref": "platform:jeeadv-2017-p2-phy-q18", "topic": "Torque and Rotational Dynamics"}
+{"ref": "platform:jeeadv-2017-p2-phy-q2", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2017-p2-phy-q3", "topic": "Wave Nature of Matter and de Broglie Wavelength"}
+{"ref": "platform:jeeadv-2017-p2-phy-q4", "topic": "Biot-Savart Law"}
+{"ref": "platform:jeeadv-2017-p2-phy-q5", "topic": "Vector Addition and Resolution"}
+{"ref": "platform:jeeadv-2017-p2-phy-q6", "topic": "Escape Speed"}
+{"ref": "platform:jeeadv-2017-p2-phy-q7", "topic": "Propagation of Errors"}
+{"ref": "platform:jeeadv-2017-p2-phy-q8", "topic": "Motion of Charges in Magnetic Fields"}
+{"ref": "platform:jeeadv-2017-p2-phy-q9", "topic": "AC Voltage, Peak and RMS Values"}
+{"ref": "platform:jeeadv-2018-p1-che-q1", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2018-p1-che-q10", "topic": "Nernst Equation"}
+{"ref": "platform:jeeadv-2018-p1-che-q11", "topic": "Gas Laws"}
+{"ref": "platform:jeeadv-2018-p1-che-q12", "topic": "Vapour Pressure and Raoult's Law"}
+{"ref": "platform:jeeadv-2018-p1-che-q13", "topic": "Solubility Product and Common Ion Effect"}
+{"ref": "platform:jeeadv-2018-p1-che-q14", "topic": "Elevation of Boiling Point"}
+{"ref": "platform:jeeadv-2018-p1-che-q15", "topic": "Preparation of Carboxylic Acids"}
+{"ref": "platform:jeeadv-2018-p1-che-q16", "topic": "Preparation of Carboxylic Acids"}
+{"ref": "platform:jeeadv-2018-p1-che-q17", "topic": "Reactions of Carboxylic Acids"}
+{"ref": "platform:jeeadv-2018-p1-che-q18", "topic": "Chemical Reactions of Amines"}
+{"ref": "platform:jeeadv-2018-p1-che-q2", "topic": "Metal Carbonyls and Bonding"}
+{"ref": "platform:jeeadv-2018-p1-che-q3", "topic": "Group 15 Elements"}
+{"ref": "platform:jeeadv-2018-p1-che-q4", "topic": "SN1 and SN2 Reactions"}
+{"ref": "platform:jeeadv-2018-p1-che-q5", "topic": "Preparation of Benzene"}
+{"ref": "platform:jeeadv-2018-p1-che-q6", "topic": "First Law of Thermodynamics"}
+{"ref": "platform:jeeadv-2018-p1-che-q7", "topic": "Molecular Orbital Theory"}
+{"ref": "platform:jeeadv-2018-p1-che-q8", "topic": "Stoichiometry and Limiting Reagent"}
+{"ref": "platform:jeeadv-2018-p1-che-q9", "topic": "Number of Atoms in a Unit Cell"}
+{"ref": "platform:jeeadv-2018-p1-mat-q1", "topic": "Argand Plane and Polar Representation"}
+{"ref": "platform:jeeadv-2018-p1-mat-q10", "topic": "Simplification and Equations"}
+{"ref": "platform:jeeadv-2018-p1-mat-q11", "topic": "Exponential and Logarithmic Limits"}
+{"ref": "platform:jeeadv-2018-p1-mat-q12", "topic": "Scalar (Dot) Product"}
+{"ref": "platform:jeeadv-2018-p1-mat-q13", "topic": "Trigonometric Equations"}
+{"ref": "platform:jeeadv-2018-p1-mat-q14", "topic": "Area Bounded by a Curve and Lines"}
+{"ref": "platform:jeeadv-2018-p1-mat-q15", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2018-p1-mat-q16", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2018-p1-mat-q17", "topic": "Classical Definition of Probability"}
+{"ref": "platform:jeeadv-2018-p1-mat-q18", "topic": "Classical Definition of Probability"}
+{"ref": "platform:jeeadv-2018-p1-mat-q2", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2018-p1-mat-q3", "topic": "Angle Between Two Planes and Line and Plane"}
+{"ref": "platform:jeeadv-2018-p1-mat-q4", "topic": "Rolle's and Lagrange's Theorems"}
+{"ref": "platform:jeeadv-2018-p1-mat-q5", "topic": "Variable Separable Method"}
+{"ref": "platform:jeeadv-2018-p1-mat-q6", "topic": "Area Under Simple Curves"}
+{"ref": "platform:jeeadv-2018-p1-mat-q7", "topic": "Real Functions and Their Graphs"}
+{"ref": "platform:jeeadv-2018-p1-mat-q8", "topic": "Permutations with Repetition and Restrictions"}
+{"ref": "platform:jeeadv-2018-p1-mat-q9", "topic": "Arithmetic Progression"}
+{"ref": "platform:jeeadv-2018-p1-phy-q1", "topic": "Dynamics of Circular Motion and Banking of Roads"}
+{"ref": "platform:jeeadv-2018-p1-phy-q10", "topic": "Spring-Mass Systems"}
+{"ref": "platform:jeeadv-2018-p1-phy-q11", "topic": "Capacitor with Dielectric Slabs"}
+{"ref": "platform:jeeadv-2018-p1-phy-q12", "topic": "Motion of Charges in Magnetic Fields"}
+{"ref": "platform:jeeadv-2018-p1-phy-q13", "topic": "Thin Lenses and Lens Maker's Formula"}
+{"ref": "platform:jeeadv-2018-p1-phy-q14", "topic": "Conduction"}
+{"ref": "platform:jeeadv-2018-p1-phy-q15", "topic": "Dimensions of Physical Quantities"}
+{"ref": "platform:jeeadv-2018-p1-phy-q16", "topic": "Dimensions of Physical Quantities"}
+{"ref": "platform:jeeadv-2018-p1-phy-q17", "topic": "Propagation of Errors"}
+{"ref": "platform:jeeadv-2018-p1-phy-q18", "topic": "Propagation of Errors"}
+{"ref": "platform:jeeadv-2018-p1-phy-q2", "topic": "Torque and Rotational Dynamics"}
+{"ref": "platform:jeeadv-2018-p1-phy-q3", "topic": "Angle of Contact, Drops, Bubbles and Capillarity"}
+{"ref": "platform:jeeadv-2018-p1-phy-q4", "topic": "LR Circuits and Energy Stored in an Inductor"}
+{"ref": "platform:jeeadv-2018-p1-phy-q5", "topic": "Magnetic Field on the Axis of a Circular Loop"}
+{"ref": "platform:jeeadv-2018-p1-phy-q6", "topic": "Indicator (P-V) Diagrams and Cyclic Processes"}
+{"ref": "platform:jeeadv-2018-p1-phy-q7", "topic": "Vector Addition and Resolution"}
+{"ref": "platform:jeeadv-2018-p1-phy-q8", "topic": "Doppler Effect"}
+{"ref": "platform:jeeadv-2018-p1-phy-q9", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2018-p2-che-q1", "topic": "Stereoisomerism in Complexes"}
+{"ref": "platform:jeeadv-2018-p2-che-q10", "topic": "Stereoisomerism (Geometrical and Optical)"}
+{"ref": "platform:jeeadv-2018-p2-che-q11", "topic": "Preparation of Amines"}
+{"ref": "platform:jeeadv-2018-p2-che-q12", "topic": "Gibbs Energy and Equilibrium"}
+{"ref": "platform:jeeadv-2018-p2-che-q13", "topic": "Temperature Dependence and Arrhenius Equation"}
+{"ref": "platform:jeeadv-2018-p2-che-q14", "topic": "Gibbs Energy and Equilibrium Constant of Cell Reactions"}
+{"ref": "platform:jeeadv-2018-p2-che-q15", "topic": "Valence Bond Theory"}
+{"ref": "platform:jeeadv-2018-p2-che-q16", "topic": "Oxidation and Reduction of Carbonyl Compounds"}
+{"ref": "platform:jeeadv-2018-p2-che-q17", "topic": "SN1 and SN2 Reactions"}
+{"ref": "platform:jeeadv-2018-p2-che-q18", "topic": "Buffer Solutions"}
+{"ref": "platform:jeeadv-2018-p2-che-q2", "topic": "Qualitative Analysis of Cations"}
+{"ref": "platform:jeeadv-2018-p2-che-q3", "topic": "Chemical Reactions of Amines"}
+{"ref": "platform:jeeadv-2018-p2-che-q4", "topic": "Monosaccharides: Glucose and Fructose"}
+{"ref": "platform:jeeadv-2018-p2-che-q5", "topic": "First Order Reactions and Half-Life"}
+{"ref": "platform:jeeadv-2018-p2-che-q6", "topic": "Gibbs Energy and Equilibrium"}
+{"ref": "platform:jeeadv-2018-p2-che-q7", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2018-p2-che-q8", "topic": "Calcination and Roasting"}
+{"ref": "platform:jeeadv-2018-p2-che-q9", "topic": "Equivalent Concept and Titrations"}
+{"ref": "platform:jeeadv-2018-p2-mat-q1", "topic": "Series of Inverse Trigonometric Functions"}
+{"ref": "platform:jeeadv-2018-p2-mat-q10", "topic": "Variable Separable Method"}
+{"ref": "platform:jeeadv-2018-p2-mat-q11", "topic": "Variable Separable Method"}
+{"ref": "platform:jeeadv-2018-p2-mat-q12", "topic": "Image and Foot of Perpendicular"}
+{"ref": "platform:jeeadv-2018-p2-mat-q13", "topic": "Scalar Triple Product"}
+{"ref": "platform:jeeadv-2018-p2-mat-q14", "topic": "Sums Involving Binomial Coefficients"}
+{"ref": "platform:jeeadv-2018-p2-mat-q15", "topic": "Functions: Domain, Codomain and Range"}
+{"ref": "platform:jeeadv-2018-p2-mat-q16", "topic": "Selection with Restrictions"}
+{"ref": "platform:jeeadv-2018-p2-mat-q17", "topic": "Hyperbola"}
+{"ref": "platform:jeeadv-2018-p2-mat-q18", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2018-p2-mat-q2", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2018-p2-mat-q3", "topic": "Consistency of Systems of Equations"}
+{"ref": "platform:jeeadv-2018-p2-mat-q4", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2018-p2-mat-q5", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2018-p2-mat-q6", "topic": "Rolle's and Lagrange's Theorems"}
+{"ref": "platform:jeeadv-2018-p2-mat-q7", "topic": "Integration by Substitution"}
+{"ref": "platform:jeeadv-2018-p2-mat-q8", "topic": "Evaluation of Determinants"}
+{"ref": "platform:jeeadv-2018-p2-mat-q9", "topic": "Permutations"}
+{"ref": "platform:jeeadv-2018-p2-phy-q1", "topic": "Power"}
+{"ref": "platform:jeeadv-2018-p2-phy-q10", "topic": "Moving Coil Galvanometer"}
+{"ref": "platform:jeeadv-2018-p2-phy-q11", "topic": "Young's Modulus"}
+{"ref": "platform:jeeadv-2018-p2-phy-q12", "topic": "Isothermal and Adiabatic Processes"}
+{"ref": "platform:jeeadv-2018-p2-phy-q13", "topic": "Radiation Pressure and Photon Momentum"}
+{"ref": "platform:jeeadv-2018-p2-phy-q14", "topic": "Hydrogen-Like Atoms"}
+{"ref": "platform:jeeadv-2018-p2-phy-q15", "topic": "Electric Field"}
+{"ref": "platform:jeeadv-2018-p2-phy-q16", "topic": "Orbital Velocity and Satellites"}
+{"ref": "platform:jeeadv-2018-p2-phy-q17", "topic": "Indicator (P-V) Diagrams and Cyclic Processes"}
+{"ref": "platform:jeeadv-2018-p2-phy-q18", "topic": "Newton's Second Law and Momentum"}
+{"ref": "platform:jeeadv-2018-p2-phy-q2", "topic": "Viscosity and Stokes' Law"}
+{"ref": "platform:jeeadv-2018-p2-phy-q3", "topic": "Electric Flux"}
+{"ref": "platform:jeeadv-2018-p2-phy-q4", "topic": "Spherical Mirrors"}
+{"ref": "platform:jeeadv-2018-p2-phy-q5", "topic": "Alpha, Beta and Gamma Decay"}
+{"ref": "platform:jeeadv-2018-p2-phy-q6", "topic": "Standing Waves in Organ Pipes"}
+{"ref": "platform:jeeadv-2018-p2-phy-q7", "topic": "Impulse and Conservation of Momentum"}
+{"ref": "platform:jeeadv-2018-p2-phy-q8", "topic": "Projectile Motion"}
+{"ref": "platform:jeeadv-2018-p2-phy-q9", "topic": "Electric Field"}
+{"ref": "platform:jeeadv-2019-p1-che-q1", "topic": "Chemistry of Inorganic Salts and Preliminary Tests"}
+{"ref": "platform:jeeadv-2019-p1-che-q10", "topic": "Nuclear Chemistry and Radioactivity"}
+{"ref": "platform:jeeadv-2019-p1-che-q11", "topic": "Monosaccharides: Glucose and Fructose"}
+{"ref": "platform:jeeadv-2019-p1-che-q12", "topic": "Electrophilic Aromatic Substitution"}
+{"ref": "platform:jeeadv-2019-p1-che-q13", "topic": "Covalent Bond and Formal Charge"}
+{"ref": "platform:jeeadv-2019-p1-che-q14", "topic": "Group 18 Elements"}
+{"ref": "platform:jeeadv-2019-p1-che-q15", "topic": "Law of Mass Action and Equilibrium Constant"}
+{"ref": "platform:jeeadv-2019-p1-che-q16", "topic": "Depression of Freezing Point"}
+{"ref": "platform:jeeadv-2019-p1-che-q17", "topic": "Factors Affecting Rate and Rate Law"}
+{"ref": "platform:jeeadv-2019-p1-che-q18", "topic": "Reactions of Diazonium Salts"}
+{"ref": "platform:jeeadv-2019-p1-che-q2", "topic": "Occurrence of Metals and Ores"}
+{"ref": "platform:jeeadv-2019-p1-che-q3", "topic": "Classification of Colloids"}
+{"ref": "platform:jeeadv-2019-p1-che-q4", "topic": "Acidity and Basicity of Organic Compounds"}
+{"ref": "platform:jeeadv-2019-p1-che-q5", "topic": "Group 14 Elements"}
+{"ref": "platform:jeeadv-2019-p1-che-q6", "topic": "Potassium Dichromate and Potassium Permanganate"}
+{"ref": "platform:jeeadv-2019-p1-che-q7", "topic": "Enthalpies of Reactions and Phase Changes"}
+{"ref": "platform:jeeadv-2019-p1-che-q8", "topic": "Kinetic Molecular Theory of Gases"}
+{"ref": "platform:jeeadv-2019-p1-che-q9", "topic": "Polarity, Dipole Moment and Fajans' Rule"}
+{"ref": "platform:jeeadv-2019-p1-mat-q1", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2019-p1-mat-q10", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2019-p1-mat-q11", "topic": "Formation of Differential Equations"}
+{"ref": "platform:jeeadv-2019-p1-mat-q12", "topic": "Shortest Distance Between Two Lines"}
+{"ref": "platform:jeeadv-2019-p1-mat-q13", "topic": "Cube Roots and nth Roots of Unity"}
+{"ref": "platform:jeeadv-2019-p1-mat-q14", "topic": "Arithmetic Progression"}
+{"ref": "platform:jeeadv-2019-p1-mat-q15", "topic": "Conditional Probability"}
+{"ref": "platform:jeeadv-2019-p1-mat-q16", "topic": "Transformation of Axes and Reflection"}
+{"ref": "platform:jeeadv-2019-p1-mat-q17", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2019-p1-mat-q18", "topic": "Family of Planes and Intersection"}
+{"ref": "platform:jeeadv-2019-p1-mat-q2", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeeadv-2019-p1-mat-q3", "topic": "Line and Circle"}
+{"ref": "platform:jeeadv-2019-p1-mat-q4", "topic": "Area Involving Conic Sections"}
+{"ref": "platform:jeeadv-2019-p1-mat-q5", "topic": "Sum of Special Series"}
+{"ref": "platform:jeeadv-2019-p1-mat-q6", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeeadv-2019-p1-mat-q7", "topic": "Total Probability and Bayes' Theorem"}
+{"ref": "platform:jeeadv-2019-p1-mat-q8", "topic": "Trigonometric Functions and Their Graphs"}
+{"ref": "platform:jeeadv-2019-p1-mat-q9", "topic": "Ellipse"}
+{"ref": "platform:jeeadv-2019-p1-phy-q1", "topic": "Newton's Law of Universal Gravitation"}
+{"ref": "platform:jeeadv-2019-p1-phy-q10", "topic": "Thin Lenses and Lens Maker's Formula"}
+{"ref": "platform:jeeadv-2019-p1-phy-q11", "topic": "Dimensions of Physical Quantities"}
+{"ref": "platform:jeeadv-2019-p1-phy-q12", "topic": "Galvanometer, Ammeter and Voltmeter"}
+{"ref": "platform:jeeadv-2019-p1-phy-q13", "topic": "Work Done by Constant and Variable Forces"}
+{"ref": "platform:jeeadv-2019-p1-phy-q14", "topic": "Young's Modulus"}
+{"ref": "platform:jeeadv-2019-p1-phy-q15", "topic": "Doppler Effect"}
+{"ref": "platform:jeeadv-2019-p1-phy-q16", "topic": "Capacitor with Dielectric Slabs"}
+{"ref": "platform:jeeadv-2019-p1-phy-q17", "topic": "Change of State and Latent Heat"}
+{"ref": "platform:jeeadv-2019-p1-phy-q18", "topic": "Reflection and Refraction Using Huygens' Principle"}
+{"ref": "platform:jeeadv-2019-p1-phy-q2", "topic": "Potential Due to Continuous Charge Distributions"}
+{"ref": "platform:jeeadv-2019-p1-phy-q3", "topic": "Specific Heat Capacity and Calorimetry"}
+{"ref": "platform:jeeadv-2019-p1-phy-q4", "topic": "Radioactive Decay Law and Half-Life"}
+{"ref": "platform:jeeadv-2019-p1-phy-q5", "topic": "Angle of Contact, Drops, Bubbles and Capillarity"}
+{"ref": "platform:jeeadv-2019-p1-phy-q6", "topic": "Motional EMF"}
+{"ref": "platform:jeeadv-2019-p1-phy-q7", "topic": "Combination of Capacitors"}
+{"ref": "platform:jeeadv-2019-p1-phy-q8", "topic": "Gauss's Law and Its Applications"}
+{"ref": "platform:jeeadv-2019-p1-phy-q9", "topic": "Indicator (P-V) Diagrams and Cyclic Processes"}
+{"ref": "platform:jeeadv-2019-p2-che-q1", "topic": "Concentration of Ores"}
+{"ref": "platform:jeeadv-2019-p2-che-q10", "topic": "Stereoisomerism in Complexes"}
+{"ref": "platform:jeeadv-2019-p2-che-q11", "topic": "First Order Reactions and Half-Life"}
+{"ref": "platform:jeeadv-2019-p2-che-q12", "topic": "Types of Solutions and Concentration Terms"}
+{"ref": "platform:jeeadv-2019-p2-che-q13", "topic": "Electrophilic Aromatic Substitution"}
+{"ref": "platform:jeeadv-2019-p2-che-q14", "topic": "Structural Isomerism"}
+{"ref": "platform:jeeadv-2019-p2-che-q15", "topic": "Bohr's Model of Atom"}
+{"ref": "platform:jeeadv-2019-p2-che-q16", "topic": "Bohr's Model of Atom"}
+{"ref": "platform:jeeadv-2019-p2-che-q17", "topic": "Other Reactions of Aldehydes and Ketones"}
+{"ref": "platform:jeeadv-2019-p2-che-q18", "topic": "Other Reactions of Aldehydes and Ketones"}
+{"ref": "platform:jeeadv-2019-p2-che-q2", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2019-p2-che-q3", "topic": "Oxygen, Ozone and Sulphur Compounds"}
+{"ref": "platform:jeeadv-2019-p2-che-q4", "topic": "Quantum Mechanical Model and Quantum Numbers"}
+{"ref": "platform:jeeadv-2019-p2-che-q5", "topic": "Reactions with Metals"}
+{"ref": "platform:jeeadv-2019-p2-che-q6", "topic": "Aromaticity and Structure of Benzene"}
+{"ref": "platform:jeeadv-2019-p2-che-q7", "topic": "Other Reactions of Aldehydes and Ketones"}
+{"ref": "platform:jeeadv-2019-p2-che-q8", "topic": "Polymers of Commercial Importance"}
+{"ref": "platform:jeeadv-2019-p2-che-q9", "topic": "Stoichiometry and Limiting Reagent"}
+{"ref": "platform:jeeadv-2019-p2-mat-q1", "topic": "Special Matrices (Orthogonal, Idempotent, Nilpotent)"}
+{"ref": "platform:jeeadv-2019-p2-mat-q10", "topic": "Circular Permutations"}
+{"ref": "platform:jeeadv-2019-p2-mat-q11", "topic": "Multiplication Theorem and Independent Events"}
+{"ref": "platform:jeeadv-2019-p2-mat-q12", "topic": "Principal Values"}
+{"ref": "platform:jeeadv-2019-p2-mat-q13", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2019-p2-mat-q14", "topic": "Projection of a Vector"}
+{"ref": "platform:jeeadv-2019-p2-mat-q15", "topic": "Trigonometric Functions and Their Graphs"}
+{"ref": "platform:jeeadv-2019-p2-mat-q16", "topic": "Trigonometric Functions and Their Graphs"}
+{"ref": "platform:jeeadv-2019-p2-mat-q17", "topic": "Ellipse"}
+{"ref": "platform:jeeadv-2019-p2-mat-q18", "topic": "Tangents and Normals to an Ellipse"}
+{"ref": "platform:jeeadv-2019-p2-mat-q2", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeeadv-2019-p2-mat-q3", "topic": "Sum and Product Transformations"}
+{"ref": "platform:jeeadv-2019-p2-mat-q4", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2019-p2-mat-q5", "topic": "First and Second Derivative Tests"}
+{"ref": "platform:jeeadv-2019-p2-mat-q6", "topic": "Definite Integrals as Limit of a Sum"}
+{"ref": "platform:jeeadv-2019-p2-mat-q7", "topic": "First and Second Derivative Tests"}
+{"ref": "platform:jeeadv-2019-p2-mat-q8", "topic": "Coplanarity of Lines"}
+{"ref": "platform:jeeadv-2019-p2-mat-q9", "topic": "Sums Involving Binomial Coefficients"}
+{"ref": "platform:jeeadv-2019-p2-phy-q1", "topic": "Rotational Kinetic Energy, Work and Power"}
+{"ref": "platform:jeeadv-2019-p2-phy-q10", "topic": "Motional EMF"}
+{"ref": "platform:jeeadv-2019-p2-phy-q11", "topic": "Refraction Through a Prism"}
+{"ref": "platform:jeeadv-2019-p2-phy-q12", "topic": "Radiation Pressure and Photon Momentum"}
+{"ref": "platform:jeeadv-2019-p2-phy-q13", "topic": "Alpha, Beta and Gamma Decay"}
+{"ref": "platform:jeeadv-2019-p2-phy-q14", "topic": "Optics Experiments (Mirror, Lens, Prism)"}
+{"ref": "platform:jeeadv-2019-p2-phy-q15", "topic": "Standing Waves in Strings"}
+{"ref": "platform:jeeadv-2019-p2-phy-q16", "topic": "Standing Waves in Strings"}
+{"ref": "platform:jeeadv-2019-p2-phy-q17", "topic": "Second Law of Thermodynamics and Reversibility"}
+{"ref": "platform:jeeadv-2019-p2-phy-q18", "topic": "Second Law of Thermodynamics and Reversibility"}
+{"ref": "platform:jeeadv-2019-p2-phy-q2", "topic": "Constraint Motion, Pulleys and Connected Bodies"}
+{"ref": "platform:jeeadv-2019-p2-phy-q3", "topic": "Collisions in One Dimension"}
+{"ref": "platform:jeeadv-2019-p2-phy-q4", "topic": "Electric Dipole"}
+{"ref": "platform:jeeadv-2019-p2-phy-q5", "topic": "Specific Heats of Gases"}
+{"ref": "platform:jeeadv-2019-p2-phy-q6", "topic": "Refraction at Spherical Surfaces"}
+{"ref": "platform:jeeadv-2019-p2-phy-q7", "topic": "Young's Double Slit Experiment"}
+{"ref": "platform:jeeadv-2019-p2-phy-q8", "topic": "Energy Levels and Spectral Series"}
+{"ref": "platform:jeeadv-2019-p2-phy-q9", "topic": "Projectile Motion"}
+{"ref": "platform:jeeadv-2020-p1-che-q1", "topic": "Molecular Speeds and Distribution"}
+{"ref": "platform:jeeadv-2020-p1-che-q10", "topic": "Magnetic Properties and Colour of Complexes"}
+{"ref": "platform:jeeadv-2020-p1-che-q11", "topic": "Interhalogen Compounds and Oxoacids of Halogens"}
+{"ref": "platform:jeeadv-2020-p1-che-q12", "topic": "Ionic Crystal Structures and Radius Ratio"}
+{"ref": "platform:jeeadv-2020-p1-che-q13", "topic": "Equivalent Concept and Titrations"}
+{"ref": "platform:jeeadv-2020-p1-che-q14", "topic": "Gibbs Energy and Equilibrium"}
+{"ref": "platform:jeeadv-2020-p1-che-q15", "topic": "Batteries and Fuel Cells"}
+{"ref": "platform:jeeadv-2020-p1-che-q16", "topic": "Stoichiometry and Limiting Reagent"}
+{"ref": "platform:jeeadv-2020-p1-che-q17", "topic": "Nuclear Chemistry and Radioactivity"}
+{"ref": "platform:jeeadv-2020-p1-che-q18", "topic": "Types of Organic Reactions"}
+{"ref": "platform:jeeadv-2020-p1-che-q2", "topic": "Compounds of Alkali Metals"}
+{"ref": "platform:jeeadv-2020-p1-che-q3", "topic": "Qualitative Analysis of Cations"}
+{"ref": "platform:jeeadv-2020-p1-che-q4", "topic": "Conformations"}
+{"ref": "platform:jeeadv-2020-p1-che-q5", "topic": "IUPAC Nomenclature"}
+{"ref": "platform:jeeadv-2020-p1-che-q6", "topic": "Monosaccharides: Glucose and Fructose"}
+{"ref": "platform:jeeadv-2020-p1-che-q7", "topic": "Work, Heat and Internal Energy"}
+{"ref": "platform:jeeadv-2020-p1-che-q8", "topic": "Acidity and Basicity of Organic Compounds"}
+{"ref": "platform:jeeadv-2020-p1-che-q9", "topic": "Electrophilic Aromatic Substitution"}
+{"ref": "platform:jeeadv-2020-p1-mat-q1", "topic": "Relation Between Roots and Coefficients"}
+{"ref": "platform:jeeadv-2020-p1-mat-q10", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2020-p1-mat-q11", "topic": "Family of Planes and Intersection"}
+{"ref": "platform:jeeadv-2020-p1-mat-q12", "topic": "Leibniz Rule and Integral Inequalities"}
+{"ref": "platform:jeeadv-2020-p1-mat-q13", "topic": "AM-GM-HM Inequality"}
+{"ref": "platform:jeeadv-2020-p1-mat-q14", "topic": "Geometric Progression"}
+{"ref": "platform:jeeadv-2020-p1-mat-q15", "topic": "Trigonometric Equations"}
+{"ref": "platform:jeeadv-2020-p1-mat-q16", "topic": "Scalar (Dot) Product"}
+{"ref": "platform:jeeadv-2020-p1-mat-q17", "topic": "First and Second Derivative Tests"}
+{"ref": "platform:jeeadv-2020-p1-mat-q18", "topic": "Indeterminate Forms and L'Hospital's Rule"}
+{"ref": "platform:jeeadv-2020-p1-mat-q2", "topic": "Types of Functions (One-One, Onto, Bijective)"}
+{"ref": "platform:jeeadv-2020-p1-mat-q3", "topic": "Area Between Two Curves"}
+{"ref": "platform:jeeadv-2020-p1-mat-q4", "topic": "Ellipse"}
+{"ref": "platform:jeeadv-2020-p1-mat-q5", "topic": "Classical Definition of Probability"}
+{"ref": "platform:jeeadv-2020-p1-mat-q6", "topic": "Optimisation Problems"}
+{"ref": "platform:jeeadv-2020-p1-mat-q7", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2020-p1-mat-q8", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeeadv-2020-p1-mat-q9", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2020-p1-phy-q1", "topic": "Equilibrium of Rigid Bodies"}
+{"ref": "platform:jeeadv-2020-p1-phy-q10", "topic": "Electric Field"}
+{"ref": "platform:jeeadv-2020-p1-phy-q11", "topic": "Resistivity and Its Temperature Dependence"}
+{"ref": "platform:jeeadv-2020-p1-phy-q12", "topic": "Pressure of an Ideal Gas"}
+{"ref": "platform:jeeadv-2020-p1-phy-q13", "topic": "Friction"}
+{"ref": "platform:jeeadv-2020-p1-phy-q14", "topic": "Surface Tension and Surface Energy"}
+{"ref": "platform:jeeadv-2020-p1-phy-q15", "topic": "Spring-Mass Systems"}
+{"ref": "platform:jeeadv-2020-p1-phy-q16", "topic": "Isothermal and Adiabatic Processes"}
+{"ref": "platform:jeeadv-2020-p1-phy-q17", "topic": "Doppler Effect"}
+{"ref": "platform:jeeadv-2020-p1-phy-q18", "topic": "Electric Field Due to Continuous Charge Distributions"}
+{"ref": "platform:jeeadv-2020-p1-phy-q2", "topic": "Eddy Currents"}
+{"ref": "platform:jeeadv-2020-p1-phy-q3", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2020-p1-phy-q4", "topic": "Torque on a Current Loop and Magnetic Dipole"}
+{"ref": "platform:jeeadv-2020-p1-phy-q5", "topic": "Reflection and Refraction Using Huygens' Principle"}
+{"ref": "platform:jeeadv-2020-p1-phy-q6", "topic": "Variation of Pressure with Depth"}
+{"ref": "platform:jeeadv-2020-p1-phy-q7", "topic": "Bohr Model of the Hydrogen Atom"}
+{"ref": "platform:jeeadv-2020-p1-phy-q8", "topic": "Radiation and Stefan-Boltzmann Law"}
+{"ref": "platform:jeeadv-2020-p1-phy-q9", "topic": "Dimensional Analysis and Its Applications"}
+{"ref": "platform:jeeadv-2020-p2-che-q1", "topic": "Ionisation Enthalpy"}
+{"ref": "platform:jeeadv-2020-p2-che-q10", "topic": "Group 14 Elements"}
+{"ref": "platform:jeeadv-2020-p2-che-q11", "topic": "Basicity of Amines"}
+{"ref": "platform:jeeadv-2020-p2-che-q12", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2020-p2-che-q13", "topic": "Acid-Base Titrations and Indicators"}
+{"ref": "platform:jeeadv-2020-p2-che-q14", "topic": "Vapour Pressure and Raoult's Law"}
+{"ref": "platform:jeeadv-2020-p2-che-q15", "topic": "Bohr's Model of Atom"}
+{"ref": "platform:jeeadv-2020-p2-che-q16", "topic": "Chemical Reactions of Amines"}
+{"ref": "platform:jeeadv-2020-p2-che-q17", "topic": "Gibbs Energy and Equilibrium"}
+{"ref": "platform:jeeadv-2020-p2-che-q18", "topic": "Solubility Product and Common Ion Effect"}
+{"ref": "platform:jeeadv-2020-p2-che-q2", "topic": "Polarity, Dipole Moment and Fajans' Rule"}
+{"ref": "platform:jeeadv-2020-p2-che-q3", "topic": "Balancing Redox Reactions"}
+{"ref": "platform:jeeadv-2020-p2-che-q4", "topic": "Potassium Dichromate and Potassium Permanganate"}
+{"ref": "platform:jeeadv-2020-p2-che-q5", "topic": "Proteins and Their Structure"}
+{"ref": "platform:jeeadv-2020-p2-che-q6", "topic": "Structural Isomerism"}
+{"ref": "platform:jeeadv-2020-p2-che-q7", "topic": "Molecular Orbital Theory"}
+{"ref": "platform:jeeadv-2020-p2-che-q8", "topic": "First Order Reactions and Half-Life"}
+{"ref": "platform:jeeadv-2020-p2-che-q9", "topic": "Extraction of Iron, Copper, Zinc and Aluminium"}
+{"ref": "platform:jeeadv-2020-p2-mat-q1", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2020-p2-mat-q10", "topic": "Image and Foot of Perpendicular"}
+{"ref": "platform:jeeadv-2020-p2-mat-q11", "topic": "Projection of a Vector"}
+{"ref": "platform:jeeadv-2020-p2-mat-q12", "topic": "Sums Involving Binomial Coefficients"}
+{"ref": "platform:jeeadv-2020-p2-mat-q13", "topic": "Selection with Restrictions"}
+{"ref": "platform:jeeadv-2020-p2-mat-q14", "topic": "Division and Distribution into Groups"}
+{"ref": "platform:jeeadv-2020-p2-mat-q15", "topic": "Conditional Probability"}
+{"ref": "platform:jeeadv-2020-p2-mat-q16", "topic": "Real Functions and Their Graphs"}
+{"ref": "platform:jeeadv-2020-p2-mat-q17", "topic": "Integration by Parts"}
+{"ref": "platform:jeeadv-2020-p2-mat-q18", "topic": "First and Second Derivative Tests"}
+{"ref": "platform:jeeadv-2020-p2-mat-q2", "topic": "Binomial Distribution"}
+{"ref": "platform:jeeadv-2020-p2-mat-q3", "topic": "Centres of a Triangle"}
+{"ref": "platform:jeeadv-2020-p2-mat-q4", "topic": "Matrix Equations and Powers of Matrices"}
+{"ref": "platform:jeeadv-2020-p2-mat-q5", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2020-p2-mat-q6", "topic": "Trigonometric Limits"}
+{"ref": "platform:jeeadv-2020-p2-mat-q7", "topic": "Variable Separable Method"}
+{"ref": "platform:jeeadv-2020-p2-mat-q8", "topic": "Tangents and Normals to a Hyperbola"}
+{"ref": "platform:jeeadv-2020-p2-mat-q9", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2020-p2-phy-q1", "topic": "Refraction and Snell's Law"}
+{"ref": "platform:jeeadv-2020-p2-phy-q10", "topic": "X-Rays"}
+{"ref": "platform:jeeadv-2020-p2-phy-q11", "topic": "Coulomb's Law"}
+{"ref": "platform:jeeadv-2020-p2-phy-q12", "topic": "Position, Velocity and Acceleration in a Plane"}
+{"ref": "platform:jeeadv-2020-p2-phy-q13", "topic": "Isothermal and Adiabatic Processes"}
+{"ref": "platform:jeeadv-2020-p2-phy-q14", "topic": "Wheatstone Bridge and Metre Bridge"}
+{"ref": "platform:jeeadv-2020-p2-phy-q15", "topic": "Propagation of Errors"}
+{"ref": "platform:jeeadv-2020-p2-phy-q16", "topic": "Bulk Modulus and Shear Modulus"}
+{"ref": "platform:jeeadv-2020-p2-phy-q17", "topic": "Mutual Inductance"}
+{"ref": "platform:jeeadv-2020-p2-phy-q18", "topic": "Wien's Law and Newton's Law of Cooling"}
+{"ref": "platform:jeeadv-2020-p2-phy-q2", "topic": "Bernoulli's Principle and Applications"}
+{"ref": "platform:jeeadv-2020-p2-phy-q3", "topic": "Electric Charge and Its Properties"}
+{"ref": "platform:jeeadv-2020-p2-phy-q4", "topic": "Buoyancy and Archimedes' Principle"}
+{"ref": "platform:jeeadv-2020-p2-phy-q5", "topic": "Electrostatic Potential Energy"}
+{"ref": "platform:jeeadv-2020-p2-phy-q6", "topic": "Ideal Gas Equation and Gas Laws"}
+{"ref": "platform:jeeadv-2020-p2-phy-q7", "topic": "Refraction at Spherical Surfaces"}
+{"ref": "platform:jeeadv-2020-p2-phy-q8", "topic": "Dynamics of Circular Motion and Banking of Roads"}
+{"ref": "platform:jeeadv-2020-p2-phy-q9", "topic": "Angular Momentum and Its Conservation"}
+{"ref": "platform:jeeadv-2021-p1-che-q1", "topic": "Alkynes: Preparation and Properties"}
+{"ref": "platform:jeeadv-2021-p1-che-q10", "topic": "Elevation of Boiling Point"}
+{"ref": "platform:jeeadv-2021-p1-che-q11", "topic": "Monosaccharides: Glucose and Fructose"}
+{"ref": "platform:jeeadv-2021-p1-che-q12", "topic": "SN1 and SN2 Reactions"}
+{"ref": "platform:jeeadv-2021-p1-che-q13", "topic": "Classification of Colloids"}
+{"ref": "platform:jeeadv-2021-p1-che-q14", "topic": "First Law of Thermodynamics"}
+{"ref": "platform:jeeadv-2021-p1-che-q15", "topic": "Extraction of Iron, Copper, Zinc and Aluminium"}
+{"ref": "platform:jeeadv-2021-p1-che-q16", "topic": "Qualitative Analysis of Cations"}
+{"ref": "platform:jeeadv-2021-p1-che-q17", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2021-p1-che-q18", "topic": "Aromaticity and Structure of Benzene"}
+{"ref": "platform:jeeadv-2021-p1-che-q19", "topic": "Structural Isomerism in Complexes"}
+{"ref": "platform:jeeadv-2021-p1-che-q2", "topic": "Conformations"}
+{"ref": "platform:jeeadv-2021-p1-che-q3", "topic": "Packing Efficiency"}
+{"ref": "platform:jeeadv-2021-p1-che-q4", "topic": "Magnetic Properties and Colour of Complexes"}
+{"ref": "platform:jeeadv-2021-p1-che-q5", "topic": "Preparation of Benzene"}
+{"ref": "platform:jeeadv-2021-p1-che-q6", "topic": "Preparation of Benzene"}
+{"ref": "platform:jeeadv-2021-p1-che-q7", "topic": "Gibbs Energy and Equilibrium"}
+{"ref": "platform:jeeadv-2021-p1-che-q8", "topic": "Gibbs Energy and Equilibrium"}
+{"ref": "platform:jeeadv-2021-p1-che-q9", "topic": "Elevation of Boiling Point"}
+{"ref": "platform:jeeadv-2021-p1-mat-q1", "topic": "Centres of a Triangle"}
+{"ref": "platform:jeeadv-2021-p1-mat-q10", "topic": "Hyperbola"}
+{"ref": "platform:jeeadv-2021-p1-mat-q11", "topic": "Matrix Equations and Powers of Matrices"}
+{"ref": "platform:jeeadv-2021-p1-mat-q12", "topic": "Absolute Maxima and Minima"}
+{"ref": "platform:jeeadv-2021-p1-mat-q13", "topic": "Addition Theorem of Probability"}
+{"ref": "platform:jeeadv-2021-p1-mat-q14", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeeadv-2021-p1-mat-q15", "topic": "Series of Inverse Trigonometric Functions"}
+{"ref": "platform:jeeadv-2021-p1-mat-q16", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2021-p1-mat-q17", "topic": "Equations Reducible to Quadratic"}
+{"ref": "platform:jeeadv-2021-p1-mat-q18", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2021-p1-mat-q19", "topic": "Scalar Triple Product"}
+{"ref": "platform:jeeadv-2021-p1-mat-q2", "topic": "Area Bounded by a Curve and Lines"}
+{"ref": "platform:jeeadv-2021-p1-mat-q3", "topic": "Total Probability and Bayes' Theorem"}
+{"ref": "platform:jeeadv-2021-p1-mat-q4", "topic": "Argand Plane and Polar Representation"}
+{"ref": "platform:jeeadv-2021-p1-mat-q5", "topic": "Classical Definition of Probability"}
+{"ref": "platform:jeeadv-2021-p1-mat-q6", "topic": "Classical Definition of Probability"}
+{"ref": "platform:jeeadv-2021-p1-mat-q7", "topic": "Consistency of Systems of Equations"}
+{"ref": "platform:jeeadv-2021-p1-mat-q8", "topic": "Distance of a Point from a Plane"}
+{"ref": "platform:jeeadv-2021-p1-mat-q9", "topic": "Hyperbola"}
+{"ref": "platform:jeeadv-2021-p1-phy-q1", "topic": "Vernier Callipers and Screw Gauge"}
+{"ref": "platform:jeeadv-2021-p1-phy-q10", "topic": "Potential Due to Point Charges and Dipoles"}
+{"ref": "platform:jeeadv-2021-p1-phy-q11", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2021-p1-phy-q12", "topic": "Total Internal Reflection"}
+{"ref": "platform:jeeadv-2021-p1-phy-q13", "topic": "Angular Momentum and Its Conservation"}
+{"ref": "platform:jeeadv-2021-p1-phy-q14", "topic": "Energy Levels and Spectral Series"}
+{"ref": "platform:jeeadv-2021-p1-phy-q15", "topic": "Motional EMF"}
+{"ref": "platform:jeeadv-2021-p1-phy-q16", "topic": "Variation of Pressure with Depth"}
+{"ref": "platform:jeeadv-2021-p1-phy-q17", "topic": "Motion of Charges in Magnetic Fields"}
+{"ref": "platform:jeeadv-2021-p1-phy-q18", "topic": "Moment of Inertia and Radius of Gyration"}
+{"ref": "platform:jeeadv-2021-p1-phy-q19", "topic": "Radiation and Stefan-Boltzmann Law"}
+{"ref": "platform:jeeadv-2021-p1-phy-q2", "topic": "Indicator (P-V) Diagrams and Cyclic Processes"}
+{"ref": "platform:jeeadv-2021-p1-phy-q3", "topic": "Combination of Lenses and Mirrors"}
+{"ref": "platform:jeeadv-2021-p1-phy-q4", "topic": "Radioactive Decay Law and Half-Life"}
+{"ref": "platform:jeeadv-2021-p1-phy-q5", "topic": "Motion of Centre of Mass and Variable Mass Systems"}
+{"ref": "platform:jeeadv-2021-p1-phy-q6", "topic": "Motion of Centre of Mass and Variable Mass Systems"}
+{"ref": "platform:jeeadv-2021-p1-phy-q7", "topic": "Combination of Capacitors"}
+{"ref": "platform:jeeadv-2021-p1-phy-q8", "topic": "Combination of Capacitors"}
+{"ref": "platform:jeeadv-2021-p1-phy-q9", "topic": "Potential Due to Point Charges and Dipoles"}
+{"ref": "platform:jeeadv-2021-p2-che-q1", "topic": "Oxidation and Reduction of Carbonyl Compounds"}
+{"ref": "platform:jeeadv-2021-p2-che-q10", "topic": "Stoichiometry and Limiting Reagent"}
+{"ref": "platform:jeeadv-2021-p2-che-q11", "topic": "Redox Titrations and Equivalent Weight"}
+{"ref": "platform:jeeadv-2021-p2-che-q12", "topic": "Redox Titrations and Equivalent Weight"}
+{"ref": "platform:jeeadv-2021-p2-che-q13", "topic": "Alkanes: Preparation and Properties"}
+{"ref": "platform:jeeadv-2021-p2-che-q14", "topic": "Alkanes: Preparation and Properties"}
+{"ref": "platform:jeeadv-2021-p2-che-q15", "topic": "Applications of Coordination Compounds"}
+{"ref": "platform:jeeadv-2021-p2-che-q16", "topic": "Chemistry of Inorganic Salts and Preliminary Tests"}
+{"ref": "platform:jeeadv-2021-p2-che-q17", "topic": "First Law of Thermodynamics"}
+{"ref": "platform:jeeadv-2021-p2-che-q18", "topic": "Dual Nature and de Broglie Relation"}
+{"ref": "platform:jeeadv-2021-p2-che-q19", "topic": "Interhalogen Compounds and Oxoacids of Halogens"}
+{"ref": "platform:jeeadv-2021-p2-che-q2", "topic": "Preparation of Amines"}
+{"ref": "platform:jeeadv-2021-p2-che-q3", "topic": "Factors Affecting Rate and Rate Law"}
+{"ref": "platform:jeeadv-2021-p2-che-q4", "topic": "Electrode Potential and EMF"}
+{"ref": "platform:jeeadv-2021-p2-che-q5", "topic": "Valence Bond Theory"}
+{"ref": "platform:jeeadv-2021-p2-che-q6", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2021-p2-che-q7", "topic": "Molar Conductivity and Kohlrausch's Law"}
+{"ref": "platform:jeeadv-2021-p2-che-q8", "topic": "Molar Conductivity and Kohlrausch's Law"}
+{"ref": "platform:jeeadv-2021-p2-che-q9", "topic": "Stoichiometry and Limiting Reagent"}
+{"ref": "platform:jeeadv-2021-p2-mat-q1", "topic": "Fundamental Principle of Counting"}
+{"ref": "platform:jeeadv-2021-p2-mat-q10", "topic": "First and Second Derivative Tests"}
+{"ref": "platform:jeeadv-2021-p2-mat-q11", "topic": "Integration Using Trigonometric Identities"}
+{"ref": "platform:jeeadv-2021-p2-mat-q12", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2021-p2-mat-q13", "topic": "Geometric Progression"}
+{"ref": "platform:jeeadv-2021-p2-mat-q14", "topic": "Geometric Progression"}
+{"ref": "platform:jeeadv-2021-p2-mat-q15", "topic": "Rolle's and Lagrange's Theorems"}
+{"ref": "platform:jeeadv-2021-p2-mat-q16", "topic": "Increasing and Decreasing Functions"}
+{"ref": "platform:jeeadv-2021-p2-mat-q17", "topic": "Classical Definition of Probability"}
+{"ref": "platform:jeeadv-2021-p2-mat-q18", "topic": "Ellipse"}
+{"ref": "platform:jeeadv-2021-p2-mat-q19", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2021-p2-mat-q2", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2021-p2-mat-q3", "topic": "Integration by Parts"}
+{"ref": "platform:jeeadv-2021-p2-mat-q4", "topic": "Linear Differential Equations"}
+{"ref": "platform:jeeadv-2021-p2-mat-q5", "topic": "Vector (Cross) Product"}
+{"ref": "platform:jeeadv-2021-p2-mat-q6", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2021-p2-mat-q7", "topic": "Optimisation Problems"}
+{"ref": "platform:jeeadv-2021-p2-mat-q8", "topic": "Tangents and Normals"}
+{"ref": "platform:jeeadv-2021-p2-mat-q9", "topic": "First and Second Derivative Tests"}
+{"ref": "platform:jeeadv-2021-p2-phy-q1", "topic": "Equilibrium of Rigid Bodies"}
+{"ref": "platform:jeeadv-2021-p2-phy-q10", "topic": "Angular Momentum and Its Conservation"}
+{"ref": "platform:jeeadv-2021-p2-phy-q11", "topic": "Power in AC Circuits and Power Factor"}
+{"ref": "platform:jeeadv-2021-p2-phy-q12", "topic": "Power in AC Circuits and Power Factor"}
+{"ref": "platform:jeeadv-2021-p2-phy-q13", "topic": "Lenz's Law and Conservation of Energy"}
+{"ref": "platform:jeeadv-2021-p2-phy-q14", "topic": "Lenz's Law and Conservation of Energy"}
+{"ref": "platform:jeeadv-2021-p2-phy-q15", "topic": "Isothermal and Adiabatic Processes"}
+{"ref": "platform:jeeadv-2021-p2-phy-q16", "topic": "Isothermal and Adiabatic Processes"}
+{"ref": "platform:jeeadv-2021-p2-phy-q17", "topic": "Potentiometer"}
+{"ref": "platform:jeeadv-2021-p2-phy-q18", "topic": "Kepler's Laws of Planetary Motion"}
+{"ref": "platform:jeeadv-2021-p2-phy-q19", "topic": "Einstein's Photoelectric Equation"}
+{"ref": "platform:jeeadv-2021-p2-phy-q2", "topic": "Doppler Effect"}
+{"ref": "platform:jeeadv-2021-p2-phy-q3", "topic": "Refraction Through a Prism"}
+{"ref": "platform:jeeadv-2021-p2-phy-q4", "topic": "Dimensions of Physical Quantities"}
+{"ref": "platform:jeeadv-2021-p2-phy-q5", "topic": "Nuclear Fission"}
+{"ref": "platform:jeeadv-2021-p2-phy-q6", "topic": "Biot-Savart Law"}
+{"ref": "platform:jeeadv-2021-p2-phy-q7", "topic": "Buoyancy and Archimedes' Principle"}
+{"ref": "platform:jeeadv-2021-p2-phy-q8", "topic": "Buoyancy and Archimedes' Principle"}
+{"ref": "platform:jeeadv-2021-p2-phy-q9", "topic": "Angular Momentum and Its Conservation"}
+{"ref": "platform:jeeadv-2022-p1-che-q1", "topic": "Calorimetry"}
+{"ref": "platform:jeeadv-2022-p1-che-q10", "topic": "Adsorption and Its Types"}
+{"ref": "platform:jeeadv-2022-p1-che-q11", "topic": "Electrochemical Principles of Metallurgy"}
+{"ref": "platform:jeeadv-2022-p1-che-q12", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2022-p1-che-q13", "topic": "Acidity of Carboxylic Acids"}
+{"ref": "platform:jeeadv-2022-p1-che-q14", "topic": "Reactions of Diazonium Salts"}
+{"ref": "platform:jeeadv-2022-p1-che-q15", "topic": "Pseudo First Order and Complex Reactions"}
+{"ref": "platform:jeeadv-2022-p1-che-q16", "topic": "Compounds of Alkaline Earth Metals"}
+{"ref": "platform:jeeadv-2022-p1-che-q17", "topic": "Crystal Field Theory"}
+{"ref": "platform:jeeadv-2022-p1-che-q18", "topic": "Detection of Extra Elements in Organic Compounds"}
+{"ref": "platform:jeeadv-2022-p1-che-q2", "topic": "Electrode Potential and EMF"}
+{"ref": "platform:jeeadv-2022-p1-che-q3", "topic": "Buffer Solutions"}
+{"ref": "platform:jeeadv-2022-p1-che-q4", "topic": "Group 17 Elements and Compounds"}
+{"ref": "platform:jeeadv-2022-p1-che-q5", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2022-p1-che-q6", "topic": "Nature of C-X Bond"}
+{"ref": "platform:jeeadv-2022-p1-che-q7", "topic": "SN1 and SN2 Reactions"}
+{"ref": "platform:jeeadv-2022-p1-che-q8", "topic": "Preparation of Aldehydes and Ketones"}
+{"ref": "platform:jeeadv-2022-p1-che-q9", "topic": "Molecular Orbital Theory"}
+{"ref": "platform:jeeadv-2022-p1-mat-q1", "topic": "Principal Values"}
+{"ref": "platform:jeeadv-2022-p1-mat-q10", "topic": "Method of Differences and Telescoping"}
+{"ref": "platform:jeeadv-2022-p1-mat-q11", "topic": "Angle Between Two Planes and Line and Plane"}
+{"ref": "platform:jeeadv-2022-p1-mat-q12", "topic": "Image and Foot of Perpendicular"}
+{"ref": "platform:jeeadv-2022-p1-mat-q13", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2022-p1-mat-q14", "topic": "Evaluation of Determinants"}
+{"ref": "platform:jeeadv-2022-p1-mat-q15", "topic": "Trigonometric Equations"}
+{"ref": "platform:jeeadv-2022-p1-mat-q16", "topic": "Classical Definition of Probability"}
+{"ref": "platform:jeeadv-2022-p1-mat-q17", "topic": "Consistency of Systems of Equations"}
+{"ref": "platform:jeeadv-2022-p1-mat-q18", "topic": "Tangents and Normals to an Ellipse"}
+{"ref": "platform:jeeadv-2022-p1-mat-q2", "topic": "Exponential and Logarithmic Limits"}
+{"ref": "platform:jeeadv-2022-p1-mat-q3", "topic": "Addition Theorem of Probability"}
+{"ref": "platform:jeeadv-2022-p1-mat-q4", "topic": "Modulus and Conjugate"}
+{"ref": "platform:jeeadv-2022-p1-mat-q5", "topic": "Cube Roots and nth Roots of Unity"}
+{"ref": "platform:jeeadv-2022-p1-mat-q6", "topic": "Arithmetic Progression"}
+{"ref": "platform:jeeadv-2022-p1-mat-q7", "topic": "Permutations with Repetition and Restrictions"}
+{"ref": "platform:jeeadv-2022-p1-mat-q8", "topic": "Equation of a Circle"}
+{"ref": "platform:jeeadv-2022-p1-mat-q9", "topic": "Integration by Substitution"}
+{"ref": "platform:jeeadv-2022-p1-phy-q1", "topic": "Gravitational Potential and Potential Energy"}
+{"ref": "platform:jeeadv-2022-p1-phy-q10", "topic": "Kirchhoff's Laws"}
+{"ref": "platform:jeeadv-2022-p1-phy-q11", "topic": "Fluid Dynamics and Equation of Continuity"}
+{"ref": "platform:jeeadv-2022-p1-phy-q12", "topic": "Reflection and Plane Mirrors"}
+{"ref": "platform:jeeadv-2022-p1-phy-q13", "topic": "Forces Between Multiple Charges"}
+{"ref": "platform:jeeadv-2022-p1-phy-q14", "topic": "Mass-Energy Equivalence and Binding Energy"}
+{"ref": "platform:jeeadv-2022-p1-phy-q15", "topic": "Faraday's Laws of Induction"}
+{"ref": "platform:jeeadv-2022-p1-phy-q16", "topic": "Relative Velocity in Two Dimensions"}
+{"ref": "platform:jeeadv-2022-p1-phy-q17", "topic": "First Law of Thermodynamics"}
+{"ref": "platform:jeeadv-2022-p1-phy-q18", "topic": "Combination of Lenses and Mirrors"}
+{"ref": "platform:jeeadv-2022-p1-phy-q2", "topic": "Mass-Energy Equivalence and Binding Energy"}
+{"ref": "platform:jeeadv-2022-p1-phy-q3", "topic": "Combination of Capacitors"}
+{"ref": "platform:jeeadv-2022-p1-phy-q4", "topic": "Thin Lenses and Lens Maker's Formula"}
+{"ref": "platform:jeeadv-2022-p1-phy-q5", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2022-p1-phy-q6", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2022-p1-phy-q7", "topic": "Faraday's Laws of Induction"}
+{"ref": "platform:jeeadv-2022-p1-phy-q8", "topic": "Projectile Motion"}
+{"ref": "platform:jeeadv-2022-p1-phy-q9", "topic": "Capacitor with Dielectric Slabs"}
+{"ref": "platform:jeeadv-2022-p2-che-q1", "topic": "Solubility Product and Common Ion Effect"}
+{"ref": "platform:jeeadv-2022-p2-che-q10", "topic": "Spontaneity and Entropy"}
+{"ref": "platform:jeeadv-2022-p2-che-q11", "topic": "Boron Compounds (Borax, Boric Acid, Diborane)"}
+{"ref": "platform:jeeadv-2022-p2-che-q12", "topic": "Extraction of Iron, Copper, Zinc and Aluminium"}
+{"ref": "platform:jeeadv-2022-p2-che-q13", "topic": "Acid Derivatives"}
+{"ref": "platform:jeeadv-2022-p2-che-q14", "topic": "Polymers of Commercial Importance"}
+{"ref": "platform:jeeadv-2022-p2-che-q15", "topic": "Packing Efficiency"}
+{"ref": "platform:jeeadv-2022-p2-che-q16", "topic": "Interhalogen Compounds and Oxoacids of Halogens"}
+{"ref": "platform:jeeadv-2022-p2-che-q17", "topic": "Group 14 Elements"}
+{"ref": "platform:jeeadv-2022-p2-che-q18", "topic": "Monosaccharides: Glucose and Fructose"}
+{"ref": "platform:jeeadv-2022-p2-che-q2", "topic": "Abnormal Molar Masses and van't Hoff Factor"}
+{"ref": "platform:jeeadv-2022-p2-che-q3", "topic": "Molar Conductivity and Kohlrausch's Law"}
+{"ref": "platform:jeeadv-2022-p2-che-q4", "topic": "Group 18 Elements"}
+{"ref": "platform:jeeadv-2022-p2-che-q5", "topic": "Molecular Orbital Theory"}
+{"ref": "platform:jeeadv-2022-p2-che-q6", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2022-p2-che-q7", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2022-p2-che-q8", "topic": "Stereoisomerism (Geometrical and Optical)"}
+{"ref": "platform:jeeadv-2022-p2-che-q9", "topic": "Laws of Chemical Combination"}
+{"ref": "platform:jeeadv-2022-p2-mat-q1", "topic": "Trigonometric Ratios of Compound Angles"}
+{"ref": "platform:jeeadv-2022-p2-mat-q10", "topic": "Absolute Maxima and Minima"}
+{"ref": "platform:jeeadv-2022-p2-mat-q11", "topic": "Euler Form and De Moivre's Theorem"}
+{"ref": "platform:jeeadv-2022-p2-mat-q12", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2022-p2-mat-q13", "topic": "Vector (Cross) Product"}
+{"ref": "platform:jeeadv-2022-p2-mat-q14", "topic": "Linear Differential Equations"}
+{"ref": "platform:jeeadv-2022-p2-mat-q15", "topic": "Selection with Restrictions"}
+{"ref": "platform:jeeadv-2022-p2-mat-q16", "topic": "Matrix Equations and Powers of Matrices"}
+{"ref": "platform:jeeadv-2022-p2-mat-q17", "topic": "Total Probability and Bayes' Theorem"}
+{"ref": "platform:jeeadv-2022-p2-mat-q18", "topic": "Definite Integrals as Limit of a Sum"}
+{"ref": "platform:jeeadv-2022-p2-mat-q2", "topic": "Variable Separable Method"}
+{"ref": "platform:jeeadv-2022-p2-mat-q3", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2022-p2-mat-q4", "topic": "Equations Reducible to Quadratic"}
+{"ref": "platform:jeeadv-2022-p2-mat-q5", "topic": "Indeterminate Forms and L'Hospital's Rule"}
+{"ref": "platform:jeeadv-2022-p2-mat-q6", "topic": "Matrix Equations and Powers of Matrices"}
+{"ref": "platform:jeeadv-2022-p2-mat-q7", "topic": "Hyperbola"}
+{"ref": "platform:jeeadv-2022-p2-mat-q8", "topic": "Area Between Two Curves"}
+{"ref": "platform:jeeadv-2022-p2-mat-q9", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2022-p2-phy-q1", "topic": "Conservation of Mechanical Energy"}
+{"ref": "platform:jeeadv-2022-p2-phy-q10", "topic": "Electrical Energy and Power"}
+{"ref": "platform:jeeadv-2022-p2-phy-q11", "topic": "Isothermal and Adiabatic Processes"}
+{"ref": "platform:jeeadv-2022-p2-phy-q12", "topic": "Electrostatic Potential Energy"}
+{"ref": "platform:jeeadv-2022-p2-phy-q13", "topic": "Young's Double Slit Experiment"}
+{"ref": "platform:jeeadv-2022-p2-phy-q14", "topic": "Isothermal and Adiabatic Processes"}
+{"ref": "platform:jeeadv-2022-p2-phy-q15", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2022-p2-phy-q16", "topic": "Einstein's Photoelectric Equation"}
+{"ref": "platform:jeeadv-2022-p2-phy-q17", "topic": "Vernier Callipers and Screw Gauge"}
+{"ref": "platform:jeeadv-2022-p2-phy-q18", "topic": "Biot-Savart Law"}
+{"ref": "platform:jeeadv-2022-p2-phy-q2", "topic": "Alpha, Beta and Gamma Decay"}
+{"ref": "platform:jeeadv-2022-p2-phy-q3", "topic": "Wheatstone Bridge and Metre Bridge"}
+{"ref": "platform:jeeadv-2022-p2-phy-q4", "topic": "Dimensions of Physical Quantities"}
+{"ref": "platform:jeeadv-2022-p2-phy-q5", "topic": "Refraction and Snell's Law"}
+{"ref": "platform:jeeadv-2022-p2-phy-q6", "topic": "Electric Flux"}
+{"ref": "platform:jeeadv-2022-p2-phy-q7", "topic": "Spring-Mass Systems"}
+{"ref": "platform:jeeadv-2022-p2-phy-q8", "topic": "Spherical Mirrors"}
+{"ref": "platform:jeeadv-2022-p2-phy-q9", "topic": "Gauss's Law and Its Applications"}
+{"ref": "platform:jeeadv-2023-p1-che-q1", "topic": "Extraction of Iron, Copper, Zinc and Aluminium"}
+{"ref": "platform:jeeadv-2023-p1-che-q10", "topic": "Temperature Dependence and Arrhenius Equation"}
+{"ref": "platform:jeeadv-2023-p1-che-q11", "topic": "First Law of Thermodynamics"}
+{"ref": "platform:jeeadv-2023-p1-che-q12", "topic": "Gibbs Energy and Equilibrium"}
+{"ref": "platform:jeeadv-2023-p1-che-q13", "topic": "Reactions of Diazonium Salts"}
+{"ref": "platform:jeeadv-2023-p1-che-q14", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2023-p1-che-q15", "topic": "Crystal Field Theory"}
+{"ref": "platform:jeeadv-2023-p1-che-q16", "topic": "Stereochemistry of Substitution"}
+{"ref": "platform:jeeadv-2023-p1-che-q17", "topic": "Preparation of Aldehydes and Ketones"}
+{"ref": "platform:jeeadv-2023-p1-che-q2", "topic": "Nucleophilic Addition Reactions"}
+{"ref": "platform:jeeadv-2023-p1-che-q3", "topic": "Nucleophilic Addition Reactions"}
+{"ref": "platform:jeeadv-2023-p1-che-q4", "topic": "Potassium Dichromate and Potassium Permanganate"}
+{"ref": "platform:jeeadv-2023-p1-che-q5", "topic": "Molar Conductivity and Kohlrausch's Law"}
+{"ref": "platform:jeeadv-2023-p1-che-q6", "topic": "Solubility Product and Common Ion Effect"}
+{"ref": "platform:jeeadv-2023-p1-che-q7", "topic": "Therapeutic Action of Drugs"}
+{"ref": "platform:jeeadv-2023-p1-che-q8", "topic": "Carbon and Silicon Compounds"}
+{"ref": "platform:jeeadv-2023-p1-che-q9", "topic": "Real Gases and van der Waals Equation"}
+{"ref": "platform:jeeadv-2023-p1-mat-q1", "topic": "Types of Functions (One-One, Onto, Bijective)"}
+{"ref": "platform:jeeadv-2023-p1-mat-q10", "topic": "Sum of Special Series"}
+{"ref": "platform:jeeadv-2023-p1-mat-q11", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2023-p1-mat-q12", "topic": "Scalar Triple Product"}
+{"ref": "platform:jeeadv-2023-p1-mat-q13", "topic": "General Term"}
+{"ref": "platform:jeeadv-2023-p1-mat-q14", "topic": "Consistency of Systems of Equations"}
+{"ref": "platform:jeeadv-2023-p1-mat-q15", "topic": "Range and Mean Deviation"}
+{"ref": "platform:jeeadv-2023-p1-mat-q16", "topic": "Family of Planes and Intersection"}
+{"ref": "platform:jeeadv-2023-p1-mat-q17", "topic": "Modulus and Conjugate"}
+{"ref": "platform:jeeadv-2023-p1-mat-q2", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2023-p1-mat-q3", "topic": "Area Bounded by a Curve and Lines"}
+{"ref": "platform:jeeadv-2023-p1-mat-q4", "topic": "Intuitive Idea of Limits"}
+{"ref": "platform:jeeadv-2023-p1-mat-q5", "topic": "Angle Between Two Lines"}
+{"ref": "platform:jeeadv-2023-p1-mat-q6", "topic": "Classical Definition of Probability"}
+{"ref": "platform:jeeadv-2023-p1-mat-q7", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2023-p1-mat-q8", "topic": "Graphs of Inverse Trigonometric Functions"}
+{"ref": "platform:jeeadv-2023-p1-mat-q9", "topic": "Area Under Simple Curves"}
+{"ref": "platform:jeeadv-2023-p1-phy-q1", "topic": "Projectile Motion"}
+{"ref": "platform:jeeadv-2023-p1-phy-q10", "topic": "Optics Experiments (Mirror, Lens, Prism)"}
+{"ref": "platform:jeeadv-2023-p1-phy-q11", "topic": "Specific Heats of Gases"}
+{"ref": "platform:jeeadv-2023-p1-phy-q12", "topic": "Relative Velocity in One Dimension"}
+{"ref": "platform:jeeadv-2023-p1-phy-q13", "topic": "Spring-Mass Systems"}
+{"ref": "platform:jeeadv-2023-p1-phy-q14", "topic": "Alpha, Beta and Gamma Decay"}
+{"ref": "platform:jeeadv-2023-p1-phy-q15", "topic": "Wien's Law and Newton's Law of Cooling"}
+{"ref": "platform:jeeadv-2023-p1-phy-q16", "topic": "Resonance and Quality Factor"}
+{"ref": "platform:jeeadv-2023-p1-phy-q17", "topic": "Motional EMF"}
+{"ref": "platform:jeeadv-2023-p1-phy-q2", "topic": "Refraction Through a Prism"}
+{"ref": "platform:jeeadv-2023-p1-phy-q3", "topic": "Kirchhoff's Laws"}
+{"ref": "platform:jeeadv-2023-p1-phy-q4", "topic": "Collisions Involving Rigid Bodies"}
+{"ref": "platform:jeeadv-2023-p1-phy-q5", "topic": "Capacitor with Dielectric Slabs"}
+{"ref": "platform:jeeadv-2023-p1-phy-q6", "topic": "Isothermal and Adiabatic Processes"}
+{"ref": "platform:jeeadv-2023-p1-phy-q7", "topic": "Acceleration Due to Gravity and Its Variation"}
+{"ref": "platform:jeeadv-2023-p1-phy-q8", "topic": "Hydrogen-Like Atoms"}
+{"ref": "platform:jeeadv-2023-p1-phy-q9", "topic": "Combination of Lenses and Mirrors"}
+{"ref": "platform:jeeadv-2023-p2-che-q1", "topic": "Molecular Orbital Theory"}
+{"ref": "platform:jeeadv-2023-p2-che-q10", "topic": "Oxidation Number"}
+{"ref": "platform:jeeadv-2023-p2-che-q11", "topic": "Atomic Spectra and Hydrogen Spectrum"}
+{"ref": "platform:jeeadv-2023-p2-che-q12", "topic": "Osmosis and Osmotic Pressure"}
+{"ref": "platform:jeeadv-2023-p2-che-q13", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeeadv-2023-p2-che-q14", "topic": "Enthalpy and Heat Capacity"}
+{"ref": "platform:jeeadv-2023-p2-che-q15", "topic": "Enthalpies of Reactions and Phase Changes"}
+{"ref": "platform:jeeadv-2023-p2-che-q16", "topic": "Reactions of Diazonium Salts"}
+{"ref": "platform:jeeadv-2023-p2-che-q17", "topic": "Reactions of Diazonium Salts"}
+{"ref": "platform:jeeadv-2023-p2-che-q2", "topic": "Classification of Colloids"}
+{"ref": "platform:jeeadv-2023-p2-che-q3", "topic": "Reactions with Metals"}
+{"ref": "platform:jeeadv-2023-p2-che-q4", "topic": "Disaccharides"}
+{"ref": "platform:jeeadv-2023-p2-che-q5", "topic": "Stereoisomerism in Complexes"}
+{"ref": "platform:jeeadv-2023-p2-che-q6", "topic": "Packing Efficiency"}
+{"ref": "platform:jeeadv-2023-p2-che-q7", "topic": "Reactions of Carboxylic Acids"}
+{"ref": "platform:jeeadv-2023-p2-che-q8", "topic": "Balancing Redox Reactions"}
+{"ref": "platform:jeeadv-2023-p2-che-q9", "topic": "Valence Bond Theory and Hybridisation"}
+{"ref": "platform:jeeadv-2023-p2-mat-q1", "topic": "Linear Differential Equations"}
+{"ref": "platform:jeeadv-2023-p2-mat-q10", "topic": "Permutations with Repetition and Restrictions"}
+{"ref": "platform:jeeadv-2023-p2-mat-q11", "topic": "Cube Roots and nth Roots of Unity"}
+{"ref": "platform:jeeadv-2023-p2-mat-q12", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeeadv-2023-p2-mat-q13", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2023-p2-mat-q14", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2023-p2-mat-q15", "topic": "Properties of Triangles"}
+{"ref": "platform:jeeadv-2023-p2-mat-q16", "topic": "Random Variables and Probability Distributions"}
+{"ref": "platform:jeeadv-2023-p2-mat-q17", "topic": "Classical Definition of Probability"}
+{"ref": "platform:jeeadv-2023-p2-mat-q2", "topic": "Total Probability and Bayes' Theorem"}
+{"ref": "platform:jeeadv-2023-p2-mat-q3", "topic": "Simplification and Equations"}
+{"ref": "platform:jeeadv-2023-p2-mat-q4", "topic": "Collinearity and Coplanarity"}
+{"ref": "platform:jeeadv-2023-p2-mat-q5", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeeadv-2023-p2-mat-q6", "topic": "Continuity of a Function"}
+{"ref": "platform:jeeadv-2023-p2-mat-q7", "topic": "Graphs of Functions"}
+{"ref": "platform:jeeadv-2023-p2-mat-q8", "topic": "Leibniz Rule and Integral Inequalities"}
+{"ref": "platform:jeeadv-2023-p2-mat-q9", "topic": "Linear Differential Equations"}
+{"ref": "platform:jeeadv-2023-p2-phy-q1", "topic": "Potential Due to Point Charges and Dipoles"}
+{"ref": "platform:jeeadv-2023-p2-phy-q10", "topic": "Standing Waves in Strings"}
+{"ref": "platform:jeeadv-2023-p2-phy-q11", "topic": "Angle of Contact, Drops, Bubbles and Capillarity"}
+{"ref": "platform:jeeadv-2023-p2-phy-q12", "topic": "Radioactive Decay Law and Half-Life"}
+{"ref": "platform:jeeadv-2023-p2-phy-q13", "topic": "Indicator (P-V) Diagrams and Cyclic Processes"}
+{"ref": "platform:jeeadv-2023-p2-phy-q14", "topic": "Doppler Effect"}
+{"ref": "platform:jeeadv-2023-p2-phy-q15", "topic": "Doppler Effect"}
+{"ref": "platform:jeeadv-2023-p2-phy-q16", "topic": "Buoyancy and Archimedes' Principle"}
+{"ref": "platform:jeeadv-2023-p2-phy-q17", "topic": "Buoyancy and Archimedes' Principle"}
+{"ref": "platform:jeeadv-2023-p2-phy-q2", "topic": "Dimensions of Physical Quantities"}
+{"ref": "platform:jeeadv-2023-p2-phy-q3", "topic": "Position, Velocity and Acceleration in a Plane"}
+{"ref": "platform:jeeadv-2023-p2-phy-q4", "topic": "Degrees of Freedom and Law of Equipartition"}
+{"ref": "platform:jeeadv-2023-p2-phy-q5", "topic": "Reflection and Refraction Using Huygens' Principle"}
+{"ref": "platform:jeeadv-2023-p2-phy-q6", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2023-p2-phy-q7", "topic": "Nature of Electromagnetic Waves"}
+{"ref": "platform:jeeadv-2023-p2-phy-q8", "topic": "Collisions Involving Rigid Bodies"}
+{"ref": "platform:jeeadv-2023-p2-phy-q9", "topic": "Motional EMF"}
+{"ref": "platform:jeeadv-2024-p1-che-q1", "topic": "Dalton's Law of Partial Pressures and Graham's Law"}
+{"ref": "platform:jeeadv-2024-p1-che-q10", "topic": "Aldol and Cannizzaro Reactions"}
+{"ref": "platform:jeeadv-2024-p1-che-q11", "topic": "Metal Carbonyls and Bonding"}
+{"ref": "platform:jeeadv-2024-p1-che-q12", "topic": "Soaps and Detergents"}
+{"ref": "platform:jeeadv-2024-p1-che-q13", "topic": "Magnetic Properties and Colour of Complexes"}
+{"ref": "platform:jeeadv-2024-p1-che-q14", "topic": "Conductance of Electrolytic Solutions"}
+{"ref": "platform:jeeadv-2024-p1-che-q15", "topic": "VSEPR Theory"}
+{"ref": "platform:jeeadv-2024-p1-che-q16", "topic": "Other Reactions of Aldehydes and Ketones"}
+{"ref": "platform:jeeadv-2024-p1-che-q17", "topic": "Preparation of Phenols"}
+{"ref": "platform:jeeadv-2024-p1-che-q2", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2024-p1-che-q3", "topic": "Proteins and Their Structure"}
+{"ref": "platform:jeeadv-2024-p1-che-q4", "topic": "Structural Isomerism in Complexes"}
+{"ref": "platform:jeeadv-2024-p1-che-q5", "topic": "Bohr's Model of Atom"}
+{"ref": "platform:jeeadv-2024-p1-che-q6", "topic": "Other Reactions of Aldehydes and Ketones"}
+{"ref": "platform:jeeadv-2024-p1-che-q7", "topic": "Kossel-Lewis Approach and Octet Rule"}
+{"ref": "platform:jeeadv-2024-p1-che-q8", "topic": "Enthalpy and Heat Capacity"}
+{"ref": "platform:jeeadv-2024-p1-che-q9", "topic": "Reaction Mechanism and Catalysis"}
+{"ref": "platform:jeeadv-2024-p1-mat-q1", "topic": "Linear Differential Equations"}
+{"ref": "platform:jeeadv-2024-p1-mat-q10", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeeadv-2024-p1-mat-q11", "topic": "Division and Distribution into Groups"}
+{"ref": "platform:jeeadv-2024-p1-mat-q12", "topic": "Scalar Triple Product"}
+{"ref": "platform:jeeadv-2024-p1-mat-q13", "topic": "Mean and Variance of a Random Variable"}
+{"ref": "platform:jeeadv-2024-p1-mat-q14", "topic": "Algebra of Matrices"}
+{"ref": "platform:jeeadv-2024-p1-mat-q15", "topic": "Line and Circle"}
+{"ref": "platform:jeeadv-2024-p1-mat-q16", "topic": "Coplanarity of Lines"}
+{"ref": "platform:jeeadv-2024-p1-mat-q17", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2024-p1-mat-q2", "topic": "Conditional Probability"}
+{"ref": "platform:jeeadv-2024-p1-mat-q3", "topic": "Trigonometric Ratios of Compound Angles"}
+{"ref": "platform:jeeadv-2024-p1-mat-q4", "topic": "Tangents and Normals to an Ellipse"}
+{"ref": "platform:jeeadv-2024-p1-mat-q5", "topic": "Algebra of Complex Numbers"}
+{"ref": "platform:jeeadv-2024-p1-mat-q6", "topic": "Consistency of Systems of Equations"}
+{"ref": "platform:jeeadv-2024-p1-mat-q7", "topic": "Equation of a Plane"}
+{"ref": "platform:jeeadv-2024-p1-mat-q8", "topic": "Real Functions and Their Graphs"}
+{"ref": "platform:jeeadv-2024-p1-mat-q9", "topic": "Relation Between Roots and Coefficients"}
+{"ref": "platform:jeeadv-2024-p1-phy-q1", "topic": "Dimensional Analysis and Its Applications"}
+{"ref": "platform:jeeadv-2024-p1-phy-q10", "topic": "Malus' Law"}
+{"ref": "platform:jeeadv-2024-p1-phy-q11", "topic": "Doppler Effect"}
+{"ref": "platform:jeeadv-2024-p1-phy-q12", "topic": "Bernoulli's Principle and Applications"}
+{"ref": "platform:jeeadv-2024-p1-phy-q13", "topic": "Collisions Involving Rigid Bodies"}
+{"ref": "platform:jeeadv-2024-p1-phy-q14", "topic": "Indicator (P-V) Diagrams and Cyclic Processes"}
+{"ref": "platform:jeeadv-2024-p1-phy-q15", "topic": "Combination of Capacitors"}
+{"ref": "platform:jeeadv-2024-p1-phy-q16", "topic": "Refraction at Spherical Surfaces"}
+{"ref": "platform:jeeadv-2024-p1-phy-q17", "topic": "LR Circuits and Energy Stored in an Inductor"}
+{"ref": "platform:jeeadv-2024-p1-phy-q2", "topic": "Ampere's Circuital Law"}
+{"ref": "platform:jeeadv-2024-p1-phy-q3", "topic": "Forces Between Multiple Charges"}
+{"ref": "platform:jeeadv-2024-p1-phy-q4", "topic": "Simple Harmonic Motion and Its Equation"}
+{"ref": "platform:jeeadv-2024-p1-phy-q5", "topic": "Angular Momentum and Its Conservation"}
+{"ref": "platform:jeeadv-2024-p1-phy-q6", "topic": "Standing Waves in Strings"}
+{"ref": "platform:jeeadv-2024-p1-phy-q7", "topic": "Refraction at Spherical Surfaces"}
+{"ref": "platform:jeeadv-2024-p1-phy-q8", "topic": "Specific Heat Capacity and Calorimetry"}
+{"ref": "platform:jeeadv-2024-p1-phy-q9", "topic": "Angular Momentum and Its Conservation"}
+{"ref": "platform:jeeadv-2024-p2-che-q1", "topic": "Bohr's Model of Atom"}
+{"ref": "platform:jeeadv-2024-p2-che-q10", "topic": "Nucleic Acids"}
+{"ref": "platform:jeeadv-2024-p2-che-q11", "topic": "First Order Reactions and Half-Life"}
+{"ref": "platform:jeeadv-2024-p2-che-q12", "topic": "Valence Bond Theory"}
+{"ref": "platform:jeeadv-2024-p2-che-q13", "topic": "Other Reactions of Aldehydes and Ketones"}
+{"ref": "platform:jeeadv-2024-p2-che-q14", "topic": "Oxidation and Reduction of Carbonyl Compounds"}
+{"ref": "platform:jeeadv-2024-p2-che-q15", "topic": "Molecular Mass of Polymers"}
+{"ref": "platform:jeeadv-2024-p2-che-q16", "topic": "Applications of Coordination Compounds"}
+{"ref": "platform:jeeadv-2024-p2-che-q17", "topic": "Applications of Coordination Compounds"}
+{"ref": "platform:jeeadv-2024-p2-che-q2", "topic": "Imperfections in Solids"}
+{"ref": "platform:jeeadv-2024-p2-che-q3", "topic": "Monosaccharides: Glucose and Fructose"}
+{"ref": "platform:jeeadv-2024-p2-che-q4", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2024-p2-che-q5", "topic": "Batteries and Fuel Cells"}
+{"ref": "platform:jeeadv-2024-p2-che-q6", "topic": "Oxidation and Reduction of Carbonyl Compounds"}
+{"ref": "platform:jeeadv-2024-p2-che-q7", "topic": "Oxygen, Ozone and Sulphur Compounds"}
+{"ref": "platform:jeeadv-2024-p2-che-q8", "topic": "Adsorption Isotherms"}
+{"ref": "platform:jeeadv-2024-p2-che-q9", "topic": "Elevation of Boiling Point"}
+{"ref": "platform:jeeadv-2024-p2-mat-q1", "topic": "Sum and Difference Formulae"}
+{"ref": "platform:jeeadv-2024-p2-mat-q10", "topic": "Graphs of Functions"}
+{"ref": "platform:jeeadv-2024-p2-mat-q11", "topic": "Vector (Cross) Product"}
+{"ref": "platform:jeeadv-2024-p2-mat-q12", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2024-p2-mat-q13", "topic": "Fundamental Theorem of Calculus"}
+{"ref": "platform:jeeadv-2024-p2-mat-q14", "topic": "Relations and Their Types"}
+{"ref": "platform:jeeadv-2024-p2-mat-q15", "topic": "Relations and Their Types"}
+{"ref": "platform:jeeadv-2024-p2-mat-q16", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2024-p2-mat-q17", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2024-p2-mat-q2", "topic": "Area Involving Conic Sections"}
+{"ref": "platform:jeeadv-2024-p2-mat-q3", "topic": "Exponential and Logarithmic Limits"}
+{"ref": "platform:jeeadv-2024-p2-mat-q4", "topic": "Real Functions and Their Graphs"}
+{"ref": "platform:jeeadv-2024-p2-mat-q5", "topic": "Intuitive Idea of Limits"}
+{"ref": "platform:jeeadv-2024-p2-mat-q6", "topic": "Image and Foot of Perpendicular"}
+{"ref": "platform:jeeadv-2024-p2-mat-q7", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2024-p2-mat-q8", "topic": "Real Functions and Their Graphs"}
+{"ref": "platform:jeeadv-2024-p2-mat-q9", "topic": "Multiplication Theorem and Independent Events"}
+{"ref": "platform:jeeadv-2024-p2-phy-q1", "topic": "Motional EMF"}
+{"ref": "platform:jeeadv-2024-p2-phy-q10", "topic": "Electric Flux"}
+{"ref": "platform:jeeadv-2024-p2-phy-q11", "topic": "Refraction Through a Prism"}
+{"ref": "platform:jeeadv-2024-p2-phy-q12", "topic": "Potential Due to Continuous Charge Distributions"}
+{"ref": "platform:jeeadv-2024-p2-phy-q13", "topic": "Surface Tension and Surface Energy"}
+{"ref": "platform:jeeadv-2024-p2-phy-q14", "topic": "Young's Double Slit Experiment"}
+{"ref": "platform:jeeadv-2024-p2-phy-q15", "topic": "Young's Double Slit Experiment"}
+{"ref": "platform:jeeadv-2024-p2-phy-q16", "topic": "Motion of Centre of Mass and Variable Mass Systems"}
+{"ref": "platform:jeeadv-2024-p2-phy-q17", "topic": "Motion of Centre of Mass and Variable Mass Systems"}
+{"ref": "platform:jeeadv-2024-p2-phy-q2", "topic": "Orbital Velocity and Satellites"}
+{"ref": "platform:jeeadv-2024-p2-phy-q3", "topic": "Characteristic X-Rays and Moseley's Law"}
+{"ref": "platform:jeeadv-2024-p2-phy-q4", "topic": "Torque on a Current Loop and Magnetic Dipole"}
+{"ref": "platform:jeeadv-2024-p2-phy-q5", "topic": "Dipole in a Uniform Electric Field"}
+{"ref": "platform:jeeadv-2024-p2-phy-q6", "topic": "Buoyancy and Archimedes' Principle"}
+{"ref": "platform:jeeadv-2024-p2-phy-q7", "topic": "Motion of Charges in Magnetic Fields"}
+{"ref": "platform:jeeadv-2024-p2-phy-q8", "topic": "Propagation of Errors"}
+{"ref": "platform:jeeadv-2024-p2-phy-q9", "topic": "Relative Velocity in Two Dimensions"}
+{"ref": "platform:jeeadv-2025-p1-che-q1", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2025-p1-che-q10", "topic": "Real Gases and van der Waals Equation"}
+{"ref": "platform:jeeadv-2025-p1-che-q11", "topic": "Work, Heat and Internal Energy"}
+{"ref": "platform:jeeadv-2025-p1-che-q12", "topic": "Purification and Qualitative and Quantitative Analysis"}
+{"ref": "platform:jeeadv-2025-p1-che-q13", "topic": "Preparation of Aldehydes and Ketones"}
+{"ref": "platform:jeeadv-2025-p1-che-q14", "topic": "Qualitative Analysis of Cations"}
+{"ref": "platform:jeeadv-2025-p1-che-q15", "topic": "Preparation of Amines"}
+{"ref": "platform:jeeadv-2025-p1-che-q16", "topic": "Monosaccharides: Glucose and Fructose"}
+{"ref": "platform:jeeadv-2025-p1-che-q2", "topic": "Crystal Field Theory"}
+{"ref": "platform:jeeadv-2025-p1-che-q3", "topic": "Potassium Dichromate and Potassium Permanganate"}
+{"ref": "platform:jeeadv-2025-p1-che-q4", "topic": "Acidity and Basicity of Organic Compounds"}
+{"ref": "platform:jeeadv-2025-p1-che-q5", "topic": "Molecular Orbital Theory"}
+{"ref": "platform:jeeadv-2025-p1-che-q6", "topic": "Lanthanoids and Lanthanoid Contraction"}
+{"ref": "platform:jeeadv-2025-p1-che-q7", "topic": "Nature of C-X Bond"}
+{"ref": "platform:jeeadv-2025-p1-che-q8", "topic": "Electrolysis and Faraday's Laws"}
+{"ref": "platform:jeeadv-2025-p1-che-q9", "topic": "Ionisation of Weak Acids and Bases"}
+{"ref": "platform:jeeadv-2025-p1-mat-q1", "topic": "Binomial Theorem for Positive Integral Index"}
+{"ref": "platform:jeeadv-2025-p1-mat-q10", "topic": "Permutations with Repetition and Restrictions"}
+{"ref": "platform:jeeadv-2025-p1-mat-q11", "topic": "Indeterminate Forms and L'Hospital's Rule"}
+{"ref": "platform:jeeadv-2025-p1-mat-q12", "topic": "Geometric Progression"}
+{"ref": "platform:jeeadv-2025-p1-mat-q13", "topic": "Variable Separable Method"}
+{"ref": "platform:jeeadv-2025-p1-mat-q14", "topic": "Range and Mean Deviation"}
+{"ref": "platform:jeeadv-2025-p1-mat-q15", "topic": "Graphs of Functions"}
+{"ref": "platform:jeeadv-2025-p1-mat-q16", "topic": "Vector Triple Product"}
+{"ref": "platform:jeeadv-2025-p1-mat-q2", "topic": "Conditional Probability"}
+{"ref": "platform:jeeadv-2025-p1-mat-q3", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2025-p1-mat-q4", "topic": "Special Matrices (Orthogonal, Idempotent, Nilpotent)"}
+{"ref": "platform:jeeadv-2025-p1-mat-q5", "topic": "Image and Foot of Perpendicular"}
+{"ref": "platform:jeeadv-2025-p1-mat-q6", "topic": "Types of Functions (One-One, Onto, Bijective)"}
+{"ref": "platform:jeeadv-2025-p1-mat-q7", "topic": "Geometry of Complex Numbers and Loci"}
+{"ref": "platform:jeeadv-2025-p1-mat-q8", "topic": "Relations and Their Types"}
+{"ref": "platform:jeeadv-2025-p1-mat-q9", "topic": "Section Formula"}
+{"ref": "platform:jeeadv-2025-p1-phy-q1", "topic": "Spring-Mass Systems"}
+{"ref": "platform:jeeadv-2025-p1-phy-q10", "topic": "Radiation and Stefan-Boltzmann Law"}
+{"ref": "platform:jeeadv-2025-p1-phy-q11", "topic": "Refraction at Spherical Surfaces"}
+{"ref": "platform:jeeadv-2025-p1-phy-q12", "topic": "Optics Experiments (Mirror, Lens, Prism)"}
+{"ref": "platform:jeeadv-2025-p1-phy-q13", "topic": "De Broglie Explanation of Bohr's Postulates"}
+{"ref": "platform:jeeadv-2025-p1-phy-q14", "topic": "Electric Dipole"}
+{"ref": "platform:jeeadv-2025-p1-phy-q15", "topic": "Phasors and Series LCR Circuit"}
+{"ref": "platform:jeeadv-2025-p1-phy-q16", "topic": "Characteristic X-Rays and Moseley's Law"}
+{"ref": "platform:jeeadv-2025-p1-phy-q2", "topic": "Collisions in Two Dimensions"}
+{"ref": "platform:jeeadv-2025-p1-phy-q3", "topic": "Faraday's Laws of Induction"}
+{"ref": "platform:jeeadv-2025-p1-phy-q4", "topic": "Vernier Callipers and Screw Gauge"}
+{"ref": "platform:jeeadv-2025-p1-phy-q5", "topic": "Motional EMF"}
+{"ref": "platform:jeeadv-2025-p1-phy-q6", "topic": "Significant Figures and Rounding Off"}
+{"ref": "platform:jeeadv-2025-p1-phy-q7", "topic": "Reflection of Waves"}
+{"ref": "platform:jeeadv-2025-p1-phy-q8", "topic": "Work Done by Constant and Variable Forces"}
+{"ref": "platform:jeeadv-2025-p1-phy-q9", "topic": "Energy, Intensity and Momentum of EM Waves"}
+{"ref": "platform:jeeadv-2025-p2-che-q1", "topic": "Applications of Coordination Compounds"}
+{"ref": "platform:jeeadv-2025-p2-che-q10", "topic": "Solubility Product and Common Ion Effect"}
+{"ref": "platform:jeeadv-2025-p2-che-q11", "topic": "Adsorption Isotherms"}
+{"ref": "platform:jeeadv-2025-p2-che-q12", "topic": "Pseudo First Order and Complex Reactions"}
+{"ref": "platform:jeeadv-2025-p2-che-q13", "topic": "Osmosis and Osmotic Pressure"}
+{"ref": "platform:jeeadv-2025-p2-che-q14", "topic": "Batteries and Fuel Cells"}
+{"ref": "platform:jeeadv-2025-p2-che-q15", "topic": "Magnetic Properties and Colour of Complexes"}
+{"ref": "platform:jeeadv-2025-p2-che-q16", "topic": "Polysaccharides"}
+{"ref": "platform:jeeadv-2025-p2-che-q2", "topic": "Interhalogen Compounds and Oxoacids of Halogens"}
+{"ref": "platform:jeeadv-2025-p2-che-q3", "topic": "Other Reactions of Aldehydes and Ketones"}
+{"ref": "platform:jeeadv-2025-p2-che-q4", "topic": "Preparation of Carboxylic Acids"}
+{"ref": "platform:jeeadv-2025-p2-che-q5", "topic": "Intermolecular Forces"}
+{"ref": "platform:jeeadv-2025-p2-che-q6", "topic": "Nitrogen and Phosphorus Compounds"}
+{"ref": "platform:jeeadv-2025-p2-che-q7", "topic": "Distinguishing Primary, Secondary and Tertiary Amines"}
+{"ref": "platform:jeeadv-2025-p2-che-q8", "topic": "Chemical Reactions of Alcohols"}
+{"ref": "platform:jeeadv-2025-p2-che-q9", "topic": "Density of Unit Cell"}
+{"ref": "platform:jeeadv-2025-p2-mat-q1", "topic": "Intuitive Idea of Limits"}
+{"ref": "platform:jeeadv-2025-p2-mat-q10", "topic": "Greatest Term and Greatest Coefficient"}
+{"ref": "platform:jeeadv-2025-p2-mat-q11", "topic": "Total Probability and Bayes' Theorem"}
+{"ref": "platform:jeeadv-2025-p2-mat-q12", "topic": "Scalar Triple Product"}
+{"ref": "platform:jeeadv-2025-p2-mat-q13", "topic": "Euler Form and De Moivre's Theorem"}
+{"ref": "platform:jeeadv-2025-p2-mat-q14", "topic": "Tangents and Normals"}
+{"ref": "platform:jeeadv-2025-p2-mat-q15", "topic": "Sum and Product Transformations"}
+{"ref": "platform:jeeadv-2025-p2-mat-q16", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2025-p2-mat-q2", "topic": "Area Involving Conic Sections"}
+{"ref": "platform:jeeadv-2025-p2-mat-q3", "topic": "Simplification and Equations"}
+{"ref": "platform:jeeadv-2025-p2-mat-q4", "topic": "Hyperbola"}
+{"ref": "platform:jeeadv-2025-p2-mat-q5", "topic": "Matrix Equations and Powers of Matrices"}
+{"ref": "platform:jeeadv-2025-p2-mat-q6", "topic": "Area Involving Conic Sections"}
+{"ref": "platform:jeeadv-2025-p2-mat-q7", "topic": "Ellipse"}
+{"ref": "platform:jeeadv-2025-p2-mat-q8", "topic": "First and Second Derivative Tests"}
+{"ref": "platform:jeeadv-2025-p2-mat-q9", "topic": "Homogeneous Differential Equations"}
+{"ref": "platform:jeeadv-2025-p2-phy-q1", "topic": "Dimensions of Physical Quantities"}
+{"ref": "platform:jeeadv-2025-p2-phy-q10", "topic": "Hydrogen-Like Atoms"}
+{"ref": "platform:jeeadv-2025-p2-phy-q11", "topic": "Indicator (P-V) Diagrams and Cyclic Processes"}
+{"ref": "platform:jeeadv-2025-p2-phy-q12", "topic": "Energy of Satellites and Geostationary Orbits"}
+{"ref": "platform:jeeadv-2025-p2-phy-q13", "topic": "Ideal Gas Equation and Gas Laws"}
+{"ref": "platform:jeeadv-2025-p2-phy-q14", "topic": "Young's Double Slit Experiment"}
+{"ref": "platform:jeeadv-2025-p2-phy-q15", "topic": "Newton's Second Law and Momentum"}
+{"ref": "platform:jeeadv-2025-p2-phy-q16", "topic": "Doppler Effect"}
+{"ref": "platform:jeeadv-2025-p2-phy-q2", "topic": "Gauss's Law and Its Applications"}
+{"ref": "platform:jeeadv-2025-p2-phy-q3", "topic": "Spring-Mass Systems"}
+{"ref": "platform:jeeadv-2025-p2-phy-q4", "topic": "Acceleration Due to Gravity and Its Variation"}
+{"ref": "platform:jeeadv-2025-p2-phy-q5", "topic": "Conductors and Electrostatic Shielding"}
+{"ref": "platform:jeeadv-2025-p2-phy-q6", "topic": "Combination of Lenses and Mirrors"}
+{"ref": "platform:jeeadv-2025-p2-phy-q7", "topic": "Electric Field Due to Continuous Charge Distributions"}
+{"ref": "platform:jeeadv-2025-p2-phy-q8", "topic": "Heat Engines, Carnot Engine and Refrigerators"}
+{"ref": "platform:jeeadv-2025-p2-phy-q9", "topic": "Torque on a Current Loop and Magnetic Dipole"}
+{"ref": "platform:jeeadv-2026-p1-che-q1", "topic": "Work, Heat and Internal Energy"}
+{"ref": "platform:jeeadv-2026-p1-che-q10", "topic": "Structural Isomerism in Complexes"}
+{"ref": "platform:jeeadv-2026-p1-che-q11", "topic": "Other Reactions of Aldehydes and Ketones"}
+{"ref": "platform:jeeadv-2026-p1-che-q12", "topic": "Alkynes: Preparation and Properties"}
+{"ref": "platform:jeeadv-2026-p1-che-q13", "topic": "Spontaneity and Entropy"}
+{"ref": "platform:jeeadv-2026-p1-che-q14", "topic": "VSEPR Theory"}
+{"ref": "platform:jeeadv-2026-p1-che-q15", "topic": "Aldol and Cannizzaro Reactions"}
+{"ref": "platform:jeeadv-2026-p1-che-q16", "topic": "SN1 and SN2 Reactions"}
+{"ref": "platform:jeeadv-2026-p1-che-q2", "topic": "Pseudo First Order and Complex Reactions"}
+{"ref": "platform:jeeadv-2026-p1-che-q3", "topic": "Polarity, Dipole Moment and Fajans' Rule"}
+{"ref": "platform:jeeadv-2026-p1-che-q4", "topic": "Types of Organic Reactions"}
+{"ref": "platform:jeeadv-2026-p1-che-q5", "topic": "Electronic Configuration (Aufbau, Pauli, Hund)"}
+{"ref": "platform:jeeadv-2026-p1-che-q6", "topic": "Group 17 Elements and Compounds"}
+{"ref": "platform:jeeadv-2026-p1-che-q7", "topic": "Group 17 Elements and Compounds"}
+{"ref": "platform:jeeadv-2026-p1-che-q8", "topic": "Other Reactions of Aldehydes and Ketones"}
+{"ref": "platform:jeeadv-2026-p1-che-q9", "topic": "Dalton's Law of Partial Pressures and Graham's Law"}
+{"ref": "platform:jeeadv-2026-p1-mat-q1", "topic": "First and Second Derivative Tests"}
+{"ref": "platform:jeeadv-2026-p1-mat-q10", "topic": "Continuity of a Function"}
+{"ref": "platform:jeeadv-2026-p1-mat-q11", "topic": "Division and Distribution into Groups"}
+{"ref": "platform:jeeadv-2026-p1-mat-q12", "topic": "Multiple and Sub-Multiple Angles"}
+{"ref": "platform:jeeadv-2026-p1-mat-q13", "topic": "Cube Roots and nth Roots of Unity"}
+{"ref": "platform:jeeadv-2026-p1-mat-q14", "topic": "Trigonometric Equations"}
+{"ref": "platform:jeeadv-2026-p1-mat-q15", "topic": "Vector (Cross) Product"}
+{"ref": "platform:jeeadv-2026-p1-mat-q16", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2026-p1-mat-q2", "topic": "Tangents and Normals to a Circle"}
+{"ref": "platform:jeeadv-2026-p1-mat-q3", "topic": "Elementary Operations"}
+{"ref": "platform:jeeadv-2026-p1-mat-q4", "topic": "Principal Values"}
+{"ref": "platform:jeeadv-2026-p1-mat-q5", "topic": "Multiplication Theorem and Independent Events"}
+{"ref": "platform:jeeadv-2026-p1-mat-q6", "topic": "Equation of a Plane"}
+{"ref": "platform:jeeadv-2026-p1-mat-q7", "topic": "Differentiability"}
+{"ref": "platform:jeeadv-2026-p1-mat-q8", "topic": "Matrix Equations and Powers of Matrices"}
+{"ref": "platform:jeeadv-2026-p1-mat-q9", "topic": "Equivalence Relations"}
+{"ref": "platform:jeeadv-2026-p1-phy-q1", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2026-p1-phy-q10", "topic": "Heat Engines, Carnot Engine and Refrigerators"}
+{"ref": "platform:jeeadv-2026-p1-phy-q11", "topic": "Conduction"}
+{"ref": "platform:jeeadv-2026-p1-phy-q12", "topic": "Magnetic Field on the Axis of a Circular Loop"}
+{"ref": "platform:jeeadv-2026-p1-phy-q13", "topic": "Principle of Superposition and Interference"}
+{"ref": "platform:jeeadv-2026-p1-phy-q14", "topic": "Polarisation and Brewster's Law"}
+{"ref": "platform:jeeadv-2026-p1-phy-q15", "topic": "AC Generator"}
+{"ref": "platform:jeeadv-2026-p1-phy-q2", "topic": "LC Oscillations"}
+{"ref": "platform:jeeadv-2026-p1-phy-q3", "topic": "Rolling Motion"}
+{"ref": "platform:jeeadv-2026-p1-phy-q4", "topic": "Thin Lenses and Lens Maker's Formula"}
+{"ref": "platform:jeeadv-2026-p1-phy-q5", "topic": "Bohr Model of the Hydrogen Atom"}
+{"ref": "platform:jeeadv-2026-p1-phy-q6", "topic": "Projectile Motion"}
+{"ref": "platform:jeeadv-2026-p1-phy-q7", "topic": "Heat Engines, Carnot Engine and Refrigerators"}
+{"ref": "platform:jeeadv-2026-p1-phy-q8", "topic": "Nature of Electromagnetic Waves"}
+{"ref": "platform:jeeadv-2026-p1-phy-q9", "topic": "Buoyancy and Archimedes' Principle"}
+{"ref": "platform:jeeadv-2026-p2-che-q1", "topic": "Molar Conductivity and Kohlrausch's Law"}
+{"ref": "platform:jeeadv-2026-p2-che-q10", "topic": "Atomic Spectra and Hydrogen Spectrum"}
+{"ref": "platform:jeeadv-2026-p2-che-q11", "topic": "Adsorption Isotherms"}
+{"ref": "platform:jeeadv-2026-p2-che-q12", "topic": "Abnormal Molar Masses and van't Hoff Factor"}
+{"ref": "platform:jeeadv-2026-p2-che-q13", "topic": "Stereoisomerism in Complexes"}
+{"ref": "platform:jeeadv-2026-p2-che-q14", "topic": "Reactions of Carboxylic Acids"}
+{"ref": "platform:jeeadv-2026-p2-che-q15", "topic": "Vapour Pressure and Raoult's Law"}
+{"ref": "platform:jeeadv-2026-p2-che-q16", "topic": "Vapour Pressure and Raoult's Law"}
+{"ref": "platform:jeeadv-2026-p2-che-q17", "topic": "Purification and Qualitative and Quantitative Analysis"}
+{"ref": "platform:jeeadv-2026-p2-che-q18", "topic": "Purification and Qualitative and Quantitative Analysis"}
+{"ref": "platform:jeeadv-2026-p2-che-q2", "topic": "VSEPR Theory"}
+{"ref": "platform:jeeadv-2026-p2-che-q3", "topic": "Aldol and Cannizzaro Reactions"}
+{"ref": "platform:jeeadv-2026-p2-che-q4", "topic": "Disaccharides"}
+{"ref": "platform:jeeadv-2026-p2-che-q5", "topic": "First Order Reactions and Half-Life"}
+{"ref": "platform:jeeadv-2026-p2-che-q6", "topic": "Group 18 Elements"}
+{"ref": "platform:jeeadv-2026-p2-che-q7", "topic": "Ionisation Enthalpy"}
+{"ref": "platform:jeeadv-2026-p2-che-q8", "topic": "Chemical Reactions of Phenols"}
+{"ref": "platform:jeeadv-2026-p2-che-q9", "topic": "Disaccharides"}
+{"ref": "platform:jeeadv-2026-p2-mat-q1", "topic": "Vector (Cross) Product"}
+{"ref": "platform:jeeadv-2026-p2-mat-q10", "topic": "Permutations with Repetition and Restrictions"}
+{"ref": "platform:jeeadv-2026-p2-mat-q11", "topic": "Mean and Variance of a Random Variable"}
+{"ref": "platform:jeeadv-2026-p2-mat-q12", "topic": "Combined Mean and Variance"}
+{"ref": "platform:jeeadv-2026-p2-mat-q13", "topic": "Hyperbola"}
+{"ref": "platform:jeeadv-2026-p2-mat-q14", "topic": "Continuity of a Function"}
+{"ref": "platform:jeeadv-2026-p2-mat-q15", "topic": "Trigonometric Equations"}
+{"ref": "platform:jeeadv-2026-p2-mat-q16", "topic": "Area Between Two Curves"}
+{"ref": "platform:jeeadv-2026-p2-mat-q17", "topic": "Tangents and Normals to an Ellipse"}
+{"ref": "platform:jeeadv-2026-p2-mat-q18", "topic": "Area Involving Conic Sections"}
+{"ref": "platform:jeeadv-2026-p2-mat-q2", "topic": "Tangents and Normals to a Parabola"}
+{"ref": "platform:jeeadv-2026-p2-mat-q3", "topic": "Variable Separable Method"}
+{"ref": "platform:jeeadv-2026-p2-mat-q4", "topic": "Definite Integrals and Properties"}
+{"ref": "platform:jeeadv-2026-p2-mat-q5", "topic": "General Term"}
+{"ref": "platform:jeeadv-2026-p2-mat-q6", "topic": "Relation Between Roots and Coefficients"}
+{"ref": "platform:jeeadv-2026-p2-mat-q7", "topic": "Image and Foot of Perpendicular"}
+{"ref": "platform:jeeadv-2026-p2-mat-q8", "topic": "Linear Differential Equations"}
+{"ref": "platform:jeeadv-2026-p2-mat-q9", "topic": "Algebra of Matrices"}
+{"ref": "platform:jeeadv-2026-p2-phy-q1", "topic": "Electric Current and Drift Velocity"}
+{"ref": "platform:jeeadv-2026-p2-phy-q10", "topic": "Measurement of Length, Mass and Time"}
+{"ref": "platform:jeeadv-2026-p2-phy-q11", "topic": "Diffraction at a Single Slit"}
+{"ref": "platform:jeeadv-2026-p2-phy-q12", "topic": "Polarisation and Brewster's Law"}
+{"ref": "platform:jeeadv-2026-p2-phy-q13", "topic": "Galvanometer, Ammeter and Voltmeter"}
+{"ref": "platform:jeeadv-2026-p2-phy-q14", "topic": "Dimensional Analysis and Its Applications"}
+{"ref": "platform:jeeadv-2026-p2-phy-q15", "topic": "Bernoulli's Principle and Applications"}
+{"ref": "platform:jeeadv-2026-p2-phy-q16", "topic": "Potential Due to Continuous Charge Distributions"}
+{"ref": "platform:jeeadv-2026-p2-phy-q17", "topic": "Collisions Involving Rigid Bodies"}
+{"ref": "platform:jeeadv-2026-p2-phy-q18", "topic": "Collisions Involving Rigid Bodies"}
+{"ref": "platform:jeeadv-2026-p2-phy-q2", "topic": "Radioactive Decay Law and Half-Life"}
+{"ref": "platform:jeeadv-2026-p2-phy-q3", "topic": "Dispersion and Scattering of Light"}
+{"ref": "platform:jeeadv-2026-p2-phy-q4", "topic": "Kepler's Laws of Planetary Motion"}
+{"ref": "platform:jeeadv-2026-p2-phy-q5", "topic": "Refraction Through a Prism"}
+{"ref": "platform:jeeadv-2026-p2-phy-q6", "topic": "Motion in Combined Electric and Magnetic Fields"}
+{"ref": "platform:jeeadv-2026-p2-phy-q7", "topic": "Potential Due to Point Charges and Dipoles"}
+{"ref": "platform:jeeadv-2026-p2-phy-q8", "topic": "Dipole in a Uniform Electric Field"}
+{"ref": "platform:jeeadv-2026-p2-phy-q9", "topic": "First Law of Thermodynamics"}
