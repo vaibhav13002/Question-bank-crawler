@@ -828,12 +828,15 @@
     "name": "Trigonometry II",
     "class": "11",
     "topics": [
-     "General Solution of Trigonometric Equations",
-     "Solution of Triangle: Sine and Cosine Rules",
-     "Projection Rule and Half-Angle Formulae",
-     "Area of Triangle and Napier's Analogy",
-     "Inverse Trigonometric Functions: Domain and Range",
-     "Properties of Inverse Trigonometric Functions"
+     "Angle and Its Measurement",
+     "Trigonometric Functions of Any Angle",
+     "Fundamental Identities and Signs in Quadrants",
+     "Graphs of Trigonometric Functions",
+     "Trigonometric Functions of Allied Angles",
+     "Compound Angles",
+     "Multiple and Submultiple Angles",
+     "Factorization and Defactorization Formulae",
+     "Trigonometric Functions of Angles of a Triangle"
     ]
    },
    {
@@ -1010,15 +1013,12 @@
     "name": "Trigonometric Functions",
     "class": "12",
     "topics": [
-     "Angle and Its Measurement",
-     "Trigonometric Functions of Any Angle",
-     "Fundamental Identities and Signs in Quadrants",
-     "Graphs of Trigonometric Functions",
-     "Trigonometric Functions of Allied Angles",
-     "Compound Angles",
-     "Multiple and Submultiple Angles",
-     "Factorization and Defactorization Formulae",
-     "Trigonometric Functions of Angles of a Triangle"
+     "General Solution of Trigonometric Equations",
+     "Solution of Triangle: Sine and Cosine Rules",
+     "Projection Rule and Half-Angle Formulae",
+     "Area of Triangle and Napier's Analogy",
+     "Inverse Trigonometric Functions: Domain and Range",
+     "Properties of Inverse Trigonometric Functions"
     ]
    },
    {

@@ -343,7 +343,7 @@
 {"ref": "platform:jeeadv-2009-p2-phy-q57", "topic": "Standing Waves in Strings"}
 {"ref": "platform:jeeadv-2010-p1-che-q1", "topic": "Definitions and Terminology"}
 {"ref": "platform:jeeadv-2010-p1-che-q10", "topic": "Chemical Reactions of Phenols"}
-{"ref": "platform:jeeadv-2010-p1-che-q11", "topic": "Conformations"}
+{"ref": "platform:jeeadv-2010-p1-che-q11", "topic": "Conformations of Alkanes"}
 {"ref": "platform:jeeadv-2010-p1-che-q12", "topic": "System, Surroundings and State Functions"}
 {"ref": "platform:jeeadv-2010-p1-che-q13", "topic": "Buffer Solutions"}
 {"ref": "platform:jeeadv-2010-p1-che-q14", "topic": "Extraction of Iron, Copper, Zinc and Aluminium"}
@@ -837,7 +837,7 @@
 {"ref": "platform:jeeadv-2013-p2-phy-q7", "topic": "Ampere's Circuital Law"}
 {"ref": "platform:jeeadv-2013-p2-phy-q8", "topic": "Doppler Effect"}
 {"ref": "platform:jeeadv-2013-p2-phy-q9", "topic": "Induced Electric Field"}
-{"ref": "platform:jeeadv-2014-p1-che-q21", "topic": "IUPAC Nomenclature"}
+{"ref": "platform:jeeadv-2014-p1-che-q21", "topic": "Classification and Nomenclature"}
 {"ref": "platform:jeeadv-2014-p1-che-q22", "topic": "Chemical Reactions of Phenols"}
 {"ref": "platform:jeeadv-2014-p1-che-q23", "topic": "Chemical Reactions of Amines"}
 {"ref": "platform:jeeadv-2014-p1-che-q24", "topic": "First Law of Thermodynamics"}
@@ -1440,7 +1440,7 @@
 {"ref": "platform:jeeadv-2019-p1-phy-q15", "topic": "Doppler Effect"}
 {"ref": "platform:jeeadv-2019-p1-phy-q16", "topic": "Capacitor with Dielectric Slabs"}
 {"ref": "platform:jeeadv-2019-p1-phy-q17", "topic": "Change of State and Latent Heat"}
-{"ref": "platform:jeeadv-2019-p1-phy-q18", "topic": "Reflection and Refraction Using Huygens' Principle"}
+{"ref": "platform:jeeadv-2019-p1-phy-q18", "topic": "Total Internal Reflection"}
 {"ref": "platform:jeeadv-2019-p1-phy-q2", "topic": "Potential Due to Continuous Charge Distributions"}
 {"ref": "platform:jeeadv-2019-p1-phy-q3", "topic": "Specific Heat Capacity and Calorimetry"}
 {"ref": "platform:jeeadv-2019-p1-phy-q4", "topic": "Radioactive Decay Law and Half-Life"}
@@ -1454,7 +1454,7 @@
 {"ref": "platform:jeeadv-2019-p2-che-q11", "topic": "First Order Reactions and Half-Life"}
 {"ref": "platform:jeeadv-2019-p2-che-q12", "topic": "Types of Solutions and Concentration Terms"}
 {"ref": "platform:jeeadv-2019-p2-che-q13", "topic": "Electrophilic Aromatic Substitution"}
-{"ref": "platform:jeeadv-2019-p2-che-q14", "topic": "Structural Isomerism"}
+{"ref": "platform:jeeadv-2019-p2-che-q14", "topic": "Classification and Nomenclature"}
 {"ref": "platform:jeeadv-2019-p2-che-q15", "topic": "Bohr's Model of Atom"}
 {"ref": "platform:jeeadv-2019-p2-che-q16", "topic": "Bohr's Model of Atom"}
 {"ref": "platform:jeeadv-2019-p2-che-q17", "topic": "Other Reactions of Aldehydes and Ketones"}
@@ -1563,7 +1563,7 @@
 {"ref": "platform:jeeadv-2020-p2-che-q12", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
 {"ref": "platform:jeeadv-2020-p2-che-q13", "topic": "Acid-Base Titrations and Indicators"}
 {"ref": "platform:jeeadv-2020-p2-che-q14", "topic": "Vapour Pressure and Raoult's Law"}
-{"ref": "platform:jeeadv-2020-p2-che-q15", "topic": "Bohr's Model of Atom"}
+{"ref": "platform:jeeadv-2020-p2-che-q15", "topic": "Bond Parameters"}
 {"ref": "platform:jeeadv-2020-p2-che-q16", "topic": "Chemical Reactions of Amines"}
 {"ref": "platform:jeeadv-2020-p2-che-q17", "topic": "Gibbs Energy and Equilibrium"}
 {"ref": "platform:jeeadv-2020-p2-che-q18", "topic": "Solubility Product and Common Ion Effect"}
@@ -2167,7 +2167,7 @@
 {"ref": "platform:jeeadv-2026-p1-mat-q9", "topic": "Equivalence Relations"}
 {"ref": "platform:jeeadv-2026-p1-phy-q1", "topic": "Rolling Motion"}
 {"ref": "platform:jeeadv-2026-p1-phy-q10", "topic": "Heat Engines, Carnot Engine and Refrigerators"}
-{"ref": "platform:jeeadv-2026-p1-phy-q11", "topic": "Conduction"}
+{"ref": "platform:jeeadv-2026-p1-phy-q11", "topic": "First Law of Thermodynamics"}
 {"ref": "platform:jeeadv-2026-p1-phy-q12", "topic": "Magnetic Field on the Axis of a Circular Loop"}
 {"ref": "platform:jeeadv-2026-p1-phy-q13", "topic": "Principle of Superposition and Interference"}
 {"ref": "platform:jeeadv-2026-p1-phy-q14", "topic": "Polarisation and Brewster's Law"}

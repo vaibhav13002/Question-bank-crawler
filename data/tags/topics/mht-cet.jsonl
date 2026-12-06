@@ -21,12 +21,12 @@
 {"ref": "platform:mhtcet-vedclass-112611", "topic": "Aldol, Cannizzaro and Named Reactions"}
 {"ref": "platform:mhtcet-vedclass-113525", "topic": "Coplanarity of Two Lines"}
 {"ref": "platform:mhtcet-vedclass-113618", "topic": "Scalar Triple Product"}
-{"ref": "platform:mhtcet-vedclass-113626", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-113626", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-113702", "topic": "Derivative of Composite Functions: Chain Rule"}
 {"ref": "platform:mhtcet-vedclass-113816", "topic": "Equation of a Plane in Different Forms"}
 {"ref": "platform:mhtcet-vedclass-113885", "topic": "Types of Discontinuity and Removable Discontinuity"}
 {"ref": "platform:mhtcet-vedclass-113901", "topic": "Vector (Cross) Product"}
-{"ref": "platform:mhtcet-vedclass-113978", "topic": "Continuity and Differentiability"}
+{"ref": "platform:mhtcet-vedclass-113978", "topic": "Derivative from First Principle"}
 {"ref": "platform:mhtcet-vedclass-113982", "topic": "Problems on Permutations and Combinations"}
 {"ref": "platform:mhtcet-vedclass-114084", "topic": "Conditional and Biconditional Statements"}
 {"ref": "platform:mhtcet-vedclass-116352", "topic": "Wien's Displacement Law and Black Body Spectrum"}
@@ -48,11 +48,11 @@
 {"ref": "platform:mhtcet-vedclass-132905", "topic": "Properties of Definite Integrals"}
 {"ref": "platform:mhtcet-vedclass-13327", "topic": "Oxidation and Reduction Concepts"}
 {"ref": "platform:mhtcet-vedclass-136556", "topic": "Expected Value, Variance and Standard Deviation"}
-{"ref": "platform:mhtcet-vedclass-137075", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-137075", "topic": "General Solution of Trigonometric Equations"}
 {"ref": "platform:mhtcet-vedclass-14369", "topic": "Important Compounds of Sodium and Calcium"}
 {"ref": "platform:mhtcet-vedclass-14435", "topic": "VSEPR Theory and Shapes of Molecules"}
 {"ref": "platform:mhtcet-vedclass-1449", "topic": "Momentum, Impulse and Conservation of Momentum"}
-{"ref": "platform:mhtcet-vedclass-154273", "topic": "Integration by Substitution"}
+{"ref": "platform:mhtcet-vedclass-154273", "topic": "Evaluation of Definite Integrals by Substitution"}
 {"ref": "platform:mhtcet-vedclass-154304", "topic": "Problems on Permutations and Combinations"}
 {"ref": "platform:mhtcet-vedclass-15545", "topic": "Isomerism"}
 {"ref": "platform:mhtcet-vedclass-16581", "topic": "Types of Solutions and Concentration Terms"}
@@ -312,7 +312,7 @@
 {"ref": "platform:mhtcet-vedclass-230595", "topic": "Classification and Nomenclature"}
 {"ref": "platform:mhtcet-vedclass-230596", "topic": "Classification and Nomenclature"}
 {"ref": "platform:mhtcet-vedclass-230597", "topic": "Classification and Nomenclature"}
-{"ref": "platform:mhtcet-vedclass-230598", "topic": "Uses of Alcohols, Phenols and Ethers"}
+{"ref": "platform:mhtcet-vedclass-230598", "topic": "Therapeutic Action of Drugs: Analgesics and Antipyretics"}
 {"ref": "platform:mhtcet-vedclass-230599", "topic": "Classification and Nomenclature"}
 {"ref": "platform:mhtcet-vedclass-230600", "topic": "Physical Properties"}
 {"ref": "platform:mhtcet-vedclass-230601", "topic": "Chemical Properties of Phenols"}
@@ -3340,7 +3340,7 @@
 {"ref": "platform:mhtcet-vedclass-233623", "topic": "Oxidation Number and Its Calculation"}
 {"ref": "platform:mhtcet-vedclass-233624", "topic": "Oxidation Number and Its Calculation"}
 {"ref": "platform:mhtcet-vedclass-233625", "topic": "Oxidation Number and Its Calculation"}
-{"ref": "platform:mhtcet-vedclass-233626", "topic": "Oxidation and Reduction Concepts"}
+{"ref": "platform:mhtcet-vedclass-233626", "topic": "Group 1: Electronic Configuration and Periodic Trends"}
 {"ref": "platform:mhtcet-vedclass-233627", "topic": "Oxidation Number and Its Calculation"}
 {"ref": "platform:mhtcet-vedclass-233628", "topic": "Oxidation Number and Its Calculation"}
 {"ref": "platform:mhtcet-vedclass-233629", "topic": "Oxidation Number and Its Calculation"}
@@ -3408,7 +3408,7 @@
 {"ref": "platform:mhtcet-vedclass-233691", "topic": "Important Compounds of Sodium and Calcium"}
 {"ref": "platform:mhtcet-vedclass-233692", "topic": "Solubility of Solids and Gases, Henry's Law"}
 {"ref": "platform:mhtcet-vedclass-233693", "topic": "Galvanic Cells and Electrode Potential"}
-{"ref": "platform:mhtcet-vedclass-233694", "topic": "Group 2: Chemical Properties and Anomalous Beryllium"}
+{"ref": "platform:mhtcet-vedclass-233694", "topic": "Ionic Bond and Lattice Energy"}
 {"ref": "platform:mhtcet-vedclass-233695", "topic": "Important Compounds of Sodium and Calcium"}
 {"ref": "platform:mhtcet-vedclass-233696", "topic": "Biological Importance and Uses of s-Block Elements"}
 {"ref": "platform:mhtcet-vedclass-233697", "topic": "Important Compounds of Sodium and Calcium"}
@@ -3701,9 +3701,9 @@
 {"ref": "platform:mhtcet-vedclass-233984", "topic": "Crystal Defects"}
 {"ref": "platform:mhtcet-vedclass-233985", "topic": "Types of Solutions and Concentration Terms"}
 {"ref": "platform:mhtcet-vedclass-233986", "topic": "Types of Solutions and Concentration Terms"}
-{"ref": "platform:mhtcet-vedclass-233987", "topic": "Classification of Solids: Crystalline and Amorphous"}
-{"ref": "platform:mhtcet-vedclass-233988", "topic": "Classification of Solids: Crystalline and Amorphous"}
-{"ref": "platform:mhtcet-vedclass-233989", "topic": "Classification of Solids: Crystalline and Amorphous"}
+{"ref": "platform:mhtcet-vedclass-233987", "topic": "Types of Solutions and Concentration Terms"}
+{"ref": "platform:mhtcet-vedclass-233988", "topic": "Solubility of Solids and Gases, Henry's Law"}
+{"ref": "platform:mhtcet-vedclass-233989", "topic": "Types of Solutions and Concentration Terms"}
 {"ref": "platform:mhtcet-vedclass-233990", "topic": "Solubility of Solids and Gases, Henry's Law"}
 {"ref": "platform:mhtcet-vedclass-233991", "topic": "Elevation of Boiling Point"}
 {"ref": "platform:mhtcet-vedclass-233992", "topic": "Solubility Product"}
@@ -4005,13 +4005,13 @@
 {"ref": "platform:mhtcet-vedclass-234288", "topic": "Mole Concept and Molar Mass"}
 {"ref": "platform:mhtcet-vedclass-234289", "topic": "Dalton's Atomic Theory, Atomic and Molecular Mass"}
 {"ref": "platform:mhtcet-vedclass-234290", "topic": "Stoichiometry and Limiting Reagent"}
-{"ref": "platform:mhtcet-vedclass-234291", "topic": "Percentage Composition, Empirical and Molecular Formula"}
+{"ref": "platform:mhtcet-vedclass-234291", "topic": "Tetravalency of Carbon and Structural Representation"}
 {"ref": "platform:mhtcet-vedclass-234292", "topic": "Terminology: Ligands, Coordination Number and EAN"}
-{"ref": "platform:mhtcet-vedclass-234293", "topic": "Percentage Composition, Empirical and Molecular Formula"}
+{"ref": "platform:mhtcet-vedclass-234293", "topic": "Tetravalency of Carbon and Structural Representation"}
 {"ref": "platform:mhtcet-vedclass-234294", "topic": "Cubic System and Number of Atoms per Unit Cell"}
 {"ref": "platform:mhtcet-vedclass-234295", "topic": "Mole Concept and Molar Mass"}
 {"ref": "platform:mhtcet-vedclass-234296", "topic": "Mole Concept and Molar Mass"}
-{"ref": "platform:mhtcet-vedclass-234297", "topic": "Percentage Composition, Empirical and Molecular Formula"}
+{"ref": "platform:mhtcet-vedclass-234297", "topic": "Tetravalency of Carbon and Structural Representation"}
 {"ref": "platform:mhtcet-vedclass-234298", "topic": "Terminology: Ligands, Coordination Number and EAN"}
 {"ref": "platform:mhtcet-vedclass-234299", "topic": "Stoichiometry and Limiting Reagent"}
 {"ref": "platform:mhtcet-vedclass-234300", "topic": "Dalton's Atomic Theory, Atomic and Molecular Mass"}
@@ -4448,7 +4448,7 @@
 {"ref": "platform:mhtcet-vedclass-234731", "topic": "First Law and Internal Energy"}
 {"ref": "platform:mhtcet-vedclass-234732", "topic": "First Law and Internal Energy"}
 {"ref": "platform:mhtcet-vedclass-234733", "topic": "First Law and Internal Energy"}
-{"ref": "platform:mhtcet-vedclass-234734", "topic": "System, Surroundings and State Functions"}
+{"ref": "platform:mhtcet-vedclass-234734", "topic": "Gas Laws: Boyle's, Charles' and Avogadro's"}
 {"ref": "platform:mhtcet-vedclass-234735", "topic": "First Law and Internal Energy"}
 {"ref": "platform:mhtcet-vedclass-234736", "topic": "Work, Heat and Pressure-Volume Work"}
 {"ref": "platform:mhtcet-vedclass-234737", "topic": "First Law and Internal Energy"}
@@ -4893,7 +4893,7 @@
 {"ref": "platform:mhtcet-vedclass-235176", "topic": "Increasing and Decreasing Functions"}
 {"ref": "platform:mhtcet-vedclass-235177", "topic": "Increasing and Decreasing Functions"}
 {"ref": "platform:mhtcet-vedclass-235178", "topic": "Maxima and Minima"}
-{"ref": "platform:mhtcet-vedclass-235179", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-235179", "topic": "Solution of Triangle: Sine and Cosine Rules"}
 {"ref": "platform:mhtcet-vedclass-235180", "topic": "Maxima and Minima"}
 {"ref": "platform:mhtcet-vedclass-235181", "topic": "Maxima and Minima"}
 {"ref": "platform:mhtcet-vedclass-235182", "topic": "Limits of Algebraic Functions"}
@@ -5324,14 +5324,14 @@
 {"ref": "platform:mhtcet-vedclass-235607", "topic": "Finding Unknown Constants for Continuity"}
 {"ref": "platform:mhtcet-vedclass-235608", "topic": "Finding Unknown Constants for Continuity"}
 {"ref": "platform:mhtcet-vedclass-235609", "topic": "Continuity and Differentiability"}
-{"ref": "platform:mhtcet-vedclass-235610", "topic": "Continuity and Differentiability"}
-{"ref": "platform:mhtcet-vedclass-235611", "topic": "Continuity and Differentiability"}
+{"ref": "platform:mhtcet-vedclass-235610", "topic": "Derivative from First Principle"}
+{"ref": "platform:mhtcet-vedclass-235611", "topic": "Derivative from First Principle"}
 {"ref": "platform:mhtcet-vedclass-235612", "topic": "Lagrange's Mean Value Theorem"}
 {"ref": "platform:mhtcet-vedclass-235613", "topic": "Types of Discontinuity and Removable Discontinuity"}
 {"ref": "platform:mhtcet-vedclass-235614", "topic": "Continuity and Differentiability"}
 {"ref": "platform:mhtcet-vedclass-235615", "topic": "Continuity and Differentiability"}
-{"ref": "platform:mhtcet-vedclass-235616", "topic": "Continuity and Differentiability"}
-{"ref": "platform:mhtcet-vedclass-235617", "topic": "Continuity and Differentiability"}
+{"ref": "platform:mhtcet-vedclass-235616", "topic": "Derivative from First Principle"}
+{"ref": "platform:mhtcet-vedclass-235617", "topic": "Derivatives of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-235618", "topic": "Fundamental Theorem of Integral Calculus"}
 {"ref": "platform:mhtcet-vedclass-235619", "topic": "Fundamental Theorem of Integral Calculus"}
 {"ref": "platform:mhtcet-vedclass-235620", "topic": "Fundamental Theorem of Integral Calculus"}
@@ -5893,7 +5893,7 @@
 {"ref": "platform:mhtcet-vedclass-236176", "topic": "Logarithmic Differentiation"}
 {"ref": "platform:mhtcet-vedclass-236177", "topic": "Derivatives of Implicit Functions"}
 {"ref": "platform:mhtcet-vedclass-236178", "topic": "Derivative of Composite Functions: Chain Rule"}
-{"ref": "platform:mhtcet-vedclass-236179", "topic": "Continuity and Differentiability"}
+{"ref": "platform:mhtcet-vedclass-236179", "topic": "Derivative from First Principle"}
 {"ref": "platform:mhtcet-vedclass-236180", "topic": "Derivative of Composite Functions: Chain Rule"}
 {"ref": "platform:mhtcet-vedclass-236181", "topic": "Derivative of Composite Functions: Chain Rule"}
 {"ref": "platform:mhtcet-vedclass-236182", "topic": "Derivatives of Inverse Trigonometric Functions"}
@@ -6038,7 +6038,7 @@
 {"ref": "platform:mhtcet-vedclass-236321", "topic": "Derivatives of Parametric Functions"}
 {"ref": "platform:mhtcet-vedclass-236322", "topic": "Derivative of Composite Functions: Chain Rule"}
 {"ref": "platform:mhtcet-vedclass-236323", "topic": "Derivatives of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236324", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236324", "topic": "Derivatives of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-236325", "topic": "Derivatives of Parametric Functions"}
 {"ref": "platform:mhtcet-vedclass-236326", "topic": "Derivative of Composite Functions: Chain Rule"}
 {"ref": "platform:mhtcet-vedclass-236327", "topic": "Derivatives of Inverse Trigonometric Functions"}
@@ -6088,10 +6088,10 @@
 {"ref": "platform:mhtcet-vedclass-236371", "topic": "Derivatives of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-236372", "topic": "Higher Order Derivatives"}
 {"ref": "platform:mhtcet-vedclass-236373", "topic": "Derivatives of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236374", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236375", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236376", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236377", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236374", "topic": "Derivatives of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236375", "topic": "Derivatives of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236376", "topic": "Derivatives of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236377", "topic": "Derivative of Composite Functions: Chain Rule"}
 {"ref": "platform:mhtcet-vedclass-236378", "topic": "Derivatives of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-236379", "topic": "Derivatives of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-236380", "topic": "Derivatives of Inverse Trigonometric Functions"}
@@ -6103,7 +6103,7 @@
 {"ref": "platform:mhtcet-vedclass-236386", "topic": "Derivative of Composite Functions: Chain Rule"}
 {"ref": "platform:mhtcet-vedclass-236387", "topic": "Derivatives of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-236388", "topic": "Derivatives of Inverse Functions"}
-{"ref": "platform:mhtcet-vedclass-236389", "topic": "Continuity and Differentiability"}
+{"ref": "platform:mhtcet-vedclass-236389", "topic": "Derivative from First Principle"}
 {"ref": "platform:mhtcet-vedclass-236390", "topic": "Derivatives of Implicit Functions"}
 {"ref": "platform:mhtcet-vedclass-236391", "topic": "Higher Order Derivatives"}
 {"ref": "platform:mhtcet-vedclass-236392", "topic": "Higher Order Derivatives"}
@@ -6121,11 +6121,11 @@
 {"ref": "platform:mhtcet-vedclass-236404", "topic": "Higher Order Derivatives"}
 {"ref": "platform:mhtcet-vedclass-236405", "topic": "Higher Order Derivatives"}
 {"ref": "platform:mhtcet-vedclass-236406", "topic": "Derivatives of Implicit Functions"}
-{"ref": "platform:mhtcet-vedclass-236407", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236408", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236409", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236410", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236411", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-236407", "topic": "Derivatives of Implicit Functions"}
+{"ref": "platform:mhtcet-vedclass-236408", "topic": "Higher Order Derivatives"}
+{"ref": "platform:mhtcet-vedclass-236409", "topic": "Derivatives of Implicit Functions"}
+{"ref": "platform:mhtcet-vedclass-236410", "topic": "Derivatives of Parametric Functions"}
+{"ref": "platform:mhtcet-vedclass-236411", "topic": "Higher Order Derivatives"}
 {"ref": "platform:mhtcet-vedclass-236412", "topic": "Higher Order Derivatives"}
 {"ref": "platform:mhtcet-vedclass-236413", "topic": "Higher Order Derivatives"}
 {"ref": "platform:mhtcet-vedclass-236414", "topic": "Derivatives of Standard Functions"}
@@ -6136,8 +6136,8 @@
 {"ref": "platform:mhtcet-vedclass-236419", "topic": "Derivatives of Parametric Functions"}
 {"ref": "platform:mhtcet-vedclass-236420", "topic": "Derivatives of Implicit Functions"}
 {"ref": "platform:mhtcet-vedclass-236421", "topic": "Derivative as Rate Measure"}
-{"ref": "platform:mhtcet-vedclass-236422", "topic": "Continuity and Differentiability"}
-{"ref": "platform:mhtcet-vedclass-236423", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236422", "topic": "Derivative from First Principle"}
+{"ref": "platform:mhtcet-vedclass-236423", "topic": "Derivatives of Standard Functions"}
 {"ref": "platform:mhtcet-vedclass-236424", "topic": "Linear Differential Equations"}
 {"ref": "platform:mhtcet-vedclass-236425", "topic": "Finite Differences and Interpolation"}
 {"ref": "platform:mhtcet-vedclass-236426", "topic": "Finite Differences and Interpolation"}
@@ -6186,24 +6186,24 @@
 {"ref": "platform:mhtcet-vedclass-236469", "topic": "Definition, Domain and Range of a Function"}
 {"ref": "platform:mhtcet-vedclass-236470", "topic": "Definition, Domain and Range of a Function"}
 {"ref": "platform:mhtcet-vedclass-236471", "topic": "Definition, Domain and Range of a Function"}
-{"ref": "platform:mhtcet-vedclass-236472", "topic": "Inverse Trigonometric Functions: Domain and Range"}
-{"ref": "platform:mhtcet-vedclass-236473", "topic": "Inverse Trigonometric Functions: Domain and Range"}
-{"ref": "platform:mhtcet-vedclass-236474", "topic": "Inverse Trigonometric Functions: Domain and Range"}
-{"ref": "platform:mhtcet-vedclass-236475", "topic": "Inverse Trigonometric Functions: Domain and Range"}
-{"ref": "platform:mhtcet-vedclass-236476", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236472", "topic": "Definition, Domain and Range of a Function"}
+{"ref": "platform:mhtcet-vedclass-236473", "topic": "Definition, Domain and Range of a Function"}
+{"ref": "platform:mhtcet-vedclass-236474", "topic": "Special Functions: Modulus, Signum, Greatest Integer"}
+{"ref": "platform:mhtcet-vedclass-236475", "topic": "Definition, Domain and Range of a Function"}
+{"ref": "platform:mhtcet-vedclass-236476", "topic": "Sets and Relations"}
 {"ref": "platform:mhtcet-vedclass-236477", "topic": "Definition, Domain and Range of a Function"}
 {"ref": "platform:mhtcet-vedclass-236478", "topic": "Definition, Domain and Range of a Function"}
 {"ref": "platform:mhtcet-vedclass-236479", "topic": "Maxima and Minima"}
 {"ref": "platform:mhtcet-vedclass-236480", "topic": "Definition, Domain and Range of a Function"}
 {"ref": "platform:mhtcet-vedclass-236481", "topic": "Definition, Domain and Range of a Function"}
 {"ref": "platform:mhtcet-vedclass-236482", "topic": "Definition, Domain and Range of a Function"}
-{"ref": "platform:mhtcet-vedclass-236483", "topic": "Inverse Trigonometric Functions: Domain and Range"}
-{"ref": "platform:mhtcet-vedclass-236484", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236483", "topic": "Algebra and Composition of Functions"}
+{"ref": "platform:mhtcet-vedclass-236484", "topic": "Definition, Domain and Range of a Function"}
 {"ref": "platform:mhtcet-vedclass-236485", "topic": "Sets and Relations"}
 {"ref": "platform:mhtcet-vedclass-236486", "topic": "Definition, Domain and Range of a Function"}
 {"ref": "platform:mhtcet-vedclass-236487", "topic": "Exponential and Logarithmic Functions"}
 {"ref": "platform:mhtcet-vedclass-236488", "topic": "Maxima and Minima"}
-{"ref": "platform:mhtcet-vedclass-236489", "topic": "Continuity and Differentiability"}
+{"ref": "platform:mhtcet-vedclass-236489", "topic": "Derivative from First Principle"}
 {"ref": "platform:mhtcet-vedclass-236490", "topic": "Derivatives of Standard Functions"}
 {"ref": "platform:mhtcet-vedclass-236491", "topic": "Finite Differences and Interpolation"}
 {"ref": "platform:mhtcet-vedclass-236492", "topic": "Finite Differences and Interpolation"}
@@ -6211,9 +6211,9 @@
 {"ref": "platform:mhtcet-vedclass-236494", "topic": "Algebra of Statements and Logical Equivalence"}
 {"ref": "platform:mhtcet-vedclass-236495", "topic": "Finite Differences and Interpolation"}
 {"ref": "platform:mhtcet-vedclass-236496", "topic": "Even and Odd Functions, Periodic Functions"}
-{"ref": "platform:mhtcet-vedclass-236497", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236498", "topic": "Inverse Trigonometric Functions: Domain and Range"}
-{"ref": "platform:mhtcet-vedclass-236499", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236497", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236498", "topic": "Even and Odd Functions, Periodic Functions"}
+{"ref": "platform:mhtcet-vedclass-236499", "topic": "Algebra and Composition of Functions"}
 {"ref": "platform:mhtcet-vedclass-236500", "topic": "Even and Odd Functions, Periodic Functions"}
 {"ref": "platform:mhtcet-vedclass-236501", "topic": "Algebra and Composition of Functions"}
 {"ref": "platform:mhtcet-vedclass-236502", "topic": "Inverse of a Function"}
@@ -6236,10 +6236,10 @@
 {"ref": "platform:mhtcet-vedclass-236519", "topic": "Algebra and Composition of Functions"}
 {"ref": "platform:mhtcet-vedclass-236520", "topic": "Algebra and Composition of Functions"}
 {"ref": "platform:mhtcet-vedclass-236521", "topic": "Algebra and Composition of Functions"}
-{"ref": "platform:mhtcet-vedclass-236522", "topic": "Inverse Trigonometric Functions: Domain and Range"}
-{"ref": "platform:mhtcet-vedclass-236523", "topic": "Inverse Trigonometric Functions: Domain and Range"}
-{"ref": "platform:mhtcet-vedclass-236524", "topic": "Inverse Trigonometric Functions: Domain and Range"}
-{"ref": "platform:mhtcet-vedclass-236525", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236522", "topic": "Algebra and Composition of Functions"}
+{"ref": "platform:mhtcet-vedclass-236523", "topic": "Algebra and Composition of Functions"}
+{"ref": "platform:mhtcet-vedclass-236524", "topic": "Algebra and Composition of Functions"}
+{"ref": "platform:mhtcet-vedclass-236525", "topic": "Algebra and Composition of Functions"}
 {"ref": "platform:mhtcet-vedclass-236526", "topic": "Algebra and Composition of Functions"}
 {"ref": "platform:mhtcet-vedclass-236527", "topic": "Algebra and Composition of Functions"}
 {"ref": "platform:mhtcet-vedclass-236528", "topic": "Algebra and Composition of Functions"}
@@ -6252,10 +6252,10 @@
 {"ref": "platform:mhtcet-vedclass-236535", "topic": "Inverse of a Function"}
 {"ref": "platform:mhtcet-vedclass-236536", "topic": "Inverse of a Function"}
 {"ref": "platform:mhtcet-vedclass-236537", "topic": "Inverse of a Function"}
-{"ref": "platform:mhtcet-vedclass-236538", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236539", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236540", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236541", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236538", "topic": "Inverse of a Function"}
+{"ref": "platform:mhtcet-vedclass-236539", "topic": "Inverse of a Function"}
+{"ref": "platform:mhtcet-vedclass-236540", "topic": "Inverse of a Function"}
+{"ref": "platform:mhtcet-vedclass-236541", "topic": "Inverse of a Function"}
 {"ref": "platform:mhtcet-vedclass-236542", "topic": "Derivatives of Inverse Functions"}
 {"ref": "platform:mhtcet-vedclass-236543", "topic": "Inverse of a Function"}
 {"ref": "platform:mhtcet-vedclass-236544", "topic": "Finite Differences and Interpolation"}
@@ -6269,12 +6269,12 @@
 {"ref": "platform:mhtcet-vedclass-236552", "topic": "Special Functions: Modulus, Signum, Greatest Integer"}
 {"ref": "platform:mhtcet-vedclass-236553", "topic": "Special Functions: Modulus, Signum, Greatest Integer"}
 {"ref": "platform:mhtcet-vedclass-236554", "topic": "Special Functions: Modulus, Signum, Greatest Integer"}
-{"ref": "platform:mhtcet-vedclass-236555", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236555", "topic": "Special Functions: Modulus, Signum, Greatest Integer"}
 {"ref": "platform:mhtcet-vedclass-236556", "topic": "Exponential and Logarithmic Functions"}
 {"ref": "platform:mhtcet-vedclass-236557", "topic": "Derivative from First Principle"}
 {"ref": "platform:mhtcet-vedclass-236558", "topic": "Finite Differences and Interpolation"}
-{"ref": "platform:mhtcet-vedclass-236559", "topic": "Inverse Trigonometric Functions: Domain and Range"}
-{"ref": "platform:mhtcet-vedclass-236560", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-236559", "topic": "Sequences, Series and Quadratic Equations"}
+{"ref": "platform:mhtcet-vedclass-236560", "topic": "General Solution of Trigonometric Equations"}
 {"ref": "platform:mhtcet-vedclass-236561", "topic": "Homogeneous Differential Equations"}
 {"ref": "platform:mhtcet-vedclass-236562", "topic": "Special Functions: Modulus, Signum, Greatest Integer"}
 {"ref": "platform:mhtcet-vedclass-236563", "topic": "Derivative as Rate Measure"}
@@ -6315,13 +6315,13 @@
 {"ref": "platform:mhtcet-vedclass-236598", "topic": "Integration of the Type ∫e^x[f(x)+f'(x)]dx"}
 {"ref": "platform:mhtcet-vedclass-236599", "topic": "Integrals of Special Forms"}
 {"ref": "platform:mhtcet-vedclass-236600", "topic": "Integration Using Trigonometric Identities"}
-{"ref": "platform:mhtcet-vedclass-236601", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236602", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236603", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236604", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-236605", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-236606", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236607", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236601", "topic": "Integrals of Special Forms"}
+{"ref": "platform:mhtcet-vedclass-236602", "topic": "Integrals of Standard Functions"}
+{"ref": "platform:mhtcet-vedclass-236603", "topic": "Integration by Partial Fractions"}
+{"ref": "platform:mhtcet-vedclass-236604", "topic": "Integration Using Trigonometric Identities"}
+{"ref": "platform:mhtcet-vedclass-236605", "topic": "Integration Using Trigonometric Identities"}
+{"ref": "platform:mhtcet-vedclass-236606", "topic": "Integrals of Standard Functions"}
+{"ref": "platform:mhtcet-vedclass-236607", "topic": "Integrals of Special Forms"}
 {"ref": "platform:mhtcet-vedclass-236608", "topic": "General and Particular Solutions"}
 {"ref": "platform:mhtcet-vedclass-236609", "topic": "Integration Using Trigonometric Identities"}
 {"ref": "platform:mhtcet-vedclass-236610", "topic": "Integrals of Special Forms"}
@@ -6405,7 +6405,7 @@
 {"ref": "platform:mhtcet-vedclass-236688", "topic": "Integration by Substitution"}
 {"ref": "platform:mhtcet-vedclass-236689", "topic": "Integration by Substitution"}
 {"ref": "platform:mhtcet-vedclass-236690", "topic": "Integration by Substitution"}
-{"ref": "platform:mhtcet-vedclass-236691", "topic": "Integration by Substitution"}
+{"ref": "platform:mhtcet-vedclass-236691", "topic": "Evaluation of Definite Integrals by Substitution"}
 {"ref": "platform:mhtcet-vedclass-236692", "topic": "Integration Using Trigonometric Identities"}
 {"ref": "platform:mhtcet-vedclass-236693", "topic": "Integration Using Trigonometric Identities"}
 {"ref": "platform:mhtcet-vedclass-236694", "topic": "Integration Using Trigonometric Identities"}
@@ -6469,22 +6469,22 @@
 {"ref": "platform:mhtcet-vedclass-236752", "topic": "Evaluation of Definite Integrals by Substitution"}
 {"ref": "platform:mhtcet-vedclass-236753", "topic": "Integration by Substitution"}
 {"ref": "platform:mhtcet-vedclass-236754", "topic": "Integration by Substitution"}
-{"ref": "platform:mhtcet-vedclass-236755", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236755", "topic": "Integration Using Trigonometric Identities"}
 {"ref": "platform:mhtcet-vedclass-236756", "topic": "Integration by Substitution"}
 {"ref": "platform:mhtcet-vedclass-236757", "topic": "Integration by Substitution"}
 {"ref": "platform:mhtcet-vedclass-236758", "topic": "Integration by Substitution"}
 {"ref": "platform:mhtcet-vedclass-236759", "topic": "Integration Using Trigonometric Identities"}
-{"ref": "platform:mhtcet-vedclass-236760", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236761", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236762", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236763", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236764", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236765", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236766", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236767", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236768", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236769", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236770", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236760", "topic": "Integration of the Type ∫e^x[f(x)+f'(x)]dx"}
+{"ref": "platform:mhtcet-vedclass-236761", "topic": "Integration by Substitution"}
+{"ref": "platform:mhtcet-vedclass-236762", "topic": "Integration by Substitution"}
+{"ref": "platform:mhtcet-vedclass-236763", "topic": "Integration by Substitution"}
+{"ref": "platform:mhtcet-vedclass-236764", "topic": "Integrals of Special Forms"}
+{"ref": "platform:mhtcet-vedclass-236765", "topic": "Integration by Substitution"}
+{"ref": "platform:mhtcet-vedclass-236766", "topic": "Integration by Substitution"}
+{"ref": "platform:mhtcet-vedclass-236767", "topic": "Integration by Substitution"}
+{"ref": "platform:mhtcet-vedclass-236768", "topic": "Integration by Substitution"}
+{"ref": "platform:mhtcet-vedclass-236769", "topic": "Integration by Substitution"}
+{"ref": "platform:mhtcet-vedclass-236770", "topic": "Integration by Substitution"}
 {"ref": "platform:mhtcet-vedclass-236771", "topic": "Integration by Substitution"}
 {"ref": "platform:mhtcet-vedclass-236772", "topic": "Integration by Substitution"}
 {"ref": "platform:mhtcet-vedclass-236773", "topic": "Integration by Substitution"}
@@ -6614,156 +6614,156 @@
 {"ref": "platform:mhtcet-vedclass-236897", "topic": "Evaluation of Definite Integrals by Substitution"}
 {"ref": "platform:mhtcet-vedclass-236898", "topic": "Integration of the Type ∫e^x[f(x)+f'(x)]dx"}
 {"ref": "platform:mhtcet-vedclass-236899", "topic": "Integration by Parts"}
-{"ref": "platform:mhtcet-vedclass-236900", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-236901", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-236902", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236903", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236904", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-236905", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-236906", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236907", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-236908", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-236909", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236910", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236911", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236912", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-236913", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236914", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-236915", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236916", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-236917", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236918", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236919", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236920", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236921", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236922", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-236923", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236924", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-236925", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-236926", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236927", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236928", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-236929", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-236900", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236901", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236902", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236903", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236904", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236905", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236906", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236907", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236908", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236909", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236910", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236911", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236912", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236913", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236914", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236915", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236916", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236917", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236918", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236919", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236920", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236921", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236922", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236923", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236924", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236925", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236926", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236927", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236928", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236929", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-236930", "topic": "Derivatives of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236931", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-236931", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-236932", "topic": "Derivatives of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236933", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-236934", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-236933", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236934", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-236935", "topic": "Derivatives of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-236936", "topic": "Derivatives of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236937", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-236938", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236939", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236940", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236941", "topic": "Graphs of Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236937", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236938", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236939", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236940", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236941", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-236942", "topic": "Derivatives of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236943", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236944", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-236945", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-236946", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-236947", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236948", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-236949", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-236950", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236951", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-236952", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236953", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-236954", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-236955", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-236956", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236957", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-236958", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236959", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236960", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236961", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-236962", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236963", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-236943", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236944", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236945", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236946", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236947", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236948", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236949", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236950", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236951", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236952", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236953", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236954", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236955", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236956", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236957", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236958", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236959", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236960", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236961", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236962", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236963", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-236964", "topic": "Derivatives of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-236965", "topic": "Derivatives of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-236966", "topic": "Derivatives of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236967", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236968", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236969", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236970", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-236971", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-236972", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-236973", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236974", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-236975", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-236976", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-236977", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-236978", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-236979", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-236980", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236981", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236982", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236983", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236984", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-236985", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-236986", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-236967", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236968", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-236969", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236970", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236971", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236972", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236973", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236974", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236975", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236976", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236977", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236978", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236979", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236980", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236981", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236982", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236983", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236984", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236985", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-236986", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-236987", "topic": "Derivatives of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-236988", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-236988", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-236989", "topic": "Properties of Definite Integrals"}
 {"ref": "platform:mhtcet-vedclass-236990", "topic": "Derivatives of Implicit Functions"}
 {"ref": "platform:mhtcet-vedclass-236991", "topic": "Properties of Definite Integrals"}
-{"ref": "platform:mhtcet-vedclass-236992", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236993", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236994", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236995", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236996", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236997", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236998", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-236999", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-236992", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236993", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236994", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236995", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236996", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236997", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236998", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-236999", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-237000", "topic": "Derivatives of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-237001", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-237002", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-237003", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-237004", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-237005", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237006", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-237007", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237008", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237009", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-237010", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-237011", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237012", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237013", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237014", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237015", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-237016", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-237017", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-237018", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237019", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237020", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-237021", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237022", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-237023", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237024", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237025", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237026", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237027", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237028", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237029", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237030", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237031", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-237032", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237033", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237034", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237035", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237036", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-237037", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-237038", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237039", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-237040", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237041", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-237042", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237043", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-237044", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-237045", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-237046", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-237047", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237048", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-237049", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-237001", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-237002", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237003", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-237004", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-237005", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237006", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-237007", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-237008", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237009", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237010", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-237011", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237012", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237013", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237014", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237015", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237016", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237017", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-237018", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237019", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237020", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237021", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237022", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-237023", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237024", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237025", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237026", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237027", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237028", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237029", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237030", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237031", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237032", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237033", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237034", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237035", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237036", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237037", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237038", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237039", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-237040", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237041", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237042", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237043", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237044", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237045", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-237046", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237047", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237048", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-237049", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-237050", "topic": "Concept and Definition of Limit"}
 {"ref": "platform:mhtcet-vedclass-237051", "topic": "Finding Unknown Constants for Continuity"}
 {"ref": "platform:mhtcet-vedclass-237052", "topic": "Finding Unknown Constants for Continuity"}
@@ -6771,7 +6771,7 @@
 {"ref": "platform:mhtcet-vedclass-237054", "topic": "Concept and Definition of Limit"}
 {"ref": "platform:mhtcet-vedclass-237055", "topic": "Concept and Definition of Limit"}
 {"ref": "platform:mhtcet-vedclass-237056", "topic": "Limits of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-237057", "topic": "Continuity and Differentiability"}
+{"ref": "platform:mhtcet-vedclass-237057", "topic": "Derivative from First Principle"}
 {"ref": "platform:mhtcet-vedclass-237058", "topic": "Algebra of Limits"}
 {"ref": "platform:mhtcet-vedclass-237059", "topic": "Algebra of Limits"}
 {"ref": "platform:mhtcet-vedclass-237060", "topic": "Concept and Definition of Limit"}
@@ -7516,7 +7516,7 @@
 {"ref": "platform:mhtcet-vedclass-237799", "topic": "Classical Definition of Probability"}
 {"ref": "platform:mhtcet-vedclass-237800", "topic": "Classical Definition of Probability"}
 {"ref": "platform:mhtcet-vedclass-237801", "topic": "Addition Theorem of Probability"}
-{"ref": "platform:mhtcet-vedclass-237802", "topic": "Multiplication Theorem and Independent Events"}
+{"ref": "platform:mhtcet-vedclass-237802", "topic": "Probability of At Least and At Most Successes"}
 {"ref": "platform:mhtcet-vedclass-237803", "topic": "Probability Mass Function"}
 {"ref": "platform:mhtcet-vedclass-237804", "topic": "Addition Theorem of Probability"}
 {"ref": "platform:mhtcet-vedclass-237805", "topic": "Conditional Probability"}
@@ -7814,137 +7814,137 @@
 {"ref": "platform:mhtcet-vedclass-238097", "topic": "Probability of At Least and At Most Successes"}
 {"ref": "platform:mhtcet-vedclass-238098", "topic": "Expected Value, Variance and Standard Deviation"}
 {"ref": "platform:mhtcet-vedclass-238099", "topic": "Probability Distribution of Discrete Random Variable"}
-{"ref": "platform:mhtcet-vedclass-238100", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238101", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238102", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238103", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238104", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238105", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238106", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238107", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238108", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238109", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238110", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238111", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238112", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238113", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238114", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238115", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238116", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238117", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238118", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238119", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238120", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238121", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238122", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238123", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238124", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238125", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238126", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238127", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238128", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238129", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238130", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238131", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238132", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238133", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238134", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238135", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238136", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238137", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238138", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238139", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238140", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238141", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238142", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238143", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238144", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238145", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238146", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238147", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238148", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238149", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238150", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238151", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238152", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238153", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238154", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238155", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238156", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238157", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238158", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238159", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238160", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238161", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238162", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238163", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238164", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238165", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238166", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238167", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238168", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238169", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238170", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238171", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238172", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238173", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238174", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238175", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238176", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238177", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-238100", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238101", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-238102", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238103", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238104", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238105", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238106", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238107", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238108", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238109", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238110", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238111", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238112", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238113", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238114", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238115", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238116", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238117", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-238118", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238119", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238120", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238121", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238122", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238123", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238124", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238125", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238126", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238127", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238128", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238129", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238130", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238131", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238132", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-238133", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-238134", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238135", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238136", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238137", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238138", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238139", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238140", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238141", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238142", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238143", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-238144", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238145", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-238146", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238147", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-238148", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238149", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238150", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238151", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238152", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238153", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238154", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238155", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238156", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238157", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238158", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238159", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238160", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238161", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238162", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238163", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238164", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-238165", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238166", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238167", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238168", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-238169", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238170", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238171", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238172", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-238173", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238174", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-238175", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238176", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238177", "topic": "Solution of Triangle: Sine and Cosine Rules"}
 {"ref": "platform:mhtcet-vedclass-238178", "topic": "Medians, Centroid and Geometric Applications"}
-{"ref": "platform:mhtcet-vedclass-238179", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238180", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238181", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238182", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238183", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238184", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238185", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238186", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238187", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238188", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238189", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238190", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238191", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238192", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238193", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238194", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238195", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238196", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238197", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238198", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238199", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238200", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-238179", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-238180", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238181", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238182", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-238183", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238184", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238185", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238186", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238187", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238188", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238189", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238190", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-238191", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238192", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238193", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-238194", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238195", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-238196", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238197", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238198", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238199", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238200", "topic": "Area of Triangle and Napier's Analogy"}
 {"ref": "platform:mhtcet-vedclass-238201", "topic": "Medians, Centroid and Geometric Applications"}
 {"ref": "platform:mhtcet-vedclass-238202", "topic": "Sequences, Series and Quadratic Equations"}
-{"ref": "platform:mhtcet-vedclass-238203", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-238203", "topic": "Projection Rule and Half-Angle Formulae"}
 {"ref": "platform:mhtcet-vedclass-238204", "topic": "Sequences, Series and Quadratic Equations"}
-{"ref": "platform:mhtcet-vedclass-238205", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-238205", "topic": "Projection Rule and Half-Angle Formulae"}
 {"ref": "platform:mhtcet-vedclass-238206", "topic": "Trigonometric Functions of Any Angle"}
 {"ref": "platform:mhtcet-vedclass-238207", "topic": "Sequences, Series and Quadratic Equations"}
-{"ref": "platform:mhtcet-vedclass-238208", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238209", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-238208", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-238209", "topic": "Projection Rule and Half-Angle Formulae"}
 {"ref": "platform:mhtcet-vedclass-238210", "topic": "Homogeneous Equation of Degree Two"}
 {"ref": "platform:mhtcet-vedclass-238211", "topic": "Sequences, Series and Quadratic Equations"}
 {"ref": "platform:mhtcet-vedclass-238212", "topic": "Sequences, Series and Quadratic Equations"}
 {"ref": "platform:mhtcet-vedclass-238213", "topic": "Sequences, Series and Quadratic Equations"}
-{"ref": "platform:mhtcet-vedclass-238214", "topic": "Graphs of Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-238214", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-238215", "topic": "Rolle's Theorem"}
 {"ref": "platform:mhtcet-vedclass-238216", "topic": "Special Functions: Modulus, Signum, Greatest Integer"}
 {"ref": "platform:mhtcet-vedclass-238217", "topic": "Solution of Quadratic Equations"}
 {"ref": "platform:mhtcet-vedclass-238218", "topic": "Increasing and Decreasing Functions"}
-{"ref": "platform:mhtcet-vedclass-238219", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238220", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238221", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238222", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-238223", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-238224", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238225", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238226", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-238219", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238220", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238221", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238222", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-238223", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-238224", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238225", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238226", "topic": "Solution of Triangle: Sine and Cosine Rules"}
 {"ref": "platform:mhtcet-vedclass-238227", "topic": "Sequences, Series and Quadratic Equations"}
 {"ref": "platform:mhtcet-vedclass-238228", "topic": "Sequences, Series and Quadratic Equations"}
 {"ref": "platform:mhtcet-vedclass-238229", "topic": "Growth and Decay"}
-{"ref": "platform:mhtcet-vedclass-238230", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-238230", "topic": "General Solution of Trigonometric Equations"}
 {"ref": "platform:mhtcet-vedclass-238231", "topic": "Growth and Decay"}
 {"ref": "platform:mhtcet-vedclass-238232", "topic": "Sequences, Series and Quadratic Equations"}
 {"ref": "platform:mhtcet-vedclass-238233", "topic": "Sequences, Series and Quadratic Equations"}
@@ -7952,7 +7952,7 @@
 {"ref": "platform:mhtcet-vedclass-238235", "topic": "Sequences, Series and Quadratic Equations"}
 {"ref": "platform:mhtcet-vedclass-238236", "topic": "Sequences, Series and Quadratic Equations"}
 {"ref": "platform:mhtcet-vedclass-238237", "topic": "Sequences, Series and Quadratic Equations"}
-{"ref": "platform:mhtcet-vedclass-238238", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238238", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-238239", "topic": "Sequences, Series and Quadratic Equations"}
 {"ref": "platform:mhtcet-vedclass-238240", "topic": "Sequences, Series and Quadratic Equations"}
 {"ref": "platform:mhtcet-vedclass-238241", "topic": "Growth and Decay"}
@@ -8055,13 +8055,13 @@
 {"ref": "platform:mhtcet-vedclass-238338", "topic": "Equations of Lines in Different Forms"}
 {"ref": "platform:mhtcet-vedclass-238339", "topic": "Vector (Cross) Product"}
 {"ref": "platform:mhtcet-vedclass-238340", "topic": "Vector and Cartesian Equations of a Line"}
-{"ref": "platform:mhtcet-vedclass-238341", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-238341", "topic": "Solution of Triangle: Sine and Cosine Rules"}
 {"ref": "platform:mhtcet-vedclass-238342", "topic": "Distance Between Parallel Lines"}
 {"ref": "platform:mhtcet-vedclass-238343", "topic": "Point of Intersection and Concurrency"}
 {"ref": "platform:mhtcet-vedclass-238344", "topic": "Equations of Lines in Different Forms"}
 {"ref": "platform:mhtcet-vedclass-238345", "topic": "Distance of a Point from a Line"}
 {"ref": "platform:mhtcet-vedclass-238346", "topic": "Equations of Lines in Different Forms"}
-{"ref": "platform:mhtcet-vedclass-238347", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-238347", "topic": "Solution of Triangle: Sine and Cosine Rules"}
 {"ref": "platform:mhtcet-vedclass-238348", "topic": "Locus and Change of Axes"}
 {"ref": "platform:mhtcet-vedclass-238349", "topic": "Medians, Centroid and Geometric Applications"}
 {"ref": "platform:mhtcet-vedclass-238350", "topic": "Condition for Pair of Lines and Point of Intersection"}
@@ -8532,7 +8532,7 @@
 {"ref": "platform:mhtcet-vedclass-238815", "topic": "Angle Between Planes and Between Line and Plane"}
 {"ref": "platform:mhtcet-vedclass-238816", "topic": "Distance of a Point from a Plane"}
 {"ref": "platform:mhtcet-vedclass-238817", "topic": "Equation of a Plane in Different Forms"}
-{"ref": "platform:mhtcet-vedclass-238818", "topic": "Coplanarity of Two Lines"}
+{"ref": "platform:mhtcet-vedclass-238818", "topic": "Scalar Triple Product"}
 {"ref": "platform:mhtcet-vedclass-238819", "topic": "Equation of a Plane in Different Forms"}
 {"ref": "platform:mhtcet-vedclass-238820", "topic": "Equation of a Plane in Different Forms"}
 {"ref": "platform:mhtcet-vedclass-238821", "topic": "Vector and Cartesian Equations of a Line"}
@@ -8572,215 +8572,215 @@
 {"ref": "platform:mhtcet-vedclass-238855", "topic": "Vector and Cartesian Equations of a Line"}
 {"ref": "platform:mhtcet-vedclass-238856", "topic": "Angle Between Planes and Between Line and Plane"}
 {"ref": "platform:mhtcet-vedclass-238857", "topic": "Vector and Cartesian Equations of a Line"}
-{"ref": "platform:mhtcet-vedclass-238858", "topic": "Trigonometric Functions of Allied Angles"}
-{"ref": "platform:mhtcet-vedclass-238859", "topic": "Trigonometric Functions of Allied Angles"}
-{"ref": "platform:mhtcet-vedclass-238860", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238861", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-238862", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238863", "topic": "Trigonometric Functions of Allied Angles"}
-{"ref": "platform:mhtcet-vedclass-238864", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238865", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238866", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-238867", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238868", "topic": "Factorization and Defactorization Formulae"}
-{"ref": "platform:mhtcet-vedclass-238869", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-238870", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238871", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238872", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-238873", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-238874", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238875", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238876", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238877", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238878", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238879", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238880", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238881", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238882", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238883", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238884", "topic": "General Solution of Trigonometric Equations"}
-{"ref": "platform:mhtcet-vedclass-238885", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238886", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238887", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238888", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-238858", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238859", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238860", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238861", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238862", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238863", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238864", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238865", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238866", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238867", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238868", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238869", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238870", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238871", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238872", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238873", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238874", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238875", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238876", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238877", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-238878", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238879", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238880", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-238881", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238882", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-238883", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-238884", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-238885", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238886", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238887", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238888", "topic": "General Solution of Trigonometric Equations"}
 {"ref": "platform:mhtcet-vedclass-238889", "topic": "Even and Odd Functions, Periodic Functions"}
-{"ref": "platform:mhtcet-vedclass-238890", "topic": "Factorization and Defactorization Formulae"}
-{"ref": "platform:mhtcet-vedclass-238891", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238892", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238893", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238894", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238895", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238896", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-238890", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238891", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238892", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238893", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238894", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238895", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238896", "topic": "General Solution of Trigonometric Equations"}
 {"ref": "platform:mhtcet-vedclass-238897", "topic": "Increasing and Decreasing Functions"}
-{"ref": "platform:mhtcet-vedclass-238898", "topic": "Solution of Triangle: Sine and Cosine Rules"}
-{"ref": "platform:mhtcet-vedclass-238899", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238900", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238901", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238902", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238898", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-238899", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238900", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238901", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238902", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-238903", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238904", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-238905", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238906", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238907", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-238908", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-238909", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238910", "topic": "Factorization and Defactorization Formulae"}
-{"ref": "platform:mhtcet-vedclass-238911", "topic": "Factorization and Defactorization Formulae"}
-{"ref": "platform:mhtcet-vedclass-238912", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238913", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238914", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238915", "topic": "Factorization and Defactorization Formulae"}
-{"ref": "platform:mhtcet-vedclass-238916", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238917", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-238918", "topic": "General Solution of Trigonometric Equations"}
-{"ref": "platform:mhtcet-vedclass-238919", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238920", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-238921", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-238922", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238923", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238924", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238925", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-238926", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238927", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238928", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238929", "topic": "General Solution of Trigonometric Equations"}
-{"ref": "platform:mhtcet-vedclass-238930", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-238931", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238932", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238933", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238934", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238935", "topic": "General Solution of Trigonometric Equations"}
-{"ref": "platform:mhtcet-vedclass-238936", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-238937", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-238938", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238939", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238904", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238905", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238906", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238907", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238908", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-238909", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238910", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238911", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238912", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238913", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-238914", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238915", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238916", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238917", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238918", "topic": "Trigonometric Functions of Allied Angles"}
+{"ref": "platform:mhtcet-vedclass-238919", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238920", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-238921", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-238922", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-238923", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238924", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238925", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238926", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-238927", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238928", "topic": "Factorization and Defactorization Formulae"}
+{"ref": "platform:mhtcet-vedclass-238929", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238930", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-238931", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238932", "topic": "Factorization and Defactorization Formulae"}
+{"ref": "platform:mhtcet-vedclass-238933", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-238934", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238935", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238936", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238937", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238938", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-238939", "topic": "Fundamental Identities and Signs in Quadrants"}
 {"ref": "platform:mhtcet-vedclass-238940", "topic": "Derivatives of Implicit Functions"}
-{"ref": "platform:mhtcet-vedclass-238941", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238942", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238943", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238944", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238945", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238946", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-238947", "topic": "Factorization and Defactorization Formulae"}
-{"ref": "platform:mhtcet-vedclass-238948", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238949", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-238950", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238951", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238941", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238942", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238943", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238944", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238945", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238946", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238947", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238948", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238949", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238950", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238951", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-238952", "topic": "Graphs of Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-238953", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-238954", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238955", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238956", "topic": "Trigonometric Functions of Any Angle"}
+{"ref": "platform:mhtcet-vedclass-238954", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238955", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238956", "topic": "General Solution of Trigonometric Equations"}
 {"ref": "platform:mhtcet-vedclass-238957", "topic": "Maxima and Minima"}
 {"ref": "platform:mhtcet-vedclass-238958", "topic": "Distance of a Point from a Line"}
-{"ref": "platform:mhtcet-vedclass-238959", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238960", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238961", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238959", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238960", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238961", "topic": "Multiple and Submultiple Angles"}
 {"ref": "platform:mhtcet-vedclass-238962", "topic": "Approximations and Errors"}
-{"ref": "platform:mhtcet-vedclass-238963", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238964", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238965", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238966", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238967", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238968", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238969", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238970", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238971", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238972", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238973", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238974", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238975", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238976", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238977", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-238978", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-238979", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238980", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238981", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-238982", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238983", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238984", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238985", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238986", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238987", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238988", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238989", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238990", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238991", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238992", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238993", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238994", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238995", "topic": "Solution of Triangle: Sine and Cosine Rules"}
-{"ref": "platform:mhtcet-vedclass-238996", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238997", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-238998", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-238999", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-239000", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239001", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239002", "topic": "General Solution of Trigonometric Equations"}
-{"ref": "platform:mhtcet-vedclass-239003", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239004", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239005", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239006", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239007", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239008", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239009", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239010", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239011", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239012", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-238963", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238964", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238965", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238966", "topic": "Trigonometric Functions of Allied Angles"}
+{"ref": "platform:mhtcet-vedclass-238967", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238968", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-238969", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-238970", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-238971", "topic": "Trigonometric Functions of Allied Angles"}
+{"ref": "platform:mhtcet-vedclass-238972", "topic": "Trigonometric Functions of Allied Angles"}
+{"ref": "platform:mhtcet-vedclass-238973", "topic": "Inverse Trigonometric Functions: Domain and Range"}
+{"ref": "platform:mhtcet-vedclass-238974", "topic": "Trigonometric Functions of Allied Angles"}
+{"ref": "platform:mhtcet-vedclass-238975", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-238976", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-238977", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238978", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-238979", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-238980", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238981", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-238982", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238983", "topic": "Trigonometric Functions of Allied Angles"}
+{"ref": "platform:mhtcet-vedclass-238984", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-238985", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-238986", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-238987", "topic": "Trigonometric Functions of Allied Angles"}
+{"ref": "platform:mhtcet-vedclass-238988", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238989", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-238990", "topic": "Trigonometric Functions of Allied Angles"}
+{"ref": "platform:mhtcet-vedclass-238991", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-238992", "topic": "Trigonometric Functions of Allied Angles"}
+{"ref": "platform:mhtcet-vedclass-238993", "topic": "Trigonometric Functions of Allied Angles"}
+{"ref": "platform:mhtcet-vedclass-238994", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-238995", "topic": "Trigonometric Functions of Allied Angles"}
+{"ref": "platform:mhtcet-vedclass-238996", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-238997", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-238998", "topic": "Factorization and Defactorization Formulae"}
+{"ref": "platform:mhtcet-vedclass-238999", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-239000", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-239001", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-239002", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-239003", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-239004", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-239005", "topic": "Factorization and Defactorization Formulae"}
+{"ref": "platform:mhtcet-vedclass-239006", "topic": "Factorization and Defactorization Formulae"}
+{"ref": "platform:mhtcet-vedclass-239007", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-239008", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-239009", "topic": "Trigonometric Functions of Allied Angles"}
+{"ref": "platform:mhtcet-vedclass-239010", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-239011", "topic": "Factorization and Defactorization Formulae"}
+{"ref": "platform:mhtcet-vedclass-239012", "topic": "Solution of Triangle: Sine and Cosine Rules"}
 {"ref": "platform:mhtcet-vedclass-239013", "topic": "Integrals of Special Forms"}
-{"ref": "platform:mhtcet-vedclass-239014", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239015", "topic": "Properties of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-239016", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239017", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239018", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-239014", "topic": "Factorization and Defactorization Formulae"}
+{"ref": "platform:mhtcet-vedclass-239015", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-239016", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-239017", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-239018", "topic": "Factorization and Defactorization Formulae"}
 {"ref": "platform:mhtcet-vedclass-239019", "topic": "Derivatives of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-239020", "topic": "Solution of Triangle: Sine and Cosine Rules"}
-{"ref": "platform:mhtcet-vedclass-239021", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239022", "topic": "Solution of Triangle: Sine and Cosine Rules"}
-{"ref": "platform:mhtcet-vedclass-239023", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239024", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239025", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-239026", "topic": "Solution of Triangle: Sine and Cosine Rules"}
-{"ref": "platform:mhtcet-vedclass-239027", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239028", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239029", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239030", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239031", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239032", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239033", "topic": "General Solution of Trigonometric Equations"}
-{"ref": "platform:mhtcet-vedclass-239034", "topic": "General Solution of Trigonometric Equations"}
-{"ref": "platform:mhtcet-vedclass-239035", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239036", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239037", "topic": "General Solution of Trigonometric Equations"}
-{"ref": "platform:mhtcet-vedclass-239038", "topic": "Solution of Triangle: Sine and Cosine Rules"}
-{"ref": "platform:mhtcet-vedclass-239039", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239040", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239041", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239042", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239043", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-239044", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239045", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239046", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239047", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239048", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239049", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239050", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239051", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239052", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239053", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-239054", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239055", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-239056", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-239057", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-239058", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-239059", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-239060", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-239061", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-239062", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-239063", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-239064", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-239065", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-239066", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-239020", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-239021", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-239022", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-239023", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-239024", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-239025", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-239026", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-239027", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-239028", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-239029", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-239030", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-239031", "topic": "Factorization and Defactorization Formulae"}
+{"ref": "platform:mhtcet-vedclass-239032", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-239033", "topic": "Factorization and Defactorization Formulae"}
+{"ref": "platform:mhtcet-vedclass-239034", "topic": "Factorization and Defactorization Formulae"}
+{"ref": "platform:mhtcet-vedclass-239035", "topic": "Factorization and Defactorization Formulae"}
+{"ref": "platform:mhtcet-vedclass-239036", "topic": "Factorization and Defactorization Formulae"}
+{"ref": "platform:mhtcet-vedclass-239037", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-239038", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-239039", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-239040", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-239041", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-239042", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-239043", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-239044", "topic": "Factorization and Defactorization Formulae"}
+{"ref": "platform:mhtcet-vedclass-239045", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-239046", "topic": "Factorization and Defactorization Formulae"}
+{"ref": "platform:mhtcet-vedclass-239047", "topic": "Factorization and Defactorization Formulae"}
+{"ref": "platform:mhtcet-vedclass-239048", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-239049", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-239050", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-239051", "topic": "Graphs of Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-239052", "topic": "Graphs of Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-239053", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-239054", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-239055", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-239056", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-239057", "topic": "Trigonometric Functions of Any Angle"}
+{"ref": "platform:mhtcet-vedclass-239058", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-239059", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-239060", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-239061", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-239062", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-239063", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-239064", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-239065", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-239066", "topic": "General Solution of Trigonometric Equations"}
 {"ref": "platform:mhtcet-vedclass-239067", "topic": "Scalar (Dot) Product"}
 {"ref": "platform:mhtcet-vedclass-239068", "topic": "Medians, Centroid and Geometric Applications"}
 {"ref": "platform:mhtcet-vedclass-239069", "topic": "Algebra of Vectors and Collinearity"}
@@ -9594,7 +9594,7 @@
 {"ref": "platform:mhtcet-vedclass-239877", "topic": "Capacitors and Capacitance"}
 {"ref": "platform:mhtcet-vedclass-239878", "topic": "Capacitors and Capacitance"}
 {"ref": "platform:mhtcet-vedclass-239879", "topic": "Capacitors and Capacitance"}
-{"ref": "platform:mhtcet-vedclass-239880", "topic": "Capacitors and Capacitance"}
+{"ref": "platform:mhtcet-vedclass-239880", "topic": "Resonance in LCR Circuits and Q-Factor"}
 {"ref": "platform:mhtcet-vedclass-239881", "topic": "Capacitors and Capacitance"}
 {"ref": "platform:mhtcet-vedclass-239882", "topic": "Dielectric in Capacitor and Van de Graaff Generator"}
 {"ref": "platform:mhtcet-vedclass-239883", "topic": "Combination of Capacitors and Energy Stored"}
@@ -9763,7 +9763,7 @@
 {"ref": "platform:mhtcet-vedclass-240046", "topic": "Collisions: Elastic and Inelastic"}
 {"ref": "platform:mhtcet-vedclass-240047", "topic": "Collisions: Elastic and Inelastic"}
 {"ref": "platform:mhtcet-vedclass-240048", "topic": "Collisions: Elastic and Inelastic"}
-{"ref": "platform:mhtcet-vedclass-240049", "topic": "Applications of Vectors in Physics"}
+{"ref": "platform:mhtcet-vedclass-240049", "topic": "Motion in One Dimension and Equations of Motion"}
 {"ref": "platform:mhtcet-vedclass-240050", "topic": "Momentum, Impulse and Conservation of Momentum"}
 {"ref": "platform:mhtcet-vedclass-240051", "topic": "Collisions: Elastic and Inelastic"}
 {"ref": "platform:mhtcet-vedclass-240052", "topic": "Collisions: Elastic and Inelastic"}
@@ -10557,9 +10557,9 @@
 {"ref": "platform:mhtcet-vedclass-240840", "topic": "Electric Potential and Potential Difference"}
 {"ref": "platform:mhtcet-vedclass-240841", "topic": "Combination of Capacitors and Energy Stored"}
 {"ref": "platform:mhtcet-vedclass-240842", "topic": "Electrostatic Potential Energy"}
-{"ref": "platform:mhtcet-vedclass-240843", "topic": "Electric Potential and Potential Difference"}
+{"ref": "platform:mhtcet-vedclass-240843", "topic": "Kirchhoff's Laws"}
 {"ref": "platform:mhtcet-vedclass-240844", "topic": "Electrostatic Potential Energy"}
-{"ref": "platform:mhtcet-vedclass-240845", "topic": "Electric Potential and Potential Difference"}
+{"ref": "platform:mhtcet-vedclass-240845", "topic": "Wheatstone Bridge and Metre Bridge"}
 {"ref": "platform:mhtcet-vedclass-240846", "topic": "Electrostatic Potential Energy"}
 {"ref": "platform:mhtcet-vedclass-240847", "topic": "Electrostatic Potential Energy"}
 {"ref": "platform:mhtcet-vedclass-240848", "topic": "EMF, Internal Resistance and Cells"}
@@ -11650,50 +11650,50 @@
 {"ref": "platform:mhtcet-vedclass-241933", "topic": "Elasticity: Stress, Strain and Moduli"}
 {"ref": "platform:mhtcet-vedclass-241934", "topic": "Elasticity: Stress, Strain and Moduli"}
 {"ref": "platform:mhtcet-vedclass-241935", "topic": "Energy in SHM"}
-{"ref": "platform:mhtcet-vedclass-241936", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241937", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241938", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241939", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241940", "topic": "Applications of Vectors in Physics"}
+{"ref": "platform:mhtcet-vedclass-241936", "topic": "Graphical Analysis of Motion"}
+{"ref": "platform:mhtcet-vedclass-241937", "topic": "Graphical Analysis of Motion"}
+{"ref": "platform:mhtcet-vedclass-241938", "topic": "Graphical Analysis of Motion"}
+{"ref": "platform:mhtcet-vedclass-241939", "topic": "Graphical Analysis of Motion"}
+{"ref": "platform:mhtcet-vedclass-241940", "topic": "Motion in One Dimension and Equations of Motion"}
 {"ref": "platform:mhtcet-vedclass-241941", "topic": "Collisions: Elastic and Inelastic"}
-{"ref": "platform:mhtcet-vedclass-241942", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241943", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241944", "topic": "Applications of Vectors in Physics"}
+{"ref": "platform:mhtcet-vedclass-241942", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-241943", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-241944", "topic": "Motion in One Dimension and Equations of Motion"}
 {"ref": "platform:mhtcet-vedclass-241945", "topic": "Momentum, Impulse and Conservation of Momentum"}
 {"ref": "platform:mhtcet-vedclass-241946", "topic": "Free Body Diagrams and Connected Bodies"}
 {"ref": "platform:mhtcet-vedclass-241947", "topic": "Rotational Kinematics"}
-{"ref": "platform:mhtcet-vedclass-241948", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241949", "topic": "Applications of Vectors in Physics"}
+{"ref": "platform:mhtcet-vedclass-241948", "topic": "Relative Velocity"}
+{"ref": "platform:mhtcet-vedclass-241949", "topic": "Graphical Analysis of Motion"}
 {"ref": "platform:mhtcet-vedclass-241950", "topic": "Displacement, Velocity and Acceleration in a Plane"}
-{"ref": "platform:mhtcet-vedclass-241951", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241952", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241953", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241954", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241955", "topic": "Applications of Vectors in Physics"}
+{"ref": "platform:mhtcet-vedclass-241951", "topic": "Graphical Analysis of Motion"}
+{"ref": "platform:mhtcet-vedclass-241952", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-241953", "topic": "Displacement, Velocity and Acceleration in a Plane"}
+{"ref": "platform:mhtcet-vedclass-241954", "topic": "Displacement, Velocity and Acceleration in a Plane"}
+{"ref": "platform:mhtcet-vedclass-241955", "topic": "Motion in One Dimension and Equations of Motion"}
 {"ref": "platform:mhtcet-vedclass-241956", "topic": "Momentum, Impulse and Conservation of Momentum"}
 {"ref": "platform:mhtcet-vedclass-241957", "topic": "Newton's Laws of Motion and Inertia"}
 {"ref": "platform:mhtcet-vedclass-241958", "topic": "Newton's Laws of Motion and Inertia"}
 {"ref": "platform:mhtcet-vedclass-241959", "topic": "Terminal Velocity and Reynolds Number"}
 {"ref": "platform:mhtcet-vedclass-241960", "topic": "Free Body Diagrams and Connected Bodies"}
-{"ref": "platform:mhtcet-vedclass-241961", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241962", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241963", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241964", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241965", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241966", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241967", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241968", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241969", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241970", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241971", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241972", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241973", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241974", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241975", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241976", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-241977", "topic": "Applications of Vectors in Physics"}
+{"ref": "platform:mhtcet-vedclass-241961", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-241962", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-241963", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-241964", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-241965", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-241966", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-241967", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-241968", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-241969", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-241970", "topic": "Displacement, Velocity and Acceleration in a Plane"}
+{"ref": "platform:mhtcet-vedclass-241971", "topic": "Displacement, Velocity and Acceleration in a Plane"}
+{"ref": "platform:mhtcet-vedclass-241972", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-241973", "topic": "Displacement, Velocity and Acceleration in a Plane"}
+{"ref": "platform:mhtcet-vedclass-241974", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-241975", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-241976", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-241977", "topic": "Motion in One Dimension and Equations of Motion"}
 {"ref": "platform:mhtcet-vedclass-241978", "topic": "Friction"}
-{"ref": "platform:mhtcet-vedclass-241979", "topic": "Applications of Vectors in Physics"}
+{"ref": "platform:mhtcet-vedclass-241979", "topic": "Displacement, Velocity and Acceleration in a Plane"}
 {"ref": "platform:mhtcet-vedclass-241980", "topic": "Newton's Laws of Motion and Inertia"}
 {"ref": "platform:mhtcet-vedclass-241981", "topic": "Projectile Motion"}
 {"ref": "platform:mhtcet-vedclass-241982", "topic": "Projectile Motion"}
@@ -12909,7 +12909,7 @@
 {"ref": "platform:mhtcet-vedclass-243192", "topic": "Isobaric, Isochoric and Cyclic Processes, PV Diagrams"}
 {"ref": "platform:mhtcet-vedclass-243193", "topic": "Isobaric, Isochoric and Cyclic Processes, PV Diagrams"}
 {"ref": "platform:mhtcet-vedclass-243194", "topic": "Isobaric, Isochoric and Cyclic Processes, PV Diagrams"}
-{"ref": "platform:mhtcet-vedclass-243195", "topic": "Specific Heats of Gases"}
+{"ref": "platform:mhtcet-vedclass-243195", "topic": "Isobaric, Isochoric and Cyclic Processes, PV Diagrams"}
 {"ref": "platform:mhtcet-vedclass-243196", "topic": "Isobaric, Isochoric and Cyclic Processes, PV Diagrams"}
 {"ref": "platform:mhtcet-vedclass-243197", "topic": "Isobaric, Isochoric and Cyclic Processes, PV Diagrams"}
 {"ref": "platform:mhtcet-vedclass-243198", "topic": "Thermodynamic Processes: Isothermal and Adiabatic"}
@@ -13323,7 +13323,7 @@
 {"ref": "platform:mhtcet-vedclass-243606", "topic": "Vibrations of Stretched Strings and Sonometer"}
 {"ref": "platform:mhtcet-vedclass-243607", "topic": "Wave Parameters and Equation of a Wave"}
 {"ref": "platform:mhtcet-vedclass-243608", "topic": "Wave Parameters and Equation of a Wave"}
-{"ref": "platform:mhtcet-vedclass-243609", "topic": "Wave Parameters and Equation of a Wave"}
+{"ref": "platform:mhtcet-vedclass-243609", "topic": "Vibrations of Stretched Strings and Sonometer"}
 {"ref": "platform:mhtcet-vedclass-243610", "topic": "Wave Parameters and Equation of a Wave"}
 {"ref": "platform:mhtcet-vedclass-243611", "topic": "Wave Parameters and Equation of a Wave"}
 {"ref": "platform:mhtcet-vedclass-243612", "topic": "Wave Parameters and Equation of a Wave"}
@@ -13385,7 +13385,7 @@
 {"ref": "platform:mhtcet-vedclass-243668", "topic": "Beats"}
 {"ref": "platform:mhtcet-vedclass-243669", "topic": "Beats"}
 {"ref": "platform:mhtcet-vedclass-243670", "topic": "Beats"}
-{"ref": "platform:mhtcet-vedclass-243671", "topic": "Beats"}
+{"ref": "platform:mhtcet-vedclass-243671", "topic": "Doppler Effect"}
 {"ref": "platform:mhtcet-vedclass-243672", "topic": "Beats"}
 {"ref": "platform:mhtcet-vedclass-243673", "topic": "Beats"}
 {"ref": "platform:mhtcet-vedclass-243674", "topic": "Beats"}
@@ -13729,10 +13729,10 @@
 {"ref": "platform:mhtcet-vedclass-244012", "topic": "Work, Energy and Power"}
 {"ref": "platform:mhtcet-vedclass-246231", "topic": "Hydrogen Spectrum and Spectral Series"}
 {"ref": "platform:mhtcet-vedclass-246765", "topic": "Galvanometer Conversion: Shunt, Ammeter and Voltmeter"}
-{"ref": "platform:mhtcet-vedclass-247554", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-247554", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-247587", "topic": "Increasing and Decreasing Functions"}
 {"ref": "platform:mhtcet-vedclass-250922", "topic": "Combination of Capacitors and Energy Stored"}
-{"ref": "platform:mhtcet-vedclass-25105", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-25105", "topic": "Inverse Trigonometric Functions: Domain and Range"}
 {"ref": "platform:mhtcet-vedclass-255384", "topic": "Elasticity: Stress, Strain and Moduli"}
 {"ref": "platform:mhtcet-vedclass-25727", "topic": "Combined Equation of Two Lines"}
 {"ref": "platform:mhtcet-vedclass-25809", "topic": "Condition for Perpendicular and Coincident Lines"}
@@ -13760,11 +13760,11 @@
 {"ref": "platform:mhtcet-vedclass-273201", "topic": "Elasticity: Stress, Strain and Moduli"}
 {"ref": "platform:mhtcet-vedclass-27421", "topic": "Vector and Cartesian Equations of a Line"}
 {"ref": "platform:mhtcet-vedclass-27438", "topic": "Equation of a Plane in Different Forms"}
-{"ref": "platform:mhtcet-vedclass-277560", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-277560", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-27789", "topic": "Limits at Infinity"}
 {"ref": "platform:mhtcet-vedclass-27938", "topic": "Types of Discontinuity and Removable Discontinuity"}
 {"ref": "platform:mhtcet-vedclass-27943", "topic": "Finding Unknown Constants for Continuity"}
-{"ref": "platform:mhtcet-vedclass-280015", "topic": "Trigonometric Functions of Any Angle"}
+{"ref": "platform:mhtcet-vedclass-280015", "topic": "General Solution of Trigonometric Equations"}
 {"ref": "platform:mhtcet-vedclass-280205", "topic": "Propagation of Errors"}
 {"ref": "platform:mhtcet-vedclass-280206", "topic": "Propagation of Errors"}
 {"ref": "platform:mhtcet-vedclass-280207", "topic": "Propagation of Errors"}
@@ -13795,12 +13795,12 @@
 {"ref": "platform:mhtcet-vedclass-280232", "topic": "Propagation of Errors"}
 {"ref": "platform:mhtcet-vedclass-280233", "topic": "Propagation of Errors"}
 {"ref": "platform:mhtcet-vedclass-280234", "topic": "Dimensional Analysis and Its Applications"}
-{"ref": "platform:mhtcet-vedclass-280235", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-280236", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-280237", "topic": "Applications of Vectors in Physics"}
-{"ref": "platform:mhtcet-vedclass-280238", "topic": "Applications of Vectors in Physics"}
+{"ref": "platform:mhtcet-vedclass-280235", "topic": "Graphical Analysis of Motion"}
+{"ref": "platform:mhtcet-vedclass-280236", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-280237", "topic": "Motion in One Dimension and Equations of Motion"}
+{"ref": "platform:mhtcet-vedclass-280238", "topic": "Motion in One Dimension and Equations of Motion"}
 {"ref": "platform:mhtcet-vedclass-280239", "topic": "Relative Velocity"}
-{"ref": "platform:mhtcet-vedclass-280240", "topic": "Applications of Vectors in Physics"}
+{"ref": "platform:mhtcet-vedclass-280240", "topic": "Motion in One Dimension and Equations of Motion"}
 {"ref": "platform:mhtcet-vedclass-280241", "topic": "Uniform Circular Motion and Centripetal Force"}
 {"ref": "platform:mhtcet-vedclass-280242", "topic": "Rotational Kinetic Energy and Rolling Motion"}
 {"ref": "platform:mhtcet-vedclass-280243", "topic": "Rotational Kinematics"}
@@ -14584,13 +14584,13 @@
 {"ref": "platform:mhtcet-vedclass-281021", "topic": "Aufbau Principle, Pauli and Hund's Rule"}
 {"ref": "platform:mhtcet-vedclass-281022", "topic": "Electronic Configuration"}
 {"ref": "platform:mhtcet-vedclass-281023", "topic": "de Broglie Wavelength"}
-{"ref": "platform:mhtcet-vedclass-281024", "topic": "Bohr's Atomic Model"}
+{"ref": "platform:mhtcet-vedclass-281024", "topic": "Wave-Particle Duality"}
 {"ref": "platform:mhtcet-vedclass-281025", "topic": "Photon and Its Properties"}
 {"ref": "platform:mhtcet-vedclass-281026", "topic": "Photon and Its Properties"}
 {"ref": "platform:mhtcet-vedclass-281027", "topic": "Hydrogen Spectrum and Spectral Series"}
 {"ref": "platform:mhtcet-vedclass-281028", "topic": "Hydrogen Spectrum and Spectral Series"}
 {"ref": "platform:mhtcet-vedclass-281029", "topic": "Energy Levels and Radius of Orbits"}
-{"ref": "platform:mhtcet-vedclass-281030", "topic": "Bohr's Atomic Model"}
+{"ref": "platform:mhtcet-vedclass-281030", "topic": "de Broglie Wavelength"}
 {"ref": "platform:mhtcet-vedclass-281031", "topic": "Energy Levels and Radius of Orbits"}
 {"ref": "platform:mhtcet-vedclass-281032", "topic": "Energy Levels and Radius of Orbits"}
 {"ref": "platform:mhtcet-vedclass-281033", "topic": "Atomic Number, Mass Number, Isotopes and Isobars"}
@@ -14774,7 +14774,7 @@
 {"ref": "platform:mhtcet-vedclass-281211", "topic": "Group 1: Chemical Properties and Anomalous Lithium"}
 {"ref": "platform:mhtcet-vedclass-281212", "topic": "Group 1: Chemical Properties and Anomalous Lithium"}
 {"ref": "platform:mhtcet-vedclass-281213", "topic": "Oxidation Number and Its Calculation"}
-{"ref": "platform:mhtcet-vedclass-281214", "topic": "Oxidation and Reduction Concepts"}
+{"ref": "platform:mhtcet-vedclass-281214", "topic": "Classification of Crystalline Solids"}
 {"ref": "platform:mhtcet-vedclass-281215", "topic": "Properties and Compounds of Hydrogen, Water and H2O2"}
 {"ref": "platform:mhtcet-vedclass-281216", "topic": "Important Compounds of Sodium and Calcium"}
 {"ref": "platform:mhtcet-vedclass-281217", "topic": "Important Compounds of Sodium and Calcium"}
@@ -15386,7 +15386,7 @@
 {"ref": "platform:mhtcet-vedclass-281821", "topic": "Laws of Logarithms"}
 {"ref": "platform:mhtcet-vedclass-281822", "topic": "Maxima and Minima"}
 {"ref": "platform:mhtcet-vedclass-281823", "topic": "Limits at Infinity"}
-{"ref": "platform:mhtcet-vedclass-281824", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-281824", "topic": "Compound Angles"}
 {"ref": "platform:mhtcet-vedclass-281825", "topic": "Solution of Quadratic Equations"}
 {"ref": "platform:mhtcet-vedclass-281826", "topic": "Classical Definition of Probability"}
 {"ref": "platform:mhtcet-vedclass-281827", "topic": "Cube Roots of Unity"}
@@ -15406,17 +15406,17 @@
 {"ref": "platform:mhtcet-vedclass-281841", "topic": "Exponential Form and De Moivre's Theorem"}
 {"ref": "platform:mhtcet-vedclass-281842", "topic": "Introduction and Algebra of Complex Numbers"}
 {"ref": "platform:mhtcet-vedclass-281843", "topic": "Problems on Permutations and Combinations"}
-{"ref": "platform:mhtcet-vedclass-281844", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-281845", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-281846", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-281847", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-281848", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-281849", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-281850", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-281851", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-281852", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-281853", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-281854", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-281844", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-281845", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-281846", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-281847", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-281848", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-281849", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-281850", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-281851", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-281852", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-281853", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-281854", "topic": "Multiple and Submultiple Angles"}
 {"ref": "platform:mhtcet-vedclass-281855", "topic": "Combinations and Properties of nCr"}
 {"ref": "platform:mhtcet-vedclass-281856", "topic": "Binomial Theorem"}
 {"ref": "platform:mhtcet-vedclass-281857", "topic": "Point of Intersection and Concurrency"}
@@ -15504,27 +15504,27 @@
 {"ref": "platform:mhtcet-vedclass-281939", "topic": "Conditional and Biconditional Statements"}
 {"ref": "platform:mhtcet-vedclass-281940", "topic": "Duality and Converse, Inverse, Contrapositive"}
 {"ref": "platform:mhtcet-vedclass-281941", "topic": "Statements and Truth Values"}
-{"ref": "platform:mhtcet-vedclass-281942", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-281943", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-281944", "topic": "Solution of Triangle: Sine and Cosine Rules"}
-{"ref": "platform:mhtcet-vedclass-281945", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-281942", "topic": "Multiple and Submultiple Angles"}
+{"ref": "platform:mhtcet-vedclass-281943", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-281944", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-281945", "topic": "Compound Angles"}
 {"ref": "platform:mhtcet-vedclass-281946", "topic": "Derivatives of Implicit Functions"}
-{"ref": "platform:mhtcet-vedclass-281947", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-281948", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-281949", "topic": "Projection Rule and Half-Angle Formulae"}
-{"ref": "platform:mhtcet-vedclass-281950", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-281951", "topic": "Factorization and Defactorization Formulae"}
-{"ref": "platform:mhtcet-vedclass-281952", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-281953", "topic": "Factorization and Defactorization Formulae"}
-{"ref": "platform:mhtcet-vedclass-281954", "topic": "Factorization and Defactorization Formulae"}
-{"ref": "platform:mhtcet-vedclass-281955", "topic": "Factorization and Defactorization Formulae"}
-{"ref": "platform:mhtcet-vedclass-281956", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-281957", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-281958", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-281959", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-281960", "topic": "Factorization and Defactorization Formulae"}
-{"ref": "platform:mhtcet-vedclass-281961", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-281962", "topic": "Graphs of Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-281947", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-281948", "topic": "Trigonometric Functions of Allied Angles"}
+{"ref": "platform:mhtcet-vedclass-281949", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-281950", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-281951", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-281952", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-281953", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-281954", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-281955", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-281956", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-281957", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-281958", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-281959", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-281960", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-281961", "topic": "General Solution of Trigonometric Equations"}
+{"ref": "platform:mhtcet-vedclass-281962", "topic": "General Solution of Trigonometric Equations"}
 {"ref": "platform:mhtcet-vedclass-281963", "topic": "Approximations and Errors"}
 {"ref": "platform:mhtcet-vedclass-281964", "topic": "Equations of Lines in Different Forms"}
 {"ref": "platform:mhtcet-vedclass-281965", "topic": "Point of Intersection and Concurrency"}
@@ -15638,28 +15638,28 @@
 {"ref": "platform:mhtcet-vedclass-282073", "topic": "Statements and Truth Values"}
 {"ref": "platform:mhtcet-vedclass-282074", "topic": "Duality and Converse, Inverse, Contrapositive"}
 {"ref": "platform:mhtcet-vedclass-282075", "topic": "Conditional and Biconditional Statements"}
-{"ref": "platform:mhtcet-vedclass-282076", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282077", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282078", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282079", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282080", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282081", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282082", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282083", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282084", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282085", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282086", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282087", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282088", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282089", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282090", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282091", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282092", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282093", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282094", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282095", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282096", "topic": "Trigonometric Functions of Angles of a Triangle"}
-{"ref": "platform:mhtcet-vedclass-282097", "topic": "Trigonometric Functions of Angles of a Triangle"}
+{"ref": "platform:mhtcet-vedclass-282076", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-282077", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-282078", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-282079", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-282080", "topic": "Area of Triangle and Napier's Analogy"}
+{"ref": "platform:mhtcet-vedclass-282081", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-282082", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-282083", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-282084", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-282085", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-282086", "topic": "Projection Rule and Half-Angle Formulae"}
+{"ref": "platform:mhtcet-vedclass-282087", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-282088", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-282089", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-282090", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-282091", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-282092", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-282093", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-282094", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-282095", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-282096", "topic": "Solution of Triangle: Sine and Cosine Rules"}
+{"ref": "platform:mhtcet-vedclass-282097", "topic": "Solution of Triangle: Sine and Cosine Rules"}
 {"ref": "platform:mhtcet-vedclass-282098", "topic": "Transpose, Symmetric and Skew-Symmetric Matrices"}
 {"ref": "platform:mhtcet-vedclass-282099", "topic": "Inverse of a Matrix and Elementary Transformations"}
 {"ref": "platform:mhtcet-vedclass-282100", "topic": "Inverse of a Matrix and Elementary Transformations"}
@@ -15693,25 +15693,25 @@
 {"ref": "platform:mhtcet-vedclass-282128", "topic": "Inverse of a Matrix and Elementary Transformations"}
 {"ref": "platform:mhtcet-vedclass-282129", "topic": "Solution of Linear Equations: Cramer's Rule"}
 {"ref": "platform:mhtcet-vedclass-282130", "topic": "Minors, Cofactors and Adjoint"}
-{"ref": "platform:mhtcet-vedclass-282131", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-282132", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-282133", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-282134", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-282135", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-282131", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282132", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282133", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282134", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282135", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-282136", "topic": "Derivatives of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-282137", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-282137", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-282138", "topic": "Derivatives of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-282139", "topic": "Fundamental Identities and Signs in Quadrants"}
-{"ref": "platform:mhtcet-vedclass-282140", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-282141", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-282142", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-282143", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-282144", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-282145", "topic": "Multiple and Submultiple Angles"}
-{"ref": "platform:mhtcet-vedclass-282146", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-282147", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-282148", "topic": "Trigonometric Functions of Any Angle"}
-{"ref": "platform:mhtcet-vedclass-282149", "topic": "Trigonometric Functions of Allied Angles"}
+{"ref": "platform:mhtcet-vedclass-282139", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282140", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282141", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282142", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282143", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282144", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282145", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282146", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282147", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282148", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282149", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-282150", "topic": "Even and Odd Functions, Periodic Functions"}
 {"ref": "platform:mhtcet-vedclass-282151", "topic": "Integration by Substitution"}
 {"ref": "platform:mhtcet-vedclass-282152", "topic": "Inverse of a Function"}
@@ -15766,18 +15766,18 @@
 {"ref": "platform:mhtcet-vedclass-282201", "topic": "Application of Logic to Switching Circuits"}
 {"ref": "platform:mhtcet-vedclass-282202", "topic": "Tautology, Contradiction and Contingency"}
 {"ref": "platform:mhtcet-vedclass-282203", "topic": "Algebra of Statements and Logical Equivalence"}
-{"ref": "platform:mhtcet-vedclass-282204", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-282204", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-282205", "topic": "Derivatives of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-282206", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-282207", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-282208", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-282209", "topic": "Graphs of Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282206", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282207", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282208", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282209", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-282210", "topic": "Integration by Parts"}
-{"ref": "platform:mhtcet-vedclass-282211", "topic": "Compound Angles"}
-{"ref": "platform:mhtcet-vedclass-282212", "topic": "Graphs of Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-282213", "topic": "Fundamental Identities and Signs in Quadrants"}
+{"ref": "platform:mhtcet-vedclass-282211", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282212", "topic": "Properties of Inverse Trigonometric Functions"}
+{"ref": "platform:mhtcet-vedclass-282213", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-282214", "topic": "Derivatives of Inverse Trigonometric Functions"}
-{"ref": "platform:mhtcet-vedclass-282215", "topic": "Compound Angles"}
+{"ref": "platform:mhtcet-vedclass-282215", "topic": "Properties of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-282216", "topic": "Derivatives of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-282217", "topic": "Derivatives of Inverse Trigonometric Functions"}
 {"ref": "platform:mhtcet-vedclass-282218", "topic": "Derivatives of Parametric Functions"}
@@ -16072,7 +16072,7 @@
 {"ref": "platform:mhtcet-vedclass-282505", "topic": "Vector (Cross) Product"}
 {"ref": "platform:mhtcet-vedclass-282506", "topic": "Scalar Triple Product"}
 {"ref": "platform:mhtcet-vedclass-282507", "topic": "Vector (Cross) Product"}
-{"ref": "platform:mhtcet-vedclass-282508", "topic": "Vector (Cross) Product"}
+{"ref": "platform:mhtcet-vedclass-282508", "topic": "Angle Between Planes and Between Line and Plane"}
 {"ref": "platform:mhtcet-vedclass-282509", "topic": "Vector (Cross) Product"}
 {"ref": "platform:mhtcet-vedclass-282510", "topic": "Vector Triple Product"}
 {"ref": "platform:mhtcet-vedclass-282511", "topic": "Vector and Cartesian Equations of a Line"}
@@ -16398,7 +16398,7 @@
 {"ref": "platform:mhtcet-vedclass-5050", "topic": "Dielectric in Capacitor and Van de Graaff Generator"}
 {"ref": "platform:mhtcet-vedclass-5112", "topic": "Combination of Capacitors and Energy Stored"}
 {"ref": "platform:mhtcet-vedclass-5149", "topic": "Combination of Capacitors and Energy Stored"}
-{"ref": "platform:mhtcet-vedclass-515", "topic": "Applications of Vectors in Physics"}
+{"ref": "platform:mhtcet-vedclass-515", "topic": "Graphical Analysis of Motion"}
 {"ref": "platform:mhtcet-vedclass-6165", "topic": "Magnetic Moment of Current Loop and Revolving Electron"}
 {"ref": "platform:mhtcet-vedclass-6212", "topic": "Solenoid and Toroid"}
 {"ref": "platform:mhtcet-vedclass-64915", "topic": "Isomerism"}

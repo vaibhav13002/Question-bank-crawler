@@ -785,7 +785,7 @@
 {"ref": "platform:jeemain-2018-04-16-s1-phy-q13", "topic": "Transformers"}
 {"ref": "platform:jeemain-2018-04-16-s1-phy-q14", "topic": "Propagation of Errors"}
 {"ref": "platform:jeemain-2018-04-16-s1-phy-q15", "topic": "Spring-Mass Systems"}
-{"ref": "platform:jeemain-2018-04-16-s1-phy-q16", "topic": "Energy Levels and Spectral Series"}
+{"ref": "platform:jeemain-2018-04-16-s1-phy-q16", "topic": "Mass-Energy Equivalence and Binding Energy"}
 {"ref": "platform:jeemain-2018-04-16-s1-phy-q17", "topic": "Standing Waves in Organ Pipes"}
 {"ref": "platform:jeemain-2018-04-16-s1-phy-q18", "topic": "Charging and Discharging of Capacitors (RC Circuits)"}
 {"ref": "platform:jeemain-2018-04-16-s1-phy-q19", "topic": "Kepler's Laws of Planetary Motion"}
@@ -1991,7 +1991,7 @@
 {"ref": "platform:jeemain-2019-04-10-s2-che-q21", "topic": "Enthalpy and Heat Capacity"}
 {"ref": "platform:jeemain-2019-04-10-s2-che-q22", "topic": "Stoichiometry and Limiting Reagent"}
 {"ref": "platform:jeemain-2019-04-10-s2-che-q23", "topic": "Hydrolysis of Salts"}
-{"ref": "platform:jeemain-2019-04-10-s2-che-q24", "topic": "Conformations"}
+{"ref": "platform:jeemain-2019-04-10-s2-che-q24", "topic": "Conformations of Alkanes"}
 {"ref": "platform:jeemain-2019-04-10-s2-che-q25", "topic": "Hydrides"}
 {"ref": "platform:jeemain-2019-04-10-s2-che-q26", "topic": "Crystal Field Theory"}
 {"ref": "platform:jeemain-2019-04-10-s2-che-q27", "topic": "Molar Conductivity and Kohlrausch's Law"}
@@ -2083,7 +2083,7 @@
 {"ref": "platform:jeemain-2019-04-12-s1-che-q23", "topic": "Valency, Oxidation States and Chemical Reactivity"}
 {"ref": "platform:jeemain-2019-04-12-s1-che-q24", "topic": "Crystal Field Theory"}
 {"ref": "platform:jeemain-2019-04-12-s1-che-q25", "topic": "Mole Concept and Molar Mass"}
-{"ref": "platform:jeemain-2019-04-12-s1-che-q26", "topic": "Acidity and Basicity of Organic Compounds"}
+{"ref": "platform:jeemain-2019-04-12-s1-che-q26", "topic": "Basicity of Amines"}
 {"ref": "platform:jeemain-2019-04-12-s1-che-q27", "topic": "Types of Redox Reactions"}
 {"ref": "platform:jeemain-2019-04-12-s1-che-q28", "topic": "Nitrogen and Phosphorus Compounds"}
 {"ref": "platform:jeemain-2019-04-12-s1-che-q29", "topic": "Electrode Potential and EMF"}
@@ -2739,7 +2739,7 @@
 {"ref": "platform:jeemain-2020-09-02-s1-mat-q24", "topic": "Permutations"}
 {"ref": "platform:jeemain-2020-09-02-s1-mat-q25", "topic": "Definite Integrals and Properties"}
 {"ref": "platform:jeemain-2020-09-02-s1-mat-q3", "topic": "Area Involving Conic Sections"}
-{"ref": "platform:jeemain-2020-09-02-s1-mat-q4", "topic": "Functions: Domain, Codomain and Range"}
+{"ref": "platform:jeemain-2020-09-02-s1-mat-q4", "topic": "Domain and Range of Inverse Trigonometric Functions"}
 {"ref": "platform:jeemain-2020-09-02-s1-mat-q5", "topic": "Sum of Special Series"}
 {"ref": "platform:jeemain-2020-09-02-s1-mat-q6", "topic": "Euler Form and De Moivre's Theorem"}
 {"ref": "platform:jeemain-2020-09-02-s1-mat-q7", "topic": "Variable Separable Method"}
@@ -3179,7 +3179,7 @@
 {"ref": "platform:jeemain-2020-09-05-s1-mat-q15", "topic": "Geometry of Complex Numbers and Loci"}
 {"ref": "platform:jeemain-2020-09-05-s1-mat-q16", "topic": "Evaluation of Determinants"}
 {"ref": "platform:jeemain-2020-09-05-s1-mat-q17", "topic": "Mathematical Reasoning and Logic"}
-{"ref": "platform:jeemain-2020-09-05-s1-mat-q18", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeemain-2020-09-05-s1-mat-q18", "topic": "Determinants of Order Two and Three"}
 {"ref": "platform:jeemain-2020-09-05-s1-mat-q19", "topic": "Variance and Standard Deviation"}
 {"ref": "platform:jeemain-2020-09-05-s1-mat-q2", "topic": "Second Order Derivatives"}
 {"ref": "platform:jeemain-2020-09-05-s1-mat-q20", "topic": "Definite Integrals and Properties"}
@@ -3804,7 +3804,7 @@
 {"ref": "platform:jeemain-2021-02-25-s2-phy-q6", "topic": "Dimensions of Physical Quantities"}
 {"ref": "platform:jeemain-2021-02-25-s2-phy-q7", "topic": "Simple and Compound Pendulums"}
 {"ref": "platform:jeemain-2021-02-25-s2-phy-q8", "topic": "Resonance and Quality Factor"}
-{"ref": "platform:jeemain-2021-02-25-s2-phy-q9", "topic": "Uniform Circular Motion"}
+{"ref": "platform:jeemain-2021-02-25-s2-phy-q9", "topic": "Velocity and Acceleration in SHM"}
 {"ref": "platform:jeemain-2021-02-26-s1-che-q1", "topic": "Alkanes: Preparation and Properties"}
 {"ref": "platform:jeemain-2021-02-26-s1-che-q10", "topic": "Natural and Synthetic Rubber"}
 {"ref": "platform:jeemain-2021-02-26-s1-che-q11", "topic": "Preparation of Aldehydes and Ketones"}
@@ -4169,7 +4169,7 @@
 {"ref": "platform:jeemain-2021-03-17-s1-che-q11", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
 {"ref": "platform:jeemain-2021-03-17-s1-che-q12", "topic": "Purification and Chromatography"}
 {"ref": "platform:jeemain-2021-03-17-s1-che-q13", "topic": "Drug-Target Interaction"}
-{"ref": "platform:jeemain-2021-03-17-s1-che-q14", "topic": "IUPAC Nomenclature"}
+{"ref": "platform:jeemain-2021-03-17-s1-che-q14", "topic": "Nomenclature and Structure of Carbonyl Group"}
 {"ref": "platform:jeemain-2021-03-17-s1-che-q15", "topic": "Valence Bond Theory and Hybridisation"}
 {"ref": "platform:jeemain-2021-03-17-s1-che-q16", "topic": "Preparation of Amines"}
 {"ref": "platform:jeemain-2021-03-17-s1-che-q17", "topic": "Classification of Colloids"}
@@ -4312,7 +4312,7 @@
 {"ref": "platform:jeemain-2021-03-17-s2-mat-q5", "topic": "Intuitive Idea of Limits"}
 {"ref": "platform:jeemain-2021-03-17-s2-mat-q6", "topic": "Simplification and Equations"}
 {"ref": "platform:jeemain-2021-03-17-s2-mat-q7", "topic": "Linear Differential Equations"}
-{"ref": "platform:jeemain-2021-03-17-s2-mat-q8", "topic": "Continuity of a Function"}
+{"ref": "platform:jeemain-2021-03-17-s2-mat-q8", "topic": "Increasing and Decreasing Functions"}
 {"ref": "platform:jeemain-2021-03-17-s2-mat-q9", "topic": "Tangents and Normals to a Parabola"}
 {"ref": "platform:jeemain-2021-03-17-s2-phy-q1", "topic": "Logic Gates"}
 {"ref": "platform:jeemain-2021-03-17-s2-phy-q10", "topic": "Potential Energy of a Spring"}
@@ -4376,7 +4376,7 @@
 {"ref": "platform:jeemain-2021-03-18-s1-che-q9", "topic": "Acid Derivatives"}
 {"ref": "platform:jeemain-2021-03-18-s1-mat-q1", "topic": "Consistency of Systems of Equations"}
 {"ref": "platform:jeemain-2021-03-18-s1-mat-q10", "topic": "Components of a Vector and Position Vector"}
-{"ref": "platform:jeemain-2021-03-18-s1-mat-q11", "topic": "Functions: Domain, Codomain and Range"}
+{"ref": "platform:jeemain-2021-03-18-s1-mat-q11", "topic": "Domain and Range of Inverse Trigonometric Functions"}
 {"ref": "platform:jeemain-2021-03-18-s1-mat-q12", "topic": "Sum of Special Series"}
 {"ref": "platform:jeemain-2021-03-18-s1-mat-q13", "topic": "Method of Differences and Telescoping"}
 {"ref": "platform:jeemain-2021-03-18-s1-mat-q14", "topic": "Integration by Substitution"}
@@ -4974,7 +4974,7 @@
 {"ref": "platform:jeemain-2021-07-25-s2-phy-q7", "topic": "Surface Tension and Surface Energy"}
 {"ref": "platform:jeemain-2021-07-25-s2-phy-q8", "topic": "Potentiometer"}
 {"ref": "platform:jeemain-2021-07-25-s2-phy-q9", "topic": "Total Internal Reflection"}
-{"ref": "platform:jeemain-2021-07-27-s1-che-q1", "topic": "Conformations"}
+{"ref": "platform:jeemain-2021-07-27-s1-che-q1", "topic": "Conformations of Alkanes"}
 {"ref": "platform:jeemain-2021-07-27-s1-che-q10", "topic": "Bond Fission, Carbocations, Carbanions and Free Radicals"}
 {"ref": "platform:jeemain-2021-07-27-s1-che-q11", "topic": "Basicity of Amines"}
 {"ref": "platform:jeemain-2021-07-27-s1-che-q12", "topic": "Crystal Lattices and Unit Cells"}
@@ -5080,7 +5080,7 @@
 {"ref": "platform:jeemain-2021-07-27-s2-che-q21", "topic": "Kp, Kc and Reaction Quotient"}
 {"ref": "platform:jeemain-2021-07-27-s2-che-q22", "topic": "Abnormal Molar Masses and van't Hoff Factor"}
 {"ref": "platform:jeemain-2021-07-27-s2-che-q23", "topic": "Definitions and Terminology"}
-{"ref": "platform:jeemain-2021-07-27-s2-che-q24", "topic": "Conformations"}
+{"ref": "platform:jeemain-2021-07-27-s2-che-q24", "topic": "Conformations of Alkanes"}
 {"ref": "platform:jeemain-2021-07-27-s2-che-q25", "topic": "First Order Reactions and Half-Life"}
 {"ref": "platform:jeemain-2021-07-27-s2-che-q26", "topic": "Equivalent Concept and Titrations"}
 {"ref": "platform:jeemain-2021-07-27-s2-che-q27", "topic": "Stoichiometry and Limiting Reagent"}
@@ -6120,7 +6120,7 @@
 {"ref": "platform:jeemain-2022-06-25-s2-phy-q12", "topic": "Phasors and Series LCR Circuit"}
 {"ref": "platform:jeemain-2022-06-25-s2-phy-q13", "topic": "Nature of Electromagnetic Waves"}
 {"ref": "platform:jeemain-2022-06-25-s2-phy-q14", "topic": "Coherent Sources and Interference"}
-{"ref": "platform:jeemain-2022-06-25-s2-phy-q15", "topic": "Refraction and Snell's Law"}
+{"ref": "platform:jeemain-2022-06-25-s2-phy-q15", "topic": "Polarisation and Brewster's Law"}
 {"ref": "platform:jeemain-2022-06-25-s2-phy-q16", "topic": "Wave Nature of Matter and de Broglie Wavelength"}
 {"ref": "platform:jeemain-2022-06-25-s2-phy-q17", "topic": "Size and Density of Nucleus"}
 {"ref": "platform:jeemain-2022-06-25-s2-phy-q18", "topic": "Logic Gates"}
@@ -7958,7 +7958,7 @@
 {"ref": "platform:jeemain-2023-01-25-s1-che-q42", "topic": "Elimination Reactions"}
 {"ref": "platform:jeemain-2023-01-25-s1-che-q43", "topic": "Extraction of Iron, Copper, Zinc and Aluminium"}
 {"ref": "platform:jeemain-2023-01-25-s1-che-q44", "topic": "Preparation of Phenols"}
-{"ref": "platform:jeemain-2023-01-25-s1-che-q45", "topic": "Conformations"}
+{"ref": "platform:jeemain-2023-01-25-s1-che-q45", "topic": "Conformations of Alkanes"}
 {"ref": "platform:jeemain-2023-01-25-s1-che-q46", "topic": "Hydrogen Peroxide"}
 {"ref": "platform:jeemain-2023-01-25-s1-che-q47", "topic": "Analgesics, Tranquilizers and Antimicrobials"}
 {"ref": "platform:jeemain-2023-01-25-s1-che-q48", "topic": "Monosaccharides: Glucose and Fructose"}
@@ -8374,7 +8374,7 @@
 {"ref": "platform:jeemain-2023-01-30-s1-phy-q16", "topic": "Motion of Centre of Mass and Variable Mass Systems"}
 {"ref": "platform:jeemain-2023-01-30-s1-phy-q17", "topic": "Thermal Expansion"}
 {"ref": "platform:jeemain-2023-01-30-s1-phy-q18", "topic": "Collisions in One Dimension"}
-{"ref": "platform:jeemain-2023-01-30-s1-phy-q19", "topic": "Electric Field"}
+{"ref": "platform:jeemain-2023-01-30-s1-phy-q19", "topic": "Dimensional Analysis and Its Applications"}
 {"ref": "platform:jeemain-2023-01-30-s1-phy-q2", "topic": "Communication Systems and Propagation of Waves"}
 {"ref": "platform:jeemain-2023-01-30-s1-phy-q20", "topic": "Gravitational Potential and Potential Energy"}
 {"ref": "platform:jeemain-2023-01-30-s1-phy-q21", "topic": "Optics Experiments (Mirror, Lens, Prism)"}
@@ -9234,7 +9234,7 @@
 {"ref": "platform:jeemain-2023-04-10-s1-che-q88", "topic": "Gas Laws"}
 {"ref": "platform:jeemain-2023-04-10-s1-che-q89", "topic": "Abnormal Molar Masses and van't Hoff Factor"}
 {"ref": "platform:jeemain-2023-04-10-s1-che-q90", "topic": "Equilibrium in Physical Processes"}
-{"ref": "platform:jeemain-2023-04-10-s1-mat-q1", "topic": "Adjoint and Inverse of a Matrix"}
+{"ref": "platform:jeemain-2023-04-10-s1-mat-q1", "topic": "Determinants of Order Two and Three"}
 {"ref": "platform:jeemain-2023-04-10-s1-mat-q10", "topic": "Adjoint, Inverse and Properties of Determinants"}
 {"ref": "platform:jeemain-2023-04-10-s1-mat-q11", "topic": "Geometry of Complex Numbers and Loci"}
 {"ref": "platform:jeemain-2023-04-10-s1-mat-q12", "topic": "Multiple and Sub-Multiple Angles"}
@@ -10022,7 +10022,7 @@
 {"ref": "platform:jeemain-2024-01-27-s2-che-q36", "topic": "Structural Representation and Classification"}
 {"ref": "platform:jeemain-2024-01-27-s2-che-q37", "topic": "Nature of C-X Bond"}
 {"ref": "platform:jeemain-2024-01-27-s2-che-q38", "topic": "Catalysis"}
-{"ref": "platform:jeemain-2024-01-27-s2-che-q39", "topic": "Structural Representation and Classification"}
+{"ref": "platform:jeemain-2024-01-27-s2-che-q39", "topic": "Nomenclature and Structure of Carbonyl Group"}
 {"ref": "platform:jeemain-2024-01-27-s2-che-q40", "topic": "Preparation of Amines"}
 {"ref": "platform:jeemain-2024-01-27-s2-che-q41", "topic": "Conformations of Alkanes"}
 {"ref": "platform:jeemain-2024-01-27-s2-che-q42", "topic": "Purification and Qualitative and Quantitative Analysis"}
@@ -10195,7 +10195,7 @@
 {"ref": "platform:jeemain-2024-01-29-s1-phy-q8", "topic": "Work Done by Constant and Variable Forces"}
 {"ref": "platform:jeemain-2024-01-29-s1-phy-q9", "topic": "Wave Nature of Matter and de Broglie Wavelength"}
 {"ref": "platform:jeemain-2024-01-29-s2-che-q31", "topic": "Ionisation Enthalpy"}
-{"ref": "platform:jeemain-2024-01-29-s2-che-q32", "topic": "Alkenes: Reactions and Markovnikov's Rule"}
+{"ref": "platform:jeemain-2024-01-29-s2-che-q32", "topic": "Chemical Reactions of Amines"}
 {"ref": "platform:jeemain-2024-01-29-s2-che-q33", "topic": "Qualitative Analysis of Cations"}
 {"ref": "platform:jeemain-2024-01-29-s2-che-q34", "topic": "IUPAC Nomenclature of Coordination Compounds"}
 {"ref": "platform:jeemain-2024-01-29-s2-che-q35", "topic": "Electron Gain Enthalpy"}
@@ -10657,7 +10657,7 @@
 {"ref": "platform:jeemain-2024-02-01-s1-che-q41", "topic": "Polarity, Dipole Moment and Fajans' Rule"}
 {"ref": "platform:jeemain-2024-02-01-s1-che-q42", "topic": "SN1 and SN2 Reactions"}
 {"ref": "platform:jeemain-2024-02-01-s1-che-q43", "topic": "Balancing Redox Reactions"}
-{"ref": "platform:jeemain-2024-02-01-s1-che-q44", "topic": "IUPAC Nomenclature"}
+{"ref": "platform:jeemain-2024-02-01-s1-che-q44", "topic": "Classification and Nomenclature"}
 {"ref": "platform:jeemain-2024-02-01-s1-che-q45", "topic": "Purification and Qualitative and Quantitative Analysis"}
 {"ref": "platform:jeemain-2024-02-01-s1-che-q46", "topic": "Titrimetric Exercises"}
 {"ref": "platform:jeemain-2024-02-01-s1-che-q47", "topic": "First Law of Thermodynamics"}
@@ -11536,7 +11536,7 @@
 {"ref": "platform:jeemain-2024-04-08-s2-phy-q27", "topic": "Velocity and Acceleration in SHM"}
 {"ref": "platform:jeemain-2024-04-08-s2-phy-q28", "topic": "Special Purpose Diodes (LED, Photodiode, Solar Cell)"}
 {"ref": "platform:jeemain-2024-04-08-s2-phy-q29", "topic": "Projectile Motion"}
-{"ref": "platform:jeemain-2024-04-08-s2-phy-q3", "topic": "Electric Field"}
+{"ref": "platform:jeemain-2024-04-08-s2-phy-q3", "topic": "Dimensions of Physical Quantities"}
 {"ref": "platform:jeemain-2024-04-08-s2-phy-q30", "topic": "Rotational Kinematics"}
 {"ref": "platform:jeemain-2024-04-08-s2-phy-q4", "topic": "Combination of Lenses and Mirrors"}
 {"ref": "platform:jeemain-2024-04-08-s2-phy-q5", "topic": "Equation of a Progressive Wave"}
@@ -11962,7 +11962,7 @@
 {"ref": "platform:jeemain-2025-01-23-s2-che-q62", "topic": "Group 14 Elements"}
 {"ref": "platform:jeemain-2025-01-23-s2-che-q63", "topic": "Physical Properties of Alcohols and Phenols"}
 {"ref": "platform:jeemain-2025-01-23-s2-che-q64", "topic": "Catalytic Properties, Complexes and Alloys"}
-{"ref": "platform:jeemain-2025-01-23-s2-che-q65", "topic": "Modern Periodic Law and Long Form Periodic Table"}
+{"ref": "platform:jeemain-2025-01-23-s2-che-q65", "topic": "Atomic Spectra and Hydrogen Spectrum"}
 {"ref": "platform:jeemain-2025-01-23-s2-che-q66", "topic": "Potassium Dichromate and Potassium Permanganate"}
 {"ref": "platform:jeemain-2025-01-23-s2-che-q67", "topic": "Zero Order Reactions"}
 {"ref": "platform:jeemain-2025-01-23-s2-che-q68", "topic": "Group 14 Elements"}
@@ -12719,7 +12719,7 @@
 {"ref": "platform:jeemain-2025-04-03-s2-che-q70", "topic": "Purification and Qualitative and Quantitative Analysis"}
 {"ref": "platform:jeemain-2025-04-03-s2-che-q71", "topic": "Calorimetry"}
 {"ref": "platform:jeemain-2025-04-03-s2-che-q72", "topic": "Work, Heat and Internal Energy"}
-{"ref": "platform:jeemain-2025-04-03-s2-che-q73", "topic": "Structural Isomerism"}
+{"ref": "platform:jeemain-2025-04-03-s2-che-q73", "topic": "Classification and Isomerism of Hydrocarbons"}
 {"ref": "platform:jeemain-2025-04-03-s2-che-q74", "topic": "Magnetic Properties and Colour"}
 {"ref": "platform:jeemain-2025-04-03-s2-che-q75", "topic": "Stoichiometry and Limiting Reagent"}
 {"ref": "platform:jeemain-2025-04-03-s2-mat-q1", "topic": "Linear Differential Equations"}
@@ -12979,7 +12979,7 @@
 {"ref": "platform:jeemain-2025-04-07-s1-phy-q30", "topic": "Zener Diode as Voltage Regulator"}
 {"ref": "platform:jeemain-2025-04-07-s1-phy-q31", "topic": "Energy Levels and Spectral Series"}
 {"ref": "platform:jeemain-2025-04-07-s1-phy-q32", "topic": "Young's Modulus"}
-{"ref": "platform:jeemain-2025-04-07-s1-phy-q33", "topic": "Displacement Current"}
+{"ref": "platform:jeemain-2025-04-07-s1-phy-q33", "topic": "Dimensions of Physical Quantities"}
 {"ref": "platform:jeemain-2025-04-07-s1-phy-q34", "topic": "Beats"}
 {"ref": "platform:jeemain-2025-04-07-s1-phy-q35", "topic": "Hydrogen-Like Atoms"}
 {"ref": "platform:jeemain-2025-04-07-s1-phy-q36", "topic": "Friction"}
@@ -13052,7 +13052,7 @@
 {"ref": "platform:jeemain-2025-04-07-s2-phy-q28", "topic": "Electric Charge and Its Properties"}
 {"ref": "platform:jeemain-2025-04-07-s2-phy-q29", "topic": "Equation of a Progressive Wave"}
 {"ref": "platform:jeemain-2025-04-07-s2-phy-q30", "topic": "Gauss's Law for Magnetism"}
-{"ref": "platform:jeemain-2025-04-07-s2-phy-q31", "topic": "Energy, Intensity and Momentum of EM Waves"}
+{"ref": "platform:jeemain-2025-04-07-s2-phy-q31", "topic": "Dimensional Analysis and Its Applications"}
 {"ref": "platform:jeemain-2025-04-07-s2-phy-q32", "topic": "Total Internal Reflection"}
 {"ref": "platform:jeemain-2025-04-07-s2-phy-q33", "topic": "Spherical Mirrors"}
 {"ref": "platform:jeemain-2025-04-07-s2-phy-q34", "topic": "Dimensions of Physical Quantities"}
@@ -13194,7 +13194,7 @@
 {"ref": "platform:jeemain-2026-01-21-s1-mat-q4", "topic": "Distance of a Point from a Line"}
 {"ref": "platform:jeemain-2026-01-21-s1-mat-q5", "topic": "Vector (Cross) Product"}
 {"ref": "platform:jeemain-2026-01-21-s1-mat-q6", "topic": "Geometric Progression"}
-{"ref": "platform:jeemain-2026-01-21-s1-mat-q7", "topic": "Sections of a Cone"}
+{"ref": "platform:jeemain-2026-01-21-s1-mat-q7", "topic": "Scalar (Dot) Product"}
 {"ref": "platform:jeemain-2026-01-21-s1-mat-q8", "topic": "Linear Differential Equations"}
 {"ref": "platform:jeemain-2026-01-21-s1-mat-q9", "topic": "Permutations"}
 {"ref": "platform:jeemain-2026-01-21-s1-phy-q26", "topic": "Conservative Forces and Potential Energy"}
