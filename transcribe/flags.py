@@ -15,14 +15,14 @@ OUT = tracker.ROOT / "data" / "tracker" / "review-flags.md"
 ORDER = ["NEEDS_REVIEW", "DROPPED", "BONUS"]
 MEANING = {
     "NEEDS_REVIEW": "Needs a decision: answer key disputed, question and solution disagree, data missing or figure unreadable.",
-    "DROPPED": "Dropped by JEE (marks to all). Nothing to fix; confirm against the official final key.",
+    "DROPPED": "Dropped by the exam body (marks to all). Nothing to fix; confirm against the official final key.",
     "BONUS": "Bonus question (marks to all). Nothing to fix; confirm against the official final key.",
 }
 
 
 def collect() -> list[dict]:
     flags = []
-    for row in tracker.read("jeemain") + tracker.read("jeeadv"):
+    for row in tracker.read("jeemain") + tracker.read("jeeadv") + tracker.read("neet"):
         if row["status"] not in ("transcribed", "reviewed"):
             continue
         out = tracker.folder(row)
@@ -37,7 +37,7 @@ def collect() -> list[dict]:
             eid = q["external_id"]
             flags.append({
                 "status": q["status"], "unit": row["unit"], "exam": q["exam"],
-                "paper": f"{row['year']} {row['paper']}" if q["exam"] == "JEE Advanced" else row["paper"], "subject": row["subject"],
+                "paper": f"{row['year']} {row['paper']}" if q["exam"] in ("JEE Advanced", "NEET") else row["paper"], "subject": row["subject"],
                 "no": q["question_no"], "page": notes["pages"].get(eid), "chapter": q["chapter"],
                 "note": notes["notes"].get(eid, ""), "key": q["answer_key_source"],
                 "preview": f"../transcribed/{tracker.exam_of(row['unit'])}/{row['year']}/{row['unit']}/preview.md",
@@ -47,7 +47,7 @@ def collect() -> list[dict]:
 
 def main() -> None:
     flags = collect()
-    lines = ["# JEE Main and JEE Advanced: flagged questions left for review", "",
+    lines = ["# JEE Main, JEE Advanced and NEET: flagged questions left for review", "",
              "Questions marked during transcription that still need a person's decision or confirmation.",
              "Rebuilt by `python -m transcribe.flags`; do not edit by hand. A flag disappears once the transcript",
              "is fixed (status back to OK) or the unit is released.", "",

@@ -20,7 +20,7 @@ pages preview.md / preview.html; then checks the file and marks the unit "transc
     paper.save()
 
 Rules (from gradego/docs/question-format.md): maths as LaTeX in \\( \\) or \\[ \\]; chapter names from
-taxonomy/jee.json; options for MCQ, `answer` a list of labels; NUMERIC has no options and answer
+taxonomy/jee.json (NEET: taxonomy/neet.json); options for MCQ, `answer` a list of labels; NUMERIC has no options and answer
 {"value": x, "tolerance": t}; anything doubtful gets status="NEEDS_REVIEW" and a `note`.
 """
 
@@ -35,7 +35,7 @@ from transcribe.pages import page_image
 from validate.check_batch import check
 
 ROOT = tracker.ROOT
-TAXONOMY = json.loads((ROOT / "taxonomy" / "jee.json").read_text())["subjects"]
+TAXONOMY_FILE = {"jeemain": "jee.json", "jeeadv": "jee.json", "neet": "neet.json"}
 KEY_SOURCE = {
     "resonance": "Resonance (provisional, not the NTA final key)",
     "careerpoint": "Career Point answer key",
@@ -56,7 +56,7 @@ def opts(*bodies: str) -> list[dict]:
 
 
 def source_url(file: str) -> str:
-    for manifest in (ROOT / "data" / "manifests").glob("jee*.jsonl"):
+    for manifest in [*(ROOT / "data" / "manifests").glob("jee*.jsonl"), *(ROOT / "data" / "manifests").glob("neet*.jsonl")]:
         for line in manifest.read_text().splitlines():
             e = json.loads(line)
             if e["local_path"] == file:
@@ -71,7 +71,9 @@ class Paper:
         self.exam = tracker.exam_of(unit)
         self.pdf = ROOT / self.row["file"]
         self.out = tracker.folder(self.row)
-        self.chapters = {c["name"] for c in TAXONOMY[self.row["subject"]]}
+        self.taxonomy = TAXONOMY_FILE[self.exam]
+        taxonomy = json.loads((ROOT / "taxonomy" / self.taxonomy).read_text())["subjects"]
+        self.chapters = {c["name"] for c in taxonomy[self.row["subject"]]}
         self.rows: list[dict] = []
         self.notes: dict[str, str] = {}
         self.pages: dict[str, int] = {}
@@ -110,7 +112,7 @@ class Paper:
         if self.page is None:
             raise SystemExit("Call at(page) before the first question")
         if chapter not in self.chapters:
-            raise SystemExit(f"Q{no}: {chapter!r} is not a {self.row['subject']} chapter in taxonomy/jee.json")
+            raise SystemExit(f"Q{no}: {chapter!r} is not a {self.row['subject']} chapter in taxonomy/{self.taxonomy}")
         if any(r["question_no"] == no for r in self.rows):
             raise SystemExit(f"Q{no} is written twice")
         qtype = "NUMERIC" if not options else "MCQ_MULTI" if multi else "MCQ_SINGLE"
@@ -140,7 +142,8 @@ class Paper:
             for i in issues:
                 print("  ", i)
             sys.exit(1)
-        paper = f"JEE Advanced {self.row['year']} {self.row['paper']}" if self.exam == "jeeadv" else self.row["paper"]
+        paper = {"jeeadv": f"JEE Advanced {self.row['year']} {self.row['paper']}",
+                 "neet": f"NEET (UG) {self.row['year']} {self.row['paper']}"}.get(self.exam, self.row["paper"])
         title = f"{paper or self.row['year']} · {self.row['subject']}"
         preview.write(self.out, title, self.row["file"], self.rows, self.notes, self.pages)
         review = sum(r["status"] != "OK" for r in self.rows)

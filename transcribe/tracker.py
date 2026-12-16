@@ -1,7 +1,8 @@
 """The list of papers to transcribe, one row per paper and subject, with where each stands.
 
-data/tracker/jeemain.csv (JEE Main, units like 2025-01-22-s1-phy) and data/tracker/jeeadv.csv
-(JEE Advanced, units like 2025-p1-phy) are the record of what is done and what is pending. A row's status moves
+data/tracker/jeemain.csv (JEE Main, units like 2025-01-22-s1-phy), data/tracker/jeeadv.csv
+(JEE Advanced, units like 2025-p1-phy) and data/tracker/neet.csv (NEET, units like 2025-c48-bot: year, paper
+code, section) are the record of what is done and what is pending. A row's status moves
     pending -> transcribed -> reviewed -> released -> imported      (or skipped)
 transcribed: written and checked by `transcribe.kit`, waiting for a person to review the preview.
 reviewed:    a person compared the preview with the PDF and approved it.
@@ -14,7 +15,7 @@ Usage:
     python -m transcribe.tracker next [N]             # the next N pending rows
     python -m transcribe.tracker review               # rows waiting for review, with their previews
     python -m transcribe.tracker set UNIT [UNIT ...] STATUS [--note "..."]
-Add --exam jeeadv (before the command) for JEE Advanced; `set` finds the exam from the unit name.
+Add --exam jeeadv or --exam neet (before the command) for JEE Advanced or NEET; `set` finds the exam from the unit name.
 """
 
 import argparse
@@ -37,11 +38,16 @@ FIELDS = ["unit", "year", "paper", "subject", "source", "file", "status", "quest
 EXAMS = {
     "jeemain": {"name": "JEE Main", "release": "jee-main", "fields": FIELDS},
     "jeeadv": {"name": "JEE Advanced", "release": "jee-advanced", "fields": FIELDS + ["key", "key_file", "sol_file"]},
+    "neet": {"name": "NEET", "release": "neet", "fields": FIELDS + ["key", "key_file", "sol_file"]},
 }
 
 
 def exam_of(unit: str) -> str:
-    return "jeeadv" if re.match(r"^\d{4}-p\d-", unit) else "jeemain"
+    if re.match(r"^\d{4}-p\d-", unit):
+        return "jeeadv"
+    if re.match(r"^\d{4}-c[a-z0-9]+-(phy|che|bot|zoo)$", unit):
+        return "neet"
+    return "jeemain"
 
 
 def tracker_file(exam: str) -> Path:
@@ -75,9 +81,13 @@ def write(rows: list[dict], exam: str = "jeemain") -> None:
         w.writerows(rows)
 
 
+SECTION_ORDER = ["phy", "che", "mat", "bot", "zoo"]
+
+
 def order(row: dict):
-    """Newest year first; within a year by paper, then Physics, Chemistry, Maths."""
-    return (-int(row["year"]), row["unit"].rsplit("-", 1)[0], list(SUBJECTS).index(row["subject"]))
+    """Newest year first; within a year by paper, then Physics, Chemistry, Maths (NEET: Botany, Zoology)."""
+    paper, slug = row["unit"].rsplit("-", 1)
+    return (-int(row["year"]), paper, SECTION_ORDER.index(slug))
 
 
 def get(unit: str) -> dict:
@@ -212,6 +222,44 @@ def init_jeeadv() -> None:
     print(f"{added} rows added; {len(rows)} in {tracker_file('jeeadv').relative_to(ROOT)}")
 
 
+neet_code = ""   # set by `init --code`
+NEET_SECTIONS = {   # unit slug -> (subject, section as printed); GradeGo has one Biology subject
+    "phy": ("Physics", None), "che": ("Chemistry", None), "bot": ("Biology", "Botany"), "zoo": ("Biology", "Zoology"),
+}
+
+
+def init_neet(years: list[int]) -> None:
+    """NEET from Resonance's whole-paper solutions (questions, answers, working), one row per section.
+
+    Biology is split into its printed sections, Botany and Zoology, so each unit is about 45-50 questions; both
+    are exported as Biology. Years are added one at a time (`--exam neet init 2025`) because a year can have
+    several paper codes with the same questions in another order (2021: M5, N2, N3, P2, P3) or a separate
+    re-exam (2019: code G): give the code as `init 2021 --code n3` to choose one."""
+    rows = read("neet")
+    have = {r["unit"] for r in rows}
+    entries = [json.loads(line) for line in (MANIFESTS / "neet_resonance.jsonl").read_text().splitlines()]
+    added = 0
+    for e in entries:
+        if e["kind"] != "solutions" or e.get("subject") or not (ROOT / e["local_path"]).exists():
+            continue
+        code = (e.get("code") or "").lower()
+        if e["year"] not in years or (neet_code and code != neet_code):
+            continue
+        key = next((k["local_path"] for k in entries if k["year"] == e["year"] and k["kind"] == "answer_key"
+                    and (k.get("code") or "").lower() == code), "")
+        for slug, (subject, section) in NEET_SECTIONS.items():
+            unit = f"{e['year']}-c{code}-{slug}"
+            if unit in have:
+                continue
+            rows.append({"unit": unit, "year": str(e["year"]), "paper": f"Code {e['code']}" + (f" · {section}" if section else ""),
+                         "subject": subject, "source": "resonance", "file": e["local_path"], "status": "pending",
+                         "questions": "", "review": "", "updated": "", "note": "",
+                         "key": "Resonance (provisional, not the NTA final key)", "key_file": key, "sol_file": ""})
+            added += 1
+    write(rows, "neet")
+    print(f"{added} rows added; {len(rows)} in {tracker_file('neet').relative_to(ROOT)}")
+
+
 def status(year: int | None, exam: str = "jeemain") -> None:
     rows = [r for r in read(exam) if year is None or int(r["year"]) == year]
     by_year: dict[str, Counter] = {}
@@ -249,7 +297,9 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--exam", choices=list(EXAMS), default="jeemain")
     sub = ap.add_subparsers(dest="cmd", required=True)
-    sub.add_parser("init")
+    i = sub.add_parser("init")
+    i.add_argument("years", type=int, nargs="*", help="NEET: the years to add")
+    i.add_argument("--code", help="NEET: the paper code to use when a year has several")
     s = sub.add_parser("status")
     s.add_argument("--year", type=int)
     n = sub.add_parser("next")
@@ -260,7 +310,12 @@ def main() -> None:
     st.add_argument("--note")
     a = ap.parse_args()
     if a.cmd == "init":
-        init_jeeadv() if a.exam == "jeeadv" else init()
+        if a.exam == "neet":
+            global neet_code
+            neet_code = (a.code or "").lower()
+            init_neet(a.years)
+        else:
+            init_jeeadv() if a.exam == "jeeadv" else init()
     elif a.cmd == "status":
         status(a.year, a.exam)
     elif a.cmd == "next":

@@ -133,3 +133,21 @@ Extra rules: "one or more correct" questions are `multi=True`; integer and numer
 (range a–b as for JEE Main); list-match with four options, assertion–reason and paragraph questions are
 MCQ_SINGLE. The old matrix-match grid (rows A–D against p–t, no options) does not fit GradeGo and is skipped,
 listed in the transcript's docstring.
+
+## NEET
+
+The same procedure, with its own tracker `data/tracker/neet.csv`. Add a year with
+`python -m transcribe.tracker --exam neet init 2025`; when a year has several paper codes with the same questions in
+another order (2021: M5, N2, N3, P2, P3), pick one with `--code n3`. A separate re-exam (2019 code G, 20 May) is
+its own paper.
+
+- Units are one section of one paper code: `2025-c48-phy`, `-che`, `-bot` (Botany), `-zoo` (Zoology). Botany
+  and Zoology are both exported as `Biology` (GradeGo has one Biology subject); the section stays in `paper`
+  ("Code 48 · Botany"). Question numbers are kept as printed (Botany 91–135, Zoology 136–180 in 2025).
+- Transcripts go to `data/transcribed/neet/<year>/<unit>.py`; question ids look like `neet-2025-c48-bot-q91`.
+- `file` is Resonance's whole-paper solutions (question, answer, working); `key_file` is Resonance's answer key,
+  used to cross-check. Answers are Resonance's (provisional, not the NTA final key) until an official key is added.
+- Chapters come from `taxonomy/neet.json` (NMC NEET-UG 2026 syllabus).
+- Release: `python -m transcribe.release --exam neet 2025` -> `data/final/pyq-data/neet-2025.jsonl`.
+- Biology layout: "Match List-I with List-II" as an HTML `<table>`; "two statements" questions as separate paragraphs;
+  scientific names in `<i>`.
