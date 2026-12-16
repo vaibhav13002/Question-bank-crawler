@@ -45,7 +45,7 @@ EXAMS = {
 def exam_of(unit: str) -> str:
     if re.match(r"^\d{4}-p\d-", unit):
         return "jeeadv"
-    if re.match(r"^\d{4}-c[a-z0-9]+-(phy|che|bot|zoo)$", unit):
+    if re.match(r"^\d{4}-c[a-z0-9]+-(phy|che|bot|zoo|bio1|bio2)$", unit):
         return "neet"
     return "jeemain"
 
@@ -81,7 +81,7 @@ def write(rows: list[dict], exam: str = "jeemain") -> None:
         w.writerows(rows)
 
 
-SECTION_ORDER = ["phy", "che", "mat", "bot", "zoo"]
+SECTION_ORDER = ["phy", "che", "mat", "bot", "zoo", "bio1", "bio2"]
 
 
 def order(row: dict):
@@ -225,6 +225,8 @@ def init_jeeadv() -> None:
 neet_code = ""   # set by `init --code`
 NEET_SECTIONS = {   # unit slug -> (subject, section as printed); GradeGo has one Biology subject
     "phy": ("Physics", None), "che": ("Chemistry", None), "bot": ("Biology", "Botany"), "zoo": ("Biology", "Zoology"),
+    # Papers before 2021 print Biology as one block: split into its lower and upper half of question numbers.
+    "bio1": ("Biology", None), "bio2": ("Biology", None),
 }
 
 

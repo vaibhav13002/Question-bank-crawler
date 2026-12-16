@@ -414,8 +414,8 @@ def main() -> None:
         try:
             page.goto(exam["index"], wait_until="domcontentloaded")
             years = sorted({int(y) for y in year_link_re.findall(page.content())}, reverse=True)
-            if args.year:
-                years = [y for y in years if y in args.year]
+            if args.year:   # a year asked for by name is tried even when the index doesn't list it yet (NEET 2026)
+                years = sorted(set(args.year), reverse=True)
             print(f"Years: {', '.join(map(str, years)) or 'none'}")
             for year in years:
                 url = f"https://www.resonance.ac.in/answer-key-solutions/{exam['path']}/{year}/Answer-Key-Solution.aspx"

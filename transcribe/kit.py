@@ -56,7 +56,7 @@ def opts(*bodies: str) -> list[dict]:
 
 
 def source_url(file: str) -> str:
-    for manifest in [*(ROOT / "data" / "manifests").glob("jee*.jsonl"), *(ROOT / "data" / "manifests").glob("neet*.jsonl")]:
+    for manifest in [m for p in ("jee", "neet", "aipmt") for m in (ROOT / "data" / "manifests").glob(f"{p}*.jsonl")]:
         for line in manifest.read_text().splitlines():
             e = json.loads(line)
             if e["local_path"] == file:
