@@ -180,7 +180,7 @@ q(30, "Ray Optics and Optical Instruments",
 
 q(31, "Moving Charges and Magnetism",
   p(r"A closed loop PQRS carrying a current is placed in a uniform magnetic field. If the magnetic forces on segments PS, SR and RQ are \(F_1\), \(F_2\) and \(F_3\) respectively and are in the plane of the paper and along the directions shown, the force on the segment QP is :",
-    img(31, 4, (735, 545, 985, 770), "a closed loop PQRS with P and Q at the top, S and R at the bottom, F1 pointing left on PS, F2 pointing down on SR and F3 pointing right on RQ")),
+    img(31, 4, (735, 545, 985, 760), "a closed loop PQRS with P and Q at the top, S and R at the bottom, F1 pointing left on PS, F2 pointing down on SR and F3 pointing right on RQ")),
   opts(r"\(\sqrt{(F_3 - F_1)^2 - F_2^2}\)", r"\(F_3 - F_1 - F_2\)", r"\(F_3 - F_1 - F_2\)", r"\(\sqrt{(F_3 - F_1)^2 + F_2^2}\)"),
   ["D"], None)
 
@@ -239,7 +239,7 @@ q(40, "Laws of Motion",
 
 q(41, "Current Electricity",
   p(r"A current of 3 amp. flows through the \(2\Omega\) resistor shown in the circuit. The power dissipated in the \(5\Omega\) resistor is -",
-    img(41, 5, (725, 360, 985, 545), "a circuit with 2 ohm and 4 ohm resistors in parallel branches and a 1 ohm and a 5 ohm resistor in series, connected to a battery")),
+    img(41, 5, (725, 360, 985, 545), "a circuit with 2 ohm, 4 ohm and a series pair of 1 ohm and 5 ohm resistors as parallel branches, connected to a battery")),
   opts("1 watt", "5 watt", "4 watt", "2 watt"),
   ["B"], None)
 
