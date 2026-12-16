@@ -34,7 +34,7 @@ Q(108, "Evolution", "Which one of the following statement is correct?",
    "all plant and animal cells are totipotent", "ontogeny repeats phylogeny", "stem cells are specialize cells."], "C")
 Q(109, "Microbes in Human Welfare",
   "In which one of the following the BOD (Biochemical Oxygen Demand) of sewage (s), distillery effluent (DE), paper mill effluent (PE) and sugar mill effluent (SE) have been arranged in ascending order?",
-  ["SE < PE < S < DE", "PE < S < SE < DE", "S < DE < PE < SE", "SE < S < PE < DE."], "B")
+  ["SE &lt; PE &lt; S &lt; DE", "PE &lt; S &lt; SE &lt; DE", "S &lt; DE &lt; PE &lt; SE", "SE &lt; S &lt; PE &lt; DE."], "B")
 Q(110, "Evolution", "The concept of chemical evolution is based on",
   ["interaction of water, air and clay under intense heat", "effect of solar radiation on chemicals",
    "possible orgin of life by combination of chemicals under suitable environmental conditions",
