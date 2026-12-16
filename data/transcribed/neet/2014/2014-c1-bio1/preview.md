@@ -1,6 +1,26 @@
-# NEET (UG) 2014 AIPMT · Biology
+# NEET (UG) 2014 AIPMT Code Q · Biology
 
-45 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/neet/2014/easybiology_NEET-AIPMT-2014-Main-Solved-Question-Paper.pdf`
+46 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/neet/2014/easybiology_NEET-AIPMT-2014-Main-Solved-Question-Paper.pdf`
+
+
+---
+
+## Q5 · Chemical Coordination and Integration · OK · PDF page 3
+
+Which of the following hormones is produced under the condition of stress which stimulates glycogenolysis in the liver of human beings?
+
+- **(A)** Insulin
+- **(B)** Adrenaline ✅
+- **(C)** Estradiol
+- **(D)** Thyroxin
+
+**Answer:** B
+
+> ⚠️ Printed in this booklet among the Chemistry questions (Q5); a Biology question.
+
+**Solution:**
+
+*No solution in the source.*
 
 
 ---

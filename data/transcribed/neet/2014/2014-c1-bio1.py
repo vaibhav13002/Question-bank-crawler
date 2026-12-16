@@ -12,6 +12,13 @@ def table(rows, h1, h2):
     return out + "</tbody></table>"
 
 
+at(3)
+
+q(5, "Chemical Coordination and Integration",
+  p("Which of the following hormones is produced under the condition of stress which stimulates glycogenolysis in the liver of human beings?"),
+  opts("Insulin", "Adrenaline", "Estradiol", "Thyroxin"), ["B"], None,
+  note="Printed in this booklet among the Chemistry questions (Q5); a Biology question.")
+
 at(7)
 
 q(46, "Biological Classification", p("Five kingdom system of classification suggested by R.H. Whittaker is <b>not</b> based on :"),
