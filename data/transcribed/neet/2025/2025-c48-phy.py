@@ -363,15 +363,14 @@ q(32, "System of Particles and Rotational Motion",
 at(16)
 
 q(33, "Gravitation",
-  p("The radius of Martian orbit around the Sun is about 4 times the radius of the orbit of Mercury. The Martian year is 687 Earth days. Then which of the following is the length of"),
+  p("The radius of Martian orbit around the Sun is about 4 times the radius of the orbit of Mercury. The Martian year is 687 Earth days. Then which of the following is the length of 1 year on Mercury?"),
   opts("172 earth days", "124 earth days", "88 earth days", "225 earth days"),
   ["C"],
   p(r"\(T^2 \propto r^3\)",
     r"\(\frac{T_{MC}}{T_{Mr}} = \left(\frac{1}{4}\right)^{3/2}\)",
     r"\(\frac{T_{MC}}{T_{Mr}} = \frac{1}{8},\ T_{MC} = \frac{T_{Mr}}{8}\)",
     r"\(= \frac{687}{8}\) earth days = 86 earth days (approximate)"),
-  status="NEEDS_REVIEW",
-  note="The question is cut off in the source (\"... is the length of\" with no object); from the working it asks for the length of Mercury's year. The working gives about 86 days and the answer (3) 88 days is the nearest option; the printed answer matches the key.")
+  note="The source cuts the question off at \"the length of\"; completed as \"1 year on Mercury?\" from the question as published elsewhere. 687/8 = 86 days; 88 days is the nearest option.")
 
 q(34, "Current Electricity",
   p("A wire of resistance R is cut into 8 equal pieces. From these pieces two equivalent resistance are made by adding four of these together in parallel. Then these two sets are added in series. The net effective resistance of the combination is"),
@@ -451,7 +450,7 @@ q(39, "Gravitation",
   note="Answer corrected to option 4 (27 N), as in Resonance's answer key; the paper printed (2) 36 N from an arithmetic slip in the last step (corrected here).")
 
 q(40, "Wave Optics",
-  p(r"An unpolarized light beam travelling in air is incident on a medium of refractive index at Brewster's angle. Then -"),
+  p(r"An unpolarized light beam travelling in air is incident on a medium of refractive index 1.73 at Brewster's angle. Then -"),
   opts(r"both reflected an transmitted light are perfectly polarized with angles of reflection and refraction close to \(60^\circ\) and \(30^\circ\) respectively",
        r"transmitted light is completely polarized with angle of refraction close to \(30^\circ\)",
        r"reflected light is completely polarized and the angle of reflection is close to \(60^\circ\)",
@@ -460,8 +459,7 @@ q(40, "Wave Optics",
   p(r"\(\mu = \tan i_p\)",
     r"\(\sqrt{3} = \tan i_p\)",
     r"\(i_p = 60^\circ\)"),
-  status="NEEDS_REVIEW",
-  note="The question omits the value of the refractive index (\"a medium of refractive index at Brewster's angle\"); the working uses mu = sqrt(3). The printed answer (3) matches the key.")
+  note="The source leaves out the refractive index; 1.73 filled in from the question as published elsewhere (the working uses sqrt(3)).")
 
 q(41, "Current Electricity",
   p("A constant voltage of 50 V is maintained between the points A and B of the circuit shown in the figure. The current through the branch CD of the circuit is",

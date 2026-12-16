@@ -1,6 +1,6 @@
 # NEET (UG) 2025 Code 48 · Physics
 
-45 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/neet/2025/resonance_solutions_code-48.pdf`
+45 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/neet/2025/resonance_solutions_code-48.pdf`
 
 
 ---
@@ -829,9 +829,9 @@ $= 27 \times 4$
 
 ---
 
-## Q33 · Gravitation · NEEDS_REVIEW · PDF page 16
+## Q33 · Gravitation · OK · PDF page 16
 
-The radius of Martian orbit around the Sun is about 4 times the radius of the orbit of Mercury. The Martian year is 687 Earth days. Then which of the following is the length of
+The radius of Martian orbit around the Sun is about 4 times the radius of the orbit of Mercury. The Martian year is 687 Earth days. Then which of the following is the length of 1 year on Mercury?
 
 - **(A)** 172 earth days
 - **(B)** 124 earth days
@@ -840,7 +840,7 @@ The radius of Martian orbit around the Sun is about 4 times the radius of the or
 
 **Answer:** C
 
-> ⚠️ The question is cut off in the source ("... is the length of" with no object); from the working it asks for the length of Mercury's year. The working gives about 86 days and the answer (3) 88 days is the nearest option; the printed answer matches the key.
+> ⚠️ The source cuts the question off at "the length of"; completed as "1 year on Mercury?" from the question as published elsewhere. 687/8 = 86 days; 88 days is the nearest option.
 
 **Solution:**
 
@@ -1025,9 +1025,9 @@ $W_n = mg_n = \frac{9}{16}mg = \frac{9}{16} \times 48$
 
 ---
 
-## Q40 · Wave Optics · NEEDS_REVIEW · PDF page 19
+## Q40 · Wave Optics · OK · PDF page 19
 
-An unpolarized light beam travelling in air is incident on a medium of refractive index at Brewster's angle. Then -
+An unpolarized light beam travelling in air is incident on a medium of refractive index 1.73 at Brewster's angle. Then -
 
 - **(A)** both reflected an transmitted light are perfectly polarized with angles of reflection and refraction close to $60^\circ$ and $30^\circ$ respectively
 - **(B)** transmitted light is completely polarized with angle of refraction close to $30^\circ$
@@ -1036,7 +1036,7 @@ An unpolarized light beam travelling in air is incident on a medium of refractiv
 
 **Answer:** C
 
-> ⚠️ The question omits the value of the refractive index ("a medium of refractive index at Brewster's angle"); the working uses mu = sqrt(3). The printed answer (3) matches the key.
+> ⚠️ The source leaves out the refractive index; 1.73 filled in from the question as published elsewhere (the working uses sqrt(3)).
 
 **Solution:**
 

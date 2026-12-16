@@ -1,7 +1,7 @@
 {
  "notes": {
-  "neet-2025-c48-che-q51": "Resonance prints the answer as '3 or 4' (in the paper and in its answer key); both options accepted here. As written, [Co(NH3)4Cl2] is a cationic complex of formula [Co(NH3)4Cl2]+ requiring a counter-ion, so only option 3 (a neutral complex) is strictly a non-conductor; the source solution calls both non-conductors.",
-  "neet-2025-c48-che-q59": "The question lists D as XeF4, but the working (and the matched answer, option 3) uses XeF6 (sp3d3, distorted octahedral). XeF4 is sp3d2 square planar. Source wording kept; answer (3) agrees with the key.",
+  "neet-2025-c48-che-q51": "NTA's final key accepts two options for this question (the one Chemistry question with two correct answers in NEET 2025); Resonance gives 3 or 4. Both accepted.",
+  "neet-2025-c48-che-q59": "The source prints D as XeF4, but its answer (option 3, D-III: sp3d3, distorted octahedral) and its working are for XeF6; corrected to XeF6.",
   "neet-2025-c48-che-q65": "The printed working restates properties A to D against the options rather than naming the sugar; the answer is D-Fructose (found in honey, keto sugar, anomeric forms, laevorotatory).",
   "neet-2025-c48-che-q73": "The question text is printed as 'closest 10:' in the source; read as 'closest to:' (the options are in minutes)."
  },

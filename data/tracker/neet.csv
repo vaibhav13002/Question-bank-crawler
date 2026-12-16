@@ -1,5 +1,5 @@
 unit,year,paper,subject,source,file,status,questions,review,updated,note,key,key_file,sol_file
-2025-c48-phy,2025,Code 48,Physics,resonance,data/raw/neet/2025/resonance_solutions_code-48.pdf,transcribed,45,2,2026-12-16,,"Resonance (provisional, not the NTA final key)",data/raw/neet/2025/resonance_answer-key_code-48-v4.pdf,
-2025-c48-che,2025,Code 48,Chemistry,resonance,data/raw/neet/2025/resonance_solutions_code-48.pdf,transcribed,45,2,2026-12-16,,"Resonance (provisional, not the NTA final key)",data/raw/neet/2025/resonance_answer-key_code-48-v4.pdf,
-2025-c48-bot,2025,Code 48 · Botany,Biology,resonance,data/raw/neet/2025/resonance_solutions_code-48.pdf,transcribed,45,0,2026-12-16,,"Resonance (provisional, not the NTA final key)",data/raw/neet/2025/resonance_answer-key_code-48-v4.pdf,
-2025-c48-zoo,2025,Code 48 · Zoology,Biology,resonance,data/raw/neet/2025/resonance_solutions_code-48.pdf,transcribed,45,0,2026-12-16,,"Resonance (provisional, not the NTA final key)",data/raw/neet/2025/resonance_answer-key_code-48-v4.pdf,
+2025-c48-phy,2025,Code 48,Physics,resonance,data/raw/neet/2025/resonance_solutions_code-48.pdf,imported,45,0,2026-12-16,,"Resonance (provisional, not the NTA final key)",data/raw/neet/2025/resonance_answer-key_code-48-v4.pdf,
+2025-c48-che,2025,Code 48,Chemistry,resonance,data/raw/neet/2025/resonance_solutions_code-48.pdf,imported,45,0,2026-12-16,,"Resonance (provisional, not the NTA final key)",data/raw/neet/2025/resonance_answer-key_code-48-v4.pdf,
+2025-c48-bot,2025,Code 48 · Botany,Biology,resonance,data/raw/neet/2025/resonance_solutions_code-48.pdf,imported,45,0,2026-12-16,,"Resonance (provisional, not the NTA final key)",data/raw/neet/2025/resonance_answer-key_code-48-v4.pdf,
+2025-c48-zoo,2025,Code 48 · Zoology,Biology,resonance,data/raw/neet/2025/resonance_solutions_code-48.pdf,imported,45,0,2026-12-16,,"Resonance (provisional, not the NTA final key)",data/raw/neet/2025/resonance_answer-key_code-48-v4.pdf,

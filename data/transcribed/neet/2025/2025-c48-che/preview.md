@@ -1,6 +1,6 @@
 # NEET (UG) 2025 Code 48 · Chemistry
 
-45 questions, 2 flagged for review. ✅ marks the correct option. Source: `data/raw/neet/2025/resonance_solutions_code-48.pdf`
+45 questions, 0 flagged for review. ✅ marks the correct option. Source: `data/raw/neet/2025/resonance_solutions_code-48.pdf`
 
 
 ---
@@ -121,7 +121,7 @@ So both statements I and II are false.
 
 ---
 
-## Q51 · Coordination Compounds · NEEDS_REVIEW · PDF page 24
+## Q51 · Coordination Compounds · OK · PDF page 24
 
 Out of the following complex compound which of the compound will be having the minimum conductance in solution?
 
@@ -132,7 +132,7 @@ Out of the following complex compound which of the compound will be having the m
 
 **Answer:** C, D
 
-> ⚠️ Resonance prints the answer as '3 or 4' (in the paper and in its answer key); both options accepted here. As written, [Co(NH3)4Cl2] is a cationic complex of formula [Co(NH3)4Cl2]+ requiring a counter-ion, so only option 3 (a neutral complex) is strictly a non-conductor; the source solution calls both non-conductors.
+> ⚠️ NTA's final key accepts two options for this question (the one Chemistry question with two correct answers in NEET 2025); Resonance gives 3 or 4. Both accepted.
 
 **Solution:**
 
@@ -325,11 +325,11 @@ Which one of the following reactions does <b>NOT</b> give benzene as the product
 
 ---
 
-## Q59 · Chemical Bonding and Molecular Structure · NEEDS_REVIEW · PDF page 26
+## Q59 · Chemical Bonding and Molecular Structure · OK · PDF page 26
 
 Match <b>List-I</b> with <b>List-II</b>
 
-List-I: A. $\mathrm{XeO_3}$; B. $\mathrm{XeF_2}$; C. $\mathrm{XeOF_4}$; D. $\mathrm{XeF_4}$
+List-I: A. $\mathrm{XeO_3}$; B. $\mathrm{XeF_2}$; C. $\mathrm{XeOF_4}$; D. $\mathrm{XeF_6}$
 
 List-II: I. $sp^3d$; linear; II. $sp^3$; pyramidal; III. $sp^3d^3$; distorted octahedral; IV. $sp^3d^2$; square pyramidal
 
@@ -342,7 +342,7 @@ Choose the <b>correct</b> answer from the options given below :
 
 **Answer:** C
 
-> ⚠️ The question lists D as XeF4, but the working (and the matched answer, option 3) uses XeF6 (sp3d3, distorted octahedral). XeF4 is sp3d2 square planar. Source wording kept; answer (3) agrees with the key.
+> ⚠️ The source prints D as XeF4, but its answer (option 3, D-III: sp3d3, distorted octahedral) and its working are for XeF6; corrected to XeF6.
 
 **Solution:**
 

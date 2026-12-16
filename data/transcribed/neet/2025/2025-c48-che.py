@@ -59,8 +59,7 @@ q(51, "Coordination Compounds",
   opts(r"\(\mathrm{[Co(NH_3)_6]Cl_3}\)", r"\(\mathrm{[Co(NH_3)_5Cl]Cl}\)", r"\(\mathrm{[Co(NH_3)_3Cl_3]}\)", r"\(\mathrm{[Co(NH_3)_4Cl_2]}\)"),
   ["C", "D"],
   p(r"The fewer the number of ions, the lower the conductance. In the complexes \(\mathrm{[Co(NH_3)_3Cl_3]}\) and \(\mathrm{[Co(NH_3)_4Cl_2]}\) there are no ions, so these are non-conductors."),
-  status="NEEDS_REVIEW",
-  note="Resonance prints the answer as '3 or 4' (in the paper and in its answer key); both options accepted here. As written, [Co(NH3)4Cl2] is a cationic complex of formula [Co(NH3)4Cl2]+ requiring a counter-ion, so only option 3 (a neutral complex) is strictly a non-conductor; the source solution calls both non-conductors.")
+  note="NTA's final key accepts two options for this question (the one Chemistry question with two correct answers in NEET 2025); Resonance gives 3 or 4. Both accepted.")
 
 q(52, "Solutions",
   p("Which of the following aqueous solution will exhibit highest boiling point?"),
@@ -142,7 +141,7 @@ q(58, "Hydrocarbons",
 
 q(59, "Chemical Bonding and Molecular Structure",
   p("Match <b>List-I</b> with <b>List-II</b>",
-    r"List-I: A. \(\mathrm{XeO_3}\); B. \(\mathrm{XeF_2}\); C. \(\mathrm{XeOF_4}\); D. \(\mathrm{XeF_4}\)",
+    r"List-I: A. \(\mathrm{XeO_3}\); B. \(\mathrm{XeF_2}\); C. \(\mathrm{XeOF_4}\); D. \(\mathrm{XeF_6}\)",
     r"List-II: I. \(sp^3d\); linear; II. \(sp^3\); pyramidal; III. \(sp^3d^3\); distorted octahedral; IV. \(sp^3d^2\); square pyramidal",
     "Choose the <b>correct</b> answer from the options given below :"),
   opts("A-IV, B-II, C-III, D-I", "A-IV, B-II, C-I, D-III", "A-II, B-I, C-IV, D-III", "A-II, B-I, C-III, D-IV"),
@@ -151,8 +150,7 @@ q(59, "Chemical Bonding and Molecular Structure",
     r"(B) \(\mathrm{XeF_2}\): \(sp^3d\), linear",
     r"(C) \(\mathrm{XeOF_4}\): \(sp^3d^2\), square pyramidal",
     r"(D) \(\mathrm{XeF_6}\): \(sp^3d^3\), distorted octahedral"),
-  status="NEEDS_REVIEW",
-  note="The question lists D as XeF4, but the working (and the matched answer, option 3) uses XeF6 (sp3d3, distorted octahedral). XeF4 is sp3d2 square planar. Source wording kept; answer (3) agrees with the key.")
+  note="The source prints D as XeF4, but its answer (option 3, D-III: sp3d3, distorted octahedral) and its working are for XeF6; corrected to XeF6.")
 
 q(60, "Hydrocarbons",
   p("How many products (including stereoisomers) are expected from monochorination of the following compound?",

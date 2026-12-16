@@ -7,9 +7,9 @@
   "neet-2025-c48-phy-q24": "Answer corrected to option 2, as in Resonance's answer key; the paper printed (1) and inverted the last line of its working (corrected here).",
   "neet-2025-c48-phy-q26": "Answer corrected to option 1 (0.116 kg), as in Resonance's answer key; the paper printed (2) using 11 atm as the absolute pressure. Gauge 11 atm is 12 atm absolute: n' = 14.54 mol, 3.66 mol withdrawn = 0.117 kg. Source solution dropped.",
   "neet-2025-c48-phy-q29": "The printed answer is (1) and matches the key. The last line of the printed working says option (2), but the values it quotes (beta = -1, delta = 7/2) are those of option (1), so that line is a typo.",
-  "neet-2025-c48-phy-q33": "The question is cut off in the source (\"... is the length of\" with no object); from the working it asks for the length of Mercury's year. The working gives about 86 days and the answer (3) 88 days is the nearest option; the printed answer matches the key.",
+  "neet-2025-c48-phy-q33": "The source cuts the question off at \"the length of\"; completed as \"1 year on Mercury?\" from the question as published elsewhere. 687/8 = 86 days; 88 days is the nearest option.",
   "neet-2025-c48-phy-q39": "Answer corrected to option 4 (27 N), as in Resonance's answer key; the paper printed (2) 36 N from an arithmetic slip in the last step (corrected here).",
-  "neet-2025-c48-phy-q40": "The question omits the value of the refractive index (\"a medium of refractive index at Brewster's angle\"); the working uses mu = sqrt(3). The printed answer (3) matches the key."
+  "neet-2025-c48-phy-q40": "The source leaves out the refractive index; 1.73 filled in from the question as published elsewhere (the working uses sqrt(3))."
  },
  "pages": {
   "neet-2025-c48-phy-q1": 2,
