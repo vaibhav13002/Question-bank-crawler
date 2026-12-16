@@ -215,34 +215,24 @@ Oxide of nitrogen $\mathrm{N_2O_5}$ is not a common pollutant introduced into th
 
 ## Q11 · Equilibrium · OK · PDF page 5
 
-Following solutions were prepared by mixing different volume of NaOH and HCl of different concentration ?
+Following solutions were prepared by mixing different volume of NaOH and HCl of different concentration. pH of which one of them will be equal to 1 ?
 
-a. 60 mL $\frac{M}{10}$ HCl + 40 mL $\frac{M}{10}$ NaOH
-
-b. 55 mL $\frac{M}{10}$ HCl + 45 mL $\frac{M}{10}$ NaOH
-
-c. 75 mL $\frac{M}{5}$ HCl + 25 mL $\frac{M}{5}$ NaOH
-
-d. 100 mL $\frac{M}{10}$ HCl + 100 mL $\frac{M}{10}$ NaOH
-
-pH of which one of them will be equal to 1 ?
-
-- **(A)** b
-- **(B)** c ✅
-- **(C)** d
-- **(D)** a
+- **(A)** 55 mL $\frac{M}{10}$ HCl + 45 mL $\frac{M}{10}$ NaOH
+- **(B)** 75 mL $\frac{M}{5}$ HCl + 25 mL $\frac{M}{5}$ NaOH ✅
+- **(C)** 100 mL $\frac{M}{10}$ HCl + 100 mL $\frac{M}{10}$ NaOH
+- **(D)** 60 mL $\frac{M}{10}$ HCl + 40 mL $\frac{M}{10}$ NaOH
 
 **Answer:** B
 
 **Solution:**
 
-(a) $[\mathrm{H^+}] = \frac{6-4}{100} = \frac{2}{100}$, pH $\neq$ 1
+60 mL M/10 HCl + 40 mL M/10 NaOH: $[\mathrm{H^+}] = \frac{6-4}{100} = \frac{2}{100}$, pH $\neq$ 1
 
-(b) $[\mathrm{H^+}] = \frac{5.5-4.5}{100} = \frac{1}{100} = 10^{-2}$, pH = 2
+55 mL M/10 HCl + 45 mL M/10 NaOH: $[\mathrm{H^+}] = \frac{5.5-4.5}{100} = \frac{1}{100} = 10^{-2}$, pH = 2
 
-(c) $[\mathrm{H^+}] = \frac{15-5}{100} = \frac{10}{100} = 10^{-1}$, pH = 1
+75 mL M/5 HCl + 25 mL M/5 NaOH: $[\mathrm{H^+}] = \frac{15-5}{100} = \frac{10}{100} = 10^{-1}$, pH = 1
 
-(d) $[\mathrm{H^+}] = \frac{10-10}{200} = 0$, neutral
+100 mL M/10 HCl + 100 mL M/10 NaOH: $[\mathrm{H^+}] = \frac{10-10}{200} = 0$, neutral
 
 
 ---

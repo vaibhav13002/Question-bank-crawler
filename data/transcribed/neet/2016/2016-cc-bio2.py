@@ -38,13 +38,11 @@ q(50, "Biotechnology and its Applications",
   opts("Shifting agriculture", "Ley farming", "Contour farming", "Strip farming"), ["B"], None,
   note="Syllabus: crop rotation and ley farming (not in the NEET 2026 syllabus)")
 
-q(51, "Microbes in Human Welfare", p("Which of the following is wrongly matched in the given table?",
-  table([("(1)", "<i>Clostridium butylicum</i>", "Lipase", "removal of oil stains"),
-         ("(2)", "<i>Trichoderma polysporum</i>", "Cyclosporin A", "immunosuppressive drug"),
-         ("(3)", "<i>Monascus purpureus</i>", "Statins", "lowering of blood cholesterol"),
-         ("(4)", "<i>Streptococcus</i>", "Streptokinase", "removal of clot from blood vessel")],
-        "", "Microbe", "Product", "Application")),
-  opts("(1)", "(2)", "(3)", "(4)"), ["A"], None)
+q(51, "Microbes in Human Welfare", p("Which of the following is wrongly matched in the given table (microbe - product - application)?"),
+  opts("<i>Clostridium butylicum</i> - Lipase - removal of oil stains",
+       "<i>Trichoderma polysporum</i> - Cyclosporin A - immunosuppressive drug",
+       "<i>Monascus purpureus</i> - Statins - lowering of blood cholesterol",
+       "<i>Streptococcus</i> - Streptokinase - removal of clot from blood vessel"), ["A"], None)
 
 at(19)
 
@@ -177,12 +175,11 @@ at(28)
 q(76, "Sexual Reproduction in Flowering Plants", p("Seed formation without fertilization in flowering plants involves the process of :"),
   opts("Apomixis", "Sporulation", "Budding", "Somatic hybridization"), ["A"], None)
 
-q(77, "Reproductive Health", p("Which of the following approaches does not give the defined action of contraceptive?",
-  table([("(1)", "Vasectomy", "prevents spermatogenesis"), ("(2)", "Barrier methods", "prevent fertilization"),
-         ("(3)", "Intra uterine devices", "increase phagocytosis of sperms, suppress sperm motility and fertilizing capacity of sperms"),
-         ("(4)", "Hormonal Contraceptives", "Prevent/retard entry of sperms, prevent ovulation and fertilization")],
-        "", "Approach", "Action")),
-  opts("(1)", "(2)", "(3)", "(4)"), ["A"], "vasectomy causes sterilization by preventing transfer of sperms into semen")
+q(77, "Reproductive Health", p("Which of the following approaches does not give the defined action of contraceptive?"),
+  opts("Vasectomy - prevents spermatogenesis",
+       "Barrier methods - prevent fertilization",
+       "Intra uterine devices - increase phagocytosis of sperms, suppress sperm motility and fertilizing capacity of sperms",
+       "Hormonal Contraceptives - Prevent/retard entry of sperms, prevent ovulation and fertilization"), ["A"], "vasectomy causes sterilization by preventing transfer of sperms into semen")
 
 at(29)
 

@@ -99,14 +99,12 @@ A system of rotating crops with legume or grass pasture to improve soil structur
 
 ## Q51 · Microbes in Human Welfare · OK · PDF page 18
 
-Which of the following is wrongly matched in the given table?
+Which of the following is wrongly matched in the given table (microbe - product - application)?
 
-<table><thead><tr><th></th><th>Microbe</th><th>Product</th><th>Application</th></tr></thead><tbody><tr><td>(1)</td><td><i>Clostridium butylicum</i></td><td>Lipase</td><td>removal of oil stains</td></tr><tr><td>(2)</td><td><i>Trichoderma polysporum</i></td><td>Cyclosporin A</td><td>immunosuppressive drug</td></tr><tr><td>(3)</td><td><i>Monascus purpureus</i></td><td>Statins</td><td>lowering of blood cholesterol</td></tr><tr><td>(4)</td><td><i>Streptococcus</i></td><td>Streptokinase</td><td>removal of clot from blood vessel</td></tr></tbody></table>
-
-- **(A)** (1) ✅
-- **(B)** (2)
-- **(C)** (3)
-- **(D)** (4)
+- **(A)** <i>Clostridium butylicum</i> - Lipase - removal of oil stains ✅
+- **(B)** <i>Trichoderma polysporum</i> - Cyclosporin A - immunosuppressive drug
+- **(C)** <i>Monascus purpureus</i> - Statins - lowering of blood cholesterol
+- **(D)** <i>Streptococcus</i> - Streptokinase - removal of clot from blood vessel
 
 **Answer:** A
 
@@ -583,12 +581,10 @@ Seed formation without fertilization in flowering plants involves the process of
 
 Which of the following approaches does not give the defined action of contraceptive?
 
-<table><thead><tr><th></th><th>Approach</th><th>Action</th></tr></thead><tbody><tr><td>(1)</td><td>Vasectomy</td><td>prevents spermatogenesis</td></tr><tr><td>(2)</td><td>Barrier methods</td><td>prevent fertilization</td></tr><tr><td>(3)</td><td>Intra uterine devices</td><td>increase phagocytosis of sperms, suppress sperm motility and fertilizing capacity of sperms</td></tr><tr><td>(4)</td><td>Hormonal Contraceptives</td><td>Prevent/retard entry of sperms, prevent ovulation and fertilization</td></tr></tbody></table>
-
-- **(A)** (1) ✅
-- **(B)** (2)
-- **(C)** (3)
-- **(D)** (4)
+- **(A)** Vasectomy - prevents spermatogenesis ✅
+- **(B)** Barrier methods - prevent fertilization
+- **(C)** Intra uterine devices - increase phagocytosis of sperms, suppress sperm motility and fertilizing capacity of sperms
+- **(D)** Hormonal Contraceptives - Prevent/retard entry of sperms, prevent ovulation and fertilization
 
 **Answer:** A
 

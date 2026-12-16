@@ -85,18 +85,16 @@ q(10, "The p-Block Elements",
   p(r"Oxide of nitrogen \(\mathrm{N_2O_5}\) is not a common pollutant introduced into the atmosphere both due to natural and human activity."))
 
 q(11, "Equilibrium",
-  p("Following solutions were prepared by mixing different volume of NaOH and HCl of different concentration ?",
-    r"a. 60 mL \(\frac{M}{10}\) HCl + 40 mL \(\frac{M}{10}\) NaOH",
-    r"b. 55 mL \(\frac{M}{10}\) HCl + 45 mL \(\frac{M}{10}\) NaOH",
-    r"c. 75 mL \(\frac{M}{5}\) HCl + 25 mL \(\frac{M}{5}\) NaOH",
-    r"d. 100 mL \(\frac{M}{10}\) HCl + 100 mL \(\frac{M}{10}\) NaOH",
-    "pH of which one of them will be equal to 1 ?"),
-  opts("b", "c", "d", "a"),
+  p("Following solutions were prepared by mixing different volume of NaOH and HCl of different concentration. pH of which one of them will be equal to 1 ?"),
+  opts(r"55 mL \(\frac{M}{10}\) HCl + 45 mL \(\frac{M}{10}\) NaOH",
+       r"75 mL \(\frac{M}{5}\) HCl + 25 mL \(\frac{M}{5}\) NaOH",
+       r"100 mL \(\frac{M}{10}\) HCl + 100 mL \(\frac{M}{10}\) NaOH",
+       r"60 mL \(\frac{M}{10}\) HCl + 40 mL \(\frac{M}{10}\) NaOH"),
   ["B"],
-  p(r"(a) \([\mathrm{H^+}] = \frac{6-4}{100} = \frac{2}{100}\), pH \(\neq\) 1",
-    r"(b) \([\mathrm{H^+}] = \frac{5.5-4.5}{100} = \frac{1}{100} = 10^{-2}\), pH = 2",
-    r"(c) \([\mathrm{H^+}] = \frac{15-5}{100} = \frac{10}{100} = 10^{-1}\), pH = 1",
-    r"(d) \([\mathrm{H^+}] = \frac{10-10}{200} = 0\), neutral"))
+  p(r"60 mL M/10 HCl + 40 mL M/10 NaOH: \([\mathrm{H^+}] = \frac{6-4}{100} = \frac{2}{100}\), pH \(\neq\) 1",
+    r"55 mL M/10 HCl + 45 mL M/10 NaOH: \([\mathrm{H^+}] = \frac{5.5-4.5}{100} = \frac{1}{100} = 10^{-2}\), pH = 2",
+    r"75 mL M/5 HCl + 25 mL M/5 NaOH: \([\mathrm{H^+}] = \frac{15-5}{100} = \frac{10}{100} = 10^{-1}\), pH = 1",
+    r"100 mL M/10 HCl + 100 mL M/10 NaOH: \([\mathrm{H^+}] = \frac{10-10}{200} = 0\), neutral"))
 
 at(6)
 
