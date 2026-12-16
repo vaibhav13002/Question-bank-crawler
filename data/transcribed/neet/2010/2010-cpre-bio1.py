@@ -145,11 +145,11 @@ at(33)
 
 q(127, "Principles of Inheritance and Variation",
   p("Which one of the following symbols and its representation, used in human pedigree analysis is <i>correct</i>?"),
-  opts(p(img(127, 33, (166, 303, 204, 337), "a filled diamond"), "= male affected"),
-       p(img(127, 33, (636, 303, 714, 337), "a square joined by a double line to a circle"), "= mating between relatives"),
-       p(img(127, 33, (166, 352, 200, 382), "an open circle"), "= unaffected male"),
-       p(img(127, 33, (636, 352, 668, 382), "an open square"), "= unaffected female")),
-  ["B"], p("(1) Unspecified sex.", "(3) Unaffected female.", "(4) Unaffected male."))
+  opts(img(127, 33, (166, 303, 204, 337), "a filled diamond") + " " + "= male affected",
+       img(127, 33, (636, 303, 714, 337), "a square joined by a double line to a circle") + " " + "= mating between relatives",
+       img(127, 33, (166, 352, 200, 382), "an open circle") + " " + "= unaffected male",
+       img(127, 33, (636, 352, 668, 382), "an open square") + " " + "= unaffected female"),
+  ["B"], p("The filled diamond is unspecified sex, the open circle is an unaffected female and the open square is an unaffected male."))
 
 q(128, "Evolution", p("Darwin's finches are a good example of"),
   opts("Convergent evolution", "Industrial melanism", "Connecting link", "Adaptive radiation"), ["D"],
